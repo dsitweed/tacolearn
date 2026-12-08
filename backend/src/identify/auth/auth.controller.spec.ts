@@ -1,10 +1,11 @@
+import { ConfigService } from '@nestjs/config';
 import { Test, TestingModule } from '@nestjs/testing';
+import type { RegisterInput } from '@tacolearn/contracts';
 import type { Response } from 'express';
 import { UserRole } from 'generated/prisma/enums';
 
 import { AuthController } from './auth.controller';
 import { AuthService } from './auth.service';
-import type { RegisterAuthDto } from './dto';
 
 describe('AuthController', () => {
   let controller: AuthController;
@@ -56,6 +57,13 @@ describe('AuthController', () => {
           provide: AuthService,
           useValue: mockAuthService,
         },
+        {
+          provide: ConfigService,
+          useValue: {
+            get: jest.fn().mockReturnValue('test'),
+            getOrThrow: jest.fn().mockReturnValue('http://localhost:3000'),
+          },
+        },
       ],
     }).compile();
 
@@ -98,15 +106,15 @@ describe('AuthController', () => {
 
   describe('register', () => {
     it('should create a new user and return user data', async () => {
-      const registerDto: RegisterAuthDto = {
+      const registerDto: RegisterInput = {
         email: 'newuser@example.com',
         password: 'Password123',
-        role: UserRole.ADMIN,
+        role: 'STUDENT',
         firstName: 'Jane',
         lastName: 'Smith',
         phone: '+84901234567',
         avatar: 'https://avatar.com/jane.jpg',
-        dateOfBirth: new Date('1995-05-15'),
+        dateOfBirth: '1995-05-15',
         occupation: 'Designer',
         workplace: 'Design Studio',
       };
