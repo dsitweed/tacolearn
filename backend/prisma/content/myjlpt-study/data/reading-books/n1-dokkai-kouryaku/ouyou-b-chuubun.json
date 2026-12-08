@@ -1,0 +1,623 @@
+{
+  "id": "ouyou-b-chuubun",
+  "bookId": "dokkai-kouryaku-n1",
+  "title": "B　論説文　中文",
+  "page": "79-84",
+  "items": [
+    {
+      "id": "mondai-1",
+      "label": "問題Ⅰ",
+      "passage": [
+        {
+          "jp": "　科学の技術化において問題とすべきことは、「①<u>技術的合理性</u>とは何だろうか」という設問である。",
+          "vi": "Điều đáng đặt thành vấn đề trong việc biến khoa học thành công nghệ là câu hỏi tính hợp lý về mặt kỹ thuật là gì."
+        },
+        {
+          "jp": "科学の原理や法則は一つであっても、それを人工物として製品化する方式は無数に存在する。",
+          "vi": "Dù nguyên lý hay định luật khoa học chỉ có một, thì cách thức đưa nó thành sản phẩm nhân tạo lại tồn tại vô số."
+        },
+        {
+          "jp": "その場合、どのような方式が採用されるのだろうか。",
+          "vi": "Vậy trong trường hợp đó, cách thức nào sẽ được chọn dùng?"
+        },
+        {
+          "jp": "科学者としては自分が発見した方式を最大限に優先したいが、もっと良い方式があるのならそれに譲ってもかまわないと思う。",
+          "vi": "Là nhà khoa học thì ai cũng muốn ưu tiên tối đa cách thức mình phát hiện ra, nhưng nếu có cách thức tốt hơn thì họ cũng thấy nhường lại cho cách đó cũng không sao."
+        },
+        {
+          "jp": "もっと良い方式とは、省資源である、省エネルギーである、効率性に優れている、副作用のようなマイナスの要素が少ない、廃棄物に問題がない、というような公共的な配慮からのものだろう。",
+          "vi": "Cách thức tốt hơn ở đây hẳn là cách xuất phát từ những cân nhắc mang tính công ích như tiết kiệm tài nguyên, tiết kiệm năng lượng, hiệu suất cao, ít yếu tố tiêu cực kiểu tác dụng phụ, không gây vấn đề về chất thải."
+        },
+        {
+          "jp": "ところが企業には、コスト・パフォーマンスが有利である、手っ取り早く製品化できる、安価にできるなど、科学者の意図とは②<u>別の論理</u>が働く。",
+          "vi": "Thế nhưng ở doanh nghiệp lại có một logic khác với ý định của nhà khoa học đang chi phối, chẳng hạn hiệu quả trên chi phí có lợi, đưa thành sản phẩm được nhanh gọn, làm ra được với giá rẻ."
+        },
+        {
+          "jp": "本来は、その技術が環境倫理や安全性などの観点からの「技術的合理性」で判断しなければならないのだが、むしろ「経済的合理性」が優先されるようになる。",
+          "vi": "Vốn dĩ phải phán xét công nghệ đó bằng 「技術的合理性」, tức tính hợp lý về mặt kỹ thuật xét từ các góc độ như đạo đức môi trường và tính an toàn, nhưng trái lại 「経済的合理性」, tức tính hợp lý về mặt kinh tế, lại được ưu tiên."
+        },
+        {
+          "jp": "それとともに、「技術的合理性」が問われなくなってしまうのだ。",
+          "vi": "Và cùng với đó, 「技術的合理性」 không còn được đặt ra để xét tới nữa."
+        },
+        {
+          "jp": "　そのような状況の中で、科学の技術化によって、科学者は企業の論理に従うことが習い性になっていることに危惧※を覚えている。",
+          "vi": "Trong tình hình như vậy, tôi thấy lo ngại vì việc biến khoa học thành công nghệ đã khiến chuyện nhà khoa học tuân theo logic của doanh nghiệp trở thành thói quen."
+        }
+      ],
+      "source": "（池内了『科学と人間の不協和音』株式会社KADOKAWAによる）",
+      "notes": [
+        {
+          "no": 1,
+          "jp": "危惧（きぐ）：危ないと思っておそれること。",
+          "vi": "việc thấy nguy hiểm mà lo sợ"
+        }
+      ],
+      "questions": [
+        {
+          "label": "問1",
+          "jp": "「①<u>技術的合理性</u>」に沿った方式として、<u>合っていない</u>ものはどれか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "効率性に優れている方式",
+              "vi": "cách thức có hiệu suất cao"
+            },
+            {
+              "no": 2,
+              "jp": "副作用などのマイナス要素が少ない方式",
+              "vi": "cách thức ít yếu tố tiêu cực như tác dụng phụ"
+            },
+            {
+              "no": 3,
+              "jp": "コストパフォーマンスが有利にできる方式",
+              "vi": "cách thức làm cho hiệu quả trên chi phí có lợi"
+            },
+            {
+              "no": 4,
+              "jp": "安全性に配慮した方式",
+              "vi": "cách thức có cân nhắc tới tính an toàn"
+            }
+          ],
+          "answer": 3,
+          "explanationVi": "Phải tìm những mô tả về cách thức đưa khoa học thành sản phẩm. Bài viết nói cách tốt hơn là cách xuất phát từ cân nhắc công ích như 「効率性に優れている、副作用のようなマイナスの要素が少ない」, và phải phán xét bằng 「技術的合理性」 xét từ 「安全性などの観点から」. Vậy các lựa chọn 1, 2, 4 đều khớp, chỉ còn lựa chọn 3 là không khớp. Hiệu quả trên chi phí có lợi lại chính là logic của doanh nghiệp, nên đáp án là 3."
+        },
+        {
+          "label": "問2",
+          "jp": "「②<u>別の論理</u>」とは何か。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "技術的合理性",
+              "vi": "tính hợp lý về mặt kỹ thuật"
+            },
+            {
+              "no": 2,
+              "jp": "科学の原理",
+              "vi": "nguyên lý của khoa học"
+            },
+            {
+              "no": 3,
+              "jp": "環境倫理",
+              "vi": "đạo đức môi trường"
+            },
+            {
+              "no": 4,
+              "jp": "経済的合理性",
+              "vi": "tính hợp lý về mặt kinh tế"
+            }
+          ],
+          "answer": 4,
+          "explanationVi": "Phải tìm cái logic khác với ý định của nhà khoa học. Bài viết nêu ở doanh nghiệp thì 「コスト・パフォーマンスが有利である、手っ取り早く製品化できる、安価にできる」, và câu tiếp sau nói đáng ra phải xét bằng 「技術的合理性」 nhưng 「むしろ「経済的合理性」が優先されるようになる」. Vậy logic khác đó chính là tính hợp lý về mặt kinh tế, nên đáp án là 4. Lựa chọn 1 và 3 lại thuộc phía nhà khoa học, tức đúng cái bị gạt sang một bên."
+        },
+        {
+          "label": "問3",
+          "jp": "筆者が心配しているのは、どんなことか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "科学を技術化するとき製品化の方式が無数にあるため、最高のものを選べないこと",
+              "vi": "việc khi biến khoa học thành công nghệ thì có vô số cách thức sản phẩm hóa nên không chọn được cách tốt nhất"
+            },
+            {
+              "no": 2,
+              "jp": "科学の原理を製品化するとき科学者は自分の発見した方式だけを推そうとすること",
+              "vi": "việc khi đưa nguyên lý khoa học thành sản phẩm, nhà khoa học chỉ muốn đẩy cách thức mình phát hiện ra"
+            },
+            {
+              "no": 3,
+              "jp": "科学者の考える技術的合理性と企業の言う経済的合理性が合致しないこと",
+              "vi": "việc tính hợp lý kỹ thuật mà nhà khoa học nghĩ tới không trùng với tính hợp lý kinh tế mà doanh nghiệp nói"
+            },
+            {
+              "no": 4,
+              "jp": "科学の技術化において科学者が企業の論理に従うのが普通になっていること",
+              "vi": "việc trong quá trình biến khoa học thành công nghệ, chuyện nhà khoa học tuân theo logic của doanh nghiệp đã thành bình thường"
+            }
+          ],
+          "answer": 4,
+          "explanationVi": "Điều tác giả lo lắng nằm ở chỗ có chữ 「危惧を覚えている」 tại cuối bài: 「科学の技術化によって、科学者は企業の論理に従うことが習い性になっていることに危惧を覚えている」. 「企業の論理」 là việc ưu tiên tính hợp lý về mặt kinh tế, còn 「習い性」 nghĩa là đã thành chuyện bình thường, thành thói quen, đúng như lựa chọn 4, nên đáp án là 4. Lựa chọn 3 sai vì bài không hề nói phải làm cho tính hợp lý kỹ thuật và tính hợp lý kinh tế trùng khớp với nhau."
+        }
+      ]
+    },
+    {
+      "id": "mondai-2",
+      "label": "問題Ⅱ",
+      "passage": [
+        {
+          "jp": "　音楽の社会的在り方がもたらしたもうひとつの重要な点は、聴衆の誕生、あるいはそういってよいなら「専門の音楽家」に対して「専門の聴き手」が登場したことによって、音楽の本質が大きく変ったことである。",
+          "vi": "Một điểm quan trọng nữa mà cách tồn tại của âm nhạc trong xã hội mang lại là bản chất của âm nhạc đã thay đổi lớn do sự ra đời của công chúng khán giả, hay nói cách khác, do sự xuất hiện của 「専門の聴き手」, tức người nghe chuyên nghiệp, đứng đối lại với 「専門の音楽家」, tức nhạc sĩ chuyên nghiệp."
+        },
+        {
+          "jp": "　家庭内でピアノを弾く場合でも、演奏会場で名演奏に耳を傾ける場合でも、①<u>享受者</u>は作者と同じ時間を共有することによって、音楽に参加することになる。",
+          "vi": "Dù là đánh piano trong gia đình hay lắng tai nghe một buổi biểu diễn nổi tiếng ở phòng hòa nhạc, người thụ hưởng đều tham gia vào âm nhạc thông qua việc cùng chia sẻ một khoảng thời gian với người sáng tác."
+        },
+        {
+          "jp": "そして、音楽を聴く人は個性も環境も心理状態もさまざまであるから、その受け取り方もまた多様なものとなっても不思議ではない。",
+          "vi": "Và vì người nghe nhạc thì mỗi người một tính cách, một hoàn cảnh, một trạng thái tâm lý, nên việc cách tiếp nhận của họ cũng đa dạng chẳng có gì lạ."
+        },
+        {
+          "jp": "ある人には明るく楽しいとばかり思われる音楽が、他の人には、その奥に暗い哀愁の想いを秘めたものと受け取られることもある。（中略）",
+          "vi": "Có khi cùng một bản nhạc, người này chỉ thấy tươi sáng vui vẻ, còn người khác lại tiếp nhận nó như thứ ẩn chứa bên trong một nỗi buồn u tối."
+        },
+        {
+          "jp": "　もともと②<u>古典主義芸術</u>は、文学においても美術においても、唯一不変の美を理想として、その完成された表現を目指した。",
+          "vi": "Vốn dĩ nghệ thuật cổ điển chủ nghĩa, cả trong văn học lẫn mỹ thuật, đều lấy cái đẹp duy nhất và bất biến làm lý tưởng, rồi hướng tới sự biểu đạt hoàn hảo của cái đẹp ấy."
+        },
+        {
+          "jp": "その背後には、理想的な美は万人にとって共通のものであり、したがって優れた作品であるなら、その美はすべての人に同じように伝えられるはずだという普遍性への信頼がある。",
+          "vi": "Đằng sau đó là niềm tin vào tính phổ quát, rằng cái đẹp lý tưởng là thứ chung cho mọi người, và vì thế nếu là tác phẩm xuất sắc thì cái đẹp của nó hẳn sẽ truyền tới tất cả mọi người như nhau."
+        },
+        {
+          "jp": "それに対して、個性の美学を主張する③<u>ロマン派</u>は、絶対的な「理想美」を否定して、さまざまの多様な美を求めた。",
+          "vi": "Trái lại, phái lãng mạn, phái đề cao mỹ học của cá tính, đã phủ định 「理想美」 mang tính tuyệt đối, tức cái đẹp lý tưởng, mà đi tìm những cái đẹp đa dạng khác nhau."
+        },
+        {
+          "jp": "それは、創作者だけの問題に限らず、享受者の参加によっていっそう多様なものとなる。",
+          "vi": "Điều đó không chỉ giới hạn ở vấn đề của người sáng tác, mà còn trở nên đa dạng hơn nữa nhờ sự tham gia của người thụ hưởng."
+        },
+        {
+          "jp": "さらにいえば、芸術作品は優れた創作者のみならず、優れた享受者の存在によって初めて完成される。",
+          "vi": "Nói thêm nữa, tác phẩm nghệ thuật chỉ hoàn thành khi có không chỉ người sáng tác xuất sắc mà cả sự hiện diện của người thụ hưởng xuất sắc."
+        },
+        {
+          "jp": "とすれば、芸術は、本質的に多義的なものとならざるをえない。",
+          "vi": "Nếu vậy thì nghệ thuật buộc phải là thứ mang nhiều nghĩa về mặt bản chất."
+        }
+      ],
+      "source": "（高階秀爾『肖像画論　モーツァルトの肖像をめぐる15章（新版）』青土社による）",
+      "questions": [
+        {
+          "label": "問1",
+          "jp": "「①<u>享受者</u>」とは、だれのことか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "専門の音楽家",
+              "vi": "nhạc sĩ chuyên nghiệp"
+            },
+            {
+              "no": 2,
+              "jp": "楽器の製作者",
+              "vi": "người chế tạo nhạc cụ"
+            },
+            {
+              "no": 3,
+              "jp": "プロの作曲家",
+              "vi": "nhà soạn nhạc chuyên nghiệp"
+            },
+            {
+              "no": 4,
+              "jp": "音楽の聴き手",
+              "vi": "người nghe nhạc"
+            }
+          ],
+          "answer": 4,
+          "explanationVi": "「享受」 nghĩa là tiếp nhận và tận hưởng. Bài đọc nói người thụ hưởng 「作者と同じ時間を共有」 rồi 「音楽に参加する」, và ngay sau đó giải thích 「音楽を聴く人は…その受け取り方もまた多様なものとな」る. Vậy người thụ hưởng chính là người nghe nhạc, nên đáp án là 4. Lựa chọn 1 và 3 đều là phía sáng tác hay biểu diễn, tức đối lại với người thụ hưởng."
+        },
+        {
+          "label": "問2",
+          "jp": "「②<u>古典主義芸術</u>」と「③<u>ロマン派</u>」の違いは何か。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "古典主義は唯一不変の美が理想で、普遍性があるとしたが、ロマン派は個性の美学を重視し、多様な美を求めた",
+              "vi": "cổ điển chủ nghĩa lấy cái đẹp duy nhất bất biến làm lý tưởng và cho rằng nó có tính phổ quát, còn phái lãng mạn coi trọng mỹ học của cá tính và đi tìm cái đẹp đa dạng"
+            },
+            {
+              "no": 2,
+              "jp": "古典主義は時代を越えて完成された美の表現を追究したが、ロマン派は美の創作者と享受者の力関係が逆転した",
+              "vi": "cổ điển chủ nghĩa truy cầu sự biểu đạt cái đẹp hoàn hảo vượt thời đại, còn ở phái lãng mạn thì quan hệ quyền lực giữa người sáng tác và người thụ hưởng cái đẹp bị đảo ngược"
+            },
+            {
+              "no": 3,
+              "jp": "古典主義は万人に同じように伝えられる美の実現が理想だったが、ロマン派はさまざまな享受者に合わせて作るものとした",
+              "vi": "cổ điển chủ nghĩa lấy việc hiện thực hóa cái đẹp truyền tới mọi người như nhau làm lý tưởng, còn phái lãng mạn coi việc sáng tác là làm sao cho khớp với từng người thụ hưởng khác nhau"
+            },
+            {
+              "no": 4,
+              "jp": "古典主義は文学と美術の分野で人類の理想の美を志向したが、ロマン派は主に音楽で普遍的な表現を打ち出した",
+              "vi": "cổ điển chủ nghĩa hướng tới cái đẹp lý tưởng của nhân loại trong văn học và mỹ thuật, còn phái lãng mạn chủ yếu đưa ra sự biểu đạt phổ quát trong âm nhạc"
+            }
+          ],
+          "answer": 1,
+          "explanationVi": "Hai bên được đối chiếu trực tiếp trong bài. Về cổ điển chủ nghĩa, bài viết 「唯一不変の美を理想として、その完成された表現を目指した」 và 「すべての人に同じように伝えられるはずだという普遍性への信頼がある」. Về phái lãng mạn, bài viết 「個性の美学を主張するロマン派は、絶対的な「理想美」を否定して、さまざまの多様な美を求めた」. Hai điểm này khớp đúng với lựa chọn 1, nên đáp án là 1. Lựa chọn 3 sai vì bài không nói phái lãng mạn sáng tác để khớp với từng người thụ hưởng; lựa chọn 4 sai vì bài không hề giới hạn phái lãng mạn ở âm nhạc và tính phổ quát lại là thứ thuộc về cổ điển chủ nghĩa."
+        },
+        {
+          "label": "問3",
+          "jp": "筆者がこの文章で言いたいことは何か。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "音楽を創作したり演奏したりする人も、聴く人も大幅に増えたため、芸術への考え方も表現方法も多様なものになった",
+              "vi": "vì người sáng tác và biểu diễn âm nhạc cũng như người nghe đều tăng mạnh nên cách nghĩ về nghệ thuật và phương pháp biểu đạt đều trở nên đa dạng"
+            },
+            {
+              "no": 2,
+              "jp": "音楽を創作または演奏する人々が特権階級だけでなく一般化し、芸術の在り方も世俗的なものに変化した",
+              "vi": "những người sáng tác hay biểu diễn âm nhạc không còn chỉ là tầng lớp đặc quyền mà đã phổ biến hóa, và cách tồn tại của nghệ thuật cũng trở nên thế tục"
+            },
+            {
+              "no": 3,
+              "jp": "芸術が本質的に多義的であるのは、創作者だけでなく享受者の存在によって作品が完成されたからである",
+              "vi": "nghệ thuật mang nhiều nghĩa về bản chất là vì tác phẩm được hoàn thành nhờ không chỉ người sáng tác mà cả sự hiện diện của người thụ hưởng"
+            },
+            {
+              "no": 4,
+              "jp": "芸術は理想的な美を追究することによって自然に広く伝わるという考えが、西欧の美学において劇的な変化をもたらした",
+              "vi": "quan niệm rằng nghệ thuật cứ truy cầu cái đẹp lý tưởng thì tự nhiên sẽ lan truyền rộng đã mang lại thay đổi mạnh mẽ trong mỹ học Tây Âu"
+            }
+          ],
+          "answer": 3,
+          "explanationVi": "Bài mở đầu bằng việc sự xuất hiện của 「専門の聴き手（享受者）」 làm 「音楽の本質が大きく変った」, và kết lại ở cuối rằng 「創作者だけの問題に限らず、享受者の参加によっていっそう多様なものとなる…芸術作品は優れた創作者のみならず、優れた享受者の存在によって初めて完成される。とすれば、芸術は、本質的に多義的なものとならざるをえない」. Đúng mạch lập luận đó là lựa chọn 3, nên đáp án là 3. Lựa chọn 1 quy nguyên nhân về việc số người tăng mạnh, còn lựa chọn 2 nói về tầng lớp đặc quyền và tính thế tục, cả hai đều không có trong bài."
+        }
+      ]
+    },
+    {
+      "id": "mondai-3",
+      "label": "問題Ⅲ",
+      "passage": [
+        {
+          "jp": "　時間の長さの相対的なものであることは古典的力学でも明白なことである。",
+          "vi": "Việc độ dài của thời gian là thứ mang tính tương đối thì ngay trong cơ học cổ điển cũng đã rõ ràng."
+        },
+        {
+          "jp": "それを測る単位としていろいろのものがあるうちで、物理学で選ばれた単位が「秒」である。",
+          "vi": "Trong số nhiều đơn vị dùng để đo nó, đơn vị được vật lý học chọn là 「秒」, tức giây."
+        },
+        {
+          "jp": "①<u>これ</u>は結局われわれの身近に起こるいろいろな現象の観測をする場合に最も②<u>「手ごろな」単位</u>として選ばれたものであることは疑いもない事実である。",
+          "vi": "Việc đơn vị này rốt cuộc được chọn vì là đơn vị vừa tay nhất khi quan sát các hiện tượng xảy ra quanh ta là sự thật không có gì phải nghi ngờ."
+        },
+        {
+          "jp": "いかなるものを「手ごろ」と感ずるかは畢竟※1人間本位の判断であって、人間が判断しやすい程度の時間間隔だというだけのことである。",
+          "vi": "Cảm thấy cái gì là vừa tay thì suy cho cùng cũng là phán đoán lấy con người làm trung tâm, chẳng qua chỉ là khoảng thời gian ở mức con người dễ phán đoán."
+        },
+        {
+          "jp": "この判断はやはり比較によるほかはないので、何かしら自分に最も手近な時間の見本あるいは尺度が自然に採用されるようになるであろう。",
+          "vi": "Phán đoán này dù sao cũng chỉ có thể dựa vào so sánh, nên hẳn là một mẫu hay một thước đo thời gian nào đó gần gũi nhất với bản thân sẽ được lấy ra dùng một cách tự nhiên."
+        },
+        {
+          "jp": "脈搏や呼吸なども実際「秒」で測るに格好な※2ものである。",
+          "vi": "Nhịp mạch hay hơi thở cũng vậy, thực tế là những thứ vừa vặn để đo bằng giây."
+        },
+        {
+          "jp": "しかしそれよりも、もっと直接に自覚的な筋肉感覚に訴える週期的時間間隔はと言えば、歩行の歩調や、あるいは鎚※3でものをたたく週期などのように人間肢体※4の自己振動週期と連関したものである。",
+          "vi": "Nhưng hơn thế, nếu nói tới những khoảng thời gian có tính chu kỳ tác động trực tiếp hơn tới cảm giác cơ bắp mà ta tự nhận biết được, thì đó là những thứ gắn với chu kỳ tự dao động của tay chân và thân người, chẳng hạn nhịp bước khi đi hay chu kỳ gõ búa vào vật."
+        },
+        {
+          "jp": "舞踊※5のステップの週期も同様であって、これはまた音楽の律動週期と密接な関係をもっている。",
+          "vi": "Chu kỳ của các bước nhảy trong múa cũng vậy, và điều này lại có quan hệ mật thiết với chu kỳ nhịp điệu của âm nhạc."
+        },
+        {
+          "jp": "　現在の「秒」はメートル制の採用と振り子の使用との結合から生まれた偶然の産物であるが、このだいたいの大いさの次序※6を制定したものはやはり人体の週期であるという事はほとんど確からしく自分には思われる。",
+          "vi": "Đơn vị giây hiện nay là sản phẩm tình cờ sinh ra từ sự kết hợp giữa việc áp dụng hệ mét và việc dùng quả lắc, nhưng tôi thấy gần như chắc chắn rằng cái quy định trật tự độ lớn đại khái của nó vẫn là chu kỳ của cơ thể con người."
+        }
+      ],
+      "source": "（寺田寅彦「空想日録」『寺田寅彦随筆集　第四巻』岩波書店による）　＊文中の「週期」は原典のまま。正しくは「周期」。",
+      "notes": [
+        {
+          "no": 1,
+          "jp": "畢竟（ひっきょう）：つまり、結局。",
+          "vi": "nói cách khác, suy cho cùng"
+        },
+        {
+          "no": 2,
+          "jp": "格好な（かっこうな）：ちょうどよい。",
+          "vi": "vừa vặn, thích hợp"
+        },
+        {
+          "no": 3,
+          "jp": "鎚（つち）：工具の一種。物をたたいて使う。",
+          "vi": "một loại dụng cụ, dùng để gõ đập vào vật, tức cái búa"
+        },
+        {
+          "no": 4,
+          "jp": "肢体（したい）：手足と体。",
+          "vi": "tay chân và thân người"
+        },
+        {
+          "no": 5,
+          "jp": "舞踊（ぶよう）：踊り。",
+          "vi": "múa, khiêu vũ"
+        },
+        {
+          "no": 6,
+          "jp": "次序（オーダー）：順序。",
+          "vi": "trật tự, thứ tự"
+        }
+      ],
+      "questions": [
+        {
+          "label": "問1",
+          "jp": "「①<u>これ</u>」は何をさしているか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "相対的な長さ",
+              "vi": "độ dài mang tính tương đối"
+            },
+            {
+              "no": 2,
+              "jp": "物理学",
+              "vi": "vật lý học"
+            },
+            {
+              "no": 3,
+              "jp": "「秒」という時間の単位",
+              "vi": "đơn vị thời gian là giây"
+            },
+            {
+              "no": 4,
+              "jp": "現象の観測",
+              "vi": "việc quan sát hiện tượng"
+            }
+          ],
+          "answer": 3,
+          "explanationVi": "「これ」 đứng một mình nên phải tìm danh từ ở ngay câu trước. Câu trước nói 「時間の長さ…を測る単位として…物理学で選ばれた単位が「秒」である」. Thay 「秒」 vào chỗ 「これ」 thì câu vẫn thông, vì bài đang nói giây được chọn làm đơn vị vừa tay nhất, nên đáp án là 3. Lựa chọn 2 và 4 chỉ là các thành phần khác trong câu, không phải thứ được chọn làm đơn vị."
+        },
+        {
+          "label": "問2",
+          "jp": "「②<u>「手ごろな」単位</u>」とは、どのような単位か。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "世界で共通にするために実験を行って作られた単位",
+              "vi": "đơn vị được tạo ra qua thực nghiệm để dùng chung trên thế giới"
+            },
+            {
+              "no": 2,
+              "jp": "だれにでも容易に判断できる時間間隔の単位",
+              "vi": "đơn vị của khoảng thời gian mà ai cũng dễ phán đoán"
+            },
+            {
+              "no": 3,
+              "jp": "地震などの自然の振動を周期的にとらえられる単位",
+              "vi": "đơn vị nắm bắt được các dao động tự nhiên như địa chấn theo chu kỳ"
+            },
+            {
+              "no": 4,
+              "jp": "よく使うメートル制や振り子の使用から生まれた単位",
+              "vi": "đơn vị sinh ra từ hệ mét hay quả lắc thường dùng"
+            }
+          ],
+          "answer": 2,
+          "explanationVi": "「手ごろな」 nghĩa là dễ dùng. Bài giải thích ngay sau đó: 「いかなるものを「手ごろ」と感ずるかは…人間本位の判断であって、人間が判断しやすい程度の時間間隔だ」. Vậy đơn vị vừa tay là đơn vị của khoảng thời gian mà con người dễ phán đoán, nên đáp án là 2. Lựa chọn 4 chỉ nói tới quá trình đơn vị giây được sinh ra, mà bản thân quá trình đó không phải là điều làm nên tính vừa tay."
+        },
+        {
+          "label": "問3",
+          "jp": "筆者が時間の単位について言っていることは何か。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "時間の長さは古典的力学の時代から厳密に測定され、やがて世界で共通の単位となった",
+              "vi": "độ dài thời gian đã được đo chính xác từ thời cơ học cổ điển và dần thành đơn vị chung của thế giới"
+            },
+            {
+              "no": 2,
+              "jp": "人間の身辺に起こるいろいろな現象を観測する目的で、周期的時間間隔が作り出された",
+              "vi": "các khoảng thời gian có tính chu kỳ được tạo ra nhằm mục đích quan sát những hiện tượng xảy ra quanh con người"
+            },
+            {
+              "no": 3,
+              "jp": "舞踊の動きを周期的な運動として、音楽の律動周期と同調させたものを時間の単位とした",
+              "vi": "coi động tác múa là vận động có chu kỳ rồi lấy cái đồng bộ với chu kỳ nhịp điệu âm nhạc làm đơn vị thời gian"
+            },
+            {
+              "no": 4,
+              "jp": "「秒」はメートル制と振り子から偶然に生まれたが、人体の周期がもとになって制定された",
+              "vi": "giây tình cờ sinh ra từ hệ mét và quả lắc, nhưng được quy định dựa trên chu kỳ của cơ thể con người"
+            }
+          ],
+          "answer": 4,
+          "explanationVi": "Nối lại hai câu trả lời trên thì giây được chọn làm đơn vị vừa tay, tức khoảng thời gian con người dễ phán đoán. Đoạn cuối nói rõ 「現在の「秒」はメートル制の採用と振り子の使用との結合から生まれた偶然の産物である」 nhưng cái quy định độ lớn của nó thì 「やはり人体の週期である」. Đúng như lựa chọn 4, nên đáp án là 4. Lựa chọn 1 sai vì bài không nói thời gian được đo chính xác từ thời cơ học cổ điển; lựa chọn 3 lấy chu kỳ bước nhảy và nhịp điệu âm nhạc, vốn chỉ là ví dụ về chu kỳ cơ thể, để gán thành đơn vị thời gian."
+        }
+      ]
+    },
+    {
+      "id": "mondai-4",
+      "label": "問題Ⅳ",
+      "passage": [
+        {
+          "jp": "　①<u>能面の様式</u>はどこにその特徴を持っているであろうか。",
+          "vi": "Phong cách của mặt nạ Nō có đặc trưng nằm ở đâu?"
+        },
+        {
+          "jp": "自分はそれを自然性の否定に認める。",
+          "vi": "Tôi cho rằng đặc trưng đó nằm ở sự phủ định tính tự nhiên."
+        },
+        {
+          "jp": "数多くの能面をこの一語の下に特徴づけるのはいささか冒険的にも思えるが、しかし自分は能面を見る度の重なるに従ってますますこの感を深くする。",
+          "vi": "Gom vô số mặt nạ Nō lại rồi quy đặc trưng của chúng vào một câu như thế nghe có phần mạo hiểm, nhưng càng xem mặt nạ Nō nhiều lần tôi lại càng thấy cảm nhận này sâu hơn."
+        },
+        {
+          "jp": "能面の現わすのは自然的な生の動きを外に押し出したものとしての表情ではない。",
+          "vi": "Cái mà mặt nạ Nō thể hiện không phải là nét mặt kiểu đẩy chuyển động sống tự nhiên ra bên ngoài."
+        },
+        {
+          "jp": "逆にかかる※1表情を殺すのが能面特有の鋭い技巧である。",
+          "vi": "Ngược lại, chính việc dập tắt nét mặt như vậy mới là kỹ xảo sắc sảo riêng có của mặt nạ Nō."
+        },
+        {
+          "jp": "死相をそのまま現わしたような翁※2や姥※3の面はいうまでもなく、若い女の面にさえも急死した人の顔面に見るような肉づけが認められる。",
+          "vi": "Khỏi phải nói tới mặt nạ ông già và bà già trông như hiện nguyên tướng người chết, ngay cả ở mặt nạ cô gái trẻ ta cũng thấy được lối tạo khối thịt giống như trên mặt người chết đột ngột."
+        },
+        {
+          "jp": "②<u>能面が一般に一味※4の気味悪さを湛えて※5いる</u>のはかかる否定性にもとづくのである。",
+          "vi": "Việc mặt nạ Nō nói chung phảng phất một vẻ ghê rợn là dựa trên chính sự phủ định ấy."
+        },
+        {
+          "jp": "一見してふくよかに見える面でも、その開いた眼を隠してながめると、その肉づけは著しく死相に接近する。",
+          "vi": "Ngay cả mặt nạ thoạt trông có vẻ đầy đặn, nếu che đôi mắt mở của nó rồi ngắm thì lối tạo khối thịt ấy lại gần với tướng người chết một cách rõ rệt."
+        },
+        {
+          "jp": "　といって、自分は③<u>顔面の筋肉の生動した能面</u>がないというのではない。",
+          "vi": "Nói vậy không có nghĩa tôi cho rằng không có mặt nạ Nō nào mà cơ mặt sống động."
+        },
+        {
+          "jp": "ないどころか、能面としてはその方が多いのである。",
+          "vi": "Chẳng những có, mà xét về mặt nạ Nō thì loại đó còn nhiều hơn."
+        },
+        {
+          "jp": "しかし自分はかかる筋肉の生動が、自然的な顔面の表情を類型化して作られたものとは見ることができない。",
+          "vi": "Nhưng tôi không thể xem sự sống động của cơ mặt đó là thứ được làm ra bằng cách khuôn mẫu hóa nét mặt tự nhiên."
+        },
+        {
+          "jp": "むしろそれは作者の生の動きの直接的な表現である。",
+          "vi": "Trái lại, đó là sự biểu đạt trực tiếp chuyển động sống của người tạc mặt nạ."
+        },
+        {
+          "jp": "生の外現としての表情を媒介※6とすることなく、直接に作者の生が現われるのである。",
+          "vi": "Không cần lấy nét mặt, tức biểu hiện bên ngoài của sự sống, làm trung gian, mà sự sống của người tạc mặt nạ hiện ra một cách trực tiếp."
+        },
+        {
+          "jp": "そのためには表情が殺されなくてはならない。（中略）",
+          "vi": "Muốn được như thế thì nét mặt phải bị dập tắt."
+        },
+        {
+          "jp": "能面の生動もまた自然的な生の表情を否定するところに生じてくるのである。",
+          "vi": "Sự sống động của mặt nạ Nō cũng vậy, nó nảy sinh ở chỗ phủ định nét mặt sống tự nhiên."
+        }
+      ],
+      "source": "（和辻哲郎「能面の様式」『和辻哲郎随筆集』岩波書店による）",
+      "notes": [
+        {
+          "no": 1,
+          "jp": "かかる：このような、こんな。",
+          "vi": "như thế này, như vậy"
+        },
+        {
+          "no": 2,
+          "jp": "翁（おきな）：年を取った男。",
+          "vi": "người đàn ông đã có tuổi"
+        },
+        {
+          "no": 3,
+          "jp": "姥（うば）：老女。",
+          "vi": "bà già"
+        },
+        {
+          "no": 4,
+          "jp": "一味（いちみ）：どことなく。",
+          "vi": "phảng phất, không rõ ở đâu nhưng có"
+        },
+        {
+          "no": 5,
+          "jp": "湛える（たたえる）：感情などが表情に表れる。",
+          "vi": "tình cảm hiện lên trên nét mặt"
+        },
+        {
+          "no": 6,
+          "jp": "媒介（ばいかい）",
+          "vi": "trung gian"
+        }
+      ],
+      "questions": [
+        {
+          "label": "問1",
+          "jp": "「①<u>能面の様式</u>」の特徴はどんなところか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "自然の男女の性差を明確に現わさないところ",
+              "vi": "chỗ không thể hiện rõ sự khác biệt giới tính tự nhiên giữa nam và nữ"
+            },
+            {
+              "no": 2,
+              "jp": "どの能面も年老いて見える造形になっているところ",
+              "vi": "chỗ mọi mặt nạ Nō đều được tạo hình trông già nua"
+            },
+            {
+              "no": 3,
+              "jp": "自然な生き生きした表情を否定しているところ",
+              "vi": "chỗ phủ định nét mặt tự nhiên và sống động"
+            },
+            {
+              "no": 4,
+              "jp": "本物の人間の不気味さを美的に描写したところ",
+              "vi": "chỗ miêu tả một cách thẩm mỹ vẻ ghê rợn của con người thật"
+            }
+          ],
+          "answer": 3,
+          "explanationVi": "Câu ngay sau chỗ gạch chân trả lời luôn: 「自分はそれを自然性の否定に認める」. Và bài giải thích thêm 「能面の現わすのは自然的な生の動きを外に押し出したものとしての表情ではない。逆にかかる表情を殺すのが能面特有の鋭い技巧である」. Vậy đặc trưng là chỗ phủ định nét mặt tự nhiên sống động, nên đáp án là 3. Lựa chọn 2 sai vì bài chỉ nói mặt nạ ông già và bà già hiện tướng người chết, chứ không nói mọi mặt nạ đều trông già."
+        },
+        {
+          "label": "問2",
+          "jp": "「②<u>能面が一般に一味の気味悪さを湛えている</u>」のはなぜか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "作者自身の筋肉の生動を否定しているから",
+              "vi": "vì phủ định sự sống động của cơ mặt của chính người tạc"
+            },
+            {
+              "no": 2,
+              "jp": "作る上での技巧が鋭いと感じられるから",
+              "vi": "vì cảm thấy kỹ xảo khi làm ra nó rất sắc sảo"
+            },
+            {
+              "no": 3,
+              "jp": "翁や姥などの老人の顔を表しているから",
+              "vi": "vì thể hiện mặt người già như ông già hay bà già"
+            },
+            {
+              "no": 4,
+              "jp": "自然的な生の動きを否定しているから",
+              "vi": "vì phủ định chuyển động sống tự nhiên"
+            }
+          ],
+          "answer": 4,
+          "explanationVi": "Ngay sau chỗ gạch chân có câu 「かかる否定性にもとづくのである」, mà 「かかる否定性」 chỉ lại điều đã nói phía trên: mặt nạ Nō không thể hiện nét mặt đẩy 「自然的な生の動き」 ra ngoài, trái lại 「表情を殺す」. Vậy lý do là vì nó phủ định chuyển động sống tự nhiên, nên đáp án là 4. Lựa chọn 3 sai vì mặt nạ ông già bà già chỉ là ví dụ, còn ngay cả mặt nạ cô gái trẻ cũng có vẻ ghê rợn đó; lựa chọn 2 nói về kỹ xảo sắc sảo, nhưng kỹ xảo ấy chính là việc dập tắt nét mặt, chưa phải nguyên nhân được bài nêu."
+        },
+        {
+          "label": "問3",
+          "jp": "「③<u>顔面の筋肉の生動した能面</u>」について、筆者はどう考えているか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "作者の生の直接的な表現であって、自然な生の表情を否定しなければ現われない",
+              "vi": "là sự biểu đạt trực tiếp sự sống của người tạc, và chỉ hiện ra khi phủ định nét mặt sống tự nhiên"
+            },
+            {
+              "no": 2,
+              "jp": "能面の類型としては多く存在し、自然な人間の顔の表情をもとに作られている",
+              "vi": "tồn tại nhiều xét theo loại mặt nạ Nō, và được làm ra dựa trên nét mặt tự nhiên của con người"
+            },
+            {
+              "no": 3,
+              "jp": "生きた人間の顔の形象が表情として現れ、それを直接的に表現したものである",
+              "vi": "hình tượng mặt người sống hiện ra thành nét mặt, và nó biểu đạt trực tiếp cái đó"
+            },
+            {
+              "no": 4,
+              "jp": "作者が自分の顔の表情を抽象化し、筋肉の動きを否定しなければ造形できない",
+              "vi": "người tạc phải trừu tượng hóa nét mặt của chính mình và phủ định chuyển động cơ mặt thì mới tạo hình được"
+            }
+          ],
+          "answer": 1,
+          "explanationVi": "Tác giả thừa nhận loại mặt nạ có cơ mặt sống động còn nhiều hơn, nhưng nói rõ đó không phải là thứ 「自然的な顔面の表情を類型化して作られたもの」, mà 「作者の生の動きの直接的な表現である」, và muốn vậy thì 「表情が殺されなくてはならない」. Cuối bài kết lại 「能面の生動もまた自然的な生の表情を否定するところに生じてくる」. Đúng như lựa chọn 1, nên đáp án là 1. Lựa chọn 2 và 3 đều cho rằng mặt nạ được làm dựa trên nét mặt tự nhiên của người sống, tức đúng cái tác giả phủ nhận."
+        }
+      ]
+    }
+  ]
+}

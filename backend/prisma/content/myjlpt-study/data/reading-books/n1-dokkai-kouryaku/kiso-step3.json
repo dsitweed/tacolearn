@@ -1,0 +1,465 @@
+{
+  "id": "kiso-step3",
+  "bookId": "dokkai-kouryaku-n1",
+  "title": "STEP 3　句や文の穴埋め問題",
+  "page": "29-32",
+  "items": [
+    {
+      "id": "reidai",
+      "label": "例題",
+      "passage": [
+        {
+          "jp": "　ひところいわれた「インスタント・ブーム」という言葉も、今はあまり聞かれない。",
+          "vi": "Cụm từ 「インスタント・ブーム」, tức cơn sốt thực phẩm ăn liền, từng được nhắc tới một thời, giờ đây hầu như không còn được nghe nữa."
+        },
+        {
+          "jp": "インスタント食品が衰退したためではない。",
+          "vi": "Không phải vì thực phẩm ăn liền đã lụi tàn."
+        },
+        {
+          "jp": "反対に生活の合理化の風潮や、なにもかもスピーディーな社会の波に乗って、インスタント食品はもう珍しくもない日常品の一つとして、現代生活の中に定着してしまったためである。",
+          "vi": "Ngược lại, đó là vì bắt theo trào lưu hợp lý hóa đời sống và làn sóng của một xã hội cái gì cũng nhanh, thực phẩm ăn liền đã trở thành một trong những món thường ngày chẳng còn gì lạ, và đã cắm rễ vào đời sống hiện đại."
+        },
+        {
+          "jp": "そのうちに、インスタント食品は［　　　］だろうといわれる。",
+          "vi": "Người ta nói rằng rồi đây, thực phẩm ăn liền sẽ ［　　　］."
+        }
+      ],
+      "source": "（大塚滋『たべもの文明考』朝日新聞社による）",
+      "questions": [
+        {
+          "label": "問い",
+          "jp": "［　　］に入る適当なものはどれか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "家庭では、あまり使われなくなる",
+              "vi": "ở gia đình sẽ ít được dùng nữa"
+            },
+            {
+              "no": 2,
+              "jp": "家庭で、あまり聞かれない言葉になる",
+              "vi": "trở thành từ ít được nghe tới trong gia đình"
+            },
+            {
+              "no": 3,
+              "jp": "家庭では、珍しい食品となってしまう",
+              "vi": "trở thành thứ thực phẩm hiếm lạ trong gia đình"
+            },
+            {
+              "no": 4,
+              "jp": "家庭の普通の食品材料となってしまう",
+              "vi": "trở thành nguyên liệu thực phẩm bình thường của gia đình"
+            }
+          ],
+          "answer": 4,
+          "explanationVi": "Câu chứa chỗ trống nói về 「インスタント食品」, nên phải truy theo chính từ đó ở các câu trước. Câu trước viết thực phẩm ăn liền đã thành 「もう珍しくもない日常品の一つ」 và 「現代生活の中に定着してしまった」. Thêm từ nối 「そのうちに」 nghĩa là sau một thời gian nữa, tức xu hướng đó còn đi xa hơn, nên chỗ trống phải là việc nó thành nguyên liệu thực phẩm bình thường của gia đình. Đáp án 3 nói ngược lại là 「珍しい食品」, còn 1 và 2 trái với ý đã 「定着」, nên đáp án là 4."
+        }
+      ],
+      "advice": {
+        "title": "解法ワンポイントアドバイス　文章の主張、意見を読み取る方法",
+        "lines": [
+          {
+            "jp": "「何がどうなのか」、因果関係を正しく読み取る！",
+            "vi": "Phải đọc cho đúng 「cái gì thì thế nào」, tức quan hệ nhân quả trong bài."
+          },
+          {
+            "jp": "☆Point 1　［　　］のある文の言葉と同じ言葉を追う！",
+            "vi": "Point 1: truy theo những từ trùng với từ có trong câu chứa chỗ trống."
+          },
+          {
+            "jp": "☆Point 2　前の文と［　　］のある文の“つなぎ”の言葉に注意！",
+            "vi": "Point 2: chú ý từ nối giữa câu trước và câu chứa chỗ trống."
+          },
+          {
+            "jp": "◎例題では ……「そのうちに、インスタント食品は［　　　］だろうといわれる。」\n　→「インスタント食品」＝「もう珍しくもない日常品の一つ」（前文）\n　→「そのうちに」＝ しばらくすると …… どうなるのか？",
+            "vi": "Ở 例題, câu chứa chỗ trống là 「そのうちに、インスタント食品は［　　　］だろうといわれる。」. Từ 「インスタント食品」 ở câu trước được nói là 「もう珍しくもない日常品の一つ」, còn 「そのうちに」 nghĩa là sau một thời gian nữa, vậy khi đó nó sẽ thành ra thế nào?"
+          }
+        ]
+      }
+    },
+    {
+      "id": "renshuu-1",
+      "label": "練習 (1)",
+      "passage": [
+        {
+          "jp": "　小学校へ行くと「ろうかを走らないこと」という掲示をよく見かけます。",
+          "vi": "Khi đến trường tiểu học, ta thường thấy tấm bảng ghi 「không được chạy trong hành lang」."
+        },
+        {
+          "jp": "この掲示は私が小学校に通っていた頃から出されていたものです。",
+          "vi": "Tấm bảng này đã được treo từ hồi tôi còn học tiểu học."
+        },
+        {
+          "jp": "昔から今まで同じ掲示が出されているというのは、小学生が昔も今も廊下を走るということを意味しております。",
+          "vi": "Việc từ xưa đến nay vẫn treo cùng một tấm bảng như vậy có nghĩa là học sinh tiểu học xưa cũng như nay đều chạy trong hành lang."
+        },
+        {
+          "jp": "廊下を走るなというのは大人の勝手な考えで、子供はむしろ走る方が自然なのです。",
+          "vi": "Cấm chạy trong hành lang chỉ là suy nghĩ tùy tiện của người lớn, còn với trẻ con thì chạy mới là điều tự nhiên."
+        },
+        {
+          "jp": "子供に自然に反したことを強制しても無理です。",
+          "vi": "Có bắt trẻ con làm điều trái với tự nhiên thì cũng không xong."
+        },
+        {
+          "jp": "それよりも、［　　　］。",
+          "vi": "Thay vì thế, ［　　　］."
+        }
+      ],
+      "source": "（石河利寛『スポーツとからだ』岩波書店による）",
+      "questions": [
+        {
+          "label": "問い",
+          "jp": "［　　］に入る適当なものはどれか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "けがをしてもいいので、子供に積極的に廊下を走らせるべきです",
+              "vi": "nên cho trẻ chạy hành lang thật thoải mái, có bị thương cũng không sao"
+            },
+            {
+              "no": 2,
+              "jp": "廊下を走らないように、大人は子供を根気よく説得するべきです",
+              "vi": "người lớn nên kiên trì thuyết phục trẻ đừng chạy trong hành lang"
+            },
+            {
+              "no": 3,
+              "jp": "子供たちが廊下を走ったら、大人が厳しく罰を与えるべきです",
+              "vi": "nếu trẻ chạy trong hành lang thì người lớn nên phạt thật nghiêm"
+            },
+            {
+              "no": 4,
+              "jp": "走ってもあぶなくないように見通しのよい広い廊下をつくるべきです",
+              "vi": "nên làm hành lang rộng và dễ quan sát để có chạy cũng không nguy hiểm"
+            }
+          ],
+          "answer": 4,
+          "explanationVi": "Bài đọc cho rằng cấm chạy hành lang chỉ là 「大人の勝手な考え」, rằng 「子供はむしろ走る方が自然」 và 「子供に自然に反したことを強制しても無理です」. Chỗ trống đứng sau 「それよりも」, nghĩa là thay cho việc cưỡng chế trẻ thì nên làm việc khác. Chỉ có phương án 4 bỏ hướng cưỡng chế mà đi sửa môi trường, tức làm hành lang rộng và dễ quan sát. Phương án 2 và 3 vẫn là cưỡng chế trẻ nên trái với 「無理です」, còn 1 chấp nhận để trẻ bị thương nên không hợp mạch văn. Vậy đáp án là 4."
+        }
+      ]
+    },
+    {
+      "id": "renshuu-2",
+      "label": "練習 (2)",
+      "passage": [
+        {
+          "jp": "　たしかに、ひとにいつも悪い顔を見せないというのはむつかしい※ことである。",
+          "vi": "Đúng là việc không bao giờ để người khác thấy vẻ mặt khó chịu của mình là chuyện khó."
+        },
+        {
+          "jp": "それには少なからぬ忍耐力を必要とする。",
+          "vi": "Điều đó cần một sức nhẫn nại không nhỏ."
+        },
+        {
+          "jp": "「つき合いがいい」ということが一つの美徳と見なされるのは、それには自我の一部を殺すことが要求されるからである。",
+          "vi": "Sở dĩ 「dễ giao thiệp」 được coi là một đức tính chính là vì để làm được vậy, người ta buộc phải giết bớt một phần cái tôi của mình."
+        },
+        {
+          "jp": "自己犠牲なくしてはそれが行われないからである。",
+          "vi": "Vì không có sự hy sinh bản thân thì không làm nổi điều đó."
+        },
+        {
+          "jp": "　だが、あまり自分ばかりを殺していると、いつのまにか自分自身がなくなってしまう。",
+          "vi": "Nhưng nếu cứ giết bớt bản thân quá nhiều thì không biết từ lúc nào chính bản thân mình sẽ mất đi."
+        },
+        {
+          "jp": "だれにでもつき合いのいい人になるかわりに、角がとれすぎて、［　　　］。",
+          "vi": "Đổi lấy việc thành người dễ giao thiệp với bất cứ ai, các góc cạnh bị mài đi quá mức, và ［　　　］."
+        }
+      ],
+      "source": "（河盛好蔵『人とつき合う法　新装版』人間と歴史社による）",
+      "notes": [
+        {
+          "no": 1,
+          "jp": "むつかしい：むずかしい。",
+          "vi": "cách nói cũ của むずかしい, nghĩa là khó"
+        }
+      ],
+      "questions": [
+        {
+          "label": "問い",
+          "jp": "［　　］に入る適当なものはどれか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "その人の人間らしさがなくなる",
+              "vi": "tính người của người đó mất đi"
+            },
+            {
+              "no": 2,
+              "jp": "その人がつき合いにくい人間になる",
+              "vi": "người đó thành người khó giao thiệp"
+            },
+            {
+              "no": 3,
+              "jp": "その人間独特の個性が目立つようになる",
+              "vi": "cá tính riêng của người đó trở nên nổi bật"
+            },
+            {
+              "no": 4,
+              "jp": "その人間独特の個性がなくなってしまう",
+              "vi": "cá tính riêng của người đó mất hẳn đi"
+            }
+          ],
+          "answer": 4,
+          "explanationVi": "Câu ngay trước chỗ trống nói 「あまり自分ばかりを殺していると、いつのまにか自分自身がなくなってしまう」, và câu chứa chỗ trống lặp lại ý đó bằng hình ảnh 「角がとれすぎて」, tức các góc cạnh riêng bị mài mất. Vậy chỗ trống phải nói tới việc cá tính riêng của người đó mất đi. Phương án 3 ngược nghĩa vì nói cá tính nổi bật hơn, phương án 2 trái với việc người đó thành người dễ giao thiệp với ai cũng được, còn 1 nói mất tính người thì rộng hơn ý bài đọc vốn chỉ nói mất chính mình. Vậy đáp án là 4."
+        }
+      ]
+    },
+    {
+      "id": "renshuu-3",
+      "label": "練習 (3)",
+      "passage": [
+        {
+          "jp": "　ブルーノー・タウトは、「日本人は目で考える」といったそうだが、毎日のテレビ番組をみていると実に多彩である。",
+          "vi": "Nghe nói Bruno Taut từng bảo 「người Nhật suy nghĩ bằng mắt」, và quả thật khi xem các chương trình tivi hằng ngày thì thấy chữ nghĩa hết sức đa dạng."
+        },
+        {
+          "jp": "漢字、ひらかなにカタカナ、それに英語が入りまじっている。",
+          "vi": "Kanji, hiragana rồi katakana, thêm cả tiếng Anh, tất cả trộn lẫn vào nhau."
+        },
+        {
+          "jp": "反面、どういう意味かということにかけては、視聴者はひどく寛大である。",
+          "vi": "Mặt khác, về chuyện những chữ đó nghĩa là gì thì người xem lại hết sức dễ dãi."
+        },
+        {
+          "jp": "ワイド番組というがなぜワイドなのか、ロングではなぜいけないのか、などと［　　　］。",
+          "vi": "Gọi là chương trình wide thì tại sao lại là wide, tại sao không thể là long, những chuyện như thế thì ［　　　］."
+        },
+        {
+          "jp": "生半可な※漢字文化の中で生きてきた、長い間の習性が残っているのかもしれない。",
+          "vi": "Có lẽ vẫn còn lại cái tập tính lâu đời của việc sống trong một nền văn hóa chữ Hán nửa vời."
+        }
+      ],
+      "source": "（外山滋比古『日常のことば』廣済堂出版による）",
+      "notes": [
+        {
+          "no": 1,
+          "jp": "生半可な（なまはんかな）：中途半端な。",
+          "vi": "nửa vời, không tới đâu"
+        }
+      ],
+      "questions": [
+        {
+          "label": "問い",
+          "jp": "［　　］に入る適当なものはどれか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "考えたりはしない",
+              "vi": "thì không hề nghĩ tới"
+            },
+            {
+              "no": 2,
+              "jp": "考えたことがある",
+              "vi": "thì đã từng nghĩ tới"
+            },
+            {
+              "no": 3,
+              "jp": "考えないのか",
+              "vi": "thì chẳng lẽ không nghĩ hay sao"
+            },
+            {
+              "no": 4,
+              "jp": "考えるだろう",
+              "vi": "thì hẳn là sẽ nghĩ tới"
+            }
+          ],
+          "answer": 1,
+          "explanationVi": "Câu trước chỗ trống nói 「どういう意味かということにかけては、視聴者はひどく寛大である」, tức người xem không truy xét nghĩa của những chữ trên tivi. Vậy thắc mắc kiểu tại sao lại là wide mà không phải long thì họ không hề nghĩ tới. Câu sau còn giải thích thêm rằng tập tính sống trong nền văn hóa chữ Hán nửa vời vẫn còn lại, tức chỉ nhìn mặt chữ mà bỏ qua nghĩa, khớp với việc không nghĩ tới. Phương án 2 và 4 nói ngược lại là có nghĩ, còn 3 là một câu hỏi nên không nối được với câu giải thích ngay sau. Vậy đáp án là 1."
+        }
+      ]
+    },
+    {
+      "id": "renshuu-4",
+      "label": "練習 (4)",
+      "passage": [
+        {
+          "jp": "　今の子どもたちを対象にしたある調査によると、両親に対する満足度を調べたところ、子どもたちの九割が親に満足していると答えた。",
+          "vi": "Theo một cuộc điều tra tiến hành với trẻ em hiện nay, khi hỏi về mức độ hài lòng đối với cha mẹ, chín phần mười các em trả lời là hài lòng với cha mẹ."
+        },
+        {
+          "jp": "それを額面どおりに※受け取ると、今の子どもたちはほとんど親に不満を持っていないということになる。",
+          "vi": "Nếu hiểu con số đó theo đúng nghĩa bề mặt thì thành ra trẻ em ngày nay hầu như không có gì bất mãn với cha mẹ."
+        },
+        {
+          "jp": "　しかし調査の結果を表面的に理解してはならない。",
+          "vi": "Nhưng không được hiểu kết quả điều tra một cách bề ngoài như vậy."
+        },
+        {
+          "jp": "子どもたちが両親に不満を持っていないとは、とうてい考えられないからである。",
+          "vi": "Vì không thể nào cho rằng trẻ em chẳng có bất mãn nào với cha mẹ."
+        },
+        {
+          "jp": "私の心理療法の経験から言っても、問題を持つ子どもは誰でも、必ず親に対する不満を持っており、また面接していくと不満を意識化するようになる。",
+          "vi": "Từ kinh nghiệm trị liệu tâm lý của tôi mà nói, bất cứ đứa trẻ nào có vấn đề cũng đều có bất mãn với cha mẹ, và khi tiếp tục phỏng vấn thì các em dần ý thức được sự bất mãn đó."
+        },
+        {
+          "jp": "子どもたちは、［　　　］。",
+          "vi": "Trẻ em thì ［　　　］."
+        }
+      ],
+      "source": "（林道義『父性の復権』中央公論新社による）",
+      "notes": [
+        {
+          "no": 1,
+          "jp": "額面どおりに（がくめんどおりに）：表面に表れた意味。",
+          "vi": "hiểu đúng theo nghĩa hiện ra ở bề mặt"
+        }
+      ],
+      "questions": [
+        {
+          "label": "問い",
+          "jp": "［　　］に入る適当なものはどれか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "不満を自覚していても、口に出さないだけなのだ",
+              "vi": "dù tự nhận ra bất mãn nhưng chỉ là không nói ra thôi"
+            },
+            {
+              "no": 2,
+              "jp": "決して不満を持っていないのではなく、自覚していないだけなのだ",
+              "vi": "không phải là không có bất mãn, chỉ là chưa tự nhận ra thôi"
+            },
+            {
+              "no": 3,
+              "jp": "調査では表面的に答え、本当のことを言っていないだけなのだ",
+              "vi": "trong điều tra thì trả lời cho qua, chỉ là không nói thật thôi"
+            },
+            {
+              "no": 4,
+              "jp": "問題があるため、不満を意識化できないだけなのだ",
+              "vi": "vì có vấn đề nên chỉ là không ý thức được sự bất mãn thôi"
+            }
+          ],
+          "answer": 2,
+          "explanationVi": "Tác giả phủ nhận cách hiểu bề mặt của cuộc điều tra, khẳng định 「子どもたちが両親に不満を持っていないとは、とうてい考えられない」, tức là trẻ vẫn có bất mãn. Đồng thời ông nói 「面接していくと不満を意識化するようになる」, nghĩa là trước khi được phỏng vấn thì các em chưa ý thức được sự bất mãn đó. Hai ý này ghép lại đúng bằng phương án 2. Phương án 1 và 3 cho rằng trẻ đã tự nhận ra mà chỉ giấu không nói, trái với 「意識化するようになる」. Phương án 4 chỉ đúng cho 「問題を持つ子ども」 chứ không phải trẻ em nói chung, và cũng đảo ngược quan hệ nhân quả. Vậy đáp án là 2."
+        }
+      ]
+    },
+    {
+      "id": "renshuu-5",
+      "label": "練習 (5)",
+      "passage": [
+        {
+          "jp": "　理系ばなれが問題になったことがあるが、ぼくはそれよりも、理系が固定してしまっていることのほうが心配だった。",
+          "vi": "Từng có lúc việc xa rời khối tự nhiên trở thành vấn đề, nhưng tôi lo hơn về chuyện khối tự nhiên đã bị đóng cứng lại."
+        },
+        {
+          "jp": "たしかに今の教育体系で文系から理系に転向することは、理系から文系への転向に比べてやりづらい。",
+          "vi": "Đúng là trong hệ thống giáo dục hiện nay, chuyển từ khối xã hội sang khối tự nhiên khó làm hơn so với chuyển từ khối tự nhiên sang khối xã hội."
+        },
+        {
+          "jp": "このことは、才能の一方的流出であって、理系としては困ったことだ。",
+          "vi": "Điều này là sự chảy đi một chiều của tài năng, và với khối tự nhiên thì đó là chuyện đáng lo."
+        },
+        {
+          "jp": "だから、［　　　］が現在の理系教育の課題だと思う。",
+          "vi": "Vì vậy, tôi cho rằng ［　　　］ mới là bài toán của giáo dục khối tự nhiên hiện nay."
+        }
+      ],
+      "source": "（森毅『電脳は自由をめざす』読売新聞社による）",
+      "questions": [
+        {
+          "label": "問い",
+          "jp": "［　　］に入る適当なものはどれか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "今の受験体制の問題をどう解決するか",
+              "vi": "giải quyết vấn đề của chế độ thi cử hiện nay thế nào"
+            },
+            {
+              "no": 2,
+              "jp": "若い人たちの理系ばなれをどうやってなくすか",
+              "vi": "làm sao xóa bỏ việc người trẻ xa rời khối tự nhiên"
+            },
+            {
+              "no": 3,
+              "jp": "理系から文系への一方的な流出をどう進めるか",
+              "vi": "làm sao thúc đẩy dòng chảy một chiều từ khối tự nhiên sang khối xã hội"
+            },
+            {
+              "no": 4,
+              "jp": "文系から理系への転換をどうしたら進められるか",
+              "vi": "làm thế nào để việc chuyển từ khối xã hội sang khối tự nhiên dễ đi hơn"
+            }
+          ],
+          "answer": 4,
+          "explanationVi": "Điều tác giả lo là 「理系が固定してしまっている」, và ông chỉ ra 「文系から理系に転向することは、理系から文系への転向に比べてやりづらい」, dẫn tới 「才能の一方的流出」. Chỗ trống đứng sau từ nối 「だから」 nên phải là biện pháp gỡ đúng chỗ nghẽn vừa nêu, tức làm cho việc chuyển từ khối xã hội sang khối tự nhiên dễ đi hơn. Phương án 2 nói về việc xa rời khối tự nhiên, chính là chuyện tác giả bảo mình không lo bằng. Phương án 3 lại đi thúc đẩy dòng chảy một chiều mà tác giả gọi là 「困ったこと」. Phương án 1 không được bài đọc nhắc tới. Vậy đáp án là 4."
+        }
+      ]
+    },
+    {
+      "id": "renshuu-6",
+      "label": "練習 (6)",
+      "passage": [
+        {
+          "jp": "　どんな人間でも、心に深い感動を受けたときは、それを適当に言葉として表現出来ないものである。",
+          "vi": "Bất cứ ai, khi trong lòng nhận được một xúc động sâu sắc, cũng không thể diễn đạt nó ra thành lời cho đúng được."
+        },
+        {
+          "jp": "すべて一流の美は、そういう性質を持っていて、私たちに沈黙を迫る。",
+          "vi": "Mọi cái đẹp hạng nhất đều có tính chất như vậy, nó buộc chúng ta phải im lặng."
+        },
+        {
+          "jp": "美への愛とは、この沈黙への愛だとさえいってもよい。",
+          "vi": "Có thể nói tình yêu với cái đẹp chính là tình yêu với sự im lặng này."
+        },
+        {
+          "jp": "　だからほんとうの理解とは、口に出してうまく言えるかどうかということだけではない。",
+          "vi": "Vì vậy, hiểu thật sự không chỉ là chuyện có nói ra được một cách khéo hay không."
+        },
+        {
+          "jp": "説明が上手だからといって、［　　　］。",
+          "vi": "Chỉ vì giải thích giỏi mà ［　　　］."
+        },
+        {
+          "jp": "心の底ふかくおさめておいて、つまりは沈黙のうちに、うなずく場合だってある。",
+          "vi": "Cũng có khi người ta giữ sâu trong lòng, tức là gật đầu tán thành trong im lặng."
+        },
+        {
+          "jp": "　そしてこの沈黙の肯定が一番深いのではないか。",
+          "vi": "Và phải chăng sự tán thành trong im lặng ấy mới là sâu nhất."
+        },
+        {
+          "jp": "すぐれた作品はこれによって支持されてきているのである。",
+          "vi": "Chính nhờ điều đó mà những tác phẩm xuất sắc vẫn được ủng hộ."
+        }
+      ],
+      "source": "（亀井勝一郎『青春論　改版』株式会社KADOKAWAによる）",
+      "questions": [
+        {
+          "label": "問い",
+          "jp": "［　　］に入る適当なものはどれか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "理解しようとしている",
+              "vi": "đang cố gắng để hiểu"
+            },
+            {
+              "no": 2,
+              "jp": "理解しているとはかぎらない",
+              "vi": "chưa hẳn là đã hiểu"
+            },
+            {
+              "no": 3,
+              "jp": "理解するわけにはいかない",
+              "vi": "không thể nào hiểu được"
+            },
+            {
+              "no": 4,
+              "jp": "理解しているといえるだろう",
+              "vi": "có thể nói là đã hiểu"
+            }
+          ],
+          "answer": 2,
+          "explanationVi": "Chỗ trống đứng sau mẫu nhượng bộ 「からといって」, nên vế sau bắt buộc phải mang nghĩa phủ định. Nội dung bài đọc cũng đi đúng hướng đó: 「ほんとうの理解とは、口に出してうまく言えるかどうかということだけではない」, và ngay sau chỗ trống tác giả nói có trường hợp người ta giữ sâu trong lòng rồi gật đầu tán thành trong im lặng. Vậy chỗ trống phải là 「理解しているとはかぎらない」. Phương án 1 và 4 đều khẳng định nên trái với 「だけではない」, còn 3 nghĩa là không thể hiểu được thì quá mạnh và không khớp mạch văn. Vậy đáp án là 2."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,852 @@
+{
+  "id": "kiso-step6",
+  "bookId": "dokkai-kouryaku-n1",
+  "title": "STEP 6　全体を問う問題",
+  "page": "41-46",
+  "items": [
+    {
+      "id": "reidai",
+      "label": "例題",
+      "passage": [
+        {
+          "jp": "　科学は多くの謎を解明してきたので、その発達によって、ものごとの白黒がはっきりつけられるようになると思われがちである。",
+          "vi": "Khoa học đã làm sáng tỏ nhiều điều bí ẩn, nên người ta thường nghĩ rằng nhờ sự phát triển của nó, mọi chuyện sẽ được phân định trắng đen rõ ràng."
+        },
+        {
+          "jp": "ところが、実状はその逆であり、白とも黒ともいいきれないグレーゾーン（灰色領域）が一層広がっていくのである。",
+          "vi": "Nhưng thực tế lại ngược lại, vùng xám, tức phần không thể khẳng định dứt khoát là trắng hay đen, càng lúc càng mở rộng ra."
+        },
+        {
+          "jp": "その一例は生死の境であろう。",
+          "vi": "Một ví dụ cho điều đó có lẽ là ranh giới giữa sống và chết."
+        },
+        {
+          "jp": "かつて死は心臓や脈の停止、あるいは瞳孔※1が開くことによって確認されていたため、生死の境界線は比較的はっきりしていた。",
+          "vi": "Trước đây, cái chết được xác nhận bằng việc tim hoặc mạch ngừng đập, hoặc con ngươi giãn ra, nên đường ranh giữa sống và chết khá rõ ràng."
+        },
+        {
+          "jp": "だが、現在は人工呼吸も、心臓に電気的刺激を与えることも可能になった。",
+          "vi": "Thế nhưng ngày nay, người ta đã có thể hô hấp nhân tạo, cũng có thể tạo kích thích điện cho tim."
+        },
+        {
+          "jp": "脳波も測定できるようになり、話は一層複雑になった。",
+          "vi": "Sóng não cũng đo được, và vấn đề trở nên phức tạp hơn nhiều."
+        }
+      ],
+      "source": "（黒田玲子『科学を育む』中央公論新社による）",
+      "notes": [
+        {
+          "no": 1,
+          "jp": "瞳孔（どうこう）：眼球の真ん中にある小さな穴。大きさが変わり、光の量を調節する。",
+          "vi": "lỗ nhỏ ở giữa nhãn cầu, thay đổi độ lớn để điều chỉnh lượng ánh sáng"
+        }
+      ],
+      "questions": [
+        {
+          "label": "問い",
+          "jp": "筆者がこの文章で最も言いたいことは何か。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "科学の発達によって、これまでに多くの謎が解明されてきたということ",
+              "vi": "nhờ khoa học phát triển, cho tới nay nhiều điều bí ẩn đã được làm sáng tỏ"
+            },
+            {
+              "no": 2,
+              "jp": "科学の発達によって、ものごとの白黒がはっきりつけられるだろうということ",
+              "vi": "nhờ khoa học phát triển, mọi chuyện rồi sẽ được phân định trắng đen rõ ràng"
+            },
+            {
+              "no": 3,
+              "jp": "科学の発達によって、ものごとのグレーゾーンが広がっていくということ",
+              "vi": "do khoa học phát triển, vùng xám của mọi chuyện lại càng mở rộng"
+            },
+            {
+              "no": 4,
+              "jp": "科学の発達によって、生死の境界線が一層複雑になったということ",
+              "vi": "do khoa học phát triển, ranh giới giữa sống và chết trở nên phức tạp hơn"
+            }
+          ],
+          "answer": 3,
+          "explanationVi": "Từ khóa trong câu hỏi là 「科学の発達」, nên hãy theo dõi các câu từ chỗ 「その発達によって」 trở đi. Bài đọc trước hết nêu suy nghĩ thường thấy bằng 「〜と思われがちである」, rồi dùng từ nối 「ところが」 để phủ định và chốt bằng câu mang ý kiến của tác giả 「実状はその逆であり、…グレーゾーン（灰色領域）が一層広がっていくのである」. Chuyện ranh giới sống chết chỉ được nêu ra như 「その一例」, tức một ví dụ, chứ không phải ý chính. Vì vậy đáp án là 3."
+        }
+      ],
+      "advice": {
+        "title": "解法ワンポイントアドバイス　筆者の主張、意見を正しく理解する方法",
+        "lines": [
+          {
+            "jp": "主張や意見を述べる表現に要注意！",
+            "vi": "Phải hết sức chú ý những cách nói dùng để trình bày chủ trương, ý kiến."
+          },
+          {
+            "jp": "☆Point 1　設問中のキーワードを本文で追う！",
+            "vi": "Point 1: lấy từ khóa trong câu hỏi rồi truy theo nó trong bài đọc."
+          },
+          {
+            "jp": "☆Point 2　「〜だ」「〜である」「〜だろう」などの文末表現や、接続詞などのつなぎの言\n　　　　　　葉に着目！",
+            "vi": "Point 2: chú ý các cách kết câu như 「〜だ」「〜である」「〜だろう」 và những từ nối như liên từ."
+          },
+          {
+            "jp": "◎例題では …… キーワード＝「科学の発達」\n　→「その（科学の）発達によって」以下の文\n文末表現やつなぎの言葉に着目\n　→「〜思われがちである。」「実情はその逆であり〜」「〜広がっていくのである。」\n　　「その一例は〜」",
+            "vi": "Ở 例題, từ khóa là 「科学の発達」, nên phải đọc các câu từ chỗ 「その（科学の）発達によって」 trở đi. Chú ý cách kết câu và từ nối thì thấy nổi lên các chỗ 「〜思われがちである。」, 「実情はその逆であり〜」, 「〜広がっていくのである。」 và 「その一例は〜」."
+          }
+        ]
+      }
+    },
+    {
+      "id": "renshuu-1",
+      "label": "練習 (1)",
+      "passage": [
+        {
+          "jp": "　テープレコーダーに録音した自分の声を聴いたときのことを思い出してみよう。",
+          "vi": "Hãy thử nhớ lại lúc bạn nghe giọng của chính mình được ghi vào máy ghi âm."
+        },
+        {
+          "jp": "録音された自分の声は、やたらと甲高く※、軽薄に聞こえたに違いない。",
+          "vi": "Giọng mình khi được ghi âm hẳn đã nghe cao chói và có vẻ nhẹ hẫng, thiếu đứng đắn."
+        },
+        {
+          "jp": "機械の調子がおかしいのかと疑って、「僕ってこんな声？」とまわりの人たちにたずねても「そんな声だよ」と答えられ、納得できないようすが容易に想像できる。",
+          "vi": "Có thể dễ dàng tưởng tượng cảnh bạn nghi máy có vấn đề, hỏi những người xung quanh 「Giọng tôi vậy à?」 và bị đáp lại 「Giọng cậu đúng thế mà」, rồi vẫn không thấy thuyết phục."
+        },
+        {
+          "jp": "確かに、同じテープレコーダーで、他人の声や音楽を録音・再生しても、自分の声を聴いたときのような違和感はない。",
+          "vi": "Đúng là khi dùng chính máy ghi âm đó để ghi và phát lại giọng người khác hay nhạc thì ta không thấy khó chịu như lúc nghe giọng của mình."
+        },
+        {
+          "jp": "実はこれは、機械の調子がおかしいのではなく、あなた以外の人たちは皆、あなたの声を、テープレコーダーから流れる声のように聴いているのである。",
+          "vi": "Thật ra không phải máy có vấn đề, mà tất cả những người khác đều đang nghe giọng bạn giống như giọng phát ra từ máy ghi âm."
+        },
+        {
+          "jp": "逆にいうと、あなただけが、あなたの本当の声を聴くことができず、他人が聴くよりもこもった音色に感じているのである。",
+          "vi": "Nói cách khác, chỉ có bạn là không nghe được giọng thật của mình, và cảm thấy âm sắc bị bí hơn so với những gì người khác nghe."
+        }
+      ],
+      "source": "（日本音響学会編『音のなんでも小事典』講談社による）",
+      "notes": [
+        {
+          "no": 1,
+          "jp": "甲高い（かんだかい）：声や音の調子が高く鋭い。",
+          "vi": "giọng hoặc âm thanh cao và gắt"
+        }
+      ],
+      "questions": [
+        {
+          "label": "問い",
+          "jp": "この文章の内容と合っているものはどれか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "テープレコーダーに録音された声は甲高い",
+              "vi": "giọng được ghi vào máy ghi âm thì cao chói"
+            },
+            {
+              "no": 2,
+              "jp": "テープレコーダーに録音された声はこもっている",
+              "vi": "giọng được ghi vào máy ghi âm thì bị bí"
+            },
+            {
+              "no": 3,
+              "jp": "テープレコーダーに録音された声はほぼ正確である",
+              "vi": "giọng được ghi vào máy ghi âm thì gần như chính xác"
+            },
+            {
+              "no": 4,
+              "jp": "テープレコーダーに録音された声は軽薄である",
+              "vi": "giọng được ghi vào máy ghi âm thì nghe nhẹ hẫng, thiếu đứng đắn"
+            }
+          ],
+          "answer": 3,
+          "explanationVi": "Bài đọc nói rõ 「あなた以外の人たちは皆、あなたの声を、テープレコーダーから流れる声のように聴いている」, tức giọng trong máy ghi âm chính là giọng mà người khác vẫn nghe, nên nó gần như chính xác. Vì vậy đáp án là 3. Các lựa chọn 1 và 4 chỉ là cảm giác riêng của người tự nghe giọng mình chứ không phải sự thật về bản ghi, còn 2 sai vì 「こもった音色」 là giọng mà chỉ bản thân người nói cảm nhận, không phải giọng đã ghi."
+        }
+      ]
+    },
+    {
+      "id": "renshuu-2",
+      "label": "練習 (2)",
+      "passage": [
+        {
+          "jp": "　人間の生活において、狩猟・漁猟・採集等においてもそうであるが、ことに農耕生活を営むことになると、季節を立て、時を知り計り、時を違えぬことが生活の保障上最も重要なことであった。",
+          "vi": "Trong đời sống con người, việc dựng nên các mùa, biết và đo thời gian, không để sai thời điểm là điều quan trọng nhất để bảo đảm cuộc sống; điều này đúng cả với săn bắt, đánh cá, hái lượm, nhưng nhất là khi bắt đầu sống bằng nghề nông."
+        },
+        {
+          "jp": "そこで、季・節・週を定め、また年・月・日を知る知識をたくわえた。",
+          "vi": "Vì thế người ta đã định ra mùa, tiết, tuần, và tích lũy kiến thức để biết năm, tháng, ngày."
+        },
+        {
+          "jp": "　このうち最も身近で最少の日を知ることが根本であり、その日を数えることがカヨミ（日読み）であり、コヨミ（暦）である。",
+          "vi": "Trong số đó, biết được ngày, đơn vị gần gũi nhất và nhỏ nhất, là điều căn bản, và việc đếm những ngày ấy chính là kayomi, tức đọc ngày, và là koyomi, tức lịch."
+        },
+        {
+          "jp": "したがって暦（カヨミ）は生活の根本であり、中国では政治の根幹とし、ヒジリ（日知り）をヒジリ（聖）とした。",
+          "vi": "Do đó lịch là gốc của đời sống; ở Trung Quốc, lịch được coi là nền tảng của chính trị, và hijiri với nghĩa người biết ngày được đồng nhất với hijiri nghĩa là bậc thánh."
+        },
+        {
+          "jp": "すなわち、聖は知徳が高くて万人の師と仰がれる人の意として、天子※1や高僧など有徳※2の人を指したのであった。",
+          "vi": "Nghĩa là chữ thánh mang nghĩa người có trí và đức cao được mọi người tôn làm thầy, và dùng để chỉ những người có đức như thiên tử hay cao tăng."
+        },
+        {
+          "jp": "そのため暦は天子の名において制定発布され、わが国においても暦は天皇の名において制定されたので、暦には天皇名あるいはその治世名※3が付けられるのが習わしとされていたのであった。",
+          "vi": "Vì vậy lịch được chế định và ban hành dưới danh nghĩa của thiên tử, và ở nước ta lịch cũng được chế định dưới danh nghĩa của thiên hoàng, nên việc gắn tên thiên hoàng hoặc tên thời trị vì của vị ấy vào lịch được coi là lệ thường."
+        }
+      ],
+      "source": "（岩井宏實『日本人　祝いと祀りのしきたり』青春出版社による）",
+      "notes": [
+        {
+          "no": 1,
+          "jp": "天子（てんし）：天皇。",
+          "vi": "thiên hoàng"
+        },
+        {
+          "no": 2,
+          "jp": "有徳（うとく）：すぐれた人格を持つこと。",
+          "vi": "có nhân cách xuất sắc"
+        },
+        {
+          "no": 3,
+          "jp": "治世名（ちせいめい）：国を治めた君主の名。",
+          "vi": "tên của vị quân chủ đã trị vì đất nước"
+        }
+      ],
+      "questions": [
+        {
+          "label": "問い",
+          "jp": "この文章全体からわかることは何か。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "季節を知って採集や農耕をすると最も多く収穫できたため、暦が決まって社会が安定した",
+              "vi": "vì biết mùa rồi hái lượm và làm nông thì thu hoạch nhiều nhất nên lịch được định ra và xã hội ổn định"
+            },
+            {
+              "no": 2,
+              "jp": "区切りの日を数えることをカヨミと言い、のちに地位の高い人の名で定められるようになった",
+              "vi": "việc đếm các ngày mốc được gọi là kayomi, và về sau lịch được định ra dưới tên của người có địa vị cao"
+            },
+            {
+              "no": 3,
+              "jp": "農耕の日取りを決めることをカヨミと言い、そこから国を統治するための法律が作られた",
+              "vi": "việc chọn ngày làm nông được gọi là kayomi, và từ đó pháp luật để trị nước được lập ra"
+            },
+            {
+              "no": 4,
+              "jp": "人々の生活のしかたを決める暦は、昔から国の支配者である天皇一人が制定して従わせていた",
+              "vi": "lịch quyết định cách sống của mọi người từ xưa chỉ do một mình thiên hoàng, người thống trị đất nước, chế định và bắt tuân theo"
+            }
+          ],
+          "answer": 2,
+          "explanationVi": "Nửa đầu bài đọc định nghĩa 「その日を数えることがカヨミ（日読み）であり、コヨミ（暦）である」, còn nửa sau nói 「暦は天子の名において制定発布され」 và ở Nhật thì 「暦には天皇名あるいはその治世名が付けられるのが習わし」. Ghép hai ý này lại đúng bằng lựa chọn 2, nên đáp án là 2. Lựa chọn 1 và 3 nêu chuyện thu hoạch nhiều nhất và chuyện lập pháp luật, những điều bài đọc không nói. Lựa chọn 4 sai vì bài chỉ nói lịch được chế định dưới danh nghĩa của thiên tử hay thiên hoàng, không nói một mình vị ấy làm ra lịch rồi bắt dân tuân theo."
+        }
+      ]
+    },
+    {
+      "id": "renshuu-3",
+      "label": "練習 (3)",
+      "passage": [
+        {
+          "jp": "　ヨーロッパ社会において、「坐る※1」という行為には「椅子※2」や「ベンチ」などが用いられ、その姿勢は、休息や寛ぎ※3、手工業の作業姿勢や食卓における親密な情景をあらわす。",
+          "vi": "Trong xã hội châu Âu, hành vi ngồi được thực hiện bằng ghế tựa hay băng ghế, và tư thế ấy thể hiện sự nghỉ ngơi, thư giãn, thế làm việc của thủ công nghiệp, hay khung cảnh thân mật bên bàn ăn."
+        },
+        {
+          "jp": "しかし「床に坐る」という習慣については、ヨーロッパ社会に定着することはなく、この点については、日本との大きな違いが見られる。",
+          "vi": "Nhưng thói quen ngồi trên sàn thì không bám rễ trong xã hội châu Âu, và ở điểm này có thể thấy một khác biệt lớn so với Nhật Bản."
+        },
+        {
+          "jp": "　しかし床坐※4の生活スタイルを伝統的に定めてきた日本では、衣服の形や食事の仕方、人との挨拶や対話の作法まで、床に坐ることが前提とされてきた。",
+          "vi": "Trong khi đó, ở Nhật Bản, nơi truyền thống đã định ra lối sống ngồi trên sàn, thì từ hình dáng trang phục, cách ăn uống, cho tới phép chào hỏi và đối thoại với người khác, tất cả đều lấy việc ngồi trên sàn làm tiền đề."
+        },
+        {
+          "jp": "それぞれの社会が歴史的に採用してきた「身体技法」のなかでもとくに、「生活上の基本姿勢」をどのような形に定めるのか、という問題は、その周辺に広がる物質文化の様式を、根本のところで方向づけていることが考えられる。",
+          "vi": "Trong số các kỹ pháp thân thể mà mỗi xã hội đã chọn theo dòng lịch sử, đặc biệt vấn đề định ra hình thức nào cho tư thế cơ bản trong sinh hoạt có thể xem là đang định hướng, ở tận gốc, cả kiểu dáng của nền văn hóa vật chất trải rộng quanh nó."
+        }
+      ],
+      "source": "（矢田部英正『たたずまいの美学──日本人の身体技法』中央公論新社による）",
+      "notes": [
+        {
+          "no": 1,
+          "jp": "坐る（すわる）"
+        },
+        {
+          "no": 2,
+          "jp": "椅子（いす）"
+        },
+        {
+          "no": 3,
+          "jp": "寛ぎ（くつろぎ）"
+        },
+        {
+          "no": 4,
+          "jp": "床坐（ゆかざ）"
+        }
+      ],
+      "questions": [
+        {
+          "label": "問い",
+          "jp": "この文章全体からわかることは何か。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "ヨーロッパ社会では椅子などを用いて坐る習慣が支配的で、基本的な姿勢もそれに基づく",
+              "vi": "ở xã hội châu Âu, thói quen ngồi bằng ghế là chủ đạo, và tư thế cơ bản cũng dựa trên đó"
+            },
+            {
+              "no": 2,
+              "jp": "坐る姿勢は休息や作業姿勢、食卓での親密さを表す点でヨーロッパも日本も共通している",
+              "vi": "tư thế ngồi ở châu Âu và Nhật Bản giống nhau ở điểm thể hiện sự nghỉ ngơi, thế làm việc và sự thân mật bên bàn ăn"
+            },
+            {
+              "no": 3,
+              "jp": "衣服の形や食事の仕方などから床に坐る姿勢が生み出され、それが文化的に定着した",
+              "vi": "từ hình dáng trang phục và cách ăn uống mà tư thế ngồi trên sàn được sinh ra, rồi bám rễ về mặt văn hóa"
+            },
+            {
+              "no": 4,
+              "jp": "日本では床に坐る習慣が続き、日常生活の前提となっていて文化の様式を方向づけている",
+              "vi": "ở Nhật Bản, thói quen ngồi trên sàn được duy trì, trở thành tiền đề của đời sống thường ngày và định hướng kiểu dáng của văn hóa"
+            }
+          ],
+          "answer": 4,
+          "explanationVi": "Đoạn sau nói ở Nhật 「衣服の形や食事の仕方、人との挨拶や対話の作法まで、床に坐ることが前提とされてきた」, và câu kết nói việc định ra 「生活上の基本姿勢」 「物質文化の様式を、根本のところで方向づけている」. Hai chỗ này gộp lại đúng bằng lựa chọn 4, nên đáp án là 4. Lựa chọn 1 chỉ nhắc lại phần mở đầu về châu Âu, không phải điều toàn bài hướng tới. Lựa chọn 2 sai vì bài nêu khác biệt lớn giữa hai bên, chứ không nói điểm chung. Lựa chọn 3 đảo ngược quan hệ nhân quả: chính tư thế ngồi trên sàn mới là tiền đề cho trang phục và cách ăn uống."
+        }
+      ]
+    },
+    {
+      "id": "renshuu-4",
+      "label": "練習 (4)",
+      "passage": [
+        {
+          "jp": "　作家の城山三郎氏は、それを〝無所属の時間〟と呼んで、大切にした。",
+          "vi": "Nhà văn Shiroyama Saburo gọi điều đó là thời gian không thuộc về đâu và rất trân trọng nó."
+        },
+        {
+          "jp": "〝無所属の時間〟とは書いて字のごとく、その時間がどこにも所属しないことだ。",
+          "vi": "Thời gian không thuộc về đâu, đúng như mặt chữ, là khoảng thời gian không thuộc về bất cứ nơi nào."
+        },
+        {
+          "jp": "例えば自動車のセールスマンが旅に出て、時間が空いたのでライバル社のセールス振りをのぞいてみる、という行動は、すでにその時間が仕事に所属してしまっている。",
+          "vi": "Chẳng hạn một người bán xe hơi đi công tác, rảnh rỗi nên ghé xem cách bán hàng của công ty đối thủ, thì hành động đó đã khiến khoảng thời gian ấy thuộc về công việc."
+        },
+        {
+          "jp": "妻がガーデニングが好きなので花の種でも買いに行くか。",
+          "vi": "Hay vợ thích làm vườn nên ta nghĩ hay là đi mua hạt giống hoa."
+        },
+        {
+          "jp": "これもすでに家庭、夫というものに所属している。",
+          "vi": "Việc này cũng đã thuộc về gia đình, về vai người chồng."
+        },
+        {
+          "jp": "一度、どこにも所属しない時間を過ごしてみたまえ。",
+          "vi": "Hãy thử một lần trải qua khoảng thời gian không thuộc về đâu cả."
+        },
+        {
+          "jp": "これが案外と難しいことがわかる。",
+          "vi": "Bạn sẽ thấy điều đó khó hơn tưởng tượng."
+        },
+        {
+          "jp": "初手※1でやるならホテルの一室でじっと過ごすか、街を理由もなく歩いてみることだ。",
+          "vi": "Nếu mới bắt đầu thì hãy ngồi yên trong một phòng khách sạn, hoặc thử đi bộ trong phố mà không vì lý do gì."
+        },
+        {
+          "jp": "何かがあるものだ。",
+          "vi": "Rồi sẽ có điều gì đó xảy ra."
+        },
+        {
+          "jp": "　作家の吉行淳之介氏は〝煙草屋※2までの旅〟と語った。",
+          "vi": "Nhà văn Yoshiyuki Junnosuke thì gọi đó là chuyến đi tới tiệm thuốc lá."
+        },
+        {
+          "jp": "大人の男は近所の煙草屋まで、煙草を買いに出かける行動がすでに旅なのだと粋な※3ことを一冊の本にまとめている。",
+          "vi": "Ông đã gom vào một cuốn sách cái ý sành sỏi rằng với người đàn ông trưởng thành, chỉ việc ra tiệm thuốc lá gần nhà mua thuốc đã là một chuyến đi."
+        },
+        {
+          "jp": "家から煙草屋までのひとときでさえ、人は何かにめぐり逢う※4ものである。",
+          "vi": "Ngay trong khoảnh khắc từ nhà ra tiệm thuốc lá, con người vẫn gặp được điều gì đó."
+        },
+        {
+          "jp": "　それが私たちの生、社会なのだ。",
+          "vi": "Đó chính là cuộc sống, là xã hội của chúng ta."
+        }
+      ],
+      "source": "（伊集院静『大人の流儀』講談社による）",
+      "notes": [
+        {
+          "no": 1,
+          "jp": "初手（しょて）：物事のしはじめ。",
+          "vi": "lúc mới bắt đầu một việc"
+        },
+        {
+          "no": 2,
+          "jp": "煙草屋（たばこや）"
+        },
+        {
+          "no": 3,
+          "jp": "粋な（いきな）"
+        },
+        {
+          "no": 4,
+          "jp": "めぐり逢う（めぐりあう）"
+        }
+      ],
+      "questions": [
+        {
+          "label": "問い",
+          "jp": "筆者がこの文章で大切だと言っているのは、どのように過ごすことか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "空いた時間を仕事に役立つことに使うこと",
+              "vi": "dùng thời gian rảnh cho những việc có ích cho công việc"
+            },
+            {
+              "no": 2,
+              "jp": "家族や身近な人のために動くこと",
+              "vi": "hành động vì gia đình và những người thân cận"
+            },
+            {
+              "no": 3,
+              "jp": "大人の男が煙草を買いに煙草屋に行くこと",
+              "vi": "người đàn ông trưởng thành ra tiệm thuốc lá mua thuốc"
+            },
+            {
+              "no": 4,
+              "jp": "役割や立場から離れて時間を使うこと",
+              "vi": "dùng thời gian một cách tách rời khỏi vai trò và vị thế của mình"
+            }
+          ],
+          "answer": 4,
+          "explanationVi": "Chủ đề toàn bài là 「無所属の時間」, tức 「その時間がどこにも所属しないこと」. Bài đọc lấy hai ví dụ ngược lại để làm rõ: xem cách bán hàng của đối thủ thì thời gian đã 「仕事に所属してしまっている」, mua hạt giống cho vợ thì 「家庭、夫というものに所属している」. Nói cách khác, thứ tác giả coi là quý chính là khoảng thời gian rời khỏi mọi vai trò và vị thế, nên đáp án là 4. Lựa chọn 1 và 2 đúng là hai ví dụ mà bài đọc đưa ra để phủ định. Lựa chọn 3 chỉ là một ví dụ minh họa, không phải điều tác giả cho là quan trọng."
+        }
+      ]
+    },
+    {
+      "id": "renshuu-5",
+      "label": "練習 (5)",
+      "passage": [
+        {
+          "jp": "　私は数字に弱く、機械に弱い。",
+          "vi": "Tôi kém về con số và kém về máy móc."
+        },
+        {
+          "jp": "自分で写真をとらないし、自動車の運転もできない。",
+          "vi": "Tôi không tự chụp ảnh, cũng không lái được xe hơi."
+        },
+        {
+          "jp": "できないというよりも、しようとしないのである。",
+          "vi": "Nói là không làm được thì không đúng, thật ra là tôi không định làm."
+        },
+        {
+          "jp": "機械ばかりでなく、建築や美術工芸品にも興味をおぼえない。",
+          "vi": "Không chỉ máy móc, tôi cũng không thấy hứng thú với kiến trúc hay đồ mỹ nghệ."
+        },
+        {
+          "jp": "近ごろいろいろと出まわってきた薬品類などにも、こちらからすすんで接近しようという気にはなれない。",
+          "vi": "Với cả các loại thuốc gần đây được bán ra nhiều, tôi cũng không sinh ra ý muốn chủ động tìm đến."
+        },
+        {
+          "jp": "つまり、あらゆるといっては言いすぎであるが、おおかたの人工物ないしは※人工品に対して、お世話になってもなりっぱなしで、いっこうに愛着をおぼえない、ということである。",
+          "vi": "Tóm lại, nói tất cả thì quá lời, nhưng với phần lớn những vật hay đồ do con người tạo ra, tôi có nhờ đến chúng thì cũng chỉ nhờ vậy thôi, chẳng hề nảy sinh một chút quyến luyến nào."
+        }
+      ],
+      "source": "（今西錦司『私の自然観』講談社による）",
+      "notes": [
+        {
+          "no": 1,
+          "jp": "ないしは：あるいは。",
+          "vi": "hoặc là"
+        }
+      ],
+      "questions": [
+        {
+          "label": "問い",
+          "jp": "筆者がこの文章で最も言いたいことは何か。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "数字や機械が苦手であることを自覚しているので、自動車の運転をする意思はない",
+              "vi": "vì tự biết mình kém con số và máy móc nên không có ý định lái xe hơi"
+            },
+            {
+              "no": 2,
+              "jp": "建築や絵画、工芸品などを鑑賞してよさを語る人がいるが、まったく理解できない",
+              "vi": "có những người thưởng thức kiến trúc, hội họa, đồ mỹ nghệ rồi bàn về cái hay của chúng, nhưng tôi hoàn toàn không hiểu được"
+            },
+            {
+              "no": 3,
+              "jp": "新薬が開発されて病気が治せるようになってきたが、人工的なものは信用できない",
+              "vi": "thuốc mới được phát triển nên bệnh đã chữa được, nhưng tôi không tin những thứ nhân tạo"
+            },
+            {
+              "no": 4,
+              "jp": "人が作り出したものを利用することはあるが、興味は持てないし愛着もない",
+              "vi": "tôi có dùng những thứ do con người tạo ra, nhưng không thấy hứng thú cũng không quyến luyến"
+            }
+          ],
+          "answer": 4,
+          "explanationVi": "Câu cuối mở đầu bằng 「つまり」 chính là chỗ tác giả gom lại điều muốn nói: với 「おおかたの人工物ないしは人工品」 thì 「お世話になってもなりっぱなしで、いっこうに愛着をおぼえない」. Nghĩa là ông vẫn dùng đồ do con người làm ra nhưng không hứng thú và không quyến luyến, nên đáp án là 4. Lựa chọn 1 và 2 chỉ là các ví dụ dẫn tới kết luận đó chứ không phải kết luận. Lựa chọn 3 sai vì bài không nói thuốc mới chữa được bệnh, cũng không nói tác giả không tin những thứ nhân tạo."
+        }
+      ]
+    },
+    {
+      "id": "renshuu-6",
+      "label": "練習 (6)",
+      "passage": [
+        {
+          "jp": "　日本人は庭の愛好民族だといわれる。",
+          "vi": "Người ta nói người Nhật là dân tộc yêu vườn."
+        },
+        {
+          "jp": "これは、外国人がこのんで日本人を評する言葉だが、私たち自身も、なんとなくそうおもっている。",
+          "vi": "Đây là câu người nước ngoài thích dùng để nhận xét về người Nhật, và bản thân chúng ta cũng mơ hồ nghĩ như vậy."
+        },
+        {
+          "jp": "しかし、はたして、ほんとうにそうだろうか。",
+          "vi": "Nhưng liệu thật sự có đúng thế không?"
+        },
+        {
+          "jp": "たしかに、寺院や旧跡には、古今の名園といわれるものが数しれずある。",
+          "vi": "Đúng là ở các chùa viện và di tích cổ có vô số khu vườn được coi là danh viên xưa nay."
+        },
+        {
+          "jp": "名もない民家にも、国宝級の庭があったりする。",
+          "vi": "Ngay cả ở những nhà dân không tên tuổi cũng có khi có khu vườn đáng hạng quốc bảo."
+        },
+        {
+          "jp": "どんなにたてつまった※1町家の奥にも、丹精こめられた※2坪庭※3が、幽玄※4のかまえをみせる。",
+          "vi": "Trong cùng những căn nhà phố dựng chen chúc đến mức nào cũng có khoảnh vườn nhỏ được dồn hết tâm sức, phô ra dáng vẻ thâm u sâu lắng."
+        },
+        {
+          "jp": "しかしそれらは、たいてい過去のものだ。",
+          "vi": "Nhưng những thứ đó phần lớn đều thuộc về quá khứ."
+        },
+        {
+          "jp": "現代住宅をみていると、いちがいにそうはいえない。",
+          "vi": "Cứ xem nhà ở hiện đại thì không thể nói một cách khái quát như vậy được."
+        }
+      ],
+      "source": "（上田篤『日本人とすまい』岩波書店による）",
+      "notes": [
+        {
+          "no": 1,
+          "jp": "たてつまる：すきまなく建てられている。",
+          "vi": "được xây sát nhau không còn khoảng trống"
+        },
+        {
+          "no": 2,
+          "jp": "丹精（たんせい）こめる：心をこめて大切に育てたり、作ったりする。",
+          "vi": "dồn hết tâm sức để chăm bồi hoặc làm ra một cách trân trọng"
+        },
+        {
+          "no": 3,
+          "jp": "坪庭（つぼにわ）：建物の間や敷地内に作った小さい庭。",
+          "vi": "khu vườn nhỏ làm giữa các dãy nhà hoặc trong khuôn đất"
+        },
+        {
+          "no": 4,
+          "jp": "幽玄（ゆうげん）：言葉に表せないように深い雰囲気がある。",
+          "vi": "có không khí sâu lắng đến mức không diễn tả được bằng lời"
+        }
+      ],
+      "questions": [
+        {
+          "label": "問い",
+          "jp": "筆者がこの文章で最も言いたいことは何か。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "日本人は庭の愛好民族だといわれるが、過去はともあれ現代住宅では例外もある",
+              "vi": "người Nhật được cho là dân tộc yêu vườn, nhưng quá khứ thì hãy tạm gác lại, ở nhà ở hiện đại vẫn có ngoại lệ"
+            },
+            {
+              "no": 2,
+              "jp": "外国人から、日本人は庭を愛する民族だといわれていて、寺院や旧跡に名園がある",
+              "vi": "người nước ngoài nói người Nhật là dân tộc yêu vườn, và ở chùa viện, di tích cổ có nhiều danh viên"
+            },
+            {
+              "no": 3,
+              "jp": "寺院や旧跡の庭園に注目が集まるが、民家や小さな町家にある坪庭が本物の名園だ",
+              "vi": "vườn ở chùa viện và di tích cổ được chú ý, nhưng khoảnh vườn nhỏ trong nhà dân và nhà phố mới là danh viên thật sự"
+            },
+            {
+              "no": 4,
+              "jp": "現代住宅に作られる庭には、伝統的な町家の庭の形式を継承したものが数多くある",
+              "vi": "trong các khu vườn làm ở nhà ở hiện đại có rất nhiều khu kế thừa hình thức vườn của nhà phố truyền thống"
+            }
+          ],
+          "answer": 1,
+          "explanationVi": "Tác giả nêu nhận định thường gặp 「日本人は庭の愛好民族だ」 rồi lập tức nghi vấn bằng 「しかし、はたして、ほんとうにそうだろうか」. Sau khi thừa nhận có nhiều vườn đẹp, ông chốt lại bằng 「しかしそれらは、たいてい過去のものだ。現代住宅をみていると、いちがいにそうはいえない」. Đây mới là ý chính, và nó khớp với lựa chọn 1, nên đáp án là 1. Lựa chọn 2 chỉ nhắc lại phần dẫn nhập mà tác giả đem ra để nghi vấn. Lựa chọn 3 và 4 nói những điều bài đọc không viết, riêng 4 còn trái với câu kết."
+        }
+      ]
+    },
+    {
+      "id": "renshuu-7",
+      "label": "練習 (7)",
+      "passage": [
+        {
+          "jp": "　ある芸ごと※1の名人の言だということだが、つぎのようなことばをきいたことがある。",
+          "vi": "Nghe nói là lời của một bậc danh nhân trong nghề nghệ, tôi từng được nghe câu như sau."
+        },
+        {
+          "jp": "「芸ごとのコツというものは、師匠※2からおしえてもらうものではない。ぬすむものだ」というのである。",
+          "vi": "Câu ấy nói rằng bí quyết của nghề nghệ không phải là thứ được thầy dạy cho, mà là thứ phải lấy trộm."
+        },
+        {
+          "jp": "おしえる側よりもならう側に、それだけの積極的意欲がなくては、なにごとも上達するものではない、という意味であろう。",
+          "vi": "Hẳn ý câu đó là nếu phía học không có được lòng nhiệt tình chủ động đến mức ấy, hơn cả phía dạy, thì không việc gì tiến bộ được."
+        },
+        {
+          "jp": "　芸ごとと学問とでは、事情のちがうところもあるが、まなぶ側の積極的意欲が根本だという点では、まったくおなじだと、わたしはかんがえている。",
+          "vi": "Giữa nghề nghệ và học vấn cũng có những chỗ khác nhau, nhưng ở điểm lòng nhiệt tình chủ động của phía học là gốc thì tôi cho rằng hai bên hoàn toàn giống nhau."
+        },
+        {
+          "jp": "うけ身では学問はできない。",
+          "vi": "Ở thế bị động thì không thể học được."
+        },
+        {
+          "jp": "学問は自分がするものであって、だれかにおしえてもらうものではない。",
+          "vi": "Học vấn là việc tự mình làm, chứ không phải thứ được ai đó dạy cho."
+        },
+        {
+          "jp": "　そういうことをかんがえると、いまの学校という制度は、学問や芸ごとをまなぶには、かならずしも適当な施設とはいいにくい。",
+          "vi": "Nghĩ như vậy thì khó có thể nói rằng cái chế độ gọi là trường học hiện nay nhất định là nơi thích hợp để học học vấn hay nghề nghệ."
+        }
+      ],
+      "source": "（梅棹忠夫『知的生産の技術』岩波書店による）",
+      "notes": [
+        {
+          "no": 1,
+          "jp": "芸（げい）ごと：ピアノや茶道など個人的に先生に習う芸能や趣味。",
+          "vi": "các môn nghệ thuật hay thú chơi học riêng với thầy, như piano hoặc trà đạo"
+        },
+        {
+          "no": 2,
+          "jp": "師匠（ししょう）：先生。",
+          "vi": "người thầy"
+        }
+      ],
+      "questions": [
+        {
+          "label": "問い",
+          "jp": "筆者は、「いまの学校」についてどのように考えているか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "芸ごとの師匠ではないのだから、教師はもっと積極的に教えるべきだ",
+              "vi": "vì không phải là thầy dạy nghề nghệ nên giáo viên phải dạy chủ động hơn nữa"
+            },
+            {
+              "no": 2,
+              "jp": "学生に積極的意欲を持たせるために、学校の設備を充実させるべきだ",
+              "vi": "để học sinh có lòng nhiệt tình chủ động thì phải làm cho cơ sở vật chất của trường đầy đủ hơn"
+            },
+            {
+              "no": 3,
+              "jp": "今の学校制度では、学生は積極的にまなぶよりむしろうけ身になっている",
+              "vi": "với chế độ trường học hiện nay, học sinh không học chủ động mà lại ở thế bị động"
+            },
+            {
+              "no": 4,
+              "jp": "芸ごとも学問も根本は同じだから、学校では芸ごとも教えたほうがよい",
+              "vi": "nghề nghệ và học vấn về gốc là như nhau nên ở trường cũng nên dạy cả nghề nghệ"
+            }
+          ],
+          "answer": 3,
+          "explanationVi": "Suốt bài tác giả nhấn mạnh 「まなぶ側の積極的意欲が根本」 và 「うけ身では学問はできない」. Từ đó ông kết luận trường học hiện nay 「かならずしも適当な施設とはいいにくい」. Lý do khiến trường học bị đánh giá như vậy chính là ở đó người học rơi vào thế bị động thay vì học chủ động, nên đáp án là 3. Lựa chọn 1 trái với ý bài, vì tác giả cho rằng vấn đề nằm ở phía học chứ không phải phía dạy còn dạy ít. Lựa chọn 2 và 4 nói về cơ sở vật chất và về việc dạy thêm nghề nghệ, những điều bài đọc không đề cập."
+        }
+      ]
+    },
+    {
+      "id": "renshuu-8",
+      "label": "練習 (8)",
+      "passage": [
+        {
+          "jp": "　テレビのインタビューなどで、アナウンサーが僻地※1に出かけてゆき、そこで生活している人々にものをたずねたりしているのを見ているとき、ぼくはしばしば感動する。",
+          "vi": "Khi xem những cảnh phát thanh viên đi tới vùng xa xôi trong các buổi phỏng vấn trên tivi rồi hỏi chuyện những người sống ở đó, tôi thường xúc động."
+        },
+        {
+          "jp": "ふだんは意識にものぼらない無数の未知の人々の生活が、たとえば毎日青函連絡船で本州と北海道のあいだを往復しながら行商しているかつぎ屋のおばさんたちの、屈託なさ※2そうなおしゃべりやインタビューでの受け答え――じつは彼女たちも、戦争で夫を失ったような人々なのだが――を通して、とつぜん潮のような※3実感をともなって肌身に感じられてくるのだ。",
+          "vi": "Cuộc sống của vô số con người xa lạ mà thường ngày ta chẳng nghĩ tới, qua những lời trò chuyện có vẻ vô lo và những câu đối đáp trong phỏng vấn của các bà buôn chuyến ngày ngày gánh hàng qua lại giữa Honshu và Hokkaido trên phà Seikan, mà thực ra họ cũng là những người đã mất chồng trong chiến tranh, bỗng nhiên hiện lên rõ rệt và ập vào da thịt tôi như một con nước dâng."
+        },
+        {
+          "jp": "テレビの映像は、今まで決してすくいあげられることのなかったそういう無数の庶民の生活的な表情をすくいあげるとき、最もすぐれてテレビ的であるように思われる。",
+          "vi": "Tôi cho rằng hình ảnh trên tivi bộc lộ đúng chất tivi nhất khi nó vớt lên được những nét mặt đời thường của vô số người dân bình thường, những nét mặt trước nay chưa từng được vớt lên."
+        }
+      ],
+      "source": "（大岡信『肉眼の思想』中央公論新社による）",
+      "notes": [
+        {
+          "no": 1,
+          "jp": "僻地（へきち）：都会から遠く離れたところ。",
+          "vi": "nơi cách xa thành thị"
+        },
+        {
+          "no": 2,
+          "jp": "屈託（くったく）ない：問題があっても気にしない様子。",
+          "vi": "vẻ không để tâm dù có chuyện rắc rối"
+        },
+        {
+          "no": 3,
+          "jp": "潮（しお）のような：押し寄せるような。",
+          "vi": "như con nước dâng lên ập tới"
+        }
+      ],
+      "questions": [
+        {
+          "label": "問い",
+          "jp": "筆者は、テレビのよい点はどんなことだと述べているか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "人の行けないような僻地で、アナウンサーがインタビューできること",
+              "vi": "việc phát thanh viên có thể phỏng vấn ở những vùng xa xôi mà người ta không tới được"
+            },
+            {
+              "no": 2,
+              "jp": "ふだん見落とされているような庶民の生活感情を映し出すときがあること",
+              "vi": "việc có lúc tivi chiếu ra được tình cảm đời sống của những người dân bình thường mà thường ngày bị bỏ qua"
+            },
+            {
+              "no": 3,
+              "jp": "たとえば、戦争で夫を失った女性の話が実感を持って語られたりすること",
+              "vi": "chẳng hạn việc câu chuyện của người phụ nữ mất chồng trong chiến tranh được kể lại một cách chân thực"
+            },
+            {
+              "no": 4,
+              "jp": "北海道の行ったことのない場所でも、行っているかのように実感できること",
+              "vi": "việc dù là nơi chưa từng đến ở Hokkaido, ta vẫn cảm nhận được như đang có mặt ở đó"
+            }
+          ],
+          "answer": 2,
+          "explanationVi": "Câu cuối là chỗ tác giả nêu đánh giá của mình: tivi 「最もすぐれてテレビ的である」 khi nó 「今まで決してすくいあげられることのなかったそういう無数の庶民の生活的な表情をすくいあげる」. Nội dung này khớp với lựa chọn 2, nên đáp án là 2. Lựa chọn 1 chỉ là hoàn cảnh của ví dụ, không phải điểm tốt mà tác giả nêu. Lựa chọn 3 cũng chỉ là một phần của ví dụ về các bà buôn chuyến. Lựa chọn 4 nói về cảm giác như đang có mặt tại chỗ, điều bài đọc không viết."
+        }
+      ]
+    },
+    {
+      "id": "renshuu-9",
+      "label": "練習 (9)",
+      "passage": [
+        {
+          "jp": "　思春期というのは、より高いものを求める心理が強いので、親が十分に権威を持っているときでさえも、親以外のもっと尊敬できると思われる人物に傾倒し、それと比較して親を否定してくることがある。",
+          "vi": "Tuổi dậy thì là giai đoạn tâm lý muốn hướng tới những gì cao hơn rất mạnh, nên ngay khi cha mẹ có đủ uy quyền, đứa trẻ vẫn có lúc say mê một nhân vật khác mà nó thấy đáng kính hơn cha mẹ, rồi so sánh và phủ định cha mẹ."
+        },
+        {
+          "jp": "ましてや、親が十分に権威を持っていない場合には、子どもの反抗は必ず起こると言っても過言ではない。",
+          "vi": "Huống chi nếu cha mẹ không có đủ uy quyền thì nói rằng sự phản kháng của con nhất định sẽ xảy ra cũng không phải là quá lời."
+        },
+        {
+          "jp": "その場合には、他に具体的なモデルがなくても、親を不十分なモデルとして否定する気持ちが反抗として現れるのである。",
+          "vi": "Trong trường hợp đó, dù không có hình mẫu cụ thể nào khác, tâm lý phủ định cha mẹ như một hình mẫu chưa đủ vẫn xuất hiện dưới dạng sự phản kháng."
+        },
+        {
+          "jp": "それは、より普遍的な価値を獲得しようという心の動きであるから、親は子どもの反抗に出会ったなら、そうしたより高いものを求める心が子どもに生じてきたことを喜ぶことのできる心の余裕を持ちたいものである。",
+          "vi": "Vì đó là chuyển động nội tâm muốn giành lấy những giá trị phổ quát hơn, nên khi gặp sự phản kháng của con, cha mẹ nên có được sự thoải mái trong lòng để mừng vì tấm lòng muốn hướng tới cái cao hơn đã nảy sinh trong con."
+        }
+      ],
+      "source": "（林道義『父性の復権』中央公論新社による）",
+      "questions": [
+        {
+          "label": "問い",
+          "jp": "筆者は、親は子どもの反抗をどう考えるべきだと言っているか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "普遍的な価値を求める心が子どもに生じてきたと考えるべきだ",
+              "vi": "nên nghĩ rằng tấm lòng muốn tìm những giá trị phổ quát đã nảy sinh trong con"
+            },
+            {
+              "no": 2,
+              "jp": "親が子どもの手本になれなかったのは、親の努力不足だと考えるべきだ",
+              "vi": "nên nghĩ rằng việc cha mẹ không thành hình mẫu cho con là do cha mẹ thiếu nỗ lực"
+            },
+            {
+              "no": 3,
+              "jp": "反抗は一時的なもので、親の権威が否定されるわけではないと考えるべきだ",
+              "vi": "nên nghĩ rằng phản kháng chỉ là tạm thời, không có nghĩa là uy quyền của cha mẹ bị phủ định"
+            },
+            {
+              "no": 4,
+              "jp": "反抗はどんな子どもにもある普遍的な価値だから仕方がないと考えるべきだ",
+              "vi": "nên nghĩ rằng phản kháng là giá trị phổ quát có ở mọi đứa trẻ nên đành chịu"
+            }
+          ],
+          "answer": 1,
+          "explanationVi": "Câu cuối là chỗ tác giả nêu điều cha mẹ nên làm: vì phản kháng 「より普遍的な価値を獲得しようという心の動き」 nên cha mẹ hãy 「より高いものを求める心が子どもに生じてきたことを喜ぶことのできる心の余裕を持ちたい」. Nói cách khác, hãy xem phản kháng là dấu hiệu tấm lòng tìm giá trị phổ quát đã nảy sinh trong con, nên đáp án là 1. Lựa chọn 2 quy vấn đề về sự thiếu nỗ lực của cha mẹ, điều bài không nói. Lựa chọn 3 nói phản kháng là tạm thời, cũng không có trong bài. Lựa chọn 4 hiểu sai 「普遍的な価値」 thành bản thân sự phản kháng và kết luận là đành chịu, trái với thái độ vui mừng mà tác giả khuyên."
+        }
+      ]
+    },
+    {
+      "id": "renshuu-10",
+      "label": "練習 (10)",
+      "passage": [
+        {
+          "jp": "　理論というのは仮説を立て、その仮説が普遍的に成り立つことを証明します。",
+          "vi": "Lý thuyết là việc đặt ra giả thuyết rồi chứng minh giả thuyết đó thành lập một cách phổ quát."
+        },
+        {
+          "jp": "同じ条件ならある現象がいつでも繰り返されると証明することによって理論が成立します。",
+          "vi": "Lý thuyết được xác lập bằng cách chứng minh rằng với cùng điều kiện thì một hiện tượng lúc nào cũng lặp lại."
+        },
+        {
+          "jp": "　しかし、私にはいつも「ひょっとしたらこの理論は間違っているかもしれない」という思いがありました。",
+          "vi": "Nhưng trong tôi luôn có ý nghĩ rằng biết đâu lý thuyết này lại sai."
+        },
+        {
+          "jp": "科学的な心理と本当の心理の間に何か格差があるように思われたのです。",
+          "vi": "Tôi cảm thấy như giữa chân lý của khoa học và chân lý thật sự có một khoảng cách nào đó."
+        },
+        {
+          "jp": "努力して探究していれば、ある程度、科学的な成果をあげることはできるし、未知の領域に少しずつ踏みこんでいけます。",
+          "vi": "Nếu nỗ lực tìm hiểu thì cũng có thể đạt được thành quả khoa học ở mức nào đó, và từng bước tiến vào lĩnh vực chưa biết."
+        },
+        {
+          "jp": "しかし、その領域はほんのわずかな部分にすぎず、その奥にははかりしれない神秘の領域が横たわっていると感じるのです。",
+          "vi": "Nhưng lĩnh vực ấy chỉ là một phần nhỏ nhoi, và tôi cảm thấy phía sâu bên trong nó còn nằm cả một vùng huyền bí không thể đo lường."
+        },
+        {
+          "jp": "どんな新理論も、その入口のあたりをうろうろしているにすぎない。",
+          "vi": "Bất kỳ lý thuyết mới nào cũng chỉ đang loanh quanh ở gần cửa vào của vùng đó thôi."
+        },
+        {
+          "jp": "　こうして、科学の世界でも文学の世界でも、成果をあげればあげるほど、謙虚な※気持ちにならざるをえない心境に追いこまれていきました。",
+          "vi": "Cứ như vậy, cả trong thế giới khoa học lẫn thế giới văn học, càng đạt được nhiều thành quả tôi càng bị dồn vào tâm trạng không thể không trở nên khiêm nhường."
+        }
+      ],
+      "source": "（加賀乙彦『科学と宗教と死』集英社による）",
+      "notes": [
+        {
+          "no": 1,
+          "jp": "謙虚な（けんきょな）"
+        }
+      ],
+      "questions": [
+        {
+          "label": "問い",
+          "jp": "筆者がこの文章で言っていることは何か。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "科学の理論を探究し続けたが、成果をあげてもその先に無限の領域があると感じた",
+              "vi": "tôi tiếp tục tìm hiểu lý thuyết khoa học, nhưng dù đạt thành quả vẫn cảm thấy phía trước còn lĩnh vực vô hạn"
+            },
+            {
+              "no": 2,
+              "jp": "仮説を立て検証を繰り返したが、最後まで理論の正しさが信じられなかった",
+              "vi": "tôi đặt giả thuyết rồi kiểm chứng lặp lại, nhưng đến cuối vẫn không tin được tính đúng đắn của lý thuyết"
+            },
+            {
+              "no": 3,
+              "jp": "科学者として研究を続ける中で、自分の気持ちに反することをしていたと気づいた",
+              "vi": "trong quá trình nghiên cứu với tư cách nhà khoa học, tôi nhận ra mình đã làm điều trái với lòng mình"
+            },
+            {
+              "no": 4,
+              "jp": "真理を追究するにはあまりにも領域が大きすぎて、生きている間にはできないと思った",
+              "vi": "tôi nghĩ lĩnh vực cần theo đuổi để tìm chân lý quá lớn, đời mình không làm nổi"
+            }
+          ],
+          "answer": 1,
+          "explanationVi": "Bài đọc nói dù nỗ lực thì cũng chỉ 「ある程度、科学的な成果をあげることはできる」, còn 「その領域はほんのわずかな部分にすぎず、その奥にははかりしれない神秘の領域が横たわっている」, và mọi lý thuyết mới 「その入口のあたりをうろうろしているにすぎない」. Nghĩa là càng có thành quả tác giả càng thấy phía trước còn một vùng rộng không cùng, nên đáp án là 1. Lựa chọn 2 sai vì tác giả không phủ nhận tính đúng đắn của lý thuyết, ông chỉ cảm thấy có khoảng cách giữa chân lý khoa học và chân lý thật sự. Lựa chọn 3 nói việc làm trái lòng mình, điều bài không viết. Lựa chọn 4 sai vì bài không nói tới chuyện làm được hay không trong một đời người, mà nói tới thái độ khiêm nhường."
+        }
+      ]
+    }
+  ]
+}

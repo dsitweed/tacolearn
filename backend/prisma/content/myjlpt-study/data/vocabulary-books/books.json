@@ -1,0 +1,43 @@
+[
+  {
+    "id": "34769481-c5b6-423f-a4bf-04bf6d382757",
+    "createdAt": 1786021543441,
+    "name": "徹底トレーニング N1",
+    "description": "1->24, 25-66,  67->82, 83-92",
+    "order": 1,
+    "directory": "vocabulary-books/n1-tettei-training"
+  },
+  {
+    "id": "4ae5bd0a-fc61-4298-b516-3f3bc7fbc934",
+    "name": "耳から覚える N1",
+    "createdAt": 1785335055732,
+    "description": "Giáo trình từ vựng Mimikara Oboeru N1",
+    "order": 2,
+    "directory": "vocabulary-books/n1-mimikara-oboeru"
+  },
+  {
+    "id": "cc7c6212-9021-4c12-b878-bc211e19172a",
+    "createdAt": 1777563008747,
+    "name": "新完全マスター 語彙 N1 Phần 1",
+    "description": "Từ vựng tổng hợp",
+    "order": 3,
+    "directory": "vocabulary-books/n1-shinkanzen-goi-1"
+  },
+  {
+    "id": "f0ab2f34-f18d-412b-8096-b06cd8f8fb00",
+    "createdAt": 1777567644324,
+    "description": "Từ vựng theo bản chất",
+    "name": "新完全マスター 語彙 N1 Phần 2",
+    "order": 4,
+    "directory": "vocabulary-books/n1-shinkanzen-goi-2"
+  },
+  {
+    "id": "35faa003-85bc-438a-bf2a-110c1d00715b",
+    "name": "新完全マスター漢字 N1",
+    "category": "kanji",
+    "createdAt": 1785331415799,
+    "description": "Giáo trình Shinkanzen Kanji N1",
+    "order": 5,
+    "directory": "vocabulary-books/n1-shinkanzen-kanji"
+  }
+]

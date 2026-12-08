@@ -1,0 +1,552 @@
+{
+  "id": "kiso-step2",
+  "bookId": "dokkai-kouryaku-n1",
+  "title": "STEP 2　キーワードの穴埋め問題",
+  "page": "25-28",
+  "items": [
+    {
+      "id": "reidai",
+      "label": "例題",
+      "passage": [
+        {
+          "jp": "　同じく内と外といっても、遠慮が多少とも働く人間関係を内と考えるか、あるいは外と考えるかによって、内容が異ってくる。",
+          "vi": "Cùng nói là trong và ngoài, nhưng nội dung sẽ khác nhau tùy theo ta coi quan hệ giữa người với người có ít nhiều sự khách khí (遠慮) là trong hay là ngoài."
+        },
+        {
+          "jp": "いま遠慮が働く人間関係を中間帯とすると、その内側には遠慮がない（　①　）の世界、その外側には遠慮を働かす必要のない（　②　）の世界が位置することになろう。",
+          "vi": "Nếu bây giờ ta coi quan hệ có sự khách khí là vùng trung gian, thì phía trong nó là thế giới （　①　）, nơi không có sự khách khí, còn phía ngoài nó là thế giới （　②　）, nơi không cần phải khách khí."
+        },
+        {
+          "jp": "面白いことは、一番内側の世界と一番外側の世界は、相隔って※1いるようで、それに対する個人の態度が無遠慮であるという点では相通ずる※2ことである。",
+          "vi": "Điều thú vị là thế giới trong cùng và thế giới ngoài cùng trông như cách biệt nhau, nhưng lại giống nhau ở điểm thái độ của cá nhân đối với chúng đều là không khách khí."
+        },
+        {
+          "jp": "ただ同じく無遠慮であるといっても、（　③　）に無遠慮なのは甘えのためであるが、（　④　）に対する無遠慮を甘えの結果であるとはいえない。",
+          "vi": "Tuy cùng gọi là không khách khí, nhưng việc không khách khí với （　③　）là do sự nũng nịu dựa dẫm (甘え), còn sự không khách khí đối với （　④　）thì không thể nói là kết quả của sự nũng nịu ấy."
+        },
+        {
+          "jp": "前者では、甘えていて隔てがないので無遠慮であるのに対し、後者では、隔てはあるが、しかしそれを意識する必要がないので無遠慮なのである。",
+          "vi": "Ở trường hợp thứ nhất, vì đang nũng nịu nên không có rào cách, do đó không khách khí; còn ở trường hợp thứ hai, rào cách vẫn có nhưng vì không cần ý thức tới nó nên mới không khách khí."
+        }
+      ],
+      "source": "（土居健郎『「甘え」の構造』弘文堂による）",
+      "notes": [
+        {
+          "no": 1,
+          "jp": "相隔たる：互いに距離があって離れる。",
+          "vi": "cách biệt nhau: có khoảng cách và tách rời nhau"
+        },
+        {
+          "no": 2,
+          "jp": "相通ずる：共通する。似ている。",
+          "vi": "tương thông: có chỗ chung, giống nhau"
+        }
+      ],
+      "questions": [
+        {
+          "label": "問い",
+          "jp": "（　①　）～（　④　）に入る組み合わせとして最も適当なものはどれか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "①身内　②他人　③他人　④身内",
+              "vi": "① người thân trong nhà, ② người ngoài, ③ người ngoài, ④ người thân trong nhà"
+            },
+            {
+              "no": 2,
+              "jp": "①身内　②他人　③身内　④他人",
+              "vi": "① người thân trong nhà, ② người ngoài, ③ người thân trong nhà, ④ người ngoài"
+            },
+            {
+              "no": 3,
+              "jp": "①他人　②身内　③身内　④他人",
+              "vi": "① người ngoài, ② người thân trong nhà, ③ người thân trong nhà, ④ người ngoài"
+            },
+            {
+              "no": 4,
+              "jp": "①他人　②他人　③身内　④身内",
+              "vi": "① người ngoài, ② người ngoài, ③ người thân trong nhà, ④ người thân trong nhà"
+            }
+          ],
+          "answer": 2,
+          "explanationVi": "Bài đọc đặt đối lập hai loại quan hệ: 「遠慮がない」 tức phía trong, ứng với 身内, và 「遠慮を働かす必要のない」 tức phía ngoài, ứng với 他人, nên ① là 身内 và ② là 他人. Câu sau nói 「（③）に無遠慮なのは甘えのためである」, và câu cuối nói lại ý đó thành 「甘えていて隔てがないので無遠慮である」, tức quan hệ thân thiết không có rào cách, nên ③ là 身内. Còn （④） được nói lại thành 「隔てはあるが、しかしそれを意識する必要がない」, tức vẫn có khoảng cách nhưng không cần để ý, đó là quan hệ với người ngoài, nên ④ là 他人. Vậy đáp án là 2."
+        }
+      ],
+      "advice": {
+        "title": "解法ワンポイントアドバイス　対比されている語の攻略法",
+        "lines": [
+          {
+            "jp": "文中の対比されている言葉を探せ！",
+            "vi": "Hãy tìm những từ được đặt đối lập nhau trong bài."
+          },
+          {
+            "jp": "☆Point 1　対比されているそれぞれの言葉を、○□などの記号で囲み、修飾語や直後の言葉、説明されている言葉をチェックする。",
+            "vi": "Point 1: khoanh từng từ được đối lập bằng các dấu như ○, □, rồi kiểm tra từ bổ nghĩa, từ đứng ngay sau và phần giải thích dành cho từ đó."
+          },
+          {
+            "jp": "☆Point 2　言葉の“言い換え”に注意！",
+            "vi": "Point 2: chú ý tới chỗ bài đọc nói lại cùng một ý bằng từ khác."
+          },
+          {
+            "jp": "◎例題では …… 遠慮がない人間関係　＝　内　→　身内\n　　　　　　　　遠慮が働く人間関係　＝　中間帯\n　　　　　　　　遠慮を働かす必要のない人間関係　＝　外　→　他人",
+            "vi": "Ở 例題: quan hệ không có sự khách khí bằng trong, tức 身内; quan hệ có sự khách khí là vùng trung gian; quan hệ không cần khách khí bằng ngoài, tức 他人."
+          },
+          {
+            "jp": "（　③　）に無遠慮なのは甘えのためである　→　甘えていて隔てがないので無遠慮である",
+            "vi": "Việc không khách khí với （　③　）là do sự nũng nịu, và ý này được nói lại thành: vì đang nũng nịu nên không có rào cách, do đó không khách khí."
+          },
+          {
+            "jp": "（　④　）に対する無遠慮を甘えの結果であるとはいえない\n　→　隔てはあるが、しかしそれを意識する必要がないので無遠慮なのである",
+            "vi": "Không thể nói sự không khách khí đối với （　④　）là kết quả của sự nũng nịu, mà là: rào cách vẫn có nhưng không cần ý thức tới nó nên mới không khách khí."
+          }
+        ]
+      }
+    },
+    {
+      "id": "renshuu-1",
+      "label": "練習 (1)",
+      "passage": [
+        {
+          "jp": "　報道のなかへ意見を持ち込むことは、たしかに戒む※べきである。",
+          "vi": "Việc đưa ý kiến vào trong tin tức thì đúng là điều nên tránh."
+        },
+        {
+          "jp": "しかし、（　①　）というものは、つねにニュースへの関心を触発する。",
+          "vi": "Tuy nhiên, cái gọi là （　①　）lại luôn khơi dậy sự quan tâm tới tin tức."
+        },
+        {
+          "jp": "意見がニュースをつくり、ニュースが意見をつくるのだ。",
+          "vi": "Ý kiến tạo ra tin tức, và tin tức tạo ra ý kiến."
+        },
+        {
+          "jp": "交通事故のニュースは、交通の安全を確保すべきであるという（　②　）に支えられてこそ、はじめて意味を持つ。",
+          "vi": "Bản tin về vụ tai nạn giao thông chỉ có ý nghĩa khi nó được chống đỡ bởi （　②　）rằng cần phải bảo đảm an toàn giao thông."
+        },
+        {
+          "jp": "両者はあくまで相互規定的な関係にある。",
+          "vi": "Hai thứ đó luôn ở trong quan hệ quy định lẫn nhau."
+        },
+        {
+          "jp": "だいいち、さまざまな（　③　）を評価して紙面をつくる作業、それ自体が、すでに（　④　）を前提としているのではないか。",
+          "vi": "Trước hết, chính bản thân công việc đánh giá đủ loại （　③　）để làm nên trang báo đã lấy （　④　）làm tiền đề rồi, chẳng phải vậy sao?"
+        },
+        {
+          "jp": "この意味で純粋に客観的な報道などというものはありえない。",
+          "vi": "Theo nghĩa đó, không thể có cái gọi là bản tin thuần túy khách quan."
+        }
+      ],
+      "source": "（森本哲郎『「私」のいる文章』新潮文庫刊）",
+      "notes": [
+        {
+          "no": 1,
+          "jp": "戒む：戒める。行わない。禁じる。",
+          "vi": "kiềm chế: tự răn mình, không làm, ngăn cấm"
+        }
+      ],
+      "questions": [
+        {
+          "label": "問い",
+          "jp": "（　①　）～（　④　）に入る組み合わせとして最も適当なものはどれか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "①ニュース　②ニュース　③意見　④ニュース",
+              "vi": "① tin tức, ② tin tức, ③ ý kiến, ④ tin tức"
+            },
+            {
+              "no": 2,
+              "jp": "①意見　②意見　③意見　④ニュース",
+              "vi": "① ý kiến, ② ý kiến, ③ ý kiến, ④ tin tức"
+            },
+            {
+              "no": 3,
+              "jp": "①ニュース　②意見　③ニュース　④意見",
+              "vi": "① tin tức, ② ý kiến, ③ tin tức, ④ ý kiến"
+            },
+            {
+              "no": 4,
+              "jp": "①意見　②意見　③ニュース　④意見",
+              "vi": "① ý kiến, ② ý kiến, ③ tin tức, ④ ý kiến"
+            }
+          ],
+          "answer": 4,
+          "explanationVi": "① nằm trong câu 「（①）というものは、つねにニュースへの関心を触発する」, và câu ngay sau nói rõ 「意見がニュースをつくり、ニュースが意見をつくる」, nên thứ khơi dậy quan tâm tới tin tức là 意見. ② được nhận ra qua cụm 「交通の安全を確保すべきである」: đó là một phán đoán giá trị, tức 意見, chứ không phải sự việc khách quan. ③ là thứ được đánh giá để làm nên trang báo, tức ニュース, còn ④ là tiền đề của công việc đánh giá đó, tức 意見, khớp với kết luận 「純粋に客観的な報道などというものはありえない」. Vậy đáp án là 4."
+        }
+      ]
+    },
+    {
+      "id": "renshuu-2",
+      "label": "練習 (2)",
+      "passage": [
+        {
+          "jp": "　テストで同じ80点をとっても、よかったと成功感を感じる人と、失敗したとくやしがる人とがある。",
+          "vi": "Cùng được 80 điểm trong một bài kiểm tra, có người thấy thế là tốt và cảm nhận đó là thành công, có người lại thấy mình thất bại mà tiếc tức."
+        },
+        {
+          "jp": "この感じ方の違いは、要求水準の高さに依存する。",
+          "vi": "Sự khác nhau trong cách cảm nhận này phụ thuộc vào mức yêu cầu mà bản thân đặt ra (要求水準) cao đến đâu."
+        },
+        {
+          "jp": "一般に、（　①　）感は次の要求水準を高める効果をもち、（　②　）感はこれを低める。",
+          "vi": "Nói chung, cảm giác （　①　）có tác dụng nâng mức yêu cầu tiếp theo lên cao, còn cảm giác （　②　）thì hạ mức đó xuống."
+        },
+        {
+          "jp": "人が課題の目標を達成したいという動機をもった時、（　③　）への期待と（　④　）への恐怖が共存する。",
+          "vi": "Khi con người có động cơ muốn đạt được mục tiêu của một nhiệm vụ, sự mong đợi hướng tới （　③　）và nỗi sợ hướng tới （　④　）cùng tồn tại."
+        },
+        {
+          "jp": "目標に対する成功や失敗の主観的確率が期待である。",
+          "vi": "Xác suất chủ quan về thành công hay thất bại đối với mục tiêu chính là sự mong đợi."
+        },
+        {
+          "jp": "J.W.アトキンソンは、動機づけの強さを、動機×期待×誘因の関数であるとした。",
+          "vi": "J.W. Atkinson cho rằng độ mạnh của động lực là một hàm số của động cơ nhân với mong đợi nhân với yếu tố khích lệ."
+        }
+      ],
+      "source": "（宮本美沙子執筆、東洋他編『心理用語の基礎知識』有斐閣による）",
+      "questions": [
+        {
+          "label": "問い",
+          "jp": "（　①　）～（　④　）に入る組み合わせとして最も適当なものはどれか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "①失敗　②失敗　③成功　④失敗",
+              "vi": "① thất bại, ② thất bại, ③ thành công, ④ thất bại"
+            },
+            {
+              "no": 2,
+              "jp": "①成功　②成功　③成功　④失敗",
+              "vi": "① thành công, ② thành công, ③ thành công, ④ thất bại"
+            },
+            {
+              "no": 3,
+              "jp": "①成功　②失敗　③失敗　④成功",
+              "vi": "① thành công, ② thất bại, ③ thất bại, ④ thành công"
+            },
+            {
+              "no": 4,
+              "jp": "①成功　②失敗　③成功　④失敗",
+              "vi": "① thành công, ② thất bại, ③ thành công, ④ thất bại"
+            }
+          ],
+          "answer": 4,
+          "explanationVi": "Câu mở đầu đặt đối lập hai kiểu người: 「よかったと成功感を感じる人」 và 「失敗したとくやしがる人」. Với ① và ②, mạch câu 「（①）感は次の要求水準を高める…（②）感はこれを低める」 cho thấy cảm giác nâng mức yêu cầu lên là 成功, cảm giác hạ mức yêu cầu xuống là 失敗. Ở câu sau, 「（③）への期待」 phải là 成功 vì người ta chỉ mong đợi thành công, còn 「（④）への恐怖」 phải là 失敗 vì người ta sợ thất bại. Vậy đáp án là 4."
+        }
+      ]
+    },
+    {
+      "id": "renshuu-3",
+      "label": "練習 (3)",
+      "passage": [
+        {
+          "jp": "　ぼくは右利き、字を左で書くことはできません。",
+          "vi": "Tôi thuận tay phải, không thể viết chữ bằng tay trái."
+        },
+        {
+          "jp": "　コップは左右どちらでも扱えます。",
+          "vi": "Cái cốc thì tay nào tôi cũng dùng được."
+        },
+        {
+          "jp": "スプーンとフォークは左でも扱えますが、（　①　）のナイフではハムエッグを切るのに苦労します。",
+          "vi": "Thìa và nĩa thì tay trái cũng dùng được, nhưng nếu cầm dao bằng （　①　）thì tôi rất khó cắt món trứng ốp la với thịt nguội."
+        },
+        {
+          "jp": "　箸は右でないと使えません。",
+          "vi": "Còn đũa thì không phải tay phải là tôi không dùng được."
+        },
+        {
+          "jp": "　鉛筆は（　②　）で削るものと思いこんでいましたが、観察したら左手もけっこう使っています。",
+          "vi": "Tôi vẫn đinh ninh rằng gọt bút chì là việc làm bằng （　②　）, nhưng khi quan sát lại thì thấy tay trái cũng được dùng khá nhiều."
+        },
+        {
+          "jp": "　鉛筆を削るとき、ナイフを持つ手は右ですが、その右手はほとんど動かしません。",
+          "vi": "Khi gọt bút chì, tay cầm dao là tay phải, nhưng tay phải đó gần như không hề chuyển động."
+        },
+        {
+          "jp": "　背に親指の腹をあてがってナイフを前の方に押し出しているのは（　③　）の親指です。",
+          "vi": "Thứ áp bụng ngón cái vào lưng dao rồi đẩy con dao về phía trước lại là ngón cái của （　③　）."
+        },
+        {
+          "jp": "　親指を除いた残りの四本の左手の指は協同して鉛筆をくるくる回しています。",
+          "vi": "Bốn ngón còn lại của bàn tay trái, trừ ngón cái, thì cùng nhau xoay tròn cây bút chì."
+        },
+        {
+          "jp": "しかも回しながら鉛筆を少しずつ前に押し出しています。",
+          "vi": "Hơn nữa, vừa xoay chúng vừa đẩy cây bút chì tiến dần lên phía trước."
+        },
+        {
+          "jp": "　驚いたことに、ぼくの鉛筆削りではナイフの保持以外の仕事はほとんど（　④　）がやっていたのです。",
+          "vi": "Điều đáng ngạc nhiên là trong việc gọt bút chì của tôi, gần như mọi việc ngoài việc giữ con dao đều do （　④　）làm."
+        }
+      ],
+      "source": "（秋岡芳夫『竹とんぼからの発想　手が考えて作る』復刊ドットコムによる）",
+      "questions": [
+        {
+          "label": "問い",
+          "jp": "（　①　）～（　④　）に入る組み合わせとして最も適当なものはどれか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "①左手　②左手　③左手　④右手",
+              "vi": "① tay trái, ② tay trái, ③ tay trái, ④ tay phải"
+            },
+            {
+              "no": 2,
+              "jp": "①左手　②右手　③右手　④右手",
+              "vi": "① tay trái, ② tay phải, ③ tay phải, ④ tay phải"
+            },
+            {
+              "no": 3,
+              "jp": "①左手　②右手　③左手　④左手",
+              "vi": "① tay trái, ② tay phải, ③ tay trái, ④ tay trái"
+            },
+            {
+              "no": 4,
+              "jp": "①右手　②右手　③左手　④左手",
+              "vi": "① tay phải, ② tay phải, ③ tay trái, ④ tay trái"
+            }
+          ],
+          "answer": 3,
+          "explanationVi": "Bài đọc đối lập 左手 và 右手 của một người 「右利き」. ① nằm trong câu 「（①）のナイフではハムエッグを切るのに苦労します」: vì thuận tay phải nên cầm dao bằng 左手 mới thấy khó, nên ① là 左手. ② là điều tác giả 「思いこんでいました」 trước khi quan sát, tức tưởng rằng gọt bút chì là việc của 右手. Với ③, câu ngay trước đã nói 「ナイフを持つ手は右ですが、その右手はほとんど動かしません」, nên ngón cái đẩy dao ra trước phải là ngón của 左手. ④ là kết luận của cả bài: mọi việc ngoài giữ dao đều do 左手 làm. Vậy đáp án là 3."
+        }
+      ]
+    },
+    {
+      "id": "renshuu-4",
+      "label": "練習 (4)",
+      "passage": [
+        {
+          "jp": "　整理というのは、ちらばっているものを目ざわりにならないように、きれいにかたづけることではない。",
+          "vi": "Cái gọi là 整理 không phải là việc dọn cho gọn đẹp những thứ đang bừa bãi để chúng không làm gai mắt."
+        },
+        {
+          "jp": "それはむしろ整頓※1というべきであろう。",
+          "vi": "Việc đó thì nên gọi là 整頓 mới đúng."
+        },
+        {
+          "jp": "ものごとがよく（　①　）されているというのは、みた目にはともかく、必要なものが必要なときにすぐとりだせるようになっている、ということだとおもう。",
+          "vi": "Tôi cho rằng nói mọi thứ được （　①　）tốt có nghĩa là, hình thức bên ngoài thế nào cũng được, miễn là cái gì cần thì lúc cần có thể lấy ra ngay."
+        },
+        {
+          "jp": "　世のなかには、一見乱雑にみえて、そのじつ、まったく（　②　）のいい人がいる。",
+          "vi": "Trên đời có những người thoạt trông thì bừa bộn, nhưng thật ra chuyện （　②　）của họ lại rất tốt."
+        },
+        {
+          "jp": "逆に、本や書類を整然とならべているくせに、必要なときには何もでてこないという人もある。",
+          "vi": "Ngược lại, cũng có người sách vở và giấy tờ xếp ngay ngắn nhưng lúc cần thì chẳng lấy ra được gì."
+        },
+        {
+          "jp": "整理がよくて整頓のわるい人と、整頓がよくて整理のわるい人とがある、というわけである。",
+          "vi": "Nghĩa là có người 整理 tốt mà 整頓 kém, và có người 整頓 tốt mà 整理 kém."
+        },
+        {
+          "jp": "（　③　）は、機能の秩序の問題であり、（　④　）は、形式の秩序の問題である。",
+          "vi": "（　③　）là vấn đề của trật tự chức năng, còn （　④　）là vấn đề của trật tự hình thức."
+        },
+        {
+          "jp": "やってみると、整頓よりも整理のほうが、だいぶんむつかしい※2。",
+          "vi": "Khi thử làm thì thấy 整理 khó hơn 整頓 nhiều."
+        }
+      ],
+      "source": "（梅棹忠夫『知的生産の技術』岩波書店による）",
+      "notes": [
+        {
+          "no": 1,
+          "jp": "整頓（せいとん）"
+        },
+        {
+          "no": 2,
+          "jp": "むつかしい：むずかしい。",
+          "vi": "むつかしい là cách nói khác của むずかしい, nghĩa là khó"
+        }
+      ],
+      "questions": [
+        {
+          "label": "問い",
+          "jp": "（　①　）～（　④　）に入る組み合わせとして最も適当なものはどれか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "①整頓　②整理　③整理　④整頓",
+              "vi": "① ngăn nắp (整頓), ② sắp xếp (整理), ③ sắp xếp (整理), ④ ngăn nắp (整頓)"
+            },
+            {
+              "no": 2,
+              "jp": "①整頓　②整頓　③整頓　④整頓",
+              "vi": "① ngăn nắp (整頓), ② ngăn nắp (整頓), ③ ngăn nắp (整頓), ④ ngăn nắp (整頓)"
+            },
+            {
+              "no": 3,
+              "jp": "①整理　②整理　③整理　④整頓",
+              "vi": "① sắp xếp (整理), ② sắp xếp (整理), ③ sắp xếp (整理), ④ ngăn nắp (整頓)"
+            },
+            {
+              "no": 4,
+              "jp": "①整理　②整頓　③整理　④整理",
+              "vi": "① sắp xếp (整理), ② ngăn nắp (整頓), ③ sắp xếp (整理), ④ sắp xếp (整理)"
+            }
+          ],
+          "answer": 3,
+          "explanationVi": "Hai từ khóa được đặt đối lập là 整理 và 整頓. Câu 「（①）されているというのは、みた目にはともかく、必要なものが必要なときにすぐとりだせる」 chính là định nghĩa mà tác giả dành cho 整理, vì mở đầu bài đã nói 「整理というのは…きれいにかたづけることではない」 và việc dọn cho đẹp mắt mới là 整頓, nên ① là 整理. ② nằm trong câu 「一見乱雑にみえて、そのじつ、まったく（②）のいい人がいる」: trông bừa mà vẫn lấy được đồ ngay chính là 整理 tốt. Với ③ và ④, bài đọc chốt thẳng rằng 「機能の秩序」 ứng với 整理 và 「形式の秩序」 ứng với 整頓. Vậy đáp án là 3."
+        }
+      ]
+    },
+    {
+      "id": "renshuu-5",
+      "label": "練習 (5)",
+      "passage": [
+        {
+          "jp": "　アメリカでは、ひとりのゲストがディズニーランドに入ってから出ていくまで、平均して60人ものキャスト※と話をすると言われています。（中略）",
+          "vi": "Ở Mỹ, người ta nói rằng tính từ lúc một vị khách bước vào Disneyland cho tới khi rời khỏi đó, trung bình vị khách ấy nói chuyện với tới 60 nhân viên. (lược một đoạn)"
+        },
+        {
+          "jp": "　ディズニーランドは他のテーマパークなどと比べ、案内板の設置数を少なめにしています。",
+          "vi": "Disneyland đặt ít bảng chỉ dẫn hơn so với các công viên chủ đề khác."
+        },
+        {
+          "jp": "これは（　①　）とのコミュニケーションが生じるようにという考えから。",
+          "vi": "Đó là vì họ muốn tạo ra sự giao tiếp với （　①　）."
+        },
+        {
+          "jp": "結果、（　②　）はトイレの場所やアトラクションの入り口を探して（　③　）に声をかける機会が増えていきます。",
+          "vi": "Kết quả là （　②　）có thêm nhiều dịp lên tiếng hỏi （　③　）khi đi tìm nhà vệ sinh hay tìm cửa vào các khu vui chơi."
+        },
+        {
+          "jp": "　一方、キャストはゲストが困っている様子を見かけたら、積極的に歩み寄り、話しかけます。",
+          "vi": "Mặt khác, nhân viên khi thấy khách có vẻ đang gặp khó khăn thì chủ động bước tới và bắt chuyện."
+        },
+        {
+          "jp": "（　④　）の質問に答えるだけでなく、必ず、あいさつ、答え、見送りのあいさつ、というコミュニケーションをとっていきます。",
+          "vi": "Họ không chỉ trả lời câu hỏi của （　④　）mà nhất định còn thực hiện đủ chuỗi giao tiếp gồm chào hỏi, trả lời, rồi chào tiễn."
+        }
+      ],
+      "source": "（『ディズニーの絆力』鎌田洋、アスコム刊）",
+      "notes": [
+        {
+          "no": 1,
+          "jp": "キャスト：ディズニーランドで働いている人。",
+          "vi": "キャスト: người làm việc tại Disneyland"
+        }
+      ],
+      "questions": [
+        {
+          "label": "問い",
+          "jp": "（　①　）～（　④　）に入る組み合わせとして最も適当なものはどれか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "①キャスト　②ゲスト　③キャスト　④ゲスト",
+              "vi": "① nhân viên (キャスト), ② khách (ゲスト), ③ nhân viên (キャスト), ④ khách (ゲスト)"
+            },
+            {
+              "no": 2,
+              "jp": "①キャスト　②キャスト　③ゲスト　④ゲスト",
+              "vi": "① nhân viên (キャスト), ② nhân viên (キャスト), ③ khách (ゲスト), ④ khách (ゲスト)"
+            },
+            {
+              "no": 3,
+              "jp": "①ゲスト　②ゲスト　③キャスト　④キャスト",
+              "vi": "① khách (ゲスト), ② khách (ゲスト), ③ nhân viên (キャスト), ④ nhân viên (キャスト)"
+            },
+            {
+              "no": 4,
+              "jp": "①ゲスト　②キャスト　③ゲスト　④キャスト",
+              "vi": "① khách (ゲスト), ② nhân viên (キャスト), ③ khách (ゲスト), ④ nhân viên (キャスト)"
+            }
+          ],
+          "answer": 1,
+          "explanationVi": "Bài đọc đối lập hai bên: ゲスト và キャスト. ② và ③ được xác định nhờ câu 「（②）はトイレの場所やアトラクションの入り口を探して（③）に声をかける」: người đi tìm nhà vệ sinh và cửa vào là ゲスト, còn người được lên tiếng hỏi là キャスト. Câu trước đó cho biết việc giảm bảng chỉ dẫn là để phát sinh giao tiếp với （①）, tức với キャスト. ④ nằm trong đoạn nói về hành động của キャスト 「（④）の質問に答えるだけでなく」, nên người đặt câu hỏi là ゲスト. Vậy đáp án là 1."
+        }
+      ]
+    },
+    {
+      "id": "renshuu-6",
+      "label": "練習 (6)",
+      "passage": [
+        {
+          "jp": "　人間は考える葦※だ――とパスカルはいったが、パスカルのような天才ならいざ知らず、なみの人間にこれはあてはまらないと、ぼくは思う。",
+          "vi": "Con người là cây sậy biết suy nghĩ, Pascal đã nói như vậy, nhưng tôi thì nghĩ rằng nếu là thiên tài như Pascal thì chẳng nói, chứ với người bình thường thì câu đó không đúng."
+        },
+        {
+          "jp": "じょうだんじゃない、と思う。",
+          "vi": "Tôi nghĩ, nói thế thì thật vô lý."
+        },
+        {
+          "jp": "まったく逆だ、と思う。",
+          "vi": "Tôi nghĩ hoàn toàn ngược lại mới đúng."
+        },
+        {
+          "jp": "人間は（　①　）葦ではないか。",
+          "vi": "Con người chẳng phải là cây sậy （　①　）hay sao?"
+        },
+        {
+          "jp": "むろん、考えなければならないことは多々あろう。",
+          "vi": "Tất nhiên, những điều buộc phải suy nghĩ thì hẳn có rất nhiều."
+        },
+        {
+          "jp": "けれど、そういう場合でも、人間はなかなか（　②　）。",
+          "vi": "Nhưng ngay cả trong những trường hợp như thế, con người vẫn mãi （　②　）."
+        },
+        {
+          "jp": "（　③　）ことからできるだけ逃げまわって、ギリギリになるまで思いわずらわないのである。",
+          "vi": "Người ta chạy trốn khỏi việc （　③　）càng nhiều càng tốt, và không hề lo nghĩ cho tới khi bị dồn tới sát giới hạn."
+        },
+        {
+          "jp": "なぜなら、考えるということは面倒なことだからである。",
+          "vi": "Bởi vì suy nghĩ là một việc rắc rối."
+        },
+        {
+          "jp": "だが、それだけではない。",
+          "vi": "Nhưng không chỉ có vậy."
+        },
+        {
+          "jp": "もっとたっぷり時間をかけたら、べつの判断が下せるのではないか、と、いつもそういう気がしているからだ。",
+          "vi": "Còn vì lúc nào người ta cũng có cảm giác rằng nếu bỏ ra thật nhiều thời gian nữa thì có lẽ sẽ đưa ra được một phán đoán khác."
+        },
+        {
+          "jp": "まあ、まあ、何もそうあわてて（　④　）ことはない、いずれゆっくりと――こうして人間は、いつまでたっても考えないで過ごしてしまうのである。",
+          "vi": "Thôi thôi, chẳng cần phải vội vã （　④　）như thế, cứ từ từ rồi tính; và cứ thế, con người sống mãi mà không suy nghĩ."
+        }
+      ],
+      "source": "（森本哲郎『「私」のいる文章』新潮文庫刊）",
+      "notes": [
+        {
+          "no": 1,
+          "jp": "葦：植物の一種。",
+          "vi": "cây sậy: một loài thực vật"
+        }
+      ],
+      "questions": [
+        {
+          "label": "問い",
+          "jp": "（　①　）～（　④　）に入る組み合わせとして最も適当なものはどれか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "①考えない　②考えない　③考える　④考える",
+              "vi": "① không suy nghĩ, ② không suy nghĩ, ③ suy nghĩ, ④ suy nghĩ"
+            },
+            {
+              "no": 2,
+              "jp": "①考えない　②考える　③考えない　④考える",
+              "vi": "① không suy nghĩ, ② suy nghĩ, ③ không suy nghĩ, ④ suy nghĩ"
+            },
+            {
+              "no": 3,
+              "jp": "①考えない　②考えない　③考える　④考えない",
+              "vi": "① không suy nghĩ, ② không suy nghĩ, ③ suy nghĩ, ④ không suy nghĩ"
+            },
+            {
+              "no": 4,
+              "jp": "①考える　②考える　③考えない　④考える",
+              "vi": "① suy nghĩ, ② suy nghĩ, ③ không suy nghĩ, ④ suy nghĩ"
+            }
+          ],
+          "answer": 1,
+          "explanationVi": "Hai từ khóa được đối lập là 考える và 考えない. Tác giả nói 「まったく逆だ」 so với câu của Pascal 「人間は考える葦だ」, nên ① phải là 考えない. Câu 「人間はなかなか（②）」 nối liền với câu sau 「ギリギリになるまで思いわずらわない」, tức con người mãi không chịu nghĩ, nên ② là 考えない. ③ là thứ mà người ta 「逃げまわって」, và lý do được nêu ngay sau đó là 「考えるということは面倒なことだから」, nên ③ là 考える. ④ nằm trong 「何もそうあわてて（④）ことはない、いずれゆっくりと」, tức không cần vội vã suy nghĩ, nên ④ là 考える. Vậy đáp án là 1."
+        }
+      ]
+    }
+  ]
+}

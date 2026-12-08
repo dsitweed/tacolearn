@@ -1,0 +1,531 @@
+{
+  "id": "kiso-step4",
+  "bookId": "dokkai-kouryaku-n1",
+  "title": "STEP 4　下線部の意味を問う問題",
+  "page": "33-36",
+  "items": [
+    {
+      "id": "reidai",
+      "label": "例題",
+      "passage": [
+        {
+          "jp": "　冬になるとよく体験することですが、「あ、いま、風邪をひいたな」と思うことがあります。",
+          "vi": "Đây là điều thường gặp khi mùa đông tới: có lúc tôi nghĩ 「A, mình vừa bị cảm rồi」."
+        },
+        {
+          "jp": "　お風呂から出て、薄着でグズグズしていて、気がつくと背筋のあたりがスースーしてくしゃみが出てしまう。",
+          "vi": "Ra khỏi bồn tắm, cứ mặc áo mỏng lề mề mãi, đến khi nhận ra thì sống lưng đã lạnh buốt và bật ra tiếng hắt hơi."
+        },
+        {
+          "jp": "「やられた」と思うあの瞬間です。",
+          "vi": "Chính là khoảnh khắc mình nghĩ 「thôi xong rồi」."
+        },
+        {
+          "jp": "あわてて風邪薬を飲んだりします。",
+          "vi": "Rồi tôi vội vàng uống thuốc cảm."
+        },
+        {
+          "jp": "　これと同じことが、老いにもいえます。（中略）",
+          "vi": "Điều tương tự cũng có thể nói về sự già đi. (lược một đoạn)"
+        },
+        {
+          "jp": "　夕方、買物かごを抱えて買物に出かけます。",
+          "vi": "Buổi chiều, tôi cắp giỏ đi chợ."
+        },
+        {
+          "jp": "気の張る人には逢わない※1だろうと多寡をくくって※2、口紅だけの素顔、体をしめつけないだらしのない物を着て、サンダルばきです。",
+          "vi": "Nghĩ bụng chắc chẳng gặp ai phải để ý nên tôi coi là chuyện chẳng đáng gì, để mặt mộc chỉ thoa chút son, mặc bộ đồ rộng thùng thình không bó người, chân xỏ xăng đan."
+        },
+        {
+          "jp": "こういう時、ふと見ると、ショーウインドーに、<u>私によく似たお婆さん</u>がうつっているのです。",
+          "vi": "Những lúc như thế, chợt nhìn sang thì thấy trong tủ kính cửa hàng có một bà lão rất giống tôi đang hiện lên."
+        },
+        {
+          "jp": "　ドキンとします。",
+          "vi": "Tim tôi thắt lại."
+        },
+        {
+          "jp": "　いま、この瞬間に、年をとったな、と思います。",
+          "vi": "Ngay giây phút này, tôi nhận ra mình đã già đi."
+        }
+      ],
+      "source": "（向田邦子『男どき女どき』新潮文庫刊）",
+      "notes": [
+        {
+          "no": 1,
+          "jp": "逢わない（あわない）"
+        },
+        {
+          "no": 2,
+          "jp": "多寡をくくる：たいしたことはないと思う。安易に軽く見る。",
+          "vi": "coi là chuyện chẳng đáng gì, đánh giá nhẹ một cách dễ dãi"
+        }
+      ],
+      "questions": [
+        {
+          "label": "問い",
+          "jp": "「<u>私によく似たお婆さん</u>」とはだれのことか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "買物に出かけた筆者自身",
+              "vi": "chính bản thân tác giả khi đi chợ"
+            },
+            {
+              "no": 2,
+              "jp": "筆者とそっくりの人",
+              "vi": "một người giống hệt tác giả"
+            },
+            {
+              "no": 3,
+              "jp": "逢うと予想しなかった気の張る人",
+              "vi": "người phải để ý mà tác giả không ngờ lại gặp"
+            },
+            {
+              "no": 4,
+              "jp": "だらしのない物を着たお婆さん",
+              "vi": "bà lão mặc bộ đồ lôi thôi"
+            }
+          ],
+          "answer": 1,
+          "explanationVi": "Bà lão ấy hiện lên 「ショーウインドーに」, tức là hình phản chiếu trong tủ kính, nên đó chính là tác giả đang đi chợ với mặt mộc và bộ đồ rộng thùng thình. Ngay sau đó tác giả 「ドキンとします」 rồi 「いま、この瞬間に、年をとったな、と思います」, hai câu này chỉ có nghĩa khi người trong tủ kính là chính mình. Cách nói 「よく似たお婆さん」 chỉ là lối diễn đạt vòng vì tác giả không muốn thừa nhận đó là mình, nên đáp án là 1. Lựa chọn 2 hiểu thành một người khác giống tác giả thì không giải thích được vì sao tác giả giật mình nhận ra mình đã già."
+        }
+      ],
+      "advice": {
+        "title": "解法ワンポイントアドバイス　文中での意味を正しく理解する方法",
+        "lines": [
+          {
+            "jp": "下線部の前後に要注意！",
+            "vi": "Phải hết sức chú ý phần ngay trước và ngay sau chỗ gạch chân."
+          },
+          {
+            "jp": "☆Point 1　下線部内の言葉の“意味”を正しく理解する！",
+            "vi": "Point 1: hiểu cho đúng nghĩa của từ ngữ nằm trong phần gạch chân."
+          },
+          {
+            "jp": "☆Point 2　言葉の“言い換え”に注意！",
+            "vi": "Point 2: để ý tới cách nói thay thế của từ ngữ."
+          },
+          {
+            "jp": "◎例題では ……「私によく似たお婆さん」という言葉の意味は？\n　→「よく似た」という意味は？ …… よく似ていると思ったら、実は ……\n　→「私」と「お婆さん」は他人なのか？ …… 解答！",
+            "vi": "Ở 例題, hãy xét nghĩa của cụm 「私によく似たお婆さん」. 「よく似た」 nghĩa là gì? Tưởng là rất giống nhau, nhưng thật ra thì... Vậy 「私」 và 「お婆さん」 có phải là hai người khác nhau không? Trả lời được câu đó là ra đáp án."
+          }
+        ]
+      }
+    },
+    {
+      "id": "renshuu-1",
+      "label": "練習 (1)",
+      "passage": [
+        {
+          "jp": "　大学の前に壁を赤く塗った古本屋があった。",
+          "vi": "Trước cửa trường đại học có một hiệu sách cũ sơn tường màu đỏ."
+        },
+        {
+          "jp": "中古の家電製品も一緒に販売している。",
+          "vi": "Ở đó bán kèm cả đồ điện gia dụng cũ."
+        },
+        {
+          "jp": "「安くて豊富！」と看板に書かれているが、その通りだった。",
+          "vi": "Trên biển hiệu ghi 「Rẻ mà lại phong phú!」, và đúng là như vậy."
+        },
+        {
+          "jp": "靴を脱いで店内に入るのも変っていると感じたが、広い店内に所狭しと並べられた本が文庫本、新書本、漫画本ばかりなのには途惑って※しまった。",
+          "vi": "Việc phải cởi giày mới vào trong tiệm cũng đã thấy lạ, nhưng điều làm tôi bối rối là sách xếp chật kín trong gian tiệm rộng lại chỉ toàn sách bunko, sách shinsho và truyện tranh."
+        },
+        {
+          "jp": "かなり広い店なのに研究書は見当らない。",
+          "vi": "Tiệm rộng đến vậy mà chẳng thấy quyển sách nghiên cứu nào."
+        },
+        {
+          "jp": "看板通り「安い」ことは確かだった。",
+          "vi": "Đúng như biển hiệu, chuyện 「rẻ」 thì chắc chắn rồi."
+        },
+        {
+          "jp": "それにしても、古本の中に専門書がないのはなぜだろうか。",
+          "vi": "Dù vậy, vì sao trong số sách cũ lại không có sách chuyên môn?"
+        },
+        {
+          "jp": "数は豊富だが、古本屋としては<u>質に欠けている</u>。",
+          "vi": "Số lượng thì phong phú, nhưng với một hiệu sách cũ thì lại thiếu chất."
+        }
+      ],
+      "source": "（松山巖『都市という廃墟』筑摩書房刊）",
+      "notes": [
+        {
+          "no": 1,
+          "jp": "途惑って（とまどって）"
+        }
+      ],
+      "questions": [
+        {
+          "label": "問い",
+          "jp": "「<u>質に欠けている</u>」のは、どんな点か。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "古本屋なのに、中古の家電製品を売っている点",
+              "vi": "điểm là dù là hiệu sách cũ nhưng lại bán đồ điện gia dụng cũ"
+            },
+            {
+              "no": 2,
+              "jp": "靴を脱いで店内に入らなければならない点",
+              "vi": "điểm là phải cởi giày mới được vào trong tiệm"
+            },
+            {
+              "no": 3,
+              "jp": "古本屋なのに、文庫本、新書本、漫画本だけしかない点",
+              "vi": "điểm là dù là hiệu sách cũ nhưng chỉ có sách bunko, sách shinsho và truyện tranh"
+            },
+            {
+              "no": 4,
+              "jp": "古本屋なのに、安い専門書や研究書が全然ない点",
+              "vi": "điểm là dù là hiệu sách cũ nhưng hoàn toàn không có sách chuyên môn hay sách nghiên cứu giá rẻ"
+            }
+          ],
+          "answer": 3,
+          "explanationVi": "Trong câu 「数は豊富だが、古本屋としては質に欠けている」, 「質」 được đặt đối lập với 「数」, nên phải tìm chỗ nói về mặt nội dung của sách. Bài đọc chỉ ra 「広い店内に所狭しと並べられた本が文庫本、新書本、漫画本ばかり」 và 「かなり広い店なのに研究書は見当らない」, tức là tiệm chỉ có toàn sách phổ thông, nên đáp án là 3. Lựa chọn 4 sai vì bài đọc khẳng định 「安い」ことは確かだった, giá rẻ không phải chỗ thiếu; lựa chọn 1 và 2 chỉ là những điều tác giả thấy lạ về cách bán hàng, không liên quan tới chất lượng sách."
+        }
+      ]
+    },
+    {
+      "id": "renshuu-2",
+      "label": "練習 (2)",
+      "passage": [
+        {
+          "jp": "　平均寿命といえば、日本人なら日本人の寿命の平均値のことをいうように思われますがそうではないのです。",
+          "vi": "Nói tới tuổi thọ trung bình, người ta hay tưởng đó là giá trị trung bình tuổi thọ của người Nhật, nhưng không phải vậy."
+        },
+        {
+          "jp": "普通新聞紙上などに出る平均寿命は、正しくは「ゼロ歳における平均余命」というもので、その年に生まれた人があと何年生きられるか（余命）の平均値です。",
+          "vi": "Tuổi thọ trung bình thường thấy trên mặt báo, gọi cho đúng là 「số năm sống còn lại trung bình ở tuổi 0」, tức giá trị trung bình của số năm mà người sinh trong năm đó còn có thể sống thêm, gọi là 余命."
+        },
+        {
+          "jp": "すなわち、本年の日本人の平均余命とは、今年生まれた日本人の生存率が五十パーセントになるのは何年先か、すなわち今年生れた人の余命は平均何年あるのかという意味です。",
+          "vi": "Nói cách khác, số năm sống còn lại trung bình của người Nhật năm nay nghĩa là bao nhiêu năm nữa thì tỉ lệ sống sót của những người Nhật sinh năm nay còn 50 phần trăm, tức là trung bình người sinh năm nay còn sống thêm được mấy năm."
+        },
+        {
+          "jp": "余命とは読んで字の如く、あと何年生きられるかの年数です。",
+          "vi": "余命, đúng như mặt chữ, là số năm còn có thể sống thêm."
+        },
+        {
+          "jp": "ですから、「<u>今年六十歳の男性の余命の平均は十五年である</u>」といった表現も用います。",
+          "vi": "Vì vậy người ta cũng dùng cách nói kiểu 「số năm sống còn lại trung bình của người nam sáu mươi tuổi năm nay là mười lăm năm」."
+        }
+      ],
+      "source": "（今堀和友『老化とは何か』岩波書店による）",
+      "questions": [
+        {
+          "label": "問い",
+          "jp": "「<u>今年六十歳の男性の余命の平均は十五年である</u>」の意味として最も適当なものはどれか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "今、六十歳の男性は、あと十五年生きられる",
+              "vi": "người nam sáu mươi tuổi hiện nay còn sống thêm được mười lăm năm"
+            },
+            {
+              "no": 2,
+              "jp": "今、ゼロ歳の男性が六十歳になったときは半数が死んでいる",
+              "vi": "khi những người nam nay 0 tuổi tới sáu mươi tuổi thì một nửa đã chết"
+            },
+            {
+              "no": 3,
+              "jp": "今、六十歳の男性が七十五歳になったときの人数は、現在の半分である",
+              "vi": "số người nam sáu mươi tuổi hiện nay, khi tới bảy mươi lăm tuổi, chỉ còn một nửa so với bây giờ"
+            },
+            {
+              "no": 4,
+              "jp": "今、六十歳の男性の数は六十年前の半分である",
+              "vi": "số người nam sáu mươi tuổi hiện nay chỉ bằng một nửa sáu mươi năm trước"
+            }
+          ],
+          "answer": 3,
+          "explanationVi": "Bài đọc định nghĩa 余命 bằng chỗ 「生存率が五十パーセントになるのは何年先か」, tức số năm để một nửa nhóm người đó còn sống. Áp định nghĩa này vào 「今年六十歳の男性の余命の平均は十五年」 thì sau mười lăm năm, khi nhóm nam sáu mươi tuổi ấy bước sang bảy mươi lăm tuổi, số người còn sống chỉ còn một nửa, nên đáp án là 3. Lựa chọn 1 hiểu 余命 thành số năm mà từng người chắc chắn sống được, khác với nghĩa trung bình theo tỉ lệ sống sót; lựa chọn 2 nói về nhóm 0 tuổi và lựa chọn 4 so sánh với sáu mươi năm trước, đều không phải nội dung của câu gạch chân."
+        }
+      ]
+    },
+    {
+      "id": "renshuu-3",
+      "label": "練習 (3)",
+      "passage": [
+        {
+          "jp": "　平安時代の貴族たちは、自然の風物の中からさまざまな色の変化を見つけだして、その発見を色の命名に用いた。",
+          "vi": "Các quý tộc thời Heian đã tìm ra nhiều sắc thái biến đổi của màu trong cảnh vật thiên nhiên, rồi dùng những phát hiện đó để đặt tên màu."
+        },
+        {
+          "jp": "季節の風情を感じさせるような優美な色名が、この時代にたくさん生まれている。",
+          "vi": "Rất nhiều tên màu đẹp đẽ, gợi được phong vị của bốn mùa, đã ra đời trong thời kỳ này."
+        },
+        {
+          "jp": "　秋に枝から落ちて地に散り敷く木の葉にはいろいろな色のものがある。",
+          "vi": "Những chiếc lá cây rụng khỏi cành vào mùa thu, phủ rải trên mặt đất, có rất nhiều màu khác nhau."
+        },
+        {
+          "jp": "それらが土に朽ち※ようとする色を朽葉色というが、その中でも紅葉した朽葉を<u>赤朽葉</u>という。",
+          "vi": "Màu của những chiếc lá ấy khi sắp mục vào đất được gọi là kuchibairo, màu lá mục, và trong đó, lá mục đã chuyển sang sắc đỏ thì gọi là akakuchiba."
+        },
+        {
+          "jp": "もちろん朽葉そのものの色のことではなく、その色を連想させるような染色の色を表す色名である。",
+          "vi": "Tất nhiên đó không phải màu của bản thân chiếc lá mục, mà là tên màu chỉ một màu nhuộm gợi liên tưởng tới màu ấy."
+        }
+      ],
+      "source": "（福田邦夫『新版　色の名前507』主婦の友社による）",
+      "notes": [
+        {
+          "no": 1,
+          "jp": "朽ちる：物が腐って形を失う。",
+          "vi": "vật bị mục nát và mất đi hình dạng"
+        }
+      ],
+      "questions": [
+        {
+          "label": "問い",
+          "jp": "「<u>赤朽葉</u>」とは、どのような色名か。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "秋に枝から落ちて土に朽ちようとする紅葉を連想させる染色名",
+              "vi": "tên màu nhuộm gợi liên tưởng tới lá đỏ rụng khỏi cành vào mùa thu và sắp mục vào đất"
+            },
+            {
+              "no": 2,
+              "jp": "秋に山の木々が紅葉した美しい様子を連想させるような染色名",
+              "vi": "tên màu nhuộm gợi liên tưởng tới cảnh cây cối trên núi chuyển lá đỏ đẹp đẽ vào mùa thu"
+            },
+            {
+              "no": 3,
+              "jp": "秋になって紅葉した葉が朽ちた様を実際に模した色の名前",
+              "vi": "tên màu mô phỏng đúng dáng vẻ của chiếc lá đỏ đã mục vào mùa thu"
+            },
+            {
+              "no": 4,
+              "jp": "枝から落ちてやがて土に朽ちようとする朽葉の一般的名称",
+              "vi": "tên gọi chung của lá mục rụng khỏi cành và sắp mục vào đất"
+            }
+          ],
+          "answer": 1,
+          "explanationVi": "赤朽葉 được giải thích ngay trong bài là 「紅葉した朽葉」, tức lá đã chuyển sắc đỏ trong số những chiếc lá rụng mùa thu sắp mục vào đất. Câu cuối lại nói rõ 「朽葉そのものの色のことではなく、その色を連想させるような染色の色を表す色名である」. Ghép hai chỗ này thì đáp án là 1. Lựa chọn 3 sai vì bài đọc phủ định việc mô phỏng đúng màu của chiếc lá thật; lựa chọn 4 sai vì 赤朽葉 chỉ một sắc riêng chứ không phải tên gọi chung của lá mục; lựa chọn 2 nói về cảnh lá đỏ còn trên cây, không phải lá đã rụng và sắp mục."
+        }
+      ]
+    },
+    {
+      "id": "renshuu-4",
+      "label": "練習 (4)",
+      "passage": [
+        {
+          "jp": "　去年の春は、せっかく日本で過ごしたにもかかわらず、忙しすぎて東京を離れることがむずかしくなったため、予定していた地方旅行は取りやめざるをえなかった。",
+          "vi": "Mùa xuân năm ngoái, dù đã có dịp ở Nhật, tôi lại quá bận nên khó rời khỏi Tokyo, đành phải hủy chuyến đi các địa phương đã dự định."
+        },
+        {
+          "jp": "ある日の午後、私は上野公園に足を運び、満開の桜並木を歩いてみた。",
+          "vi": "Một buổi chiều nọ, tôi ghé công viên Ueno, thử đi dạo dưới hàng anh đào đang nở rộ."
+        },
+        {
+          "jp": "桜の木の下は、ゴザやビニールのシートが敷かれ、人々はその上にすわって飲んだり食べたりしていた。",
+          "vi": "Dưới những cây anh đào, người ta trải chiếu cói và tấm nhựa, rồi ngồi lên đó ăn uống."
+        },
+        {
+          "jp": "私が覚えている三十年前の京都の花見風景と同じだった。",
+          "vi": "Cảnh ngắm hoa ấy giống y như cảnh ở Kyoto ba mươi năm trước mà tôi còn nhớ."
+        },
+        {
+          "jp": "だが、不思議なことに、そういう花見客に対する私の気持はいつの間にか変わっていた。",
+          "vi": "Nhưng lạ thay, cảm nhận của tôi về những người đi ngắm hoa như vậy không biết từ lúc nào đã thay đổi."
+        },
+        {
+          "jp": "私には酔った花見客の浮かれ振りが、以前のように美しき春に対する冒瀆※1とは思えなかったのである。",
+          "vi": "Với tôi, dáng vẻ hớn hở của những người ngắm hoa đã ngà ngà rượu không còn bị coi là sự xúc phạm mùa xuân tươi đẹp như trước nữa."
+        },
+        {
+          "jp": "むしろ、桜の花が花見客たちのお祭り騒ぎにとって格好の※2<u>“額縁※3”の役割を果たしている</u>ように思えたものである。",
+          "vi": "Ngược lại, tôi thấy như hoa anh đào đang làm một chiếc khung tranh vừa vặn cho không khí hội hè náo nhiệt của những người ngắm hoa."
+        }
+      ],
+      "source": "（ドナルド・キーン「日本人と桜」『人の匂ひ　’85年版ベスト・エッセイ集』文春文庫　刊）",
+      "notes": [
+        {
+          "no": 1,
+          "jp": "冒瀆：汚して傷つけること。",
+          "vi": "làm bẩn rồi làm tổn hại"
+        },
+        {
+          "no": 2,
+          "jp": "格好の：ちょうどよい。",
+          "vi": "vừa vặn, thích hợp"
+        },
+        {
+          "no": 3,
+          "jp": "額縁（がくぶち）"
+        }
+      ],
+      "questions": [
+        {
+          "label": "問い",
+          "jp": "「<u>“額縁”の役割を果たしている</u>」とは、どういうことか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "桜の花が額縁の中の絵のように美しいということ",
+              "vi": "hoa anh đào đẹp như bức tranh trong khung"
+            },
+            {
+              "no": 2,
+              "jp": "桜の花と楽しそうな花見客が額縁の中の絵のようだということ",
+              "vi": "hoa anh đào và những người ngắm hoa vui vẻ trông như bức tranh trong khung"
+            },
+            {
+              "no": 3,
+              "jp": "桜の花の美しさが花見客のお祭り騒ぎで台無しになっているということ",
+              "vi": "vẻ đẹp của hoa anh đào bị không khí hội hè của người ngắm hoa làm cho hỏng hết"
+            },
+            {
+              "no": 4,
+              "jp": "満開の美しい桜の花が花見客のお祭り騒ぎと調和しているということ",
+              "vi": "hoa anh đào nở rộ tươi đẹp hòa hợp với không khí hội hè của những người ngắm hoa"
+            }
+          ],
+          "answer": 4,
+          "explanationVi": "額縁 là khung tranh, thứ làm tôn lên nội dung bên trong chứ không phá nó, và bài đọc nói rõ hoa anh đào là chiếc khung 「花見客たちのお祭り騒ぎにとって格好の」, tức vừa vặn với cảnh hội hè ấy. Trước đó tác giả viết 「冒瀆とは思えなかったのである」 rồi tiếp bằng 「むしろ」, cho thấy ông đã chuyển sang cách nhìn thuận, coi hoa và cảnh náo nhiệt là hòa hợp với nhau, nên đáp án là 4. Lựa chọn 3 ngược với 「冒瀆とは思えなかった」; lựa chọn 1 và 2 chỉ nói tới vẻ đẹp như một bức tranh, trong khi trong bài hoa anh đào là cái khung bao quanh cảnh hội hè chứ không phải bản thân bức tranh."
+        }
+      ]
+    },
+    {
+      "id": "renshuu-5",
+      "label": "練習 (5)",
+      "passage": [
+        {
+          "jp": "　知識をどのように利用し、組み合わせていくかは、意志の問題でもある。",
+          "vi": "Sử dụng và kết hợp kiến thức như thế nào cũng là vấn đề của ý chí."
+        },
+        {
+          "jp": "また気持ちの問題でもある。",
+          "vi": "Và cũng là vấn đề của tâm trạng."
+        },
+        {
+          "jp": "だから前頭葉※は自発性や情動と関係があったのだ。",
+          "vi": "Chính vì vậy mà thùy trước của não mới có liên quan tới tính tự phát và cảm xúc."
+        },
+        {
+          "jp": "<u>知能を紋切り型の知識の量と考えれば前頭葉は関係しなくてもよい</u>。",
+          "vi": "Nếu coi trí năng chỉ là lượng kiến thức theo lối khuôn mẫu thì thùy trước của não không cần liên quan gì cũng được."
+        },
+        {
+          "jp": "知能の質とは知識を目的に合ったようにいかにうまく利用できるかによって決まる。",
+          "vi": "Chất của trí năng được quyết định bởi việc sử dụng kiến thức giỏi tới đâu cho phù hợp với mục đích."
+        },
+        {
+          "jp": "それは知識を取捨選択し、必要なものだけを配列するはたらきである。",
+          "vi": "Đó là hoạt động chọn lọc kiến thức và chỉ sắp xếp những gì cần thiết."
+        },
+        {
+          "jp": "創造性とは、そのような点で前頭葉のはたらきと結びついているのである。",
+          "vi": "Tính sáng tạo, ở chính điểm đó, gắn với hoạt động của thùy trước não."
+        }
+      ],
+      "source": "（坂野登『しぐさでわかる　あなたの「利き脳」』日本実業出版社より）",
+      "notes": [
+        {
+          "no": 1,
+          "jp": "前頭葉：脳の一部。",
+          "vi": "một phần của não"
+        }
+      ],
+      "questions": [
+        {
+          "label": "問い",
+          "jp": "「<u>知能を紋切り型の知識の量と考えれば前頭葉は関係しなくてもよい</u>」とは、どういうことか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "知能は知識の量をいかに増やすかということであるため、前頭葉のはたらきは関係がないということ",
+              "vi": "vì trí năng là chuyện làm sao tăng lượng kiến thức nên hoạt động của thùy trước não không liên quan"
+            },
+            {
+              "no": 2,
+              "jp": "知能は知識の量と比例するため、前頭葉がはたらいている人はそれだけ知識の量が多いのだということ",
+              "vi": "vì trí năng tỉ lệ với lượng kiến thức nên người có thùy trước não hoạt động tốt thì lượng kiến thức cũng nhiều tương ứng"
+            },
+            {
+              "no": 3,
+              "jp": "知能は知識を取捨選択し必要な情報を配列して利用することであるため、前頭葉は関与しないということ",
+              "vi": "vì trí năng là việc chọn lọc kiến thức, sắp xếp thông tin cần thiết rồi sử dụng nên thùy trước não không tham gia"
+            },
+            {
+              "no": 4,
+              "jp": "知能とは単なる知識の量ではなく、前頭葉のはたらきによって知識をうまく利用することだということ",
+              "vi": "trí năng không chỉ là lượng kiến thức, mà là việc sử dụng kiến thức cho tốt nhờ hoạt động của thùy trước não"
+            }
+          ],
+          "answer": 4,
+          "explanationVi": "Câu gạch chân là một câu điều kiện: chỉ khi coi trí năng là lượng kiến thức theo khuôn mẫu thì thùy trước não mới không cần dính vào. Nhưng bài đọc lại khẳng định điều ngược lại: 「知能の質とは知識を目的に合ったようにいかにうまく利用できるかによって決まる」 và 「創造性とは、そのような点で前頭葉のはたらきと結びついているのである」. Vậy ý của câu gạch chân là trí năng không phải chỉ là lượng kiến thức, mà là việc dùng kiến thức cho tốt nhờ hoạt động của thùy trước não, nên đáp án là 4. Lựa chọn 1 và 3 đều kết luận thùy trước não không liên quan, trái với lập luận của bài; lựa chọn 2 cho rằng trí năng tỉ lệ với lượng kiến thức, đúng là quan niệm khuôn mẫu mà bài đọc bác bỏ."
+        }
+      ]
+    },
+    {
+      "id": "renshuu-6",
+      "label": "練習 (6)",
+      "passage": [
+        {
+          "jp": "　職業として芸術家や学者、あるいは創造にかかわるひとびとは生涯コドモとしての部分がその作品をつくる。",
+          "vi": "Với những người làm nghề nghệ sĩ, học giả, hay những người dính tới việc sáng tạo, thì phần trẻ con còn lại suốt đời trong họ mới là thứ tạo ra tác phẩm."
+        },
+        {
+          "jp": "その部分の<u>水分が蒸発せぬよう</u>心がけねばならないが、このことは生活人のすべてに通じることである。",
+          "vi": "Họ phải để tâm giữ cho phần đó không bị bốc hơi khô cạn, và điều này thì đúng với tất cả những ai đang sống."
+        },
+        {
+          "jp": "万人にとって感動のある人生を送るためには、自分のなかのコドモを蒸発させてはならない。",
+          "vi": "Với bất cứ ai, muốn sống một cuộc đời có những xúc động thì không được để đứa trẻ trong mình bốc hơi mất."
+        },
+        {
+          "jp": "　じつをいうと、この世のたいていの職業は、オトナの部分で成立している。",
+          "vi": "Nói thật thì phần lớn nghề nghiệp trên đời này được lập nên bằng phần người lớn."
+        },
+        {
+          "jp": "とくに法律や経理のビジネスの分野はそうである。",
+          "vi": "Nhất là các lĩnh vực công việc như luật hay kế toán."
+        },
+        {
+          "jp": "ところが、うれしいことに、そういう職業人のなかに豊潤な観賞家や趣味人が多い。",
+          "vi": "Nhưng đáng mừng là trong số những người làm các nghề đó lại có nhiều người thưởng thức nghệ thuật rất dồi dào và nhiều người có thú vui riêng."
+        },
+        {
+          "jp": "ごく自然に人間というのは、精神の平衡をとっているのである。",
+          "vi": "Rất tự nhiên, con người vẫn tự giữ được sự cân bằng của tinh thần."
+        }
+      ],
+      "source": "（司馬遼太郎『風塵抄』中央公論新社による）",
+      "questions": [
+        {
+          "label": "問い",
+          "jp": "「<u>水分が蒸発せぬよう</u>」とは、ここではどういうことか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "創造にかかわる人々が作った作品の、新鮮さを保つということ",
+              "vi": "giữ cho tác phẩm do những người làm sáng tạo tạo ra vẫn tươi mới"
+            },
+            {
+              "no": 2,
+              "jp": "私たちの生活の中で、水分が蒸発しないように気をつけるということ",
+              "vi": "trong đời sống của chúng ta, chú ý để nước không bị bốc hơi"
+            },
+            {
+              "no": 3,
+              "jp": "人が、子どものように感動する部分を失わないようにするということ",
+              "vi": "làm sao để con người không mất đi phần biết xúc động như một đứa trẻ"
+            },
+            {
+              "no": 4,
+              "jp": "精神の平衡をとるために、趣味を持つということ",
+              "vi": "có thú vui riêng để giữ cân bằng tinh thần"
+            }
+          ],
+          "answer": 3,
+          "explanationVi": "「その部分」 đứng ngay trước 「水分が蒸発せぬよう」 chỉ 「生涯コドモとしての部分」 nói ở câu liền trước. Câu tiếp sau lại diễn đạt lại chính ý đó bằng lời khác: 「感動のある人生を送るためには、自分のなかのコドモを蒸発させてはならない」. Vậy giữ cho nước không bốc hơi nghĩa là giữ không để mất phần biết xúc động như trẻ con, nên đáp án là 3. Lựa chọn 1 nói về tác phẩm chứ không phải phần trẻ con trong con người; lựa chọn 2 hiểu 水分 theo nghĩa chữ; lựa chọn 4 là chuyện cân bằng tinh thần ở đoạn sau, không phải nghĩa của chỗ gạch chân."
+        }
+      ]
+    }
+  ]
+}

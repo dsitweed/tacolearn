@@ -1,0 +1,859 @@
+{
+  "id": "kiso-step1",
+  "bookId": "dokkai-kouryaku-n1",
+  "title": "STEP 1　指示語を問う問題",
+  "page": "19-24",
+  "items": [
+    {
+      "id": "reidai",
+      "label": "例題",
+      "passage": [
+        {
+          "jp": "　数年前の夏、外出からの帰りに、家のすぐ近くまで来て、飛び立つ鳥の羽音になにげなく目をあげると、黒いトタン屋根の上に、思いがけないものを見た。",
+          "vi": "Vào mùa hè mấy năm trước, trên đường đi đâu đó về, khi đã tới sát nhà, tôi vô tình ngẩng lên vì tiếng vỗ cánh của con chim bay đi, và thấy một thứ không ngờ tới ở trên mái tôn đen."
+        },
+        {
+          "jp": "あざやかなオレンジ色の大輪の花が五つ六つ、とつぜんに、という感じでそこに出現していたのである。",
+          "vi": "Năm sáu bông hoa lớn màu cam rực rỡ đã xuất hiện ở đó, với cảm giác như thể chúng bỗng nhiên hiện ra."
+        },
+        {
+          "jp": "　<u>それ</u>がのうせんかずらの花で、高い松の木の梢にまつわって咲いているのだということはすぐわかったけれど、毎日通るこの道で、今までこの花にぜんぜん気がつかなかったというのがわからない。",
+          "vi": "Tôi nhận ra ngay đó là hoa đăng tiêu, quấn quanh ngọn cây thông cao mà nở, nhưng tôi không hiểu vì sao trên con đường ngày nào cũng đi qua này, cho tới giờ tôi lại hoàn toàn không để ý tới bông hoa ấy."
+        },
+        {
+          "jp": "首をかしげながら二、三歩あるくと、隣家の屋根にさえぎられて、花はたちまち見えなくなる。",
+          "vi": "Vừa nghiêng đầu thắc mắc vừa bước thêm hai ba bước thì mái nhà bên cạnh che mất, bông hoa lập tức không còn nhìn thấy nữa."
+        },
+        {
+          "jp": "おやおや、と思ってさっきの地点までひきかえし、花から目をはなさずさらに二、三歩あともどりすると、屋根の角度が微妙にかかわってくるらしく、花はまたもや視界から消えた。",
+          "vi": "Thấy lạ, tôi quay lại chỗ ban nãy, rồi không rời mắt khỏi bông hoa mà lùi thêm hai ba bước nữa, thì có vẻ như góc mái nhà ảnh hưởng một cách tinh tế, bông hoa lại biến mất khỏi tầm mắt."
+        },
+        {
+          "jp": "はじめに花に気づいた地点を中心にして、その前後ほんの数歩の範囲だけが、その花の見える指定席だったのである。",
+          "vi": "Lấy chỗ lần đầu nhận ra bông hoa làm trung tâm, chỉ khoảng vài bước trước sau đó mới là chỗ ngồi được chỉ định để nhìn thấy bông hoa ấy."
+        }
+      ],
+      "source": "（杉みき子「バックミラーには魔法がかかっている」『がんぎの町から』偕成社による）",
+      "questions": [
+        {
+          "label": "問い",
+          "jp": "「<u>それ</u>」は何をさしているか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "黒いトタン屋根",
+              "vi": "mái tôn đen"
+            },
+            {
+              "no": 2,
+              "jp": "思いがけないできごと",
+              "vi": "sự việc không ngờ tới"
+            },
+            {
+              "no": 3,
+              "jp": "あざやかなオレンジ色の大輪の花",
+              "vi": "những bông hoa lớn màu cam rực rỡ"
+            },
+            {
+              "no": 4,
+              "jp": "高い松の木の梢",
+              "vi": "ngọn cây thông cao"
+            }
+          ],
+          "answer": 3,
+          "explanationVi": "「それ」 là chỉ thị từ nhóm 「そ」 đứng một mình, nên trước hết phải tìm danh từ ở ngay câu liền trước. Câu liền trước nói 「あざやかなオレンジ色の大輪の花が五つ六つ…そこに出現していた」. Thay cụm danh từ này vào chỗ 「それ」 thì câu vẫn thông, nên đáp án là 3."
+        }
+      ],
+      "advice": {
+        "title": "解法ワンポイントアドバイス　指示語の攻略法",
+        "lines": [
+          {
+            "jp": "指示語＝「こそあど言葉（これ、それ、あれ、どれなど）」は、「そ」と「こ」をマスターすればOK！",
+            "vi": "Chỉ thị từ, tức nhóm こそあど (これ、それ、あれ、どれ…), chỉ cần nắm chắc 「そ」 và 「こ」 là ổn."
+          },
+          {
+            "jp": "☆Point 1　「それ（これ）」or「その（この）＋具体名詞」\n　　→　まず探すのは、直前の文の名詞（句）",
+            "vi": "Point 1: với 「それ（これ）」 hoặc 「その（この）＋ danh từ cụ thể」, việc đầu tiên là tìm danh từ (cụm danh từ) trong câu ngay trước."
+          },
+          {
+            "jp": "☆Point 2　「その（この）＋抽象名詞」or「その（この）ため、その（この）ような、そう（こう）など」\n　　→　まず考えるのは、直前の文の内容",
+            "vi": "Point 2: với 「その（この）＋ danh từ trừu tượng」 hoặc 「そのため、そのような、そう（こう）」…, việc đầu tiên là xét nội dung của câu ngay trước."
+          },
+          {
+            "jp": "▲必ずその部分に入れてみて確認！",
+            "vi": "Nhất định phải thử thay vào chỗ đó để kiểm tra lại."
+          },
+          {
+            "jp": "◎例題では ……「それ」だから\n　→ Point 1（直前の文の名詞（句））！\n　→「あざやかなオレンジ色の大輪の花が五つ六つ、とつぜんに、という感じでそこに出現していたのである。（2行目－3行目）」",
+            "vi": "Ở 例題, vì là 「それ」 nên áp dụng Point 1, tức tìm danh từ (cụm danh từ) trong câu ngay trước, chính là câu ở dòng 2 tới dòng 3 nói về năm sáu bông hoa lớn màu cam rực rỡ bỗng xuất hiện ở đó."
+          }
+        ]
+      }
+    },
+    {
+      "id": "renshuu-1",
+      "label": "練習 (1)",
+      "passage": [
+        {
+          "jp": "　考えるとは、合理的に考える事だ。",
+          "vi": "Suy nghĩ nghĩa là suy nghĩ một cách hợp lý."
+        },
+        {
+          "jp": "どうしてそんな馬鹿気た※1事が言いたいかというと、現代の合理主義的風潮に乗じて、物を考える人々の考え方を観察していると、どうやら、能率的に考える事が、合理的に考える事だと思い違いしているように思われるからだ。",
+          "vi": "Sở dĩ tôi muốn nói một điều nghe có vẻ ngớ ngẩn như vậy là vì khi quan sát cách nghĩ của những người suy nghĩ theo trào lưu duy lý của thời nay, có vẻ như họ đang nhầm rằng suy nghĩ một cách hiệu suất chính là suy nghĩ một cách hợp lý."
+        },
+        {
+          "jp": "当人は考えている積り※2だが、実は考える手間を省いている。",
+          "vi": "Bản thân người đó tưởng mình đang suy nghĩ, nhưng thật ra là đang bỏ bớt công sức suy nghĩ."
+        },
+        {
+          "jp": "そんな光景が到る処※3に見える。",
+          "vi": "Cảnh tượng như vậy thấy được ở khắp nơi."
+        },
+        {
+          "jp": "物を考えるとは、物を摑んだら※4離さぬという事だ。",
+          "vi": "Suy nghĩ về một sự vật nghĩa là khi đã nắm lấy nó thì không buông ra."
+        },
+        {
+          "jp": "画家が、モデルを摑んだら得心の行くまで離さぬというのと同じ事だ。",
+          "vi": "Cũng giống như việc họa sĩ khi đã nắm được người mẫu thì không buông cho tới khi thấy thỏa mãn."
+        },
+        {
+          "jp": "だから、考えれば考えるほどわからなくなるというのも、物を合理的に究めようとする人には、極めて正常な事である。",
+          "vi": "Vì vậy, việc càng nghĩ càng thấy khó hiểu, đối với người muốn truy cứu sự vật một cách hợp lý, lại là chuyện hết sức bình thường."
+        },
+        {
+          "jp": "だが、<u>これ</u>は、能率的に考えている人には異常な事だろう。",
+          "vi": "Nhưng điều này, với người suy nghĩ theo kiểu hiệu suất, hẳn là chuyện bất thường."
+        }
+      ],
+      "source": "（小林秀雄『考えるヒント』文春文庫　刊）",
+      "notes": [
+        {
+          "no": 1,
+          "jp": "馬鹿気た（ばかげた）"
+        },
+        {
+          "no": 2,
+          "jp": "積り（つもり）"
+        },
+        {
+          "no": 3,
+          "jp": "到る処（いたるところ）"
+        },
+        {
+          "no": 4,
+          "jp": "摑んだら（つかんだら）"
+        }
+      ],
+      "questions": [
+        {
+          "label": "問い",
+          "jp": "「<u>これ</u>」は何をさしているか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "考えているつもりだが、考える手間を省いていること",
+              "vi": "việc tưởng là đang suy nghĩ nhưng lại bỏ bớt công sức suy nghĩ"
+            },
+            {
+              "no": 2,
+              "jp": "対象を手でつかんで離さないようにすること",
+              "vi": "việc nắm lấy đối tượng bằng tay và không buông ra"
+            },
+            {
+              "no": 3,
+              "jp": "考えれば考えるほどわからなくなること",
+              "vi": "việc càng nghĩ càng thấy khó hiểu"
+            },
+            {
+              "no": 4,
+              "jp": "合理的に考える人にとって困難なこと",
+              "vi": "việc khó khăn đối với người suy nghĩ hợp lý"
+            }
+          ],
+          "answer": 3,
+          "explanationVi": "「これ」 đứng một mình nên chỉ nội dung của câu ngay trước. Câu đó nói 「考えれば考えるほどわからなくなる」 là chuyện bình thường với người muốn truy cứu sự vật một cách hợp lý. Thay nội dung ấy vào 「これ」 thì câu cuối có nghĩa là với người suy nghĩ theo kiểu hiệu suất, việc càng nghĩ càng khó hiểu lại là bất thường, nên đáp án là 3."
+        }
+      ]
+    },
+    {
+      "id": "renshuu-2",
+      "label": "練習 (2)",
+      "passage": [
+        {
+          "jp": "　寄席※1や小さな劇場で人々が一斉に笑うと、おもしろくもないのにつられて笑ってしまうが、これは笑いが伝染することを示している。",
+          "vi": "Ở rạp yose hay nhà hát nhỏ, khi mọi người cùng cười một lượt thì dù không thấy buồn cười ta vẫn bị cuốn theo mà cười, điều này cho thấy tiếng cười có tính lây lan."
+        },
+        {
+          "jp": "この伝染はすばやく伝播して※2ゆくきわめて社会的な現象であることを示しているが、年少の子どもでも就学の年齢までには一緒に笑うという笑いの伝染が認められる。",
+          "vi": "Sự lây lan này cho thấy đó là một hiện tượng hết sức mang tính xã hội và lan truyền rất nhanh, và ngay cả trẻ nhỏ thì đến tuổi đi học cũng đã thấy có hiện tượng lây lan tiếng cười, tức là cùng cười với người khác."
+        },
+        {
+          "jp": "母親が微笑む※3と新生児もこれに応じて微笑するが、<u>これ</u>が伝染の起源になっているのかもしれない。",
+          "vi": "Khi người mẹ mỉm cười thì trẻ sơ sinh cũng mỉm cười đáp lại, và điều này có lẽ chính là khởi nguồn của sự lây lan."
+        },
+        {
+          "jp": "ベルクソンは著書『笑い』のなかで観客席がぎっしり詰まっていればいるほど劇場で笑いが広がると述べている。",
+          "vi": "Trong cuốn sách 『笑い』, Bergson viết rằng khán phòng càng chật kín thì tiếng cười trong nhà hát càng lan rộng."
+        },
+        {
+          "jp": "笑いの伝染は人間が進化の過程で身につけた原初的で自動的な社会適応のかたちなのである。",
+          "vi": "Sự lây lan của tiếng cười là một hình thức thích nghi xã hội nguyên thủy và tự động mà con người có được trong quá trình tiến hóa."
+        }
+      ],
+      "source": "（苧阪直行「ヒトはなぜ笑うのか」『児童心理』平成24年10月号、金子書房による）",
+      "notes": [
+        {
+          "no": 1,
+          "jp": "寄席（よせ）：落語などの大衆芸能を行うところ。",
+          "vi": "nơi diễn các loại hình nghệ thuật đại chúng như rakugo"
+        },
+        {
+          "no": 2,
+          "jp": "伝播して（でんぱして）"
+        },
+        {
+          "no": 3,
+          "jp": "微笑む（ほほえむ）"
+        }
+      ],
+      "questions": [
+        {
+          "label": "問い",
+          "jp": "「<u>これ</u>」は何をさしているか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "寄席や小さな劇場でおもしろくもないのにつられて笑ってしまうこと",
+              "vi": "việc ở rạp yose hay nhà hát nhỏ, dù không buồn cười vẫn bị cuốn theo mà cười"
+            },
+            {
+              "no": 2,
+              "jp": "小さな子どもでも就学の年齢までには一緒に笑うこと",
+              "vi": "việc ngay cả trẻ nhỏ đến tuổi đi học cũng cùng cười với người khác"
+            },
+            {
+              "no": 3,
+              "jp": "母親が微笑むと新生児もこれにこたえて微笑むこと",
+              "vi": "việc khi mẹ mỉm cười thì trẻ sơ sinh cũng mỉm cười đáp lại"
+            },
+            {
+              "no": 4,
+              "jp": "人間が進化の過程で身につけた社会適応のかたちのこと",
+              "vi": "hình thức thích nghi xã hội mà con người có được trong quá trình tiến hóa"
+            }
+          ],
+          "answer": 3,
+          "explanationVi": "「これ」 nằm ngay sau vế 「母親が微笑むと新生児もこれに応じて微笑するが」 trong cùng một câu, nên nó chỉ nội dung vừa nói ở vế trước. Thay nội dung đó vào thì câu có nghĩa là việc trẻ sơ sinh mỉm cười đáp lại nụ cười của mẹ có thể là khởi nguồn của sự lây lan, nên đáp án là 3."
+        }
+      ]
+    },
+    {
+      "id": "renshuu-3",
+      "label": "練習 (3)",
+      "passage": [
+        {
+          "jp": "　日本語の単語を形態の面から眺める時、まず第一の特色は、一定の形をもたず、不安定だということである。",
+          "vi": "Khi nhìn từ vựng tiếng Nhật ở phương diện hình thái, đặc điểm nổi bật đầu tiên là chúng không có một hình dạng nhất định, tức là không ổn định."
+        },
+        {
+          "jp": "これは、日本人はあまり意識していない。",
+          "vi": "Điều này thì bản thân người Nhật ít khi ý thức được."
+        },
+        {
+          "jp": "気付くのは外国人、ことに欧米人で、日本語を勉強した欧米人は、これを知ると、まずびっくりし、次に不安感をいだき、不快になる人が多いようだ。",
+          "vi": "Người nhận ra là người nước ngoài, nhất là người Âu Mỹ, và có vẻ nhiều người Âu Mỹ học tiếng Nhật khi biết điều này thì trước tiên là giật mình, sau đó cảm thấy bất an rồi thấy khó chịu."
+        },
+        {
+          "jp": "　<u>これ</u>はまず表記に問題があり、「ひと」という単語は、「人」と書いても、「ひと」と書いても、「ヒト」と書いても、どれも誤りとされない。",
+          "vi": "Về điều này, trước hết là có vấn đề ở cách viết: từ 「ひと」 dù viết là 「人」, viết là 「ひと」 hay viết là 「ヒト」 thì cũng không bị coi là sai."
+        }
+      ],
+      "source": "（金田一春彦『日本語 新版（上）』岩波書店による）",
+      "questions": [
+        {
+          "label": "問い",
+          "jp": "「<u>これ</u>」は何をさしているか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "日本語の単語を形態面から眺めること",
+              "vi": "việc nhìn từ vựng tiếng Nhật ở phương diện hình thái"
+            },
+            {
+              "no": 2,
+              "jp": "日本語の単語が一定の形をもたず、不安定であること",
+              "vi": "việc từ vựng tiếng Nhật không có hình dạng nhất định, không ổn định"
+            },
+            {
+              "no": 3,
+              "jp": "日本語の特色に気付くのは外国人、ことに欧米人であること",
+              "vi": "việc người nhận ra đặc điểm của tiếng Nhật là người nước ngoài, nhất là người Âu Mỹ"
+            },
+            {
+              "no": 4,
+              "jp": "日本語を勉強した欧米人が不安感をいだき、不快になること",
+              "vi": "việc người Âu Mỹ học tiếng Nhật cảm thấy bất an và khó chịu"
+            }
+          ],
+          "answer": 2,
+          "explanationVi": "「これ」 mở đầu đoạn thứ hai nên phải xét nội dung chính đang được nói tới ở đoạn trước. Đoạn trước lấy 「第一の特色は、一定の形をもたず、不安定だということである」 làm chủ đề, còn các câu sau chỉ nói ai nhận ra đặc điểm đó và họ cảm thấy thế nào. Ngay sau 「これ」 lại là 「まず表記に問題があり」 kèm ví dụ 「人」「ひと」「ヒト」, tức nêu biểu hiện cụ thể của sự không ổn định ấy, nên 「これ」 chỉ việc từ vựng tiếng Nhật không có hình dạng nhất định. Đáp án là 2."
+        }
+      ]
+    },
+    {
+      "id": "renshuu-4",
+      "label": "練習 (4)",
+      "passage": [
+        {
+          "jp": "　昭和天皇裕仁が八十七歳の生涯を終えようとしているときである。",
+          "vi": "Đó là lúc Thiên hoàng Chiêu Hòa Hirohito sắp kết thúc cuộc đời tám mươi bảy năm của mình."
+        },
+        {
+          "jp": "当時売り出し中の女性エッセイストが、週刊誌の連載コラムのなかで、「天皇って意外にかわいい」といった類の発言をしていることを、わたしは知った。",
+          "vi": "Tôi biết được rằng một nữ tác giả tiểu luận đang lên lúc ấy, trong chuyên mục viết dài kỳ trên một tuần báo, đã phát biểu đại ý rằng Thiên hoàng thật ra lại đáng yêu."
+        },
+        {
+          "jp": "これは戦中派にも、左翼にも、ましてや民族主義者にも、けっして口にできない類の発言であった。",
+          "vi": "Đây là kiểu phát biểu mà người thuộc thế hệ thời chiến, người cánh tả, và càng không phải người theo chủ nghĩa dân tộc, không bao giờ có thể nói ra."
+        },
+        {
+          "jp": "わたしは「えっ！」と驚いたが、その時はこの「かわいい」の具体的な意味合いを詳しく確かめることができなかった。",
+          "vi": "Tôi giật mình thốt lên 「えっ！」, nhưng lúc đó tôi không thể xác định kỹ ý nghĩa cụ thể của chữ 「かわいい」 ấy."
+        },
+        {
+          "jp": "彼女は裕仁を余命いくばくもない※1不憫な※2老人として、憐憫※3の眼差し※4を向けたのだろうか。",
+          "vi": "Phải chăng cô ấy coi Hirohito là một ông già đáng thương chẳng còn sống được bao lâu, rồi hướng tới ông cái nhìn xót xa?"
+        },
+        {
+          "jp": "あるいは<u>それ</u>は、無害な老人への敬愛の表現なのだろうか。",
+          "vi": "Hay điều đó là cách thể hiện lòng kính yêu đối với một ông già vô hại?"
+        },
+        {
+          "jp": "それとも単に、TVニュースに繰り返し登場する、往時の天皇のおっとりした容貌に、ヌイグルミに似た印象を感じ取ったのだろうか。",
+          "vi": "Hoặc đơn giản là cô ấy cảm nhận thấy ở dáng vẻ điềm đạm của Thiên hoàng thời trước, người xuất hiện lặp đi lặp lại trên bản tin TV, một ấn tượng giống con búp bê bông?"
+        },
+        {
+          "jp": "いずれにせよこの時期までに「かわいい」という形容詞は、従来の狭小な範囲の言葉であることをやめ、より自由に、目的に応じて口にできる流行語のありかたを体現するようになっていた。",
+          "vi": "Dù thế nào thì cho tới thời điểm ấy, tính từ 「かわいい」 đã thôi là từ chỉ dùng trong phạm vi hẹp như trước, mà trở thành hiện thân của một từ thời thượng, có thể nói ra tự do hơn, tùy theo mục đích."
+        },
+        {
+          "jp": "「かわいい」は子供やヌイグルミばかりか、日本をかつて巨大な破壊へと導いていった老人をも含みこむ形容詞となったのである。",
+          "vi": "「かわいい」 đã trở thành tính từ dùng được không chỉ cho trẻ con và búp bê bông, mà bao gồm cả một ông già từng dẫn nước Nhật tới sự hủy diệt khổng lồ."
+        }
+      ],
+      "source": "（四方田犬彦『「かわいい」論』筑摩書房刊）",
+      "notes": [
+        {
+          "no": 1,
+          "jp": "余命いくばくもない：死ぬまでの時間が少ししかない。",
+          "vi": "chỉ còn rất ít thời gian cho tới khi chết"
+        },
+        {
+          "no": 2,
+          "jp": "不憫な：かわいそうな。",
+          "vi": "đáng thương"
+        },
+        {
+          "no": 3,
+          "jp": "憐憫：あわれに思うこと。",
+          "vi": "việc cảm thấy xót xa, thương cảm"
+        },
+        {
+          "no": 4,
+          "jp": "眼差し（まなざし）"
+        }
+      ],
+      "questions": [
+        {
+          "label": "問い",
+          "jp": "「<u>それ</u>」は何をさしているか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "女性エッセイストの「天皇って意外にかわいい」という発言",
+              "vi": "phát biểu 「天皇って意外にかわいい」 của nữ tác giả tiểu luận"
+            },
+            {
+              "no": 2,
+              "jp": "戦中派や左翼や民族主義者たちがよく口にしていた主張",
+              "vi": "chủ trương mà thế hệ thời chiến, người cánh tả và người theo chủ nghĩa dân tộc thường nói ra"
+            },
+            {
+              "no": 3,
+              "jp": "病気で死期の近づいた昭和天皇に対するかわいそうだという表現",
+              "vi": "cách nói rằng Thiên hoàng Chiêu Hòa đang bệnh và gần đất xa trời thật đáng thương"
+            },
+            {
+              "no": 4,
+              "jp": "過去の映像に見られる、天皇の穏やかでゆったりとした言動",
+              "vi": "lời nói và hành động điềm đạm, khoan thai của Thiên hoàng thấy trong các thước phim quá khứ"
+            }
+          ],
+          "answer": 1,
+          "explanationVi": "「それ」 nằm trong chuỗi ba câu tác giả lần lượt phỏng đoán ý nghĩa của cùng một điều: 「彼女は…憐憫の眼差しを向けたのだろうか」, 「あるいはそれは、無害な老人への敬愛の表現なのだろうか」, 「それとも単に…感じ取ったのだろうか」. Điều đang được phỏng đoán chính là phát biểu 「天皇って意外にかわいい」 mà tác giả nói mình 「具体的な意味合いを詳しく確かめることができなかった」, nên đáp án là 1. Lựa chọn 3 và 4 chỉ là từng cách hiểu được đưa ra để đoán, không phải cái mà 「それ」 chỉ."
+        }
+      ]
+    },
+    {
+      "id": "renshuu-5",
+      "label": "練習 (5)",
+      "passage": [
+        {
+          "jp": "　たとえば睡眠と覚醒※1を大きく区別するファクター※2に「意識の有無」がある。",
+          "vi": "Chẳng hạn, một yếu tố phân biệt rõ giấc ngủ với trạng thái thức là 「意識の有無」, tức có ý thức hay không."
+        },
+        {
+          "jp": "このことから、眠りにまつわる現象を分析することによって、「脳」や「意識」の機能を知ることができる。",
+          "vi": "Từ đó, bằng cách phân tích các hiện tượng liên quan tới giấc ngủ, ta có thể biết được chức năng của 「脳」 và 「意識」."
+        },
+        {
+          "jp": "私たちは自分の行動をすべてコントロールしているような錯覚の中で生きているが、実際には「無意識」が私たちの行動を強く支配しているのである。",
+          "vi": "Chúng ta sống trong cảm giác sai lầm rằng mình kiểm soát toàn bộ hành động của bản thân, nhưng thực tế chính 「無意識」 mới là cái chi phối mạnh hành động của chúng ta."
+        },
+        {
+          "jp": "こうした「無意識」に支配された行動の世界は、眠りの中であらわになることがある。",
+          "vi": "Thế giới hành động bị 「無意識」 chi phối như vậy có lúc lộ rõ ra trong giấc ngủ."
+        },
+        {
+          "jp": "場合によっては、眠ったまま歩き回ったり、食事をしたり、あるいはクルマの運転をしたりすることすらある。",
+          "vi": "Có trường hợp người ta còn vừa ngủ vừa đi lại khắp nơi, ăn uống, hoặc thậm chí lái xe."
+        },
+        {
+          "jp": "<u>こうした状態</u>から人の「行動」というものの本質が明らかになる。",
+          "vi": "Từ trạng thái như vậy, bản chất của cái gọi là 「行動」 của con người trở nên rõ ràng."
+        }
+      ],
+      "source": "（櫻井武『〈眠り〉をめぐるミステリー　睡眠の不思議から脳を読み解く』NHK出版による）",
+      "notes": [
+        {
+          "no": 1,
+          "jp": "覚醒：目を覚ますこと。",
+          "vi": "việc tỉnh giấc"
+        },
+        {
+          "no": 2,
+          "jp": "ファクター：要因、要素。",
+          "vi": "nguyên nhân, yếu tố"
+        }
+      ],
+      "questions": [
+        {
+          "label": "問い",
+          "jp": "「<u>こうした状態</u>」とは、何をさしているか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "意識の有無によって異なる眠りの深さや眠りの質",
+              "vi": "độ sâu và chất lượng giấc ngủ khác nhau tùy theo có ý thức hay không"
+            },
+            {
+              "no": 2,
+              "jp": "自分の行動をコントロールしている脳の機能の様子",
+              "vi": "trạng thái chức năng của não khi kiểm soát hành động của bản thân"
+            },
+            {
+              "no": 3,
+              "jp": "無意識が強く支配する覚醒時の行動のありさま",
+              "vi": "dáng vẻ của hành động lúc thức bị vô thức chi phối mạnh"
+            },
+            {
+              "no": 4,
+              "jp": "眠ったまま歩き回ったり食事をしたりすること",
+              "vi": "việc vừa ngủ vừa đi lại khắp nơi hay ăn uống"
+            }
+          ],
+          "answer": 4,
+          "explanationVi": "「こうした」 chỉ nội dung của câu ngay trước. Câu đó nêu 「眠ったまま歩き回ったり、食事をしたり、あるいはクルマの運転をしたりすることすらある」, tức những hành động làm trong khi vẫn đang ngủ. Thay nội dung này vào chỗ 「こうした状態」 thì câu cuối vẫn thông, nên đáp án là 4. Lựa chọn 3 sai vì bài nói thế giới hành động bị vô thức chi phối lộ ra 「眠りの中」, không phải lúc thức."
+        }
+      ]
+    },
+    {
+      "id": "renshuu-6",
+      "label": "練習 (6)",
+      "passage": [
+        {
+          "jp": "　科学は、洪水ならば洪水全体の問題を取り上げ、それに対して、どういう対策を立てるべきかということには大いに役に立つ。",
+          "vi": "Nếu là lũ lụt thì khoa học rất hữu ích trong việc nêu ra vấn đề của toàn bộ hiện tượng lũ lụt và xét xem nên lập đối sách nào cho nó."
+        },
+        {
+          "jp": "すなわち多数の例について全般的に見る場合には、科学は非常に強力なものである。",
+          "vi": "Nói cách khác, khi xem xét một cách tổng quát nhiều trường hợp, khoa học là thứ vô cùng mạnh."
+        },
+        {
+          "jp": "しかし全体の中の個の問題、あるいは予期されないことがただ一度起きたというような場合には、案外役に立たない。",
+          "vi": "Nhưng với vấn đề của từng cá thể trong cái toàn thể, hoặc trường hợp một điều không lường trước chỉ xảy ra đúng một lần, thì khoa học lại không hữu ích như ta tưởng."
+        },
+        {
+          "jp": "しかしそれは仕方がないのであって、科学というものは、本来<u>そういう性質の学問</u>なのである。",
+          "vi": "Nhưng đó là điều không thể làm gì khác, bởi khoa học vốn là môn học có tính chất như vậy."
+        }
+      ],
+      "source": "（中谷宇吉郎『科学の方法』岩波書店による）",
+      "questions": [
+        {
+          "label": "問い",
+          "jp": "「<u>そういう性質の学問</u>」とは、どんな学問か。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "ある特定の地域に起きた問題を取り上げ、研究する学問",
+              "vi": "môn học nêu ra và nghiên cứu vấn đề xảy ra ở một vùng nhất định"
+            },
+            {
+              "no": 2,
+              "jp": "個々の問題や、一度だけ起こったことについて研究する学問",
+              "vi": "môn học nghiên cứu từng vấn đề riêng lẻ và những việc chỉ xảy ra một lần"
+            },
+            {
+              "no": 3,
+              "jp": "一見役に立たないようなことでも、取り上げて研究する学問",
+              "vi": "môn học nêu ra và nghiên cứu cả những điều thoạt trông vô ích"
+            },
+            {
+              "no": 4,
+              "jp": "多数の例がある問題について、全般的に研究する学問",
+              "vi": "môn học nghiên cứu một cách tổng quát những vấn đề có nhiều trường hợp"
+            }
+          ],
+          "answer": 4,
+          "explanationVi": "「そういう」 chỉ nội dung vừa được nói ở phía trước. Bài viết nêu rõ 「多数の例について全般的に見る場合には、科学は非常に強力なものである」, còn 「全体の中の個の問題、あるいは予期されないことがただ一度起きた…場合には、案外役に立たない」. Tính chất được tóm lại ở 「そういう性質の学問」 chính là mạnh khi xét tổng quát nhiều trường hợp, nên đáp án là 4. Lựa chọn 2 lại là chỗ khoa học không phát huy tác dụng, tức trái với tính chất đó."
+        }
+      ]
+    },
+    {
+      "id": "renshuu-7",
+      "label": "練習 (7)",
+      "passage": [
+        {
+          "jp": "　ドイツには「整理整頓※1は、人生の半分である」ということわざがある。",
+          "vi": "Ở Đức có câu tục ngữ 「整理整頓は、人生の半分である」, nghĩa là dọn dẹp ngăn nắp là một nửa cuộc đời."
+        },
+        {
+          "jp": "　日頃から整理整頓を心がけていれば、それが生活や仕事に規律や秩序をもたらす。",
+          "vi": "Nếu ngày thường luôn để ý dọn dẹp ngăn nắp thì việc đó mang lại kỷ luật và trật tự cho đời sống và công việc."
+        },
+        {
+          "jp": "だから整理整頓は人生の半分と言えるくらい大切なんだ、という意味だ。",
+          "vi": "Vì vậy câu tục ngữ này có nghĩa là dọn dẹp ngăn nắp quan trọng tới mức có thể gọi là một nửa cuộc đời."
+        },
+        {
+          "jp": "　このことわざに、僕も賛成だ。",
+          "vi": "Tôi cũng đồng ý với câu tục ngữ này."
+        },
+        {
+          "jp": "　試合に負けた次の日などは、何もしたくなくなって、部屋が散らかってしまうときがある。",
+          "vi": "Có những lúc, chẳng hạn hôm sau ngày thi đấu bị thua, tôi chẳng muốn làm gì cả nên phòng trở nên bừa bộn."
+        },
+        {
+          "jp": "あの場面でああすれば良かったという未練や悔しさが消えず、自分の心の中が散らかってしまっているからかもしれない。",
+          "vi": "Có lẽ vì sự tiếc nuối và day dứt rằng lúc ấy đáng ra phải làm thế này thế kia không tan đi, khiến trong lòng tôi cũng bừa bộn."
+        },
+        {
+          "jp": "<u>そんなとき</u>こそ、整理整頓を面倒くさがらなければ、同時に心の中も掃除されて、気分が晴れやかになる。",
+          "vi": "Chính những lúc như vậy, nếu không thấy việc dọn dẹp là rắc rối mà cứ làm, thì trong lòng cũng được dọn sạch cùng lúc và tâm trạng trở nên nhẹ nhõm."
+        }
+      ],
+      "source": "（長谷部誠『心を整える。勝利をたぐり寄せるための56の習慣』幻冬舎による）",
+      "notes": [
+        {
+          "no": 1,
+          "jp": "整頓（せいとん）"
+        }
+      ],
+      "questions": [
+        {
+          "label": "問い",
+          "jp": "「<u>そんなとき</u>」とは、どんなときか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "整理整頓を心がけているとき",
+              "vi": "lúc đang để ý dọn dẹp ngăn nắp"
+            },
+            {
+              "no": 2,
+              "jp": "試合に負けて疲れているとき",
+              "vi": "lúc thua trận và đang mệt"
+            },
+            {
+              "no": 3,
+              "jp": "以前の失敗を思い出したとき",
+              "vi": "lúc nhớ lại thất bại trước đây"
+            },
+            {
+              "no": 4,
+              "jp": "心の中が整理できていないとき",
+              "vi": "lúc trong lòng chưa được sắp xếp gọn gàng"
+            }
+          ],
+          "answer": 4,
+          "explanationVi": "「そんなとき」 chỉ nội dung hai câu ngay trước. Đó là lúc 「未練や悔しさが消えず、自分の心の中が散らかってしまっている」 nên chẳng muốn làm gì và phòng bừa bộn. Câu có 「そんなとき」 lại nói chính lúc đó chịu dọn dẹp thì 「同時に心の中も掃除されて」, tức cái đang cần dọn là trong lòng, nên đáp án là 4. Lựa chọn 2 sai vì trận thua chỉ là một ví dụ dẫn tới trạng thái đó, và bài không nói tới việc mệt."
+        }
+      ]
+    },
+    {
+      "id": "renshuu-8",
+      "label": "練習 (8)",
+      "passage": [
+        {
+          "jp": "　妻の雪絵は私より二歳ばかり年下だから、もう二十八九になるのだろうか。",
+          "vi": "Vợ tôi, Yukie, kém tôi khoảng hai tuổi, nên hẳn giờ đã hai mươi tám hai mươi chín."
+        },
+        {
+          "jp": "私は年齢に無頓着※1で、そもそも自分が正確に幾つ※2なのかも判らない※3。",
+          "vi": "Tôi không để tâm gì tới tuổi tác, ngay cả chính mình chính xác bao nhiêu tuổi tôi cũng không rõ."
+        },
+        {
+          "jp": "それにしても、雪絵は実際の年齢よりは上に見える。",
+          "vi": "Dù vậy, Yukie trông già hơn tuổi thật."
+        },
+        {
+          "jp": "良くいえば落ち着いているのだが、要は苦労しているのだ、と思う。",
+          "vi": "Nói cách hay thì là điềm đạm, nhưng tôi nghĩ tóm lại là do cô ấy vất vả."
+        },
+        {
+          "jp": "妻はたいがい疲れている。",
+          "vi": "Vợ tôi phần lớn thời gian đều mệt mỏi."
+        },
+        {
+          "jp": "出会った頃は十八九の娘だったのでそうは感じなかったが、最近は特に疲れているように思う。",
+          "vi": "Hồi mới gặp, cô ấy là cô gái mười tám mười chín tuổi nên tôi không thấy vậy, nhưng gần đây tôi thấy cô ấy mệt hơn hẳn."
+        },
+        {
+          "jp": "昨日寅吉が世辞をいっていたが、我が妻ながら、驚く程綺麗に※4見えるときもあるし、十人並に思えるときもある。",
+          "vi": "Hôm qua Torakichi có nói mấy lời khen, và dù là vợ mình, có lúc tôi thấy cô ấy đẹp đến mức đáng ngạc nhiên, cũng có lúc thấy chỉ bình thường như mọi người."
+        },
+        {
+          "jp": "十人並のときは概ね疲れているときで、だから私は<u>そんなとき</u>少しだけ責任を感じる。",
+          "vi": "Những lúc trông bình thường thì đại khái là lúc cô ấy mệt, nên những lúc như vậy tôi thấy mình có một chút trách nhiệm."
+        }
+      ],
+      "source": "（京極夏彦『姑獲鳥の夏』講談社による）",
+      "notes": [
+        {
+          "no": 1,
+          "jp": "無頓着：少しも気にかけないこと。",
+          "vi": "việc không để tâm chút nào"
+        },
+        {
+          "no": 2,
+          "jp": "幾つ（いくつ）"
+        },
+        {
+          "no": 3,
+          "jp": "判らない（わからない）"
+        },
+        {
+          "no": 4,
+          "jp": "綺麗に（きれいに）"
+        }
+      ],
+      "questions": [
+        {
+          "label": "問い",
+          "jp": "「<u>そんなとき</u>」とは、どんなときか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "妻が実際の年齢より下に見えるとき",
+              "vi": "lúc vợ trông trẻ hơn tuổi thật"
+            },
+            {
+              "no": 2,
+              "jp": "妻が落ち着いて見えるとき",
+              "vi": "lúc vợ trông điềm đạm"
+            },
+            {
+              "no": 3,
+              "jp": "妻が驚く程綺麗に見えるとき",
+              "vi": "lúc vợ trông đẹp đến mức đáng ngạc nhiên"
+            },
+            {
+              "no": 4,
+              "jp": "妻が十人並に見えるとき",
+              "vi": "lúc vợ trông bình thường như mọi người"
+            }
+          ],
+          "answer": 4,
+          "explanationVi": "「そんなとき」 chỉ nội dung nằm ngay trước nó trong cùng một câu: 「十人並のときは概ね疲れているときで」. Vì lúc vợ trông chỉ bình thường là lúc cô ấy mệt, mà theo tác giả sự vất vả đó có phần do mình, nên người chồng 「少しだけ責任を感じる」. Đáp án là 4. Lựa chọn 3 là vế đối lập trong cặp 「驚く程綺麗に見えるとき」 và 「十人並に思えるとき」, không phải lúc khiến người chồng thấy có trách nhiệm."
+        }
+      ]
+    },
+    {
+      "id": "renshuu-9",
+      "label": "練習 (9)",
+      "passage": [
+        {
+          "jp": "　生物の特徴で、大切なことが一つある。",
+          "vi": "Trong các đặc điểm của sinh vật, có một điều quan trọng."
+        },
+        {
+          "jp": "それは、「死ぬ」ということである。",
+          "vi": "Đó là việc 「死ぬ」, tức chết."
+        },
+        {
+          "jp": "　もっとも、なかなか死なない。",
+          "vi": "Tuy nhiên, cũng có loài rất khó chết."
+        },
+        {
+          "jp": "そういう動物もないことはない。",
+          "vi": "Loài động vật như vậy không phải là không có."
+        },
+        {
+          "jp": "クマムシという小さな動物である。",
+          "vi": "Đó là một loài động vật nhỏ gọi là kumamushi, tức bọ gấu nước."
+        },
+        {
+          "jp": "この動物は、乾くと、カラカラになる。",
+          "vi": "Loài này khi bị khô thì trở nên khô cứng."
+        },
+        {
+          "jp": "でも、水につけると、もとにもどって、動きだす。",
+          "vi": "Nhưng khi ngâm vào nước thì nó trở lại như cũ và bắt đầu cử động."
+        },
+        {
+          "jp": "凍らせると、コチコチに凍る。",
+          "vi": "Nếu làm lạnh thì nó đóng băng cứng ngắt."
+        },
+        {
+          "jp": "でも、とかすと、もとにもどって、また、動きだす。",
+          "vi": "Nhưng khi làm tan băng thì nó lại trở về như cũ và lại cử động."
+        },
+        {
+          "jp": "<u>そう</u>はいうものの、燃やしたら、死んでしまう。",
+          "vi": "Dù nói vậy, nếu đem đốt thì nó cũng chết."
+        },
+        {
+          "jp": "　どういう生物も、いずれ死ぬ。",
+          "vi": "Sinh vật nào rồi cũng chết."
+        },
+        {
+          "jp": "しかし、考えてみると、それなら、生物はいなくなるはずである。",
+          "vi": "Nhưng thử nghĩ xem, nếu vậy thì sinh vật hẳn phải mất đi hết."
+        },
+        {
+          "jp": "ところが、いなくならない。",
+          "vi": "Thế nhưng chúng không mất đi."
+        },
+        {
+          "jp": "なぜか。",
+          "vi": "Vì sao vậy?"
+        },
+        {
+          "jp": "当然のことだが、子どもをつくるからである。",
+          "vi": "Đương nhiên là vì chúng sinh ra con."
+        }
+      ],
+      "source": "（養老孟司『解剖学教室へようこそ』筑摩書房刊）",
+      "questions": [
+        {
+          "label": "問い",
+          "jp": "「<u>そう</u>」の示す内容はどれか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "クマムシは死ぬ",
+              "vi": "kumamushi chết"
+            },
+            {
+              "no": 2,
+              "jp": "クマムシはなかなか死なない",
+              "vi": "kumamushi rất khó chết"
+            },
+            {
+              "no": 3,
+              "jp": "クマムシは乾くとカラカラになる",
+              "vi": "kumamushi khi khô thì trở nên khô cứng"
+            },
+            {
+              "no": 4,
+              "jp": "クマムシはコチコチに凍る",
+              "vi": "kumamushi đóng băng cứng ngắt"
+            }
+          ],
+          "answer": 2,
+          "explanationVi": "「そうはいうものの」 tóm lại toàn bộ những gì vừa kể về kumamushi: khô đi hay đóng băng rồi vẫn 「もとにもどって、動きだす」, tức đúng như câu mở đầu đoạn 「なかなか死なない」. Ngay sau 「そう」 là ý ngược lại 「燃やしたら、死んでしまう」, nên nội dung 「そう」 chỉ phải là việc kumamushi rất khó chết. Đáp án là 2. Lựa chọn 3 và 4 chỉ là ví dụ cụ thể, chưa phải điều mà 「そう」 tóm lại."
+        }
+      ]
+    },
+    {
+      "id": "renshuu-10",
+      "label": "練習 (10)",
+      "passage": [
+        {
+          "jp": "　青年は「甘い」と言われることをおそれてはならない。",
+          "vi": "Người trẻ không được sợ bị nói là 「甘い」, tức non nớt."
+        },
+        {
+          "jp": "というのは、へんにおとなびた青年は好ましくないということだ。",
+          "vi": "Bởi ý ở đây là người trẻ mà lại già dặn một cách kỳ lạ thì không đáng mong muốn."
+        },
+        {
+          "jp": "青年は自分の「若さ」をとかく隠したがるものだ。",
+          "vi": "Người trẻ thường hay muốn che giấu 「若さ」, tức sự trẻ trung của mình."
+        },
+        {
+          "jp": "これは日本のおとなもわるいので「若さ」とか「甘さ」をなんとなく軽視の気持で使うことが多いからだ。",
+          "vi": "Điều này cũng do người lớn ở Nhật có lỗi, vì họ thường dùng các từ 「若さ」 hay 「甘さ」 với thái độ xem nhẹ."
+        },
+        {
+          "jp": "そのため青年は無理に背のびして「おとな」ぶろうとつとめる。",
+          "vi": "Vì thế người trẻ cố gồng mình lên để tỏ ra 「おとな」, tức ra vẻ người lớn."
+        },
+        {
+          "jp": "「若さ」を真っ向からふりかざし※1「甘い」と言われても平気で自分の理想を述べるような気風がほしい。",
+          "vi": "Tôi mong có một tinh thần dám đưa 「若さ」 ra phía trước, dù bị nói là 「甘い」 vẫn thản nhiên nói lên lý tưởng của mình."
+        },
+        {
+          "jp": "老人じみた青年ほどやりきれない※2ものはないし、青年を<u>そんな風</u>に押しつめるおとなも大いに反省の要がある。",
+          "vi": "Không có gì khó chịu hơn một người trẻ mà lại giống ông già, và những người lớn dồn ép người trẻ theo hướng như vậy cũng rất cần tự nhìn lại mình."
+        }
+      ],
+      "source": "（亀井勝一郎『青春論 改版』株式会社KADOKAWAによる）",
+      "notes": [
+        {
+          "no": 1,
+          "jp": "真っ向からふりかざす：前面に出す。",
+          "vi": "đưa hẳn ra phía trước"
+        },
+        {
+          "no": 2,
+          "jp": "やりきれない：耐えられない。",
+          "vi": "không chịu đựng được"
+        }
+      ],
+      "questions": [
+        {
+          "label": "問い",
+          "jp": "「<u>そんな風</u>」とは、どんなふうか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "「甘い」と言われても、平気で自分の理想を述べるというふうに",
+              "vi": "theo kiểu dù bị nói là non nớt vẫn thản nhiên nói lên lý tưởng của mình"
+            },
+            {
+              "no": 2,
+              "jp": "無理に背伸びして、「おとな」ぶろうというふうに",
+              "vi": "theo kiểu gồng mình lên để tỏ ra người lớn"
+            },
+            {
+              "no": 3,
+              "jp": "「甘い」とか「若い」とか言われることを、おそれないというふうに",
+              "vi": "theo kiểu không sợ bị nói là non nớt hay trẻ người"
+            },
+            {
+              "no": 4,
+              "jp": "自分の若さを隠さず、無理に背伸びしないというふうに",
+              "vi": "theo kiểu không che giấu sự trẻ trung của mình và không gồng mình lên"
+            }
+          ],
+          "answer": 2,
+          "explanationVi": "「そんな風」 nằm trong 「青年をそんな風に押しつめるおとな」, nên phải là hướng mà người lớn dồn ép người trẻ. Bài đã nói vì người lớn dùng 「若さ」「甘さ」 với thái độ xem nhẹ nên 「そのため青年は無理に背のびして「おとな」ぶろうとつとめる」, và ngay trước đó là 「老人じみた青年ほどやりきれないものはない」. Vậy 「そんな風」 chỉ kiểu gồng mình tỏ ra người lớn, đáp án là 2. Lựa chọn 1 và 4 là điều tác giả mong muốn, ngược với chỗ người lớn dồn ép."
+        }
+      ]
+    }
+  ]
+}

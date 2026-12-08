@@ -8,13 +8,6 @@ generator client {
   moduleFormat = "cjs"
 }
 
-generator nestjsDto {
-  provider                      = "prisma-generator-nestjs-dto"
-  output                        = "../src/generated/nestjs-dto"
-  reExport                      = "true"
-  generateFileTypes             = "entity"
-  exportRelationModifierClasses = "false"
-}
 
 datasource db {
   provider = "postgresql"
@@ -63,11 +56,16 @@ model UserProfile {
   userId String @unique
   user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
 
-  firstName   String
-  lastName    String
-  phone       String?
-  avatar      String? // key to avatar image in bucket
-  dateOfBirth DateTime?
+  firstName        String
+  lastName         String
+  phone            String?
+  avatar           String? // key to avatar image in bucket
+  dateOfBirth      DateTime?
+  occupation       String?
+  workplace        String?
+  idCardFrontPhoto String?
+  idCardBackPhoto  String?
+  portraitPhoto    String?
 
   createdAt DateTime @default(now())
   updatedAt DateTime @updatedAt

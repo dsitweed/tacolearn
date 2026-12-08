@@ -1,0 +1,258 @@
+[
+  {
+    "id": "hajime",
+    "label": "はじめの4題",
+    "sections": [
+      {
+        "id": "hajime-1",
+        "title": "問題Ⅰ",
+        "page": "9-10",
+        "ready": true,
+        "itemCount": 1,
+        "questionCount": 5
+      },
+      {
+        "id": "hajime-2",
+        "title": "問題Ⅱ",
+        "page": "11-12",
+        "ready": true,
+        "itemCount": 1,
+        "questionCount": 5
+      },
+      {
+        "id": "hajime-3",
+        "title": "問題Ⅲ",
+        "page": "13-14",
+        "ready": true,
+        "itemCount": 1,
+        "questionCount": 6
+      },
+      {
+        "id": "hajime-4",
+        "title": "問題Ⅳ",
+        "page": "15-16",
+        "ready": true,
+        "itemCount": 1,
+        "questionCount": 7
+      }
+    ]
+  },
+  {
+    "id": "kiso",
+    "label": "基礎編　短文",
+    "sections": [
+      {
+        "id": "kiso-step1",
+        "title": "STEP 1　指示語を問う問題",
+        "page": "19-24",
+        "ready": true,
+        "itemCount": 11,
+        "questionCount": 11
+      },
+      {
+        "id": "kiso-step2",
+        "title": "STEP 2　キーワードの穴埋め問題",
+        "page": "25-28",
+        "ready": true,
+        "itemCount": 7,
+        "questionCount": 7
+      },
+      {
+        "id": "kiso-step3",
+        "title": "STEP 3　句や文の穴埋め問題",
+        "page": "29-32",
+        "ready": true,
+        "itemCount": 7,
+        "questionCount": 7
+      },
+      {
+        "id": "kiso-step4",
+        "title": "STEP 4　下線部の意味を問う問題",
+        "page": "33-36",
+        "ready": true,
+        "itemCount": 7,
+        "questionCount": 7
+      },
+      {
+        "id": "kiso-step5",
+        "title": "STEP 5　下線部の理由を問う問題",
+        "page": "37-40",
+        "ready": true,
+        "itemCount": 7,
+        "questionCount": 7
+      },
+      {
+        "id": "kiso-step6",
+        "title": "STEP 6　全体を問う問題",
+        "page": "41-46",
+        "ready": true,
+        "itemCount": 11,
+        "questionCount": 11
+      }
+    ]
+  },
+  {
+    "id": "ouyou",
+    "label": "応用編　中・長文",
+    "sections": [
+      {
+        "id": "ouyou-a-yomikata",
+        "title": "A　説明文　「説明文」の読み方",
+        "page": "50",
+        "ready": true,
+        "itemCount": 1,
+        "questionCount": 0
+      },
+      {
+        "id": "ouyou-a-reidai",
+        "title": "A　説明文　例題",
+        "page": "51-54",
+        "ready": true,
+        "itemCount": 1,
+        "questionCount": 3
+      },
+      {
+        "id": "ouyou-a-chuubun",
+        "title": "A　説明文　中文",
+        "page": "55-62",
+        "ready": true,
+        "itemCount": 4,
+        "questionCount": 12
+      },
+      {
+        "id": "ouyou-a-choubun",
+        "title": "A　説明文　長文",
+        "page": "63-73",
+        "ready": true,
+        "itemCount": 5,
+        "questionCount": 31
+      },
+      {
+        "id": "ouyou-b-yomikata",
+        "title": "B　論説文　「論説文」の読み方",
+        "page": "74",
+        "ready": true,
+        "itemCount": 1,
+        "questionCount": 0
+      },
+      {
+        "id": "ouyou-b-reidai",
+        "title": "B　論説文　例題",
+        "page": "75-78",
+        "ready": true,
+        "itemCount": 1,
+        "questionCount": 3
+      },
+      {
+        "id": "ouyou-b-chuubun",
+        "title": "B　論説文　中文",
+        "page": "79-84",
+        "ready": true,
+        "itemCount": 4,
+        "questionCount": 12
+      },
+      {
+        "id": "ouyou-b-choubun",
+        "title": "B　論説文　長文",
+        "page": "85-95",
+        "ready": true,
+        "itemCount": 5,
+        "questionCount": 30
+      },
+      {
+        "id": "ouyou-c-yomikata",
+        "title": "C　随筆　「随筆」の読み方",
+        "page": "96",
+        "ready": true,
+        "itemCount": 1,
+        "questionCount": 0
+      },
+      {
+        "id": "ouyou-c-reidai",
+        "title": "C　随筆　例題",
+        "page": "97-100",
+        "ready": true,
+        "itemCount": 1,
+        "questionCount": 3
+      },
+      {
+        "id": "ouyou-c-chuubun",
+        "title": "C　随筆　中文",
+        "page": "101-108",
+        "ready": true,
+        "itemCount": 4,
+        "questionCount": 12
+      },
+      {
+        "id": "ouyou-c-choubun",
+        "title": "C　随筆　長文",
+        "page": "109-119",
+        "ready": true,
+        "itemCount": 5,
+        "questionCount": 20
+      },
+      {
+        "id": "ouyou-d-yomikata",
+        "title": "D　小説　「小説」の読み方",
+        "page": "120",
+        "ready": true,
+        "itemCount": 1,
+        "questionCount": 0
+      },
+      {
+        "id": "ouyou-d-reidai",
+        "title": "D　小説　例題",
+        "page": "121-124",
+        "ready": true,
+        "itemCount": 1,
+        "questionCount": 3
+      },
+      {
+        "id": "ouyou-d-chuubun",
+        "title": "D　小説　中文",
+        "page": "125-132",
+        "ready": true,
+        "itemCount": 4,
+        "questionCount": 12
+      },
+      {
+        "id": "ouyou-d-choubun",
+        "title": "D　小説　長文",
+        "page": "133-146",
+        "ready": true,
+        "itemCount": 5,
+        "questionCount": 33
+      }
+    ]
+  },
+  {
+    "id": "mogi",
+    "label": "模擬試験",
+    "sections": [
+      {
+        "id": "mogi-1",
+        "title": "第1回",
+        "page": "151-166",
+        "ready": true,
+        "itemCount": 11,
+        "questionCount": 26
+      },
+      {
+        "id": "mogi-2",
+        "title": "第2回",
+        "page": "167-182",
+        "ready": true,
+        "itemCount": 11,
+        "questionCount": 26
+      },
+      {
+        "id": "mogi-3",
+        "title": "第3回",
+        "page": "183-197",
+        "ready": true,
+        "itemCount": 11,
+        "questionCount": 26
+      }
+    ]
+  }
+]

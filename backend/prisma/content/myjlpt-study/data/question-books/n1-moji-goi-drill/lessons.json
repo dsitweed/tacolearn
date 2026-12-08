@@ -1,0 +1,70 @@
+[
+  {
+    "id": "doriru-goi-m1",
+    "bookId": "f5a252e1-5a22-498a-aada-90b096915e26",
+    "stt": 1,
+    "title": "漢字読み",
+    "createdAt": 1788075000000,
+    "questionCount": 120,
+    "mondaiCounts": {
+      "1": 120,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0
+    }
+  },
+  {
+    "id": "doriru-goi-m2",
+    "bookId": "f5a252e1-5a22-498a-aada-90b096915e26",
+    "stt": 2,
+    "title": "文脈規定",
+    "createdAt": 1788075000000,
+    "questionCount": 140,
+    "mondaiCounts": {
+      "1": 0,
+      "2": 140,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0
+    }
+  },
+  {
+    "id": "doriru-goi-m3",
+    "bookId": "f5a252e1-5a22-498a-aada-90b096915e26",
+    "stt": 3,
+    "title": "言い換え類義",
+    "createdAt": 1788075000000,
+    "questionCount": 60,
+    "mondaiCounts": {
+      "1": 0,
+      "2": 0,
+      "3": 60,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0
+    }
+  },
+  {
+    "id": "doriru-goi-m4",
+    "bookId": "f5a252e1-5a22-498a-aada-90b096915e26",
+    "stt": 4,
+    "title": "用法",
+    "createdAt": 1788075000000,
+    "questionCount": 60,
+    "mondaiCounts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 60,
+      "5": 0,
+      "6": 0,
+      "7": 0
+    }
+  }
+]

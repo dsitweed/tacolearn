@@ -1,0 +1,518 @@
+{
+  "id": "kiso-step5",
+  "bookId": "dokkai-kouryaku-n1",
+  "title": "STEP 5　下線部の理由を問う問題",
+  "page": "37-40",
+  "items": [
+    {
+      "id": "reidai",
+      "label": "例題",
+      "passage": [
+        {
+          "jp": "　フルーツ食いを始めたサルには、強力な競争相手がいました。",
+          "vi": "Loài khỉ khi bắt đầu ăn trái cây đã có một đối thủ cạnh tranh mạnh."
+        },
+        {
+          "jp": "それは森の鳥です。",
+          "vi": "Đó là những con chim trong rừng."
+        },
+        {
+          "jp": "鳥類の食物も、ほとんど虫や果実がおもで葉っぱ食いはきわめて少ない。",
+          "vi": "Thức ăn của loài chim cũng chủ yếu là sâu bọ và quả, còn loài ăn lá thì cực kỳ ít."
+        },
+        {
+          "jp": "ということは競争相手がいなくて森の中に豊富にあるものといえば、なんといっても葉っぱです。",
+          "vi": "Như vậy, nói tới thứ không có ai cạnh tranh mà lại có nhiều trong rừng thì trước hết phải kể đến lá cây."
+        },
+        {
+          "jp": "この葉っぱをほうっておく法はない。",
+          "vi": "Không có lý gì mà bỏ qua nguồn lá này."
+        },
+        {
+          "jp": "なんとしても葉っぱを攻略しなければならない。",
+          "vi": "Bằng mọi giá cũng phải chinh phục được lá cây."
+        },
+        {
+          "jp": "ところが、葉っぱは毒のものが多い。",
+          "vi": "Thế nhưng, lá cây thì phần nhiều có độc."
+        },
+        {
+          "jp": "そこでサルはどうしたかというと、一つの方法は<u>「つまみ食い」をする</u>ことです。",
+          "vi": "Vậy loài khỉ đã làm gì, thì một cách là chúng ăn nhấm nháp, tức mỗi thứ một chút."
+        },
+        {
+          "jp": "一種類の葉っぱだけをたくさん食べない。",
+          "vi": "Chúng không ăn thật nhiều chỉ một loại lá."
+        },
+        {
+          "jp": "Aの葉っぱをちょっと食うと、すぐ移動して今度はBの葉っぱをちょっと食う。",
+          "vi": "Ăn một chút lá cây A rồi lập tức di chuyển, lần này ăn một chút lá cây B."
+        },
+        {
+          "jp": "そしてまたどこかへ行ってCの葉っぱをちょっと食う、といったように、つまみ食いをして歩くわけです。",
+          "vi": "Rồi lại đi đâu đó ăn một chút lá cây C, cứ như vậy chúng vừa đi vừa nhấm nháp mỗi thứ một ít."
+        },
+        {
+          "jp": "一種類の木の葉っぱをたくさん食うと一つの毒が集中しますから、つまみ食いをすることによって毒物を分散させる、という方法をとっているのです。",
+          "vi": "Vì ăn nhiều lá của một loại cây thì một loại độc sẽ dồn lại, nên chúng dùng cách nhấm nháp mỗi thứ một chút để phân tán chất độc."
+        }
+      ],
+      "source": "（河合雅雄『サルからヒトへの物語』小学館による）",
+      "questions": [
+        {
+          "label": "問い",
+          "jp": "「<u>『つまみ食い』をする</u>」とあるが、それはなぜか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "いろいろな木の葉を食べる方が体にいいし、おいしいから",
+              "vi": "vì ăn lá của nhiều loại cây khác nhau thì tốt cho cơ thể và ngon hơn"
+            },
+            {
+              "no": 2,
+              "jp": "一種類の木の葉をたくさん食べると毒に当たるかもしれないから",
+              "vi": "vì ăn nhiều lá của một loại cây thì có thể bị trúng độc"
+            },
+            {
+              "no": 3,
+              "jp": "鳥や虫と競争しながら急いで食べなければならないから",
+              "vi": "vì phải vừa cạnh tranh với chim và sâu bọ vừa ăn thật nhanh"
+            },
+            {
+              "no": 4,
+              "jp": "くだものと似た味の木の葉を探して歩いているから",
+              "vi": "vì chúng đi tìm lá cây có vị giống trái cây"
+            }
+          ],
+          "answer": 2,
+          "explanationVi": "Trước hết phải hiểu 「つまみ食い」 ở đây là ăn mỗi thứ một chút, cụ thể là ăn nhiều loại lá khác nhau. Lý do được nêu ngay ở câu cuối: 「一種類の木の葉っぱをたくさん食うと一つの毒が集中しますから、つまみ食いをすることによって毒物を分散させる」, tức ăn nhiều một loại lá thì độc dồn lại nên phải phân tán chất độc. Vậy đáp án là 2."
+        }
+      ],
+      "advice": {
+        "title": "解法ワンポイントアドバイス　理由を正しく把握する方法",
+        "lines": [
+          {
+            "jp": "下線部の前後の文に注意！",
+            "vi": "Chú ý những câu ở ngay trước và ngay sau phần được gạch chân."
+          },
+          {
+            "jp": "☆Point 1　下線部内の言葉の“意味”を正しく理解する！",
+            "vi": "Point 1: hiểu cho đúng nghĩa của từ ngữ nằm trong phần gạch chân."
+          },
+          {
+            "jp": "☆Point 2　理由を示す言葉を探す！",
+            "vi": "Point 2: tìm những từ ngữ chỉ lý do, chẳng hạn 「から」、「ため」."
+          },
+          {
+            "jp": "◎例題では ……「『つまみ食い』をする」の「つまみ食い」とは？\n　　　　……いろいろなものを少しずつ食べること（ここではいろいろな「葉」）\n　　　　→　どうして？\n　　　　……「一種類の木の葉っぱをたくさん食うと一つの毒が集中しますから、つまみ食いをすることによって毒物を分散させる、という方法をとっているのです。（8行目－10行目）」",
+            "vi": "Ở 例題, trước tiên hỏi 「つまみ食い」 nghĩa là gì, đó là ăn mỗi thứ một chút, ở đây là ăn nhiều loại lá khác nhau. Rồi hỏi tiếp tại sao lại làm vậy, và câu ở dòng 8 tới dòng 10 trả lời: ăn nhiều lá của một loại cây thì một loại độc sẽ dồn lại, nên chúng nhấm nháp mỗi thứ một chút để phân tán chất độc."
+          }
+        ]
+      }
+    },
+    {
+      "id": "renshuu-1",
+      "label": "練習 (1)",
+      "passage": [
+        {
+          "jp": "　どこかの奥さんが、",
+          "vi": "Một bà vợ nào đó hỏi rằng:"
+        },
+        {
+          "jp": "「このデンキガマ大丈夫でしょうか」",
+          "vi": "「Cái nồi cơm điện này liệu có ổn không ạ?」"
+        },
+        {
+          "jp": "　と、電気屋さんにきく。",
+          "vi": "Bà ấy hỏi người bán đồ điện như vậy."
+        },
+        {
+          "jp": "　べつの奥さんが、学校の先生に、",
+          "vi": "Một bà vợ khác thì nói với thầy cô ở trường:"
+        },
+        {
+          "jp": "「うちの息子、あの大学に、大丈夫でしょうか」",
+          "vi": "「Con trai tôi thi vào trường đại học kia liệu có ổn không ạ?」"
+        },
+        {
+          "jp": "　あるいは、中年の管理職が、医者の前で、「ところで私の胃、大丈夫でしょうか」",
+          "vi": "Hoặc một người quản lý trung niên thì hỏi trước mặt bác sĩ: 「Mà này, dạ dày của tôi liệu có ổn không ạ?」"
+        },
+        {
+          "jp": "　質問はさまざまながら、問われた側は、一様に太鼓判をおす※。",
+          "vi": "Câu hỏi thì muôn hình muôn vẻ, nhưng phía được hỏi thì ai cũng đảm bảo chắc chắn như nhau."
+        },
+        {
+          "jp": "「ええ、大丈夫ですとも」",
+          "vi": "「Vâng, chắc chắn là ổn mà」"
+        },
+        {
+          "jp": "　<u>大丈夫とは、へんなコトバである</u>。",
+          "vi": "Daijoubu quả là một từ kỳ lạ."
+        }
+      ],
+      "source": "（司馬遼太郎『風塵抄』中央公論新社による）",
+      "notes": [
+        {
+          "no": 1,
+          "jp": "太鼓判をおす：絶対に間違いがないことを保証する。",
+          "vi": "đảm bảo rằng chắc chắn không có gì sai sót"
+        }
+      ],
+      "questions": [
+        {
+          "label": "問い",
+          "jp": "「<u>大丈夫とは、へんなコトバである</u>」とあるが、それはなぜか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "ダイジョウブという発音は日本語らしくないから",
+              "vi": "vì cách phát âm daijoubu nghe không giống tiếng Nhật"
+            },
+            {
+              "no": 2,
+              "jp": "質問者が間違った使い方をしても通じてしまうから",
+              "vi": "vì người hỏi có dùng sai thì đối phương vẫn hiểu"
+            },
+            {
+              "no": 3,
+              "jp": "さまざまな状況を、これ一語で言い表しているから",
+              "vi": "vì chỉ một từ này mà diễn đạt được đủ mọi tình huống"
+            },
+            {
+              "no": 4,
+              "jp": "本当の意味を知らずに、だれもが使っているから",
+              "vi": "vì ai cũng dùng nó mà không biết nghĩa thật của nó"
+            }
+          ],
+          "answer": 3,
+          "explanationVi": "Tác giả dẫn ba tình huống hoàn toàn khác nhau, nồi cơm điện, chuyện thi đại học của con trai và cái dạ dày, mà tất cả đều dùng đúng một từ 「大丈夫」. Câu 「質問はさまざまながら、問われた側は、一様に太鼓判をおす」 nhấn mạnh rằng dù câu hỏi khác nhau thì câu trả lời vẫn là 「大丈夫」. Chính việc một từ duy nhất bao trùm mọi tình huống mới là điều tác giả thấy kỳ lạ, nên đáp án là 3."
+        }
+      ]
+    },
+    {
+      "id": "renshuu-2",
+      "label": "練習 (2)",
+      "passage": [
+        {
+          "jp": "　希土元素※のようなものは、めったに見られないし、またほとんどの人が一生見たことがないものであるが、今日の科学の示す学理に従って、こういう順序を経たならば見ることができる、という確信がもてる。",
+          "vi": "Những thứ như nguyên tố đất hiếm thì rất ít khi được thấy, và phần lớn người ta cả đời cũng chưa từng thấy, nhưng theo lý thuyết mà khoa học ngày nay chỉ ra, ta có thể tin chắc rằng nếu làm theo trình tự như thế này thì sẽ thấy được."
+        },
+        {
+          "jp": "幽霊はいくら大勢の人が見たにしても、どういう手段を用い、どういうことをしたならば、必要な時に必要なところで幽霊を見ることができるか、あるいはどういう条件の時ならば、見えるはずだという確信をもつことができない。",
+          "vi": "Còn hồn ma thì dù có bao nhiêu người nói đã thấy, ta cũng không thể tin chắc rằng dùng cách nào, làm việc gì thì sẽ thấy được hồn ma vào lúc cần và ở nơi cần, hay với điều kiện nào thì hẳn là sẽ thấy được."
+        },
+        {
+          "jp": "すなわち幽霊というものは、現在の科学が自然界についてもっている認識とは、性質の異るものである。",
+          "vi": "Nói cách khác, hồn ma là thứ có tính chất khác với những nhận thức mà khoa học hiện nay có về thế giới tự nhiên."
+        },
+        {
+          "jp": "それで<u>幽霊は科学の対象にはならない</u>のである。",
+          "vi": "Vì vậy, hồn ma không trở thành đối tượng của khoa học."
+        }
+      ],
+      "source": "（中谷宇吉郎『科学の方法』岩波書店による）",
+      "notes": [
+        {
+          "no": 1,
+          "jp": "希土元素：(rare earth elements) スカンジウム、ランタノイドなどの17種の金属元素の総称。",
+          "vi": "tên gọi chung của 17 nguyên tố kim loại như scandium, lanthanoid"
+        }
+      ],
+      "questions": [
+        {
+          "label": "問い",
+          "jp": "「<u>幽霊は科学の対象にはならない</u>」とあるが、それはなぜか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "幽霊についての科学的学理を示すことができないから",
+              "vi": "vì không thể chỉ ra được lý thuyết khoa học về hồn ma"
+            },
+            {
+              "no": 2,
+              "jp": "ほとんどの人が一生見ることのできないものであるから",
+              "vi": "vì đó là thứ mà phần lớn người ta cả đời không thấy được"
+            },
+            {
+              "no": 3,
+              "jp": "必要な時に必要なところで見ることができるものであるから",
+              "vi": "vì đó là thứ có thể thấy được vào lúc cần và ở nơi cần"
+            },
+            {
+              "no": 4,
+              "jp": "一人に見えることもあれば、大勢に見えることもあるから",
+              "vi": "vì có khi chỉ một người thấy, có khi nhiều người cùng thấy"
+            }
+          ],
+          "answer": 1,
+          "explanationVi": "Tác giả so sánh hồn ma với nguyên tố đất hiếm: đất hiếm dù ít ai thấy nhưng 「今日の科学の示す学理に従って…見ることができる、という確信がもてる」, còn hồn ma thì 「どういう手段を用い、どういうことをしたならば…見ることができるか…確信をもつことができない」. Nghĩa là với hồn ma không có lý thuyết khoa học nào chỉ ra được điều kiện để quan sát, nên nó không thành đối tượng của khoa học, đáp án là 1. Lựa chọn 2 sai vì đất hiếm cũng ít ai thấy mà vẫn là đối tượng của khoa học; lựa chọn 3 nói ngược với bài đọc."
+        }
+      ]
+    },
+    {
+      "id": "renshuu-3",
+      "label": "練習 (3)",
+      "passage": [
+        {
+          "jp": "　意外に思われるかもしれませんが、私たちがデジタル文字を操るようになって、その<u>利用頻度が上がったと思われるものとして、漢字があります</u>。",
+          "vi": "Có thể quý vị thấy bất ngờ, nhưng từ khi chúng ta sử dụng chữ số hóa thì kanji là thứ được cho là có tần suất sử dụng tăng lên."
+        },
+        {
+          "jp": "手書き時代には、漢字が思い出せないようなときは、手元に辞書等がなければ、とりあえず、ひらがなやカタカナで書くしかありませんでした。",
+          "vi": "Thời còn viết tay, khi không nhớ ra chữ kanji mà trong tay không có từ điển thì đành phải viết tạm bằng hiragana hoặc katakana."
+        },
+        {
+          "jp": "しかし、今はどうでしょう。",
+          "vi": "Nhưng bây giờ thì sao?"
+        },
+        {
+          "jp": "かなを入力すれば、ケータイやパソコンのかな漢字変換システムが漢字に変換してくれます。",
+          "vi": "Chỉ cần nhập kana là hệ thống chuyển kana sang kanji của điện thoại hay máy tính sẽ đổi thành kanji cho ta."
+        },
+        {
+          "jp": "漢字選択の問題はあるにせよ、思い出せないので書けない（打てない）ということは、デジタル文字においてはなくなったのです。",
+          "vi": "Dù vẫn còn vấn đề chọn đúng chữ kanji, nhưng chuyện không nhớ ra nên không viết được, không gõ được, thì với chữ số hóa đã không còn nữa."
+        }
+      ],
+      "source": "（秋月高太郎『日本語ヴィジュアル系——あたらしいにほんごのかきかた』株式会社KADOKAWAによる）",
+      "questions": [
+        {
+          "label": "問い",
+          "jp": "「<u>利用頻度が上がったと思われるものとして、漢字があります</u>」とあるが、それはなぜか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "漢字を忘れてしまうことに対する危機感から多くの人が辞書を使うようになったから",
+              "vi": "vì lo sợ quên mất kanji nên nhiều người bắt đầu dùng từ điển"
+            },
+            {
+              "no": 2,
+              "jp": "わざわざ思い出さなくてもケータイやパソコンが自動的に漢字に変換してくれるから",
+              "vi": "vì không cần cố nhớ ra thì điện thoại hay máy tính cũng tự đổi sang kanji cho ta"
+            },
+            {
+              "no": 3,
+              "jp": "漢字への変換がシステム化されているためにデジタル文字には漢字の制約がないから",
+              "vi": "vì việc chuyển sang kanji đã được hệ thống hóa nên chữ số hóa không bị hạn chế về kanji"
+            },
+            {
+              "no": 4,
+              "jp": "辞書を調べなくてもかな漢字変換システムが的確な漢字を自動的に変換してくれるから",
+              "vi": "vì không cần tra từ điển thì hệ thống chuyển kana sang kanji cũng tự đổi ra đúng chữ kanji cần dùng"
+            }
+          ],
+          "answer": 2,
+          "explanationVi": "Tác giả đối chiếu thời viết tay với hiện nay. Thời viết tay, không nhớ ra kanji thì phải viết bằng kana, còn nay 「かなを入力すれば、ケータイやパソコンのかな漢字変換システムが漢字に変換してくれます」, tức chỉ cần nhập kana là máy tự đổi thành kanji, nhờ vậy kanji được dùng nhiều hơn. Vậy đáp án là 2. Lựa chọn 4 sai vì bài đọc viết rõ 「漢字選択の問題はあるにせよ」, nghĩa là máy không phải lúc nào cũng cho ra chữ kanji chính xác."
+        }
+      ]
+    },
+    {
+      "id": "renshuu-4",
+      "label": "練習 (4)",
+      "passage": [
+        {
+          "jp": "　ある日、ぼくの話し相手をつとめていたSさんが何気なくぼくにこう言った。",
+          "vi": "Một ngày kia, anh S, người vẫn làm bạn nói chuyện với tôi, buột miệng nói với tôi thế này."
+        },
+        {
+          "jp": "「あなたは、知らないって言えないひとなんですね」",
+          "vi": "「Anh là người không thể nói rằng mình không biết, đúng không nhỉ」"
+        },
+        {
+          "jp": "　この〈ことば〉はまさにぼくにとって<u>大きなショックだった</u>。",
+          "vi": "Câu nói này thật sự là một cú sốc lớn với tôi."
+        },
+        {
+          "jp": "Sさんからたずねられれば、ともかくもありったけの知識を総動員してなんとか答えようとする姿を見て、Sさんは何気なく言ったのかもしれない。",
+          "vi": "Có lẽ anh S chỉ buột miệng nói vậy khi thấy dáng vẻ của tôi, cứ bị anh hỏi là dốc hết mọi kiến thức mình có để tìm cách trả lời cho được."
+        },
+        {
+          "jp": "にもかかわらず、この一言は、自分というものを、あるいは自分の〈ことば〉というものを考え直すきっかけを与えてくれたように思う。",
+          "vi": "Dù vậy, tôi nghĩ chính câu nói ấy đã cho tôi cơ hội để nghĩ lại về bản thân mình, hay về ngôn từ của chính mình."
+        },
+        {
+          "jp": "　知らなければ、知らないと答えればいい。",
+          "vi": "Nếu không biết thì chỉ cần trả lời là không biết."
+        },
+        {
+          "jp": "　こんな簡単な、ある意味では平凡なことをとらえなおすことで、ぼくは、自分の〈ことば〉というものが、〈語る〉ということだけに向けられてしまい、自分が相手との関係を優劣関係のなかでしか受けとれなくなっていることに気づいたのだと言っていい。",
+          "vi": "Có thể nói nhờ nhìn nhận lại một điều đơn giản, theo nghĩa nào đó là rất tầm thường như vậy, tôi mới nhận ra rằng ngôn từ của mình chỉ hướng vào việc nói, và tôi chỉ còn tiếp nhận được quan hệ với người khác trong khuôn khổ hơn kém."
+        },
+        {
+          "jp": "（中略）ひとの話を〈聞く〉ちからを持たなければ、〈話す〉ちからも生まれてはこないに違いない。",
+          "vi": "(lược một đoạn) Nếu không có khả năng nghe người khác nói thì hẳn khả năng nói cũng không thể sinh ra được."
+        }
+      ],
+      "source": "（桜井哲夫『ことばを失った若者たち』講談社による）",
+      "questions": [
+        {
+          "label": "問い",
+          "jp": "「<u>大きなショックだった</u>」とあるが、それはなぜか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "自分の〈ことば〉が相手に全然伝わらないことがわかったから",
+              "vi": "vì hiểu ra rằng ngôn từ của mình hoàn toàn không truyền đạt được tới đối phương"
+            },
+            {
+              "no": 2,
+              "jp": "尊敬しているSさんが平凡なことしか言えない人だとわかったから",
+              "vi": "vì hiểu ra rằng anh S mà mình kính trọng chỉ là người nói được những điều tầm thường"
+            },
+            {
+              "no": 3,
+              "jp": "Sさんと話すにはすべての知識を総動員しなければならなかったから",
+              "vi": "vì để nói chuyện với anh S thì phải dốc hết mọi kiến thức của mình"
+            },
+            {
+              "no": 4,
+              "jp": "それまで自分が考えてもいなかった自分の言葉の使い方について指摘されたから",
+              "vi": "vì bị chỉ ra một điều về cách dùng ngôn từ của mình mà trước đó mình chưa từng nghĩ tới"
+            }
+          ],
+          "answer": 4,
+          "explanationVi": "Cú sốc đến từ câu 「あなたは、知らないって言えないひとなんですね」, một nhận xét về cách nói của chính tác giả. Ngay sau đó tác giả viết 「この一言は、自分というものを、あるいは自分の〈ことば〉というものを考え直すきっかけを与えてくれた」, chứng tỏ trước đó ông chưa từng nghĩ tới điều này. Vậy đáp án là 4. Lựa chọn 3 chỉ là dáng vẻ khiến anh S buột miệng nói, không phải nguyên nhân gây sốc."
+        }
+      ]
+    },
+    {
+      "id": "renshuu-5",
+      "label": "練習 (5)",
+      "passage": [
+        {
+          "jp": "　みちたりた生活のなかで安らっている人には意識は生まれにくい。",
+          "vi": "Người đang yên ổn trong một cuộc sống đầy đủ thì khó nảy sinh ý thức."
+        },
+        {
+          "jp": "いまもしはじめから完全に自由な生活にひたっている人にむかって「自由の感」を、自由の意識をたずねたとしたら、<u>この人は返答にこまるにちがいない</u>。",
+          "vi": "Nếu bây giờ ta hỏi một người ngay từ đầu đã sống trong cuộc sống hoàn toàn tự do về cảm giác tự do, về ý thức tự do, thì hẳn người đó sẽ khó mà trả lời."
+        },
+        {
+          "jp": "自由の意識は人間が一旦※1不自由になって、束縛の状態に身をおいて、はじめて生まれてくるのであり、行動の自由の阻止をとおして自由とは何かを知ったのである。",
+          "vi": "Ý thức về tự do chỉ nảy sinh khi con người một lần mất tự do, đặt mình vào trạng thái bị ràng buộc, và chính qua việc bị ngăn cản quyền tự do hành động mà con người biết tự do là gì."
+        },
+        {
+          "jp": "まして幽閉※2の身のように生活行動が完全にうばわれた状態となれば、ひとはうす暗い石牢※3のなかでありとあらゆることを頭にえがき夢みるにちがいない。",
+          "vi": "Huống chi khi bị tước hoàn toàn hoạt động sinh hoạt như thân phận người bị giam giữ, thì trong nhà tù đá tối mờ, hẳn người ta sẽ vẽ ra trong đầu và mơ tới mọi thứ trên đời."
+        },
+        {
+          "jp": "意識だけで生きている身となるにちがいない。",
+          "vi": "Hẳn người đó sẽ thành ra chỉ còn sống bằng ý thức."
+        },
+        {
+          "jp": "そこで次のような原理が理解できる。",
+          "vi": "Từ đó, ta hiểu được nguyên lý sau đây."
+        },
+        {
+          "jp": "——「意識は行動がとめられ、生活がさまたげられて発生するものである」。",
+          "vi": "「Ý thức là thứ nảy sinh khi hành động bị chặn lại và sinh hoạt bị cản trở」."
+        }
+      ],
+      "source": "（島崎敏樹『感情の世界』岩波書店による　＊一部改変あり）",
+      "notes": [
+        {
+          "no": 1,
+          "jp": "一旦（いったん）"
+        },
+        {
+          "no": 2,
+          "jp": "幽閉：人を閉じこめること。",
+          "vi": "việc giam giữ, nhốt người lại"
+        },
+        {
+          "no": 3,
+          "jp": "石牢：罪人を閉じこめる石で囲まれた場所。",
+          "vi": "nơi được vây bằng đá để giam tội nhân"
+        }
+      ],
+      "questions": [
+        {
+          "label": "問い",
+          "jp": "「<u>この人は返答にこまるにちがいない</u>」とあるが、それはなぜか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "幽閉の身になって石牢のなかで生活したことがないから",
+              "vi": "vì chưa từng bị giam giữ và sống trong nhà tù đá"
+            },
+            {
+              "no": 2,
+              "jp": "自由についていろいろと考えたのは夢の中のことにすぎないから",
+              "vi": "vì việc nghĩ nhiều về tự do chỉ là chuyện trong mơ"
+            },
+            {
+              "no": 3,
+              "jp": "人間の行動や意識についての原理が理解できないから",
+              "vi": "vì không hiểu được nguyên lý về hành động và ý thức của con người"
+            },
+            {
+              "no": 4,
+              "jp": "不自由を経験したことがないため自由の感がわからないから",
+              "vi": "vì chưa từng trải qua sự mất tự do nên không biết cảm giác tự do là gì"
+            }
+          ],
+          "answer": 4,
+          "explanationVi": "Người được hỏi là 「はじめから完全に自由な生活にひたっている人」, tức chưa hề mất tự do. Câu ngay sau phần gạch chân giải thích 「自由の意識は人間が一旦不自由になって、束縛の状態に身をおいて、はじめて生まれてくる」, nghĩa là chỉ khi từng bị mất tự do người ta mới có ý thức về tự do. Vì chưa có trải nghiệm đó nên người ấy không biết cảm giác tự do là gì và khó trả lời, đáp án là 4. Lựa chọn 1 chỉ nói tới một trường hợp cực đoan là bị giam trong nhà tù đá, không phải điều kiện cần để có ý thức tự do."
+        }
+      ]
+    },
+    {
+      "id": "renshuu-6",
+      "label": "練習 (6)",
+      "passage": [
+        {
+          "jp": "　しかし一方で、<u>「エリート」ということばは、壁にもなりました</u>。",
+          "vi": "Nhưng mặt khác, từ elite cũng trở thành một rào cản."
+        },
+        {
+          "jp": "　日本の社会で、このことばに対する抵抗感が予想以上に強いことを、実感せざるをえませんでした。",
+          "vi": "Tôi buộc phải cảm nhận rõ rằng trong xã hội Nhật, sự phản kháng với từ này mạnh hơn tôi dự đoán."
+        },
+        {
+          "jp": "　日本の教育現場ではご存じのように、極端な「平等主義」が浸透しています。",
+          "vi": "Như quý vị đã biết, trong môi trường giáo dục Nhật Bản, chủ nghĩa bình đẳng cực đoan đã ăn sâu."
+        },
+        {
+          "jp": "その結果、全体のレベルが低下してしまい、優秀なリーダーが育っていないという状況が続いています。",
+          "vi": "Kết quả là trình độ chung bị hạ xuống, và tình trạng không đào tạo được những người lãnh đạo xuất sắc vẫn tiếp tục."
+        },
+        {
+          "jp": "でも、本来の平等とは、「個人の能力に応じた、機会の平等」であり、「エリート」の存在や役割と、決して矛盾するものではありません。",
+          "vi": "Nhưng bình đẳng đúng nghĩa là bình đẳng về cơ hội tương ứng với năng lực của từng cá nhân, và nó hoàn toàn không mâu thuẫn với sự tồn tại cũng như vai trò của elite."
+        }
+      ],
+      "source": "（『「言語技術」が日本のサッカーを変える』田嶋幸三／光文社新書）",
+      "questions": [
+        {
+          "label": "問い",
+          "jp": "「<u>『エリート』ということばは、壁にもなりました</u>」とあるが、それはなぜか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "日本の社会で、このことばに対する抵抗感が強いことを実感したから",
+              "vi": "vì đã cảm nhận rõ rằng trong xã hội Nhật, sự phản kháng với từ này rất mạnh"
+            },
+            {
+              "no": 2,
+              "jp": "日本では、優秀なリーダーが育っていない状況が続いているから",
+              "vi": "vì ở Nhật, tình trạng không đào tạo được người lãnh đạo xuất sắc vẫn tiếp tục"
+            },
+            {
+              "no": 3,
+              "jp": "日本の教育現場では、極端な平等主義が浸透していたから",
+              "vi": "vì trong môi trường giáo dục Nhật Bản, chủ nghĩa bình đẳng cực đoan đã ăn sâu"
+            },
+            {
+              "no": 4,
+              "jp": "本来の平等と「エリート」の存在や役割は矛盾するものであったから",
+              "vi": "vì bình đẳng đúng nghĩa và sự tồn tại, vai trò của elite là mâu thuẫn với nhau"
+            }
+          ],
+          "answer": 3,
+          "explanationVi": "Từ elite trở thành rào cản vì nó bị phản kháng, và bài đọc chỉ ra gốc rễ của sự phản kháng đó ở câu 「日本の教育現場ではご存じのように、極端な「平等主義」が浸透しています」. Chính chủ nghĩa bình đẳng cực đoan đã ăn sâu nên người Nhật khó chấp nhận từ elite, vậy đáp án là 3. Lựa chọn 1 chỉ nói lại điều tác giả cảm nhận, tức là kết quả chứ không phải nguyên nhân; lựa chọn 4 ngược với câu cuối 「決して矛盾するものではありません」."
+        }
+      ]
+    }
+  ]
+}

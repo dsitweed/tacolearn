@@ -1,0 +1,649 @@
+{
+  "id": "ouyou-c-chuubun",
+  "bookId": "dokkai-kouryaku-n1",
+  "title": "C　随筆　中文",
+  "page": "101-108",
+  "items": [
+    {
+      "id": "mondai-1",
+      "label": "問題Ⅰ",
+      "passage": [
+        {
+          "jp": "　僕は「どうせ無理だ」という言葉は大嫌いです。",
+          "vi": "Tôi rất ghét câu nói 「どうせ無理だ」, nghĩa là dù sao cũng không làm được."
+        },
+        {
+          "jp": "なぜなら、今に至るまで、「どうせ無理」という言葉で①<u>本当に痛い目にあい続けているからです</u>。",
+          "vi": "Bởi vì cho tới bây giờ, tôi vẫn liên tục chịu đủ đau đớn vì câu nói 「どうせ無理」 ấy."
+        },
+        {
+          "jp": "　僕は小学校の六年生の卒業文集の「ぼくの夢、わたしの夢」というところに、②<u>「自分のつくった潜水艦※1で世界の海を旅したい」</u>と書いて、先生に呼び出しを食らい※2ました。",
+          "vi": "Trong tập văn tốt nghiệp lớp sáu tiểu học, ở phần 「ぼくの夢、わたしの夢」, tức giấc mơ của em, tôi viết rằng tôi muốn đi khắp các biển trên thế giới bằng chiếc tàu ngầm do mình tự làm, và bị thầy gọi lên gặp riêng."
+        },
+        {
+          "jp": "　他の子どもはちゃんと職業のことを書いているのに、おまえはこんなものでいいのか？　こんな、できもしない、かなわない夢を書いていていいのか？　と言われてしまいました。",
+          "vi": "Tôi bị mắng rằng: các bạn khác đều viết đàng hoàng về nghề nghiệp, còn em viết thứ như thế mà được à? Viết một giấc mơ chẳng thể làm được, chẳng thể thành hiện thực như thế mà được à?"
+        },
+        {
+          "jp": "　でも、「ぼくの夢、わたしの夢」のコーナーに自分の夢を書いて、なぜ怒られなければいけないんだろうと僕は思いました。",
+          "vi": "Nhưng tôi đã nghĩ: viết giấc mơ của mình vào đúng mục dành cho giấc mơ thì tại sao lại phải bị mắng."
+        },
+        {
+          "jp": "僕は小さいころ、潜水艦や海の中が大好きだったんです。",
+          "vi": "Hồi nhỏ tôi rất thích tàu ngầm và thế giới dưới biển."
+        },
+        {
+          "jp": "なぜなら、テレビで『海底少年マリン』や『海のトリトン』が放映されていたからですね。",
+          "vi": "Là bởi vì trên tivi khi đó có chiếu 『海底少年マリン』 và 『海のトリトン』."
+        },
+        {
+          "jp": "美しい海の中に憧れ※3、そこに登場してくる魅力的な潜水艦に憧れを持ちました。",
+          "vi": "Tôi mơ ước về lòng biển đẹp đẽ, và say mê những chiếc tàu ngầm hấp dẫn xuất hiện trong đó."
+        },
+        {
+          "jp": "　アニメーションなんかくだらないと言う人がいますが、今、日本で、二本足で歩くロボットの開発が世界のどこよりも進んでいる理由は、ひとえに※4『鉄腕アトム』があったからです。",
+          "vi": "Có người bảo phim hoạt hình chỉ là thứ vô bổ, nhưng lý do vì sao hiện nay việc phát triển robot đi bằng hai chân ở Nhật tiến xa hơn bất cứ nơi nào trên thế giới chỉ đơn giản là vì đã có 『鉄腕アトム』, tức Astro Boy."
+        },
+        {
+          "jp": "あの漫画とアニメーションに影響を受けた人たちがロボット開発をしているからなんですよ。",
+          "vi": "Chính những người chịu ảnh hưởng của bộ truyện và bộ phim hoạt hình ấy đang làm công việc phát triển robot đấy."
+        },
+        {
+          "jp": "これはあまり知られていないかもしれませんが、事実です。",
+          "vi": "Điều này có lẽ ít người biết, nhưng đó là sự thật."
+        }
+      ],
+      "source": "（植松努『NASAより宇宙に近い町工場　僕らのロケットが飛んだ』ディスカヴァー・トゥエンティワンによる）",
+      "notes": [
+        {
+          "no": 1,
+          "jp": "潜水艦（せんすいかん）"
+        },
+        {
+          "no": 2,
+          "jp": "食らう：いやなことを受ける。",
+          "vi": "nhận, hứng lấy điều không hay"
+        },
+        {
+          "no": 3,
+          "jp": "憧れ（あこがれ）"
+        },
+        {
+          "no": 4,
+          "jp": "ひとえに：（理由が）ただそれだけである。",
+          "vi": "lý do chỉ có duy nhất điều đó"
+        }
+      ],
+      "questions": [
+        {
+          "label": "問1",
+          "jp": "「①<u>本当に痛い目にあ</u>」ったとは、どのような経験をさしているか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "小学校の文集に実現できそうもない夢の話を書いて、先生に笑われてしまったこと",
+              "vi": "việc viết vào tập văn tiểu học một giấc mơ khó thành hiện thực và bị thầy cười"
+            },
+            {
+              "no": 2,
+              "jp": "小学校の文集に「どうせ無理だ」と書いて、先生の呼び出しを受けてしまったこと",
+              "vi": "việc viết 「どうせ無理だ」 vào tập văn tiểu học và bị thầy gọi lên gặp"
+            },
+            {
+              "no": 3,
+              "jp": "小学校のときに、文集にいたずらを書いたために先生にひどく叱られてしまったこと",
+              "vi": "việc hồi tiểu học viết trò tinh nghịch vào tập văn nên bị thầy mắng nặng"
+            },
+            {
+              "no": 4,
+              "jp": "小学校のときに自分の夢を文集に書いたら、先生に否定されて怒られてしまったこと",
+              "vi": "việc hồi tiểu học viết giấc mơ của mình vào tập văn thì bị thầy phủ nhận và mắng"
+            }
+          ],
+          "answer": 4,
+          "explanationVi": "Trải nghiệm đau đớn được kể ngay sau chỗ gạch chân: tác giả viết giấc mơ về chiếc tàu ngầm rồi 「先生に呼び出しを食らいました」, và bị mắng 「おまえはこんなものでいいのか？　こんな、できもしない、かなわない夢を書いていていいのか？」. Đó chính là việc viết giấc mơ của mình ra thì bị thầy phủ nhận và mắng, nên đáp án là 4. Lựa chọn 1 sai vì thầy không cười mà mắng; lựa chọn 2 sai vì điều tác giả viết trong tập văn là giấc mơ, không phải câu 「どうせ無理だ」; lựa chọn 3 sai vì bài không hề nói tới việc viết trò tinh nghịch."
+        },
+        {
+          "label": "問2",
+          "jp": "「②<u>『自分のつくった潜水艦で世界の海を旅したい』</u>」という夢を筆者が抱いたのはなぜか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "他の子どものように普通の職業を望むのは夢ではないと思ったから",
+              "vi": "vì cho rằng mong một nghề bình thường như các bạn khác thì không phải là giấc mơ"
+            },
+            {
+              "no": 2,
+              "jp": "他の人には絶対できないような夢を持つことに憧れていたから",
+              "vi": "vì mơ ước có được một giấc mơ mà người khác nhất định không làm được"
+            },
+            {
+              "no": 3,
+              "jp": "テレビアニメの影響で美しい海の中や潜水艦に憧れがあったから",
+              "vi": "vì do ảnh hưởng của phim hoạt hình trên tivi mà say mê lòng biển đẹp và tàu ngầm"
+            },
+            {
+              "no": 4,
+              "jp": "テレビで放映されていた潜水艦の仕事がおもしろそうだったから",
+              "vi": "vì công việc trên tàu ngầm chiếu trên tivi trông có vẻ thú vị"
+            }
+          ],
+          "answer": 3,
+          "explanationVi": "Lý do được nêu ở đoạn 「なぜなら、テレビで『海底少年マリン』や『海のトリトン』が放映されていたからですね。美しい海の中に憧れ、そこに登場してくる魅力的な潜水艦に憧れを持ちました」. Tức nhờ ảnh hưởng của phim hoạt hình trên tivi mà tác giả say mê lòng biển và tàu ngầm, nên đáp án là 3. Lựa chọn 1 và 2 gán cho tác giả ý so sánh với bạn bè hay muốn có giấc mơ khác người, bài không nói vậy; lựa chọn 4 nói tới công việc trên tàu ngầm, còn bài chỉ nói tới sự hấp dẫn của chính chiếc tàu ngầm trong phim."
+        },
+        {
+          "label": "問3",
+          "jp": "筆者がこの文章で言いたいことは何か。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "「どうせ無理」といわれても自分に夢がある限りはその夢に向かって進み、必ず実現して証明しようとすることが何より大切である",
+              "vi": "dù bị nói là dù sao cũng không làm được, chỉ cần còn giấc mơ thì cứ tiến tới và nhất định phải thực hiện để chứng minh, đó là điều quan trọng nhất"
+            },
+            {
+              "no": 2,
+              "jp": "かつては空想の世界のことだと思われていたことも実現されてきているので、「どうせ無理」という言葉で簡単に片付けてしまわない方がいい",
+              "vi": "những điều từng bị coi là chuyện tưởng tượng nay cũng đã thành hiện thực, nên đừng dễ dàng gạt bỏ mọi thứ bằng câu dù sao cũng không làm được"
+            },
+            {
+              "no": 3,
+              "jp": "漫画やアニメーションなどからヒントを得てロボットができている時代であるので、もっと漫画やアニメーションを評価するべきである",
+              "vi": "vì đang là thời robot được tạo ra nhờ gợi ý từ truyện tranh và hoạt hình, nên cần đánh giá cao truyện tranh và hoạt hình hơn nữa"
+            },
+            {
+              "no": 4,
+              "jp": "漫画やアニメーションに影響を受けた人たちがロボットを開発している事実を、目の前の現実しか見ない小学校のときの先生に見せてやりたい",
+              "vi": "muốn cho người thầy hồi tiểu học, người chỉ nhìn thực tế trước mắt, thấy sự thật là những người chịu ảnh hưởng của truyện tranh và hoạt hình đang phát triển robot"
+            }
+          ],
+          "answer": 2,
+          "explanationVi": "Bài mở đầu bằng 「僕は『どうせ無理だ』という言葉は大嫌いです」, rồi cuối bài dẫn chứng 「二本足で歩くロボットの開発が…進んでいる理由は、ひとえに『鉄腕アトム』があったからです。あの漫画とアニメーションに影響を受けた人たちがロボット開発をしているからなんです」. Nghĩa là chuyện từng bị xem là tưởng tượng nay đã thành hiện thực, nên không nên gạt bỏ giấc mơ bằng câu 「どうせ無理」, đáp án là 2. Lựa chọn 1 thêm ý phải nhất định thực hiện để chứng minh, bài không nói tới; lựa chọn 3 và 4 chỉ dựa vào một ví dụ dẫn chứng về truyện tranh và hoạt hình, không phải điều tác giả muốn nói."
+        }
+      ]
+    },
+    {
+      "id": "mondai-2",
+      "label": "問題Ⅱ",
+      "passage": [
+        {
+          "jp": "　近代の大人の考え方では、世界は大体理解できるものだというのが、支配的ですけれど、子どものときは、世界は理解できないもの、理解できる部分が限られているということなのではないか。",
+          "vi": "Trong cách nghĩ của người lớn thời hiện đại, quan niệm chiếm ưu thế là thế giới nói chung có thể hiểu được, nhưng phải chăng hồi còn là trẻ con thì thế giới lại là thứ không hiểu được, phần hiểu được thì bị giới hạn."
+        },
+        {
+          "jp": "　大人になって大体①<u>わかることができるようになる</u>けれど、しかし時が経つと今度はそう簡単ではなくて、わからないところがたくさんでてきて、ちょっと子どもの時代に戻るような感じがある。",
+          "vi": "Lớn lên thì đại khái ta trở nên hiểu được, nhưng rồi thời gian qua đi, lần này lại thấy không đơn giản như vậy, có rất nhiều chỗ không hiểu được xuất hiện, và cảm giác như quay về thời còn là trẻ con."
+        },
+        {
+          "jp": "　私の経験からいうと、②<u>外界への関心、理解と、ものを書くことの原則は深くかかわっています</u>。",
+          "vi": "Theo kinh nghiệm của tôi, sự quan tâm và hiểu biết đối với thế giới bên ngoài có liên hệ sâu sắc với nguyên tắc của việc viết."
+        },
+        {
+          "jp": "私は初めから一人で森羅万象※1について書かなければならないというような考えは毛頭※2もっていなかった。",
+          "vi": "Ngay từ đầu tôi đã không hề có ý nghĩ rằng một mình mình phải viết về muôn vàn sự vật trên đời."
+        },
+        {
+          "jp": "自分で見てきて、よく知っていることを書けばいい。",
+          "vi": "Chỉ cần viết những điều mình đã tận mắt thấy và biết rõ là đủ."
+        },
+        {
+          "jp": "知らないことはたくさんあるから、それは知っている人が書けばいい。",
+          "vi": "Có rất nhiều điều mình không biết, những điều đó thì để người biết viết là được."
+        },
+        {
+          "jp": "人だったら会ってみるとか、何か事件があったらその場に行って見るということは、やはり大きなことだと思う。",
+          "vi": "Nếu là con người thì thử gặp gỡ, nếu có sự việc gì xảy ra thì đến tận nơi mà xem, tôi cho rằng những điều đó vẫn là rất quan trọng."
+        },
+        {
+          "jp": "文字だけで見るとどうしても一面的なので、もっと具体的な出発点になっているイメージというか、そういうものを直接受け取ったほうがよりよく知っているということになるのです。",
+          "vi": "Nếu chỉ nhìn qua chữ viết thì dù sao cũng chỉ được một mặt, nên tiếp nhận trực tiếp cái hình ảnh cụ thể hơn, thứ làm điểm khởi đầu ấy, thì mới gọi là biết rõ hơn."
+        }
+      ],
+      "source": "（加藤周一『私にとっての20世紀――付　最後のメッセージ』岩波書店による）",
+      "notes": [
+        {
+          "no": 1,
+          "jp": "森羅万象：この世に存在する数限りないすべての物事。",
+          "vi": "muôn vàn sự vật, tất cả mọi thứ vô số kể tồn tại trên đời"
+        },
+        {
+          "no": 2,
+          "jp": "毛頭（〜ない）：まったく（〜ない）。",
+          "vi": "hoàn toàn không, chẳng chút nào"
+        }
+      ],
+      "questions": [
+        {
+          "label": "問1",
+          "jp": "「①<u>わかることができるようになる</u>」とは、どういうことか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "子どもには世界が理解できないということを、大人になればだれもがわかるということ",
+              "vi": "rằng khi lớn lên ai cũng hiểu ra là trẻ con thì không hiểu được thế giới"
+            },
+            {
+              "no": 2,
+              "jp": "子どものときにできなくても、よく練習すれば、やがてできることが増えるということ",
+              "vi": "rằng hồi nhỏ dù chưa làm được, nếu luyện tập nhiều thì dần dần số việc làm được sẽ tăng"
+            },
+            {
+              "no": 3,
+              "jp": "子どもから大人になるにしたがって、世界の物事の理解できる範囲が広がるということ",
+              "vi": "rằng càng từ trẻ con thành người lớn thì phạm vi hiểu được các sự vật của thế giới càng rộng ra"
+            },
+            {
+              "no": 4,
+              "jp": "子どものときから様々な経験をしておけば、知識が豊富な大人に成長できるということ",
+              "vi": "rằng nếu từ nhỏ đã trải nghiệm nhiều thì có thể trưởng thành thành người lớn giàu kiến thức"
+            }
+          ],
+          "answer": 3,
+          "explanationVi": "Câu ngay trước chỗ gạch chân nói 「子どものときは、世界は理解できないもの、理解できる部分が限られているということなのではないか」. Đối lập với trạng thái phần hiểu được còn bị giới hạn ấy, việc lớn lên rồi 「大体わかることができるようになる」 chính là phạm vi hiểu được các sự vật rộng dần ra, nên đáp án là 3. Lựa chọn 1 chỉ nói người lớn hiểu ra rằng trẻ con không hiểu thế giới, khác nội dung chỗ gạch chân; lựa chọn 2 và 4 nói về luyện tập và tích lũy kiến thức, bài đọc không nhắc tới."
+        },
+        {
+          "label": "問2",
+          "jp": "「②<u>外界への関心、理解と、ものを書くことの原則は深くかかわっています</u>」と筆者が言っているのはなぜか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "筆者のものを書く行為は必ず外の世界に対する好奇心が元となっているから",
+              "vi": "vì việc viết của tác giả nhất định đều bắt nguồn từ sự tò mò với thế giới bên ngoài"
+            },
+            {
+              "no": 2,
+              "jp": "筆者は一人で森羅万象について書くことが作家の使命であると思っているから",
+              "vi": "vì tác giả cho rằng một mình viết về muôn vàn sự vật là sứ mệnh của nhà văn"
+            },
+            {
+              "no": 3,
+              "jp": "筆者は自分で見てきてよく知っていることを書くほうがいいと考えているから",
+              "vi": "vì tác giả cho rằng nên viết những điều mình đã tận mắt thấy và biết rõ"
+            },
+            {
+              "no": 4,
+              "jp": "筆者がものを書く動機となっているのは他の人から聞いたことが多いから",
+              "vi": "vì động cơ viết của tác giả phần nhiều là những điều nghe được từ người khác"
+            }
+          ],
+          "answer": 3,
+          "explanationVi": "Lý do nằm ở câu ngay sau chỗ gạch chân: 「自分で見てきて、よく知っていることを書けばいい」. Vì với tác giả, việc viết phải dựa trên chuyện tự mình đi xem và biết rõ, tức dựa trên sự quan tâm và hiểu biết về thế giới bên ngoài, nên đáp án là 3. Lựa chọn 2 trái hẳn với bài, vì tác giả nói 「一人で森羅万象について書かなければならないというような考えは毛頭もっていなかった」; lựa chọn 4 cũng trái với bài, vì tác giả coi trọng việc trực tiếp thấy chứ không phải nghe lại từ người khác."
+        },
+        {
+          "label": "問3",
+          "jp": "筆者がこの文章で述べているのは、どのようなことか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "大人になっても子どもと同じような探求心をもって外界と接したり理解したりしない限りは、ものを書くことなどとうていできない",
+              "vi": "nếu lớn lên mà không tiếp xúc và tìm hiểu thế giới bên ngoài với tinh thần ham tìm hiểu như trẻ con thì không thể viết được"
+            },
+            {
+              "no": 2,
+              "jp": "大人になったから大体のことがわかるというわけではなく、またすべてのことを書くつもりもないので自分が直接知っていることを書けばよい",
+              "vi": "không phải cứ lớn lên là hiểu được đại khái mọi thứ, và cũng không có ý viết về tất cả, nên chỉ cần viết những điều mình biết trực tiếp"
+            },
+            {
+              "no": 3,
+              "jp": "一人で森羅万象すべてを書くことは不可能なので、自分の得意分野だけを多くの人が書くことによって世界は詳細に描写できるはずである",
+              "vi": "vì một mình không thể viết hết muôn vàn sự vật, nên nếu nhiều người ai cũng chỉ viết về lĩnh vực mình giỏi thì thế giới sẽ được mô tả chi tiết"
+            },
+            {
+              "no": 4,
+              "jp": "ものを書くにはそれだけの経験が必要であるが文字の与える情報は一面的なので、経験をしていない人が執筆活動をすることは不可能である",
+              "vi": "để viết thì cần có trải nghiệm tương ứng, mà thông tin từ chữ viết chỉ có một mặt, nên người chưa trải nghiệm thì không thể viết"
+            }
+          ],
+          "answer": 2,
+          "explanationVi": "Hai chỗ then chốt của bài là 「大人になって大体わかることができるようになるけれど、しかし時が経つと今度はそう簡単ではなくて、わからないところがたくさんでてきて…」 và 「私は初めから一人で森羅万象について書かなければならないというような考えは毛頭もっていなかった。自分で見てきて、よく知っていることを書けばいい」. Gộp lại đúng là ý của lựa chọn 2: không phải lớn lên là hiểu hết, và cũng không định viết về mọi thứ, nên chỉ viết điều mình biết trực tiếp. Đáp án là 2. Lựa chọn 1 và 4 đẩy thành kết luận không thể viết được, bài không nói vậy; lựa chọn 3 thêm ý nhiều người chia nhau viết để mô tả chi tiết thế giới, cũng không có trong bài."
+        }
+      ]
+    },
+    {
+      "id": "mondai-3",
+      "label": "問題Ⅲ",
+      "passage": [
+        {
+          "jp": "　一ケ月程前に事務所で念願の「炊飯器」を買った。",
+          "vi": "Khoảng một tháng trước, ở văn phòng chúng tôi đã mua được chiếc nồi cơm điện mong mỏi từ lâu."
+        },
+        {
+          "jp": "（中略）",
+          "vi": "(lược bỏ một đoạn)"
+        },
+        {
+          "jp": "「念願」とは言ってもこれはスタッフの念願であって私はそこまで積極的に欲しがっては居なかった。",
+          "vi": "Nói là mong mỏi, nhưng đó là mong mỏi của các nhân viên, còn tôi thì không hào hứng muốn có đến mức ấy."
+        },
+        {
+          "jp": "　何故なら①<u>「御飯は鍋で炊く派」</u>だからである。",
+          "vi": "Bởi vì tôi thuộc phe nấu cơm bằng nồi thường."
+        },
+        {
+          "jp": "ひとり暮らしを始めてこの方、電子ジャーで御飯を炊いた事は無い。",
+          "vi": "Từ khi bắt đầu sống một mình tới nay, tôi chưa từng nấu cơm bằng nồi cơm điện."
+        },
+        {
+          "jp": "　出来不出来に毎日の差が出るが自分で火の調節をするのが好きなので、たいして億劫※1とも思わない。",
+          "vi": "Cơm ngon hay không thì mỗi ngày một khác, nhưng vì tôi thích tự điều chỉnh lửa nên chẳng thấy việc đó phiền hà gì lắm."
+        },
+        {
+          "jp": "　実家では経済的理由もあったとは思うけど炊飯器は無くずっと鍋で炊いていた。",
+          "vi": "Ở nhà bố mẹ, tôi nghĩ cũng có lý do kinh tế, nhà không có nồi cơm điện và luôn nấu cơm bằng nồi thường."
+        },
+        {
+          "jp": "　母親が夕食の買物に出ている間鍋が吹いたら火を小さくするよう言いつけられ、台所で火の番をしていながらも本やテレビに夢中になってしまいおこげ※2を作ることもしばしばだった。",
+          "vi": "Lúc mẹ ra ngoài mua đồ cho bữa tối, tôi được dặn là khi nồi sôi trào thì hạ nhỏ lửa, nhưng dù đang trông lửa trong bếp tôi vẫn hay dán mắt vào sách hay tivi nên thường xuyên làm cơm bị cháy."
+        },
+        {
+          "jp": "　小さな炊飯用の鍋はフタに小さな穴が開いており、そこから勢い良く湯気が出る。",
+          "vi": "Chiếc nồi nhỏ dùng để nấu cơm có một lỗ nhỏ trên nắp, và hơi nước phun ra thật mạnh từ đó."
+        },
+        {
+          "jp": "その湯気はまるで何か形の有る物の様にしっかりとして力強い。",
+          "vi": "Luồng hơi ấy rắn rỏi và mạnh mẽ, y như một vật có hình khối."
+        },
+        {
+          "jp": "　フタに開いた穴からポンポンと工業用のビス※3でもとび出しているかの様に見えた。",
+          "vi": "Nhìn cứ như thể từ cái lỗ trên nắp có những con vít công nghiệp bật ra nghe bôm bốp."
+        },
+        {
+          "jp": "　そうしてお鍋がカタカタ言って、火を小さくする頃になると御飯の炊ける何とも言われぬ匂いがするのである。",
+          "vi": "Rồi khi nồi kêu lạch cạch, tới lúc phải hạ nhỏ lửa thì mùi cơm chín dậy lên, một mùi không sao diễn tả nổi."
+        },
+        {
+          "jp": "　甘さの中に火の香ばしさ※4が有って明るい感じの匂い。",
+          "vi": "Một mùi tươi sáng, trong vị ngọt có cả cái thơm nồng của lửa."
+        },
+        {
+          "jp": "いつまでも吸っていたいような、そんな匂いだった。",
+          "vi": "Đó là thứ mùi mà ta muốn hít mãi không thôi."
+        },
+        {
+          "jp": "　そこにおかずとなる焼き魚やら煮物の香りが混ざって来ると夕ご飯の時間だ。",
+          "vi": "Khi mùi cá nướng hay món hầm làm thức ăn kèm hòa vào đó thì là đến giờ cơm chiều."
+        },
+        {
+          "jp": "　今考えてみるといっぺんに三合※5ほどしか炊けない鍋で朝晩いちいち炊いていたのは②<u>どんなにか手間だったろうと思う</u>。",
+          "vi": "Giờ nghĩ lại, việc sáng nào chiều nào cũng phải nấu từng bữa bằng cái nồi mỗi lần chỉ được chừng ba gō gạo, tôi thấy hẳn là vất vả biết bao nhiêu."
+        }
+      ],
+      "source": "（安野モヨコ『食べ物連載　くいいじ　上巻』文春文庫　刊）",
+      "notes": [
+        {
+          "no": 1,
+          "jp": "億劫：面倒で気が進まない。",
+          "vi": "phiền hà nên không muốn làm"
+        },
+        {
+          "no": 2,
+          "jp": "おこげ：こげたご飯。",
+          "vi": "cơm bị cháy"
+        },
+        {
+          "no": 3,
+          "jp": "ビス：小さいねじ。",
+          "vi": "con vít nhỏ"
+        },
+        {
+          "no": 4,
+          "jp": "香ばしさ（こうばしさ）"
+        },
+        {
+          "no": 5,
+          "jp": "〜合：お米を量る単位。1合は約150g。",
+          "vi": "gō, đơn vị đong gạo, 1 gō khoảng 150g"
+        }
+      ],
+      "questions": [
+        {
+          "label": "問1",
+          "jp": "「①<u>『御飯は鍋で炊く派』</u>」とは何か。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "御飯を炊くのに炊飯器ではなく鍋を用いる人々",
+              "vi": "những người nấu cơm bằng nồi thường chứ không dùng nồi cơm điện"
+            },
+            {
+              "no": 2,
+              "jp": "鍋で御飯を炊くことを広めようとしている人々",
+              "vi": "những người đang tìm cách phổ biến việc nấu cơm bằng nồi thường"
+            },
+            {
+              "no": 3,
+              "jp": "御飯を炊くのは鍋でなければならないと主張する人々",
+              "vi": "những người khẳng định nấu cơm thì nhất định phải bằng nồi thường"
+            },
+            {
+              "no": 4,
+              "jp": "鍋で御飯を炊くほうが早くて便利だと思っている人々",
+              "vi": "những người cho rằng nấu cơm bằng nồi thường thì nhanh và tiện hơn"
+            }
+          ],
+          "answer": 1,
+          "explanationVi": "「〜派」 ở đây chỉ nhóm người có cùng một cách làm. Ngay sau chỗ gạch chân tác giả nói 「ひとり暮らしを始めてこの方、電子ジャーで御飯を炊いた事は無い」, tức chỉ nấu cơm bằng nồi thường chứ không dùng nồi cơm điện, nên đáp án là 1. Lựa chọn 2 và 3 thêm ý đi phổ biến hay khăng khăng chủ trương, mà tác giả chỉ nói đó là thói quen của mình; lựa chọn 4 sai vì bài không nói nấu bằng nồi thường thì nhanh và tiện, trái lại còn nhắc tới sự vất vả."
+        },
+        {
+          "label": "問2",
+          "jp": "「②<u>どんなにか手間だったろうと思う</u>」のはなぜか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "鍋では一度に三合ほどしか炊けないため、一回の食事で何度も炊かなければならないのは大変だったなと思えるから",
+              "vi": "vì thấy rằng nồi thường mỗi lần chỉ nấu được chừng ba gō, nên phải nấu nhiều lần cho một bữa thật là vất vả"
+            },
+            {
+              "no": 2,
+              "jp": "簡便な炊飯器に比べると、1日に何度も炊いたり火の調整をしたりしなければならなかった当時の苦労が改めて思いやられるから",
+              "vi": "vì so với nồi cơm điện tiện lợi, giờ mới thấm thía nỗi vất vả hồi đó khi phải nấu nhiều lần trong ngày và phải điều chỉnh lửa"
+            },
+            {
+              "no": 3,
+              "jp": "自分が母親と同じように一人で家事をするようになってはじめて、家事の大変さが身に染みて理解できたから",
+              "vi": "vì chỉ khi tự mình làm việc nhà một mình như mẹ thì mới thấm thía được sự vất vả của việc nhà"
+            },
+            {
+              "no": 4,
+              "jp": "今となっては御飯を炊くのにそんなに手間をかける人はいないため、当時の母の苦労が懐かしく思い出されるから",
+              "vi": "vì thời nay không còn ai bỏ nhiều công sức thế để nấu cơm, nên nhớ lại nỗi vất vả của mẹ hồi ấy với cảm giác bồi hồi"
+            }
+          ],
+          "answer": 2,
+          "explanationVi": "Ngay trước chỗ gạch chân là 「今考えてみるといっぺんに三合ほどしか炊けない鍋で朝晩いちいち炊いていたのは」, tức nay nhìn lại mới thấy việc sáng chiều đều phải nấu từng bữa bằng cái nồi nhỏ, cộng thêm việc phải trông và hạ lửa, là vất vả. Đó chính là nỗi vất vả thời ấy được nhận ra khi so với nồi cơm điện tiện lợi, nên đáp án là 2. Lựa chọn 1 sai vì bài nói nấu sáng và chiều, không phải nấu nhiều lần trong cùng một bữa; lựa chọn 3 và 4 thêm ý tự làm việc nhà một mình và cảm giác bồi hồi về mẹ, không phải lý do được nêu ngay trước chỗ gạch chân."
+        },
+        {
+          "label": "問3",
+          "jp": "筆者がこの文章で伝えているのは、どのようなことか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "今では見られなくなった昔の家事の大変さ",
+              "vi": "sự vất vả của việc nhà ngày xưa mà nay không còn thấy"
+            },
+            {
+              "no": 2,
+              "jp": "かつてはどこの家庭でも見られた当たり前の日常",
+              "vi": "cuộc sống thường ngày rất đỗi bình thường mà xưa nhà nào cũng có"
+            },
+            {
+              "no": 3,
+              "jp": "鍋で炊いた御飯に対する筆者の思いと懐かしさ",
+              "vi": "tình cảm và sự bồi hồi của tác giả với cơm nấu bằng nồi thường"
+            },
+            {
+              "no": 4,
+              "jp": "もはやかぐことができなくなった御飯の炊ける匂い",
+              "vi": "mùi cơm chín mà nay không còn được ngửi nữa"
+            }
+          ],
+          "answer": 3,
+          "explanationVi": "Từ câu 「実家では〜」 trở đi bài chuyển sang cảnh hồi tưởng, và tác giả tả rất kỹ luồng hơi nước, tiếng nồi kêu lạch cạch, 「御飯の炊ける何とも言われぬ匂い」 với 「いつまでも吸っていたいような、そんな匂いだった」. Toàn bài là tình cảm và nỗi bồi hồi của tác giả với cơm nấu bằng nồi thường, nên đáp án là 3. Lựa chọn 1 và 2 chỉ nói tới sự vất vả hay nếp sinh hoạt chung của các gia đình, bỏ mất tình cảm của người viết; lựa chọn 4 sai vì tác giả hiện vẫn nấu cơm bằng nồi thường, không phải mùi ấy đã mất đi."
+        }
+      ]
+    },
+    {
+      "id": "mondai-4",
+      "label": "問題Ⅳ",
+      "passage": [
+        {
+          "jp": "　正確には覚えていないが、気軽にコピー機を使えるようになったのは昭和45（1970）年ごろからではなかったか。",
+          "vi": "Tôi không nhớ chính xác, nhưng có phải khoảng từ năm Chiêu Hòa 45, tức năm 1970, người ta mới dùng máy photocopy một cách dễ dàng."
+        },
+        {
+          "jp": "その便利さに驚嘆し、それまで①<u>自分たちのやってきた苦労</u>がいったいなんだったのだろうと呆れる※1思いだった。",
+          "vi": "Tôi choáng ngợp trước sự tiện lợi đó, và có cảm giác sững sờ tự hỏi rằng bao nhiêu khổ nhọc mà chúng tôi đã làm trước đó rốt cuộc là để làm gì."
+        },
+        {
+          "jp": "　だが、そんなことで驚いてはいられない。",
+          "vi": "Nhưng không thể chỉ dừng ở chỗ ngạc nhiên vì chuyện đó."
+        },
+        {
+          "jp": "この10年くらいのあいだにパソコンだの携帯電話だのの性能がやたらにたかまり、よくは分からないが、インターネットだのメールだのといったものが幅をきかせる※2ようになってきた。",
+          "vi": "Trong khoảng mười năm nay, tính năng của nào là máy tính, nào là điện thoại di động tăng lên ghê gớm, và tuy tôi không hiểu rõ, những thứ như internet hay email đã lấn lướt mọi thứ khác."
+        },
+        {
+          "jp": "近ごろの学生は、読書会の現場で、関連のある本の原文を小さなパソコンでどこかから呼び出して参照するなんて、私たちから見ると②<u>まるで手品のようなこと</u>を、日常茶飯のようにやってのける。",
+          "vi": "Sinh viên bây giờ, ngay tại buổi đọc sách, gọi nguyên văn một cuốn sách liên quan từ đâu đó lên chiếc máy tính nhỏ để tra cứu, một việc mà với chúng tôi cứ như là ảo thuật, vậy mà các em làm được như chuyện thường ngày."
+        },
+        {
+          "jp": "マクルーハン※3の言い種※4ではないが、紙に印刷された本を読むなんてことがいつまで生活の重要事でありうるのか、なんとも心もとない※5。",
+          "vi": "Không phải tôi nhắc lại lời của McLuhan, nhưng việc đọc sách in trên giấy còn có thể là chuyện quan trọng của đời sống cho tới bao giờ, thật là không chắc chắn."
+        },
+        {
+          "jp": "あるいは私たちが活字文化を生きた最後の世代なんてことにもなりかねないが、そうはなってもらいたくない気がする。",
+          "vi": "Cũng có thể chúng tôi sẽ là thế hệ cuối cùng sống trong văn hóa chữ in, nhưng tôi thấy mình không muốn điều đó xảy ra."
+        },
+        {
+          "jp": "　だいたいインターネットなどによる情報収集と読書とはまるで性格の違うことなのである。",
+          "vi": "Nói cho cùng, việc thu thập thông tin qua internet và việc đọc sách là hai chuyện có tính chất hoàn toàn khác nhau."
+        },
+        {
+          "jp": "私たちは偉大な作家や思想家の書いた一冊の本を読み通すことによって、深く感じることを学び、深く考えることを学ぶのであって、情報を収集しているだけではないのだ。",
+          "vi": "Bằng việc đọc trọn một cuốn sách do nhà văn hay nhà tư tưởng lớn viết ra, chúng ta học cách cảm nhận sâu sắc, học cách suy nghĩ sâu sắc, chứ không chỉ là đang thu thập thông tin."
+        },
+        {
+          "jp": "情報だけは沢山もっているが、感じることも考えることもしない人たちのむらがる※6世の中でなど、あまり生きていたくない。",
+          "vi": "Trong một xã hội đầy những người chỉ có thật nhiều thông tin mà chẳng cảm nhận cũng chẳng suy nghĩ, tôi không muốn sống lắm."
+        }
+      ],
+      "source": "（木田元『私の読書遍歴――猿飛佐助からハイデガーへ』岩波書店による）",
+      "notes": [
+        {
+          "no": 1,
+          "jp": "呆れる（あきれる）"
+        },
+        {
+          "no": 2,
+          "jp": "幅をきかせる：（よくない物が）ほかを抑えて広がる。",
+          "vi": "thứ không hay lấn át những thứ khác mà lan rộng ra"
+        },
+        {
+          "no": 3,
+          "jp": "マクルーハン：社会学者の名前。",
+          "vi": "tên một nhà xã hội học"
+        },
+        {
+          "no": 4,
+          "jp": "言い種：言った言葉。",
+          "vi": "lời đã nói"
+        },
+        {
+          "no": 5,
+          "jp": "心もとない：確かではない。",
+          "vi": "không chắc chắn"
+        },
+        {
+          "no": 6,
+          "jp": "むらがる：たくさんいる",
+          "vi": "có rất nhiều, tụ lại đông đảo"
+        }
+      ],
+      "questions": [
+        {
+          "label": "問1",
+          "jp": "「①<u>自分たちのやってきた苦労</u>」とは、どのようなことか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "わざわざ図書館に行かないと本が借りられなかったこと",
+              "vi": "việc phải đến tận thư viện mới mượn được sách"
+            },
+            {
+              "no": 2,
+              "jp": "何かを複写する際にはすべてを手作業でやってきたこと",
+              "vi": "việc mỗi khi cần sao chép cái gì thì đều phải làm hết bằng tay"
+            },
+            {
+              "no": 3,
+              "jp": "製本から出版までをすべて手作業で行ってきたこと",
+              "vi": "việc từ đóng sách tới xuất bản đều phải làm hết bằng tay"
+            },
+            {
+              "no": 4,
+              "jp": "手書きのノートを作ってこつこつ勉強してきたこと",
+              "vi": "việc phải chép tay thành vở rồi cần mẫn học"
+            }
+          ],
+          "answer": 2,
+          "explanationVi": "Ngay trước chỗ gạch chân là 「その便利さに驚嘆し」, mà 「その」 chỉ chiếc máy photocopy nói ở câu đầu. Vậy nỗi khổ nhọc trước đó chính là công việc của thời chưa có máy photocopy, tức phải sao chép mọi thứ bằng tay, nên đáp án là 2. Lựa chọn 1 nói tới việc mượn sách ở thư viện, lựa chọn 3 nói tới đóng sách và xuất bản, lựa chọn 4 nói tới việc chép vở để học, cả ba đều không liên quan tới sự tiện lợi của máy photocopy."
+        },
+        {
+          "label": "問2",
+          "jp": "「②<u>まるで手品のようなこと</u>」と筆者が思うのはなぜか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "筆者が好きな手品と同じようなことが新しい技術によってできるようになったから",
+              "vi": "vì nhờ công nghệ mới mà làm được những điều giống như ảo thuật mà tác giả yêu thích"
+            },
+            {
+              "no": 2,
+              "jp": "筆者の不得意なインターネットのネットワークが次第に広がってきているから",
+              "vi": "vì mạng internet mà tác giả không giỏi đang dần lan rộng"
+            },
+            {
+              "no": 3,
+              "jp": "筆者の年代の人々がかつて考えもしなかった新しい技術が次々と出てきているから",
+              "vi": "vì những công nghệ mới mà người cùng thời với tác giả trước đây không hề nghĩ tới đang lần lượt xuất hiện"
+            },
+            {
+              "no": 4,
+              "jp": "筆者にとってはパソコンが携帯できるものという感覚はまだ不思議であるから",
+              "vi": "vì với tác giả, cảm giác máy tính là thứ mang theo được vẫn còn lạ lẫm"
+            }
+          ],
+          "answer": 3,
+          "explanationVi": "Đoạn trước chỗ gạch chân nói 「この10年くらいのあいだにパソコンだの携帯電話だのの性能がやたらにたかまり…インターネットだのメールだのといったものが幅をきかせるようになってきた」, rồi việc sinh viên tra nguyên văn sách trên máy tính nhỏ thì 「私たちから見ると」 giống như ảo thuật. Tức lý do là những công nghệ mới thế hệ tác giả chưa từng nghĩ tới cứ lần lượt ra đời, nên đáp án là 3. Lựa chọn 1 sai vì bài không nói tác giả thích ảo thuật, đó chỉ là cách so sánh; lựa chọn 2 và 4 chỉ nhặt một chi tiết là internet hay máy tính mang theo được, không phải lý do tác giả nêu."
+        },
+        {
+          "label": "問3",
+          "jp": "筆者がこの文章で伝えているのは、どのようなことか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "単なる情報収集だけではなく、深く感じることや考えることを学ぶ読書を軽視してはいけないということ",
+              "vi": "rằng không được xem nhẹ việc đọc sách, thứ giúp học cách cảm nhận và suy nghĩ sâu sắc, chứ không chỉ là thu thập thông tin"
+            },
+            {
+              "no": 2,
+              "jp": "科学技術の進歩によってだれもが手軽に多くの情報を得られるようになったことは非常に好ましいということ",
+              "vi": "rằng việc ai cũng dễ dàng có được nhiều thông tin nhờ tiến bộ khoa học kỹ thuật là điều rất đáng mừng"
+            },
+            {
+              "no": 3,
+              "jp": "偉大な作家や思想家の書いた一冊の本を読み通すことができない現代の若者たちがかわいそうだということ",
+              "vi": "rằng thật đáng thương cho những người trẻ hiện nay không đọc trọn được một cuốn sách của nhà văn hay nhà tư tưởng lớn"
+            },
+            {
+              "no": 4,
+              "jp": "情報だけは沢山もっているが、感じることも考えることもしない人たちには読書などできないということ",
+              "vi": "rằng những người chỉ có nhiều thông tin mà không cảm nhận cũng không suy nghĩ thì không thể đọc sách"
+            }
+          ],
+          "answer": 1,
+          "explanationVi": "Ý của tác giả nằm ở hai chỗ 「あるいは私たちが活字文化を生きた最後の世代なんてことにもなりかねないが、そうはなってもらいたくない気がする」 và 「情報だけは沢山もっているが、感じることも考えることもしない人たちのむらがる世の中でなど、あまり生きていたくない」, kết hợp với 「読書」 là nơi ta 「深く感じることを学び、深く考えることを学ぶ」. Vậy điều tác giả muốn nói là không được xem nhẹ việc đọc sách, đáp án là 1. Lựa chọn 2 trái với bài, vì tác giả lo lắng chứ không thấy đáng mừng; lựa chọn 3 và 4 đổi trọng tâm thành thương cảm người trẻ hoặc kết luận những người đó không thể đọc sách, bài đọc không nói vậy."
+        }
+      ]
+    }
+  ]
+}

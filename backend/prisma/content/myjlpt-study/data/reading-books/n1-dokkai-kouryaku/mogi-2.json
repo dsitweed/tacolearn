@@ -1,0 +1,1686 @@
+{
+  "id": "mogi-2",
+  "bookId": "dokkai-kouryaku-n1",
+  "title": "第2回",
+  "page": "167-182",
+  "items": [
+    {
+      "id": "mondai1-1",
+      "label": "問題1 (1)",
+      "passage": [
+        {
+          "jp": "　盆暮※は、日本では贈物の季節である。",
+          "vi": "Dịp bon và cuối năm là mùa tặng quà ở Nhật."
+        },
+        {
+          "jp": "私も人並に、お世話になった方々に、毎年心ばかりの品物をお贈りするが、いつでも妻と二人で、あの方にはこれ、この方にはそれと、念入りに選んで贈るものを決めることにしている。",
+          "vi": "Tôi cũng như mọi người, hằng năm đều gửi chút quà nhỏ tỏ lòng thành tới những người đã giúp đỡ mình, và lúc nào cũng cùng vợ chọn thật kỹ, người này thì món này, người kia thì món kia, rồi mới quyết định quà tặng."
+        },
+        {
+          "jp": "　その品選びの基準は、まず原則として「食べ物」であること。",
+          "vi": "Tiêu chuẩn chọn quà, trước hết về nguyên tắc là phải là đồ ăn."
+        },
+        {
+          "jp": "食べ物は後に残らないので、潔い感じがするからである。",
+          "vi": "Bởi đồ ăn thì không để lại gì về sau, nên cho cảm giác gọn gàng, dứt khoát."
+        },
+        {
+          "jp": "　で、その食べ物で、何を贈るかということは極めて単純な原理で決める。",
+          "vi": "Rồi trong số đồ ăn đó, việc tặng món gì thì tôi quyết theo một nguyên lý cực kỳ đơn giản."
+        },
+        {
+          "jp": "自分で食べてみたいなぁ、うまそうだなぁ、と思うような物、ということ、これに尽きるのである。",
+          "vi": "Đó là món mà chính mình cũng muốn thử ăn, thấy chắc là ngon, chỉ có vậy thôi."
+        }
+      ],
+      "source": "（林望『テーブルの雲』新潮社刊）",
+      "notes": [
+        {
+          "no": 1,
+          "jp": "盆暮（ぼんくれ）：お盆（7月または8月の15日頃）と年末",
+          "vi": "dịp Obon, khoảng ngày 15 tháng 7 hoặc tháng 8, và dịp cuối năm"
+        }
+      ],
+      "questions": [
+        {
+          "label": "1",
+          "jp": "筆者が贈り物を決めるときの基準はどれか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "食べ物は後に残らないので、できるだけ避けること",
+              "vi": "vì đồ ăn không để lại gì về sau nên tránh tặng đồ ăn nếu có thể"
+            },
+            {
+              "no": 2,
+              "jp": "自分でも食べてみたいと思える物であること",
+              "vi": "phải là món mà chính mình cũng muốn thử ăn"
+            },
+            {
+              "no": 3,
+              "jp": "送る相手それぞれの好みの食べ物であること",
+              "vi": "phải là món ăn đúng sở thích của từng người nhận"
+            },
+            {
+              "no": 4,
+              "jp": "妻と相談をして、意見を一致させること",
+              "vi": "phải bàn với vợ để hai người thống nhất ý kiến"
+            }
+          ],
+          "answer": 2,
+          "explanationVi": "Câu cuối bài nói rõ tiêu chuẩn: 「自分で食べてみたいなぁ、うまそうだなぁ、と思うような物、ということ、これに尽きるのである」, tức chỉ gói lại ở chỗ đó là món chính mình cũng muốn ăn, nên đáp án là 2. Lựa chọn 1 hiểu ngược, vì việc 「後に残らない」 lại là lý do tác giả CHỌN đồ ăn. Lựa chọn 3 sai vì bài không nói tới sở thích của người nhận, còn lựa chọn 4 chỉ nói tới việc cùng vợ chọn quà, đó là cách làm chứ không phải tiêu chuẩn chọn món."
+        }
+      ]
+    },
+    {
+      "id": "mondai1-2",
+      "label": "問題1 (2)",
+      "passage": [
+        {
+          "jp": "　僕は、子どものとき何か悪いことをしたら、「もう善悪をわきまえられる※1年頃じゃないの？」と親に言われ、よく叱られたものだ。",
+          "vi": "Hồi nhỏ, mỗi khi tôi làm điều gì xấu, bố mẹ thường nói 「もう善悪をわきまえられる年頃じゃないの？」, nghĩa là con đã đến tuổi phân biệt được đúng sai rồi mà, rồi mắng tôi."
+        },
+        {
+          "jp": "これは、子どもが「悪いことを悪いと知っていながら」やってしまったことを問題にしている。",
+          "vi": "Câu đó lấy việc đứa trẻ đã biết điều xấu là xấu mà vẫn cứ làm ra làm vấn đề."
+        },
+        {
+          "jp": "つまり「もう何が善くて何がいけないかはよくわかっているはずなのに、なぜ悪いことをするの？」ということを言っているのだ、若干※2回りくどい※3表現で。",
+          "vi": "Nói cách khác, bố mẹ đang nói rằng con hẳn đã hiểu rõ cái gì tốt cái gì không được làm, vậy sao lại làm điều xấu, chỉ là nói theo lối hơi vòng vo."
+        },
+        {
+          "jp": "善と悪の両方の選択肢が出てきたとき、いけないほうではなく、善いほうをちゃんと選択するんだよ、という親の期待が感じられる。",
+          "vi": "Ở đó cảm nhận được mong đợi của bố mẹ rằng khi cả lựa chọn tốt và lựa chọn xấu cùng hiện ra thì hãy chọn cho đúng phía tốt, chứ không phải phía không được làm."
+        }
+      ],
+      "source": "（トニー・ラズロ『トニー流 幸せを栽培する方法』SBクリエイティブによる）",
+      "notes": [
+        {
+          "no": 1,
+          "jp": "わきまえる：物事の違いを見分ける、区別する",
+          "vi": "nhận ra sự khác nhau giữa các việc, phân biệt"
+        },
+        {
+          "no": 2,
+          "jp": "若干（じゃっかん）：少し",
+          "vi": "một chút"
+        },
+        {
+          "no": 3,
+          "jp": "回りくどい（まわりくどい）：直接的ではない",
+          "vi": "không trực tiếp, vòng vo"
+        }
+      ],
+      "questions": [
+        {
+          "label": "2",
+          "jp": "筆者の親が子どもに最も言いたいことはどれか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "善悪をわきまえなさい",
+              "vi": "hãy phân biệt đúng sai"
+            },
+            {
+              "no": 2,
+              "jp": "悪とは何か考えなさい",
+              "vi": "hãy nghĩ xem cái xấu là gì"
+            },
+            {
+              "no": 3,
+              "jp": "なぜ悪いか考えなさい",
+              "vi": "hãy nghĩ xem vì sao điều đó là xấu"
+            },
+            {
+              "no": 4,
+              "jp": "善いほうを選びなさい",
+              "vi": "hãy chọn phía tốt"
+            }
+          ],
+          "answer": 4,
+          "explanationVi": "Câu cuối bài là chỗ tác giả tổng kết ý của bố mẹ: 「善と悪の両方の選択肢が出てきたとき、いけないほうではなく、善いほうをちゃんと選択するんだよ、という親の期待が感じられる」, nên điều bố mẹ muốn nói nhất là hãy chọn phía tốt. Đáp án là 4. Lựa chọn 1 sai vì bài đã nêu tiền đề là đứa trẻ 「悪いことを悪いと知っていながら」, tức việc phân biệt đúng sai thì em đã làm được rồi. Lựa chọn 2 và 3 nói tới việc suy nghĩ về bản chất cái xấu, bài đọc không đề cập."
+        }
+      ]
+    },
+    {
+      "id": "mondai1-3",
+      "label": "問題1 (3)",
+      "passage": [
+        {
+          "jp": "　三十代の頃、ある雑誌に「幼少時に読んでもっとも影響された本を再読し感想を書け」という原稿を依頼された。",
+          "vi": "Hồi ngoài ba mươi, một tạp chí đặt tôi viết bài với yêu cầu đọc lại cuốn sách đã ảnh hưởng tới mình nhất khi còn nhỏ rồi viết cảm nhận."
+        },
+        {
+          "jp": "『クオレ※1』を取り出し読み直してみた。",
+          "vi": "Tôi lấy cuốn 『クオレ』 ra và thử đọc lại."
+        },
+        {
+          "jp": "さほど感動しなかった。",
+          "vi": "Tôi không thấy xúc động bao nhiêu."
+        },
+        {
+          "jp": "私はこの時、「小学生の時に読んでおいてよかった」とつくづく※2思った。",
+          "vi": "Lúc đó tôi thấm thía nghĩ rằng may mà mình đã đọc nó từ hồi tiểu học."
+        },
+        {
+          "jp": "　しばらく前のことだが、少年少女世界文学全集といったシリーズの広告に、「<u>早く読まないと大人になっちゃう</u>」という文句が添えてありほとほと※3感心したことがある。",
+          "vi": "Đã lâu trước đây, tôi từng vô cùng tâm đắc khi thấy quảng cáo cho bộ sách kiểu tuyển tập văn học thế giới cho thiếu nhi có kèm dòng chữ rằng không đọc sớm là thành người lớn mất."
+        },
+        {
+          "jp": "読むべき本を読むべき時に読む、というのが重要で、この時を逸し※4大人になってからではもう遅い。",
+          "vi": "Điều quan trọng là đọc cuốn sách nên đọc vào đúng lúc nên đọc, bỏ qua thời điểm ấy rồi tới khi thành người lớn thì đã muộn."
+        },
+        {
+          "jp": "情緒を養ううえで、小中学生の頃までの読書がいかに大切かということである。",
+          "vi": "Nghĩa là việc đọc sách cho tới thời tiểu học và trung học cơ sở quan trọng đến thế nào trong việc nuôi dưỡng tâm hồn, tình cảm."
+        }
+      ],
+      "source": "（藤原正彦『祖国とは国語』新潮文庫刊）",
+      "notes": [
+        {
+          "no": 1,
+          "jp": "クオレ：イタリアの小説家デ・アミーチスの児童小説",
+          "vi": "tiểu thuyết thiếu nhi của nhà văn Ý De Amicis"
+        },
+        {
+          "no": 2,
+          "jp": "つくづく：深く",
+          "vi": "sâu sắc, thấm thía"
+        },
+        {
+          "no": 3,
+          "jp": "ほとほと：とても",
+          "vi": "rất, vô cùng"
+        },
+        {
+          "no": 4,
+          "jp": "逸し（いっし）",
+          "vi": "bỏ mất, để trôi qua"
+        }
+      ],
+      "questions": [
+        {
+          "label": "3",
+          "jp": "「<u>早く読まないと大人になっちゃう</u>」とは、どういうことが言いたいのか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "子どもの成長は早いので、やりたいことは早くやらなければならないということ",
+              "vi": "rằng trẻ con lớn nhanh nên việc gì muốn làm thì phải làm sớm"
+            },
+            {
+              "no": 2,
+              "jp": "子どもの時から本を読んで、早く読書の習慣をつけたほうがいいということ",
+              "vi": "rằng nên đọc sách từ nhỏ để sớm tạo được thói quen đọc sách"
+            },
+            {
+              "no": 3,
+              "jp": "読書は子どもの時にこそするべきで、大人になってから始めても遅いということ",
+              "vi": "rằng đọc sách phải làm chính vào lúc còn nhỏ, tới khi thành người lớn mới bắt đầu thì đã muộn"
+            },
+            {
+              "no": 4,
+              "jp": "大人になってから読むよりも子どもの時に読んだほうがいい本があるということ",
+              "vi": "rằng có những cuốn sách đọc lúc còn nhỏ thì tốt hơn là đọc khi đã thành người lớn"
+            }
+          ],
+          "answer": 4,
+          "explanationVi": "Trải nghiệm tác giả kể ngay trước đó là chỗ then chốt: đọc lại 『クオレ』 lúc ngoài ba mươi thì 「さほど感動しなかった」, và ông nghĩ 「小学生の時に読んでおいてよかった」. Cùng một cuốn sách mà đọc lúc nhỏ mới thấm, nên câu quảng cáo muốn nói có những cuốn nên đọc khi còn là trẻ con. Đáp án là 4. Lựa chọn 3 nói về việc đọc sách nói chung, mở rộng quá xa so với ý là có những cuốn sách như vậy. Lựa chọn 2 đổi trọng tâm sang thói quen đọc sách, còn lựa chọn 1 nói chung về mọi việc muốn làm, cả hai đều không phải điều bài đọc nêu."
+        }
+      ]
+    },
+    {
+      "id": "mondai1-4",
+      "label": "問題1 (4)",
+      "passage": [
+        {
+          "jp": "　震災直後、ネット上で「<u>スラックティビズム</u>」という言葉が注目を集めた。",
+          "vi": "Ngay sau thảm họa động đất, từ 「スラックティビズム」 đã thu hút sự chú ý trên mạng."
+        },
+        {
+          "jp": "この言葉は、「slacker（怠け者）」と「activism（社会運動）」とを合わせたもの。",
+          "vi": "Từ này là sự kết hợp của 「slacker」, nghĩa là kẻ lười nhác, với 「activism」, nghĩa là hoạt động xã hội."
+        },
+        {
+          "jp": "「社会のために」と叫びつつ、まったく効果が見込めない自己満足的なアクションで終わらせてしまう者に対し、否定的な意味で用いられる。",
+          "vi": "Nó được dùng với nghĩa phủ định để chỉ những người vừa hô hào là vì xã hội, vừa chỉ dừng lại ở những hành động tự thỏa mãn mà hoàn toàn không mong có hiệu quả gì."
+        },
+        {
+          "jp": "　例えば、物資が足りず流通も滞っている被災地に、宅配便で折り鶴を送るという行為。",
+          "vi": "Chẳng hạn hành vi gửi sếu giấy bằng dịch vụ chuyển phát tới vùng bị thiên tai đang thiếu hàng hóa và giao thông vận chuyển thì tắc nghẽn."
+        },
+        {
+          "jp": "（中略）いくら善意に基づいたものであっても、何の役にも立たなければ意味が無い。",
+          "vi": "Dù xuất phát từ thiện ý đến đâu, nếu không giúp được gì thì cũng vô nghĩa."
+        },
+        {
+          "jp": "中には逆に、支援の足を引っ張る※1ケースもある。",
+          "vi": "Trong đó, ngược lại, cũng có trường hợp còn gây trở ngại cho việc cứu trợ."
+        },
+        {
+          "jp": "こうした「ダメ支援」や「支援呼びかけ流言※2」を揶揄する※3ために、先の言葉が使われたというわけだ。",
+          "vi": "Chính để châm chọc những kiểu cứu trợ vô ích và những tin đồn kêu gọi cứu trợ như vậy mà từ nói trên đã được dùng."
+        }
+      ],
+      "source": "（荻上チキ「Web空間」読売新聞2011年10月31日による）",
+      "notes": [
+        {
+          "no": 1,
+          "jp": "足を引っ張る（あしをひっぱる）：じゃまする",
+          "vi": "gây trở ngại, cản trở"
+        },
+        {
+          "no": 2,
+          "jp": "流言（りゅうげん）：根拠のないうわさ",
+          "vi": "tin đồn không có căn cứ"
+        },
+        {
+          "no": 3,
+          "jp": "揶揄する（やゆする）：からかう",
+          "vi": "châm chọc, trêu"
+        }
+      ],
+      "questions": [
+        {
+          "label": "4",
+          "jp": "「<u>スラックティビズム</u>」とは、どういうことか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "災害時であっても、怠けていて何も支援をしないこと",
+              "vi": "việc ngay cả khi có thiên tai vẫn lười nhác, không cứu trợ gì cả"
+            },
+            {
+              "no": 2,
+              "jp": "災害に対する支援を、役に立たないものとして否定的にとらえること",
+              "vi": "việc nhìn nhận phủ định rằng cứu trợ thiên tai là chuyện vô ích"
+            },
+            {
+              "no": 3,
+              "jp": "役に立っていないのに、自分ではよい支援をしたつもりになっていること",
+              "vi": "việc không giúp được gì mà bản thân lại tưởng mình đã cứu trợ tốt"
+            },
+            {
+              "no": 4,
+              "jp": "行った支援に対し、被災者だけでなく自分も満足していること",
+              "vi": "việc với hành động cứu trợ đã làm, không chỉ người bị thiên tai mà bản thân cũng thấy thỏa mãn"
+            }
+          ],
+          "answer": 3,
+          "explanationVi": "Bài đọc định nghĩa từ này dùng cho người 「「社会のために」と叫びつつ、まったく効果が見込めない自己満足的なアクションで終わらせてしまう者」, và ví dụ là gửi sếu giấy tới vùng thiên tai đang thiếu hàng hóa. Tức là hành động chẳng giúp được gì nhưng người làm lại tự cho là mình đã cứu trợ tốt, nên đáp án là 3. Lựa chọn 1 sai vì đối tượng bị châm chọc là người có hành động, không phải người không làm gì. Lựa chọn 2 hiểu lệch: cái bị nhìn nhận phủ định là kiểu cứu trợ vô ích, chứ không phải việc cứu trợ nói chung. Lựa chọn 4 sai vì bài nhấn mạnh 「自己満足的」, tức chỉ có bản thân thỏa mãn."
+        }
+      ]
+    },
+    {
+      "id": "mondai2-1",
+      "label": "問題2 (1)",
+      "passage": [
+        {
+          "jp": "　大学を卒業して、関西を離れ、遠く静岡で働く日々が始まったとき、ふとした拍子※1に関西のにおいを感じることができると、無性に※2うれしかった。",
+          "vi": "Khi tốt nghiệp đại học, rời vùng Kansai và bắt đầu những ngày làm việc ở Shizuoka xa xôi, mỗi lần tình cờ cảm nhận được hơi hướng Kansai là tôi vui không sao tả được."
+        },
+        {
+          "jp": "　それはたとえば、独身寮の同僚の部屋で、彼が使うテレビのリモコンを見て、「<u>わ、自分といっしょ</u>」などと気づくときである。",
+          "vi": "Chẳng hạn đó là lúc ở phòng của anh đồng nghiệp trong ký túc xá độc thân, tôi nhìn cái điều khiển tivi anh dùng rồi nhận ra: ồ, giống mình quá."
+        },
+        {
+          "jp": "　同僚のリモコンは、チャンネルを示す数字ボタンのうち「2、4、6、8、10、12」の印字が、ほとんど消えかかっていた。",
+          "vi": "Trên điều khiển của anh đồng nghiệp, trong các nút số chỉ kênh thì chữ in ở các nút 2, 4, 6, 8, 10, 12 gần như đã mờ hết."
+        },
+        {
+          "jp": "　これはリモコンの持ち主に関する二つの事実を端的に※3示している。",
+          "vi": "Điều đó cho thấy rõ hai sự thật về chủ của cái điều khiển ấy."
+        },
+        {
+          "jp": "ひとつは、長らく関西圏に住んでいたこと。",
+          "vi": "Một là anh ấy đã sống lâu ở vùng Kansai."
+        },
+        {
+          "jp": "もうひとつは相当にザッピング※4を好む性格である、ということだ。",
+          "vi": "Hai là anh ấy thuộc kiểu người khá thích chuyển kênh liên tục."
+        },
+        {
+          "jp": "　ご存じのとおり、テレビのチャンネルというのは、地域によって異なる。",
+          "vi": "Như mọi người đã biết, số kênh tivi khác nhau tùy theo vùng."
+        },
+        {
+          "jp": "「2、4、6、8、10、12」のボタンの数字がすり切れているのは、関西圏で電波を受信していたということにほかならない。",
+          "vi": "Việc số trên các nút 2, 4, 6, 8, 10, 12 bị mài mòn không gì khác chính là dấu hiệu người đó từng bắt sóng ở vùng Kansai."
+        },
+        {
+          "jp": "かくいう私のリモコンも、主要チャンネル「2、4、6、8、10、12」の数字が、その上を幾度※5となく通過していった右手親指との摩擦により、すっかり薄れてしまっていた。",
+          "vi": "Chính cái điều khiển của tôi cũng vậy, số của các kênh chính 2, 4, 6, 8, 10, 12 đã mờ hẳn đi vì bị ngón cái tay phải đi qua không biết bao nhiêu lần chà vào."
+        },
+        {
+          "jp": "その風景は、私には関西の名残※6そのものだったのだ。",
+          "vi": "Với tôi, hình ảnh đó chính là dấu vết còn lại của Kansai."
+        },
+        {
+          "jp": "　職を辞し、小説家になるべく東京に引っ越しても、この「2、4、6、8、10、12」の呪縛※7からなかなか逃れられなかった。",
+          "vi": "Ngay cả khi tôi bỏ việc, chuyển lên Tokyo để trở thành nhà văn, tôi vẫn khó mà thoát ra khỏi sự ràng buộc của dãy số 2, 4, 6, 8, 10, 12 ấy."
+        },
+        {
+          "jp": "つまり、（　　　　）をさっぱり覚えられなかった。",
+          "vi": "Nói cách khác, tôi hoàn toàn không nhớ được （　　　　）."
+        }
+      ],
+      "source": "（万城目学『ザ・万遊記』集英社による）",
+      "notes": [
+        {
+          "no": 1,
+          "jp": "拍子（ひょうし）",
+          "vi": "nhịp, dịp, khoảnh khắc"
+        },
+        {
+          "no": 2,
+          "jp": "無性に（むしょうに）：とても",
+          "vi": "rất, không sao tả được"
+        },
+        {
+          "no": 3,
+          "jp": "端的に（たんてきに）：はっきりと",
+          "vi": "rõ ràng"
+        },
+        {
+          "no": 4,
+          "jp": "ザッピング：テレビを見るとき、CMや番組の途中でリモコンを使って、次々にチャンネルを変えること",
+          "vi": "việc khi xem tivi thì dùng điều khiển để chuyển kênh liên tục giữa lúc có quảng cáo hay giữa chương trình"
+        },
+        {
+          "no": 5,
+          "jp": "幾度（いくど）",
+          "vi": "bao nhiêu lần"
+        },
+        {
+          "no": 6,
+          "jp": "名残（なごり）",
+          "vi": "dấu vết còn lại"
+        },
+        {
+          "no": 7,
+          "jp": "呪縛（じゅばく）：心理的な強制によって、人の自由を奪うこと",
+          "vi": "việc tước đi sự tự do của con người bằng sự cưỡng chế về mặt tâm lý"
+        }
+      ],
+      "questions": [
+        {
+          "label": "5",
+          "jp": "「<u>わ、自分といっしょ</u>」とあるが、何がいっしょなのか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "テレビのメーカー",
+              "vi": "hãng sản xuất tivi"
+            },
+            {
+              "no": 2,
+              "jp": "テレビのリモコンの形",
+              "vi": "hình dạng của điều khiển tivi"
+            },
+            {
+              "no": 3,
+              "jp": "テレビのリモコンの使い方",
+              "vi": "cách dùng điều khiển tivi"
+            },
+            {
+              "no": 4,
+              "jp": "テレビのリモコンの数字の並び方",
+              "vi": "cách sắp xếp các số trên điều khiển tivi"
+            }
+          ],
+          "answer": 3,
+          "explanationVi": "Chỗ tác giả thấy giống mình là các nút 「2、4、6、8、10、12」 trên điều khiển của đồng nghiệp 「ほとんど消えかかっていた」, và điều khiển của chính tác giả cũng 「右手親指との摩擦により、すっかり薄れてしまっていた」. Nút mờ đi là dấu vết của việc bấm, tức là cách dùng điều khiển giống nhau, nên đáp án là 3. Lựa chọn 4 sai vì cách sắp số trên mọi điều khiển đều như nhau, không có gì để nhận ra là giống mình. Lựa chọn 1 và 2 nói về hãng và hình dạng máy, bài đọc không nhắc tới."
+        },
+        {
+          "label": "6",
+          "jp": "同僚のリモコンから、どんなことがわかるか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "どこでテレビを買ったか",
+              "vi": "đã mua tivi ở đâu"
+            },
+            {
+              "no": 2,
+              "jp": "どんなテレビ番組が好きか",
+              "vi": "thích chương trình tivi kiểu nào"
+            },
+            {
+              "no": 3,
+              "jp": "どこのメーカーのテレビか",
+              "vi": "là tivi của hãng nào"
+            },
+            {
+              "no": 4,
+              "jp": "どこでテレビを見ていたか",
+              "vi": "đã xem tivi ở đâu"
+            }
+          ],
+          "answer": 4,
+          "explanationVi": "Bài đọc nêu hai sự thật mà cái điều khiển cho thấy, trong đó có 「長らく関西圏に住んでいたこと」, và giải thích 「「2、4、6、8、10、12」のボタンの数字がすり切れているのは、関西圏で電波を受信していたということにほかならない」. Vậy từ điều khiển biết được người đó từng xem tivi ở đâu, đáp án là 4. Lựa chọn 2 sai vì sự thật thứ hai chỉ là tính cách thích chuyển kênh, không phải thích chương trình nào. Lựa chọn 1 và 3 không liên quan tới các nút bị mài mòn."
+        },
+        {
+          "label": "7",
+          "jp": "（　　　　）に入る適当なものはどれか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "関西のチャンネル配置",
+              "vi": "cách bố trí kênh của Kansai"
+            },
+            {
+              "no": 2,
+              "jp": "東京のチャンネル配置",
+              "vi": "cách bố trí kênh của Tokyo"
+            },
+            {
+              "no": 3,
+              "jp": "関西のテレビ局の名前",
+              "vi": "tên các đài tivi ở Kansai"
+            },
+            {
+              "no": 4,
+              "jp": "東京のテレビ局の名前",
+              "vi": "tên các đài tivi ở Tokyo"
+            }
+          ],
+          "answer": 2,
+          "explanationVi": "Câu ngay trước chỗ trống nói dù đã chuyển lên Tokyo, tác giả vẫn 「この「2、4、6、8、10、12」の呪縛からなかなか逃れられなかった」, mà dãy số đó là của Kansai. Bị dãy số Kansai ràng buộc thì cái không nhớ được phải là cách bố trí kênh ở Tokyo, nên đáp án là 2. Lựa chọn 1 hiểu ngược vì kênh Kansai chính là cái tác giả đã quen. Lựa chọn 3 và 4 nói tới tên đài, còn bài đọc chỉ bàn tới số kênh."
+        }
+      ]
+    },
+    {
+      "id": "mondai2-2",
+      "label": "問題2 (2)",
+      "passage": [
+        {
+          "jp": "　ほめることは人を育成するときの大切な要素である。",
+          "vi": "Khen ngợi là một yếu tố quan trọng khi đào tạo con người."
+        },
+        {
+          "jp": "しかし同時に叱ることも人づくりに欠かせない要素である。",
+          "vi": "Nhưng đồng thời, mắng cũng là yếu tố không thể thiếu trong việc gây dựng con người."
+        },
+        {
+          "jp": "　しかし、ときに<u>これ</u>をやらない人がいる。",
+          "vi": "Thế nhưng đôi khi có những người không làm việc này."
+        },
+        {
+          "jp": "明らかにまずいことをしても何も言わない。",
+          "vi": "Cấp dưới làm điều rõ ràng là không được mà họ không nói gì."
+        },
+        {
+          "jp": "叱ることがないまま部下を放任してしまう人が少なくないのである。",
+          "vi": "Không ít người cứ để cấp dưới mặc sức mà không hề mắng."
+        },
+        {
+          "jp": "　なぜ注意することができないのか。",
+          "vi": "Vì sao họ không nhắc nhở được?"
+        },
+        {
+          "jp": "それは、指導する立場にある人に、相手に信頼されていないという潜在的な意識があるためだ。",
+          "vi": "Đó là vì trong người ở vị trí chỉ dẫn có một ý thức tiềm ẩn rằng mình không được đối phương tin tưởng."
+        },
+        {
+          "jp": "叱ることで相手の誤解や反感を買うのではないか。",
+          "vi": "Họ lo rằng mắng thì sẽ khiến đối phương hiểu sai hoặc phản ứng bất bình."
+        },
+        {
+          "jp": "そうした思いが叱ることを躊躇させる※1のである。",
+          "vi": "Chính suy nghĩ như vậy làm họ chần chừ không mắng."
+        },
+        {
+          "jp": "　これでは部下はたまらない。",
+          "vi": "Như thế thì cấp dưới không chịu được."
+        },
+        {
+          "jp": "叱られないために、自分の誤りに気づかないし、不健全な考えや行動が常習化してしまう。",
+          "vi": "Vì không bị mắng nên họ không nhận ra sai sót của mình, và những suy nghĩ, hành động không lành mạnh trở thành thói quen."
+        },
+        {
+          "jp": "組織の規律が乱れ良心的なメンバーが迷惑し、それを許す上司に対する不快感を持つ。",
+          "vi": "Kỷ luật của tổ chức trở nên rối loạn, những thành viên có lương tâm bị ảnh hưởng và mang cảm giác bất bình với người cấp trên đã dung thứ cho tình trạng đó."
+        },
+        {
+          "jp": "　指導的な立場に立つ人は、まずいと思ったことがあればはっきり注意し、あるいは叱る。",
+          "vi": "Người ở vị trí lãnh đạo, nếu thấy có điều gì không được thì phải nhắc nhở rõ ràng, hoặc mắng."
+        },
+        {
+          "jp": "それが指導者としての当然の責務※2である。",
+          "vi": "Đó là bổn phận đương nhiên của một người lãnh đạo."
+        },
+        {
+          "jp": "　もっとも、仕事上の注意の仕方は、その結果が良ければほめ、悪ければ注意するというほど簡単なことではない。",
+          "vi": "Tuy nhiên, cách nhắc nhở trong công việc không đơn giản đến mức kết quả tốt thì khen, kết quả xấu thì nhắc."
+        },
+        {
+          "jp": "自分がまずいことをしたと思って心理的にまいっている人を追い込むのはまずい。",
+          "vi": "Dồn ép một người đang thấy mình làm sai và tinh thần đang suy sụp là không nên."
+        },
+        {
+          "jp": "その場合はむしろ慰めて再起を求めるのが正しい。",
+          "vi": "Trường hợp đó thì đúng hơn là nên an ủi và mong họ gượng dậy."
+        },
+        {
+          "jp": "逆に成功したとしてもそれが全部自分の力で達成できたような顔をしているときには、客観的な評価や注意を与えるべきである。",
+          "vi": "Ngược lại, khi một người thành công nhưng lại tỏ vẻ như tất cả đều nhờ sức mình mà đạt được, thì nên đưa ra đánh giá khách quan và lời nhắc nhở."
+        }
+      ],
+      "source": "（畠山芳雄『基本は無敵 ぶれない軸をつくる本物の仕事力』日本能率協会マネジメントセンターによる）",
+      "notes": [
+        {
+          "no": 1,
+          "jp": "躊躇（ちゅうちょ）する：あれこれ迷ってなかなかできない",
+          "vi": "do dự hết cái này cái kia nên mãi không làm được"
+        },
+        {
+          "no": 2,
+          "jp": "責務（せきむ）：責任としてしなければならないこと",
+          "vi": "việc phải làm với tư cách là trách nhiệm của mình"
+        }
+      ],
+      "questions": [
+        {
+          "label": "8",
+          "jp": "「<u>これ</u>」は何をさしているか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "ほめること",
+              "vi": "việc khen ngợi"
+            },
+            {
+              "no": 2,
+              "jp": "叱ること",
+              "vi": "việc mắng"
+            },
+            {
+              "no": 3,
+              "jp": "人づくり",
+              "vi": "việc gây dựng con người"
+            },
+            {
+              "no": 4,
+              "jp": "まずいこと",
+              "vi": "điều không được làm"
+            }
+          ],
+          "answer": 2,
+          "explanationVi": "「これ」 chỉ nội dung được nói ở câu ngay trước, mà câu đó là 「叱ることも人づくりに欠かせない要素である」. Thêm nữa, hai câu tiếp sau giải thích rõ: 「明らかにまずいことをしても何も言わない」 và 「叱ることがないまま部下を放任してしまう」, nên 「これ」 chỉ việc mắng. Đáp án là 2. Lựa chọn 1 sai vì việc khen thì bài không nói là có người không làm; lựa chọn 3 là mục đích lớn hơn chứ không phải hành động cụ thể."
+        },
+        {
+          "label": "9",
+          "jp": "上司が部下を叱らないことの問題点として<u>合っていないもの</u>はどれか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "叱らなかった部下の誤解や反感を買ってしまうこと",
+              "vi": "việc bị người cấp dưới không bị mắng hiểu sai và phản ứng bất bình"
+            },
+            {
+              "no": 2,
+              "jp": "叱られなかったために、不健全な考えや行動が常習化してしまうこと",
+              "vi": "việc vì không bị mắng nên suy nghĩ và hành động không lành mạnh thành thói quen"
+            },
+            {
+              "no": 3,
+              "jp": "組織の規律が乱れ、良心的な部下が迷惑してしまうこと",
+              "vi": "việc kỷ luật tổ chức rối loạn và những cấp dưới có lương tâm bị ảnh hưởng"
+            },
+            {
+              "no": 4,
+              "jp": "組織の規律の乱れを許す上司に対して、不快感が生まれてしまうこと",
+              "vi": "việc nảy sinh cảm giác bất bình với người cấp trên dung thứ cho sự rối loạn kỷ luật"
+            }
+          ],
+          "answer": 1,
+          "explanationVi": "Các hậu quả của việc không mắng được liệt kê ở đoạn 「これでは部下はたまらない」: 「不健全な考えや行動が常習化してしまう」, 「組織の規律が乱れ良心的なメンバーが迷惑し、それを許す上司に対する不快感を持つ」, tức đúng với lựa chọn 2, 3, 4. Còn 「叱ることで相手の誤解や反感を買うのではないか」 là điều cấp trên LO SỢ nên mới không mắng, chứ không phải hậu quả của việc không mắng. Vậy phương án không khớp là 1."
+        },
+        {
+          "label": "10",
+          "jp": "本文の内容と合っているものはどれか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "人づくりには、ほめることより叱ることのほうが大切な要素である",
+              "vi": "trong việc gây dựng con người, mắng là yếu tố quan trọng hơn khen"
+            },
+            {
+              "no": 2,
+              "jp": "注意したり、叱ったりすると、相手の信頼を失うことがある",
+              "vi": "nhắc nhở hay mắng thì có lúc sẽ mất lòng tin của đối phương"
+            },
+            {
+              "no": 3,
+              "jp": "仕事上は、結果が良ければほめ、悪ければ注意することが重要である",
+              "vi": "trong công việc, điều quan trọng là kết quả tốt thì khen, xấu thì nhắc nhở"
+            },
+            {
+              "no": 4,
+              "jp": "自分が失敗したことで心理的にまいっている人は叱らないほうがいい",
+              "vi": "người đang suy sụp tinh thần vì thất bại của mình thì không nên mắng"
+            }
+          ],
+          "answer": 4,
+          "explanationVi": "Đoạn cuối viết 「自分がまずいことをしたと思って心理的にまいっている人を追い込むのはまずい。その場合はむしろ慰めて再起を求めるのが正しい」, khớp đúng với lựa chọn 4, nên đáp án là 4. Lựa chọn 1 sai vì bài xếp khen và mắng ngang nhau, đều là yếu tố cần thiết. Lựa chọn 2 sai vì việc sợ mất lòng tin chỉ là ý thức tiềm ẩn của cấp trên, không phải kết luận của tác giả. Lựa chọn 3 trái với câu 「その結果が良ければほめ、悪ければ注意するというほど簡単なことではない」."
+        }
+      ]
+    },
+    {
+      "id": "mondai2-3",
+      "label": "問題2 (3)",
+      "passage": [
+        {
+          "jp": "　似たような動作でも、将棋※1は「指す」、囲碁※1は「打つ」と表します。",
+          "vi": "Dù là động tác tương tự nhau, với shogi thì nói là 「指す」, còn với vây kỳ thì nói là 「打つ」."
+        },
+        {
+          "jp": "小鳥が鳴くのは「さえずる」ですが、犬は「ほえる」、馬は「いななく」です。",
+          "vi": "Chim nhỏ kêu thì dùng 「さえずる」, còn chó thì 「ほえる」, ngựa thì 「いななく」."
+        },
+        {
+          "jp": "「将棋を打つ」や「馬がさえずる」とは言いません。",
+          "vi": "Người ta không nói 「将棋を打つ」 hay 「馬がさえずる」."
+        },
+        {
+          "jp": "結びつく言葉が決まっていて、意味が同じだからといって、入れ替えられない関係にあるのです。",
+          "vi": "Từ nào đi với từ nào đã được định sẵn, nên dù nghĩa có giống nhau thì cũng không thể thay thế lẫn nhau."
+        },
+        {
+          "jp": "結びつきがおかしいと、日本語として不自然に聞こえます。",
+          "vi": "Nếu kết hợp sai thì nghe sẽ không tự nhiên trong tiếng Nhật."
+        },
+        {
+          "jp": "　<u>地域によって、結びつく言葉が違う場合もあります</u>。",
+          "vi": "Cũng có trường hợp từ đi kèm khác nhau tùy theo vùng."
+        },
+        {
+          "jp": "「パーマ※2」は、主に関東では「かける」、関西では「あてる」と言うようです。",
+          "vi": "Với 「パーマ」, tức uốn tóc, thì ở vùng Kanto người ta chủ yếu nói 「かける」, còn ở Kansai lại nói 「あてる」."
+        },
+        {
+          "jp": "　ご飯をお茶わんに入れるのは、古くは「盛る」だったのが、「よそう」の言い方が生まれ、それが交ざって「よそる」になりました。",
+          "vi": "Việc cho cơm vào bát, ngày xưa là 「盛る」, rồi cách nói 「よそう」 xuất hiện, và hai cách đó trộn vào nhau thành 「よそる」."
+        },
+        {
+          "jp": "あなたのおうちではどれを使っているでしょうか。",
+          "vi": "Nhà bạn đang dùng cách nói nào?"
+        },
+        {
+          "jp": "　少し前までは、テレビのチャンネルを替えるのを「回す」と表現していました。",
+          "vi": "Cho tới cách đây không lâu, việc chuyển kênh tivi được diễn đạt bằng 「回す」, tức là quay."
+        },
+        {
+          "jp": "回転するつまみで操作したからですが、押しボタン式になって、「回す」はそぐわない※3ため、今は「替える」と言う人が多いと思います。",
+          "vi": "Đó là vì hồi ấy người ta điều khiển bằng núm xoay, nhưng khi đã thành kiểu bấm nút thì 「回す」 không còn phù hợp, nên tôi nghĩ giờ đây nhiều người nói 「替える」."
+        },
+        {
+          "jp": "古い言葉が消えて、新しい言葉が生まれるように、言葉どうしの結びつきも、［　　　　］。",
+          "vi": "Giống như từ cũ mất đi và từ mới sinh ra, sự kết hợp giữa các từ cũng ［　　　　］."
+        }
+      ],
+      "source": "（「なぜなに日本語101」読売新聞2012年5月9日による）",
+      "notes": [
+        {
+          "no": 1,
+          "jp": "将棋（しょうぎ）、囲碁（いご）：どちらもボードゲームの一種",
+          "vi": "cả hai đều là một loại trò chơi trên bàn cờ"
+        },
+        {
+          "no": 2,
+          "jp": "パーマ：パーマネントウェーブ（permanent wave）の略",
+          "vi": "viết tắt của permanent wave, tức uốn tóc"
+        },
+        {
+          "no": 3,
+          "jp": "そぐわない：合わない",
+          "vi": "không phù hợp"
+        }
+      ],
+      "questions": [
+        {
+          "label": "11",
+          "jp": "「<u>地域によって、結びつく言葉が違う場合もあります</u>」の例として合っているものはどれか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "ある地域では「ありがとう」を「おおきに」という",
+              "vi": "ở một vùng nào đó, 「ありがとう」 được nói thành 「おおきに」"
+            },
+            {
+              "no": 2,
+              "jp": "ある地域では「蚊にさされる」といい、別の地域では「蚊にくわれる」という",
+              "vi": "ở vùng này nói 「蚊にさされる」, ở vùng khác nói 「蚊にくわれる」"
+            },
+            {
+              "no": 3,
+              "jp": "ある地域では「疲れる」を「えらい」といい、別の地域では「こわい」という",
+              "vi": "ở vùng này 「疲れる」 được nói là 「えらい」, ở vùng khác là 「こわい」"
+            },
+            {
+              "no": 4,
+              "jp": "ある地域では「いすをなおす」は「修理する」ではなく、「片付ける」の意味で使う",
+              "vi": "ở một vùng nào đó, 「いすをなおす」 không mang nghĩa sửa mà mang nghĩa dọn đi"
+            }
+          ],
+          "answer": 2,
+          "explanationVi": "Ví dụ của chính bài đọc là 「パーマ」 đi với 「かける」 ở Kanto và với 「あてる」 ở Kansai, tức cùng một danh từ nhưng động từ kết hợp thì khác theo vùng. Lựa chọn 2 cũng vậy: cùng 「蚊に」 mà vùng này dùng 「さされる」, vùng khác dùng 「くわれる」, nên đáp án là 2. Lựa chọn 1 và 3 chỉ là chuyện một từ được thay bằng từ phương ngữ khác, không phải chuyện kết hợp giữa hai từ. Lựa chọn 4 là chuyện nghĩa của từ khác nhau theo vùng."
+        },
+        {
+          "label": "12",
+          "jp": "［　　　　］に入る適当なものはどれか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "時代にかかわらず、変化しません",
+              "vi": "không thay đổi, bất kể thời đại"
+            },
+            {
+              "no": 2,
+              "jp": "地域によって、いろいろあります",
+              "vi": "có nhiều kiểu khác nhau tùy theo vùng"
+            },
+            {
+              "no": 3,
+              "jp": "新しいものと古いものが交ざっていくでしょう",
+              "vi": "cái mới và cái cũ sẽ trộn lẫn vào nhau"
+            },
+            {
+              "no": 4,
+              "jp": "時代とともに変化していくのでしょう",
+              "vi": "sẽ thay đổi cùng với thời đại"
+            }
+          ],
+          "answer": 4,
+          "explanationVi": "Đoạn cuối kể chuyện chuyển kênh tivi: hồi dùng núm xoay thì nói 「回す」, khi thành kiểu bấm nút thì nay nhiều người nói 「替える」, tức là kết hợp từ đã đổi theo thời gian. Vế trước chỗ trống lại là 「古い言葉が消えて、新しい言葉が生まれるように」, nên chỗ trống phải nói về sự thay đổi theo thời đại. Đáp án là 4. Lựa chọn 1 trái hẳn với ví dụ vừa nêu; lựa chọn 2 là nội dung của đoạn về vùng miền, không phải ý của đoạn cuối; lựa chọn 3 chỉ đúng với riêng trường hợp 「よそる」."
+        },
+        {
+          "label": "13",
+          "jp": "本文の内容と合っているものはどれか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "同じような意味の言葉でも、言葉どうしの結びつきがおかしいと日本語として不自然になってしまう",
+              "vi": "dù là từ có nghĩa giống nhau, nếu kết hợp từ sai thì tiếng Nhật sẽ thành không tự nhiên"
+            },
+            {
+              "no": 2,
+              "jp": "「将棋を打つ」と言わないのは、その動作が囲碁の場合とまったく違うものだからである",
+              "vi": "không nói 「将棋を打つ」 là vì động tác đó hoàn toàn khác với trường hợp vây kỳ"
+            },
+            {
+              "no": 3,
+              "jp": "ご飯をお茶わんに入れるという意味の言葉は「盛る」→「よそる」→「よそう」の順に変化してきた",
+              "vi": "từ mang nghĩa cho cơm vào bát đã biến đổi theo thứ tự 「盛る」 rồi 「よそる」 rồi 「よそう」"
+            },
+            {
+              "no": 4,
+              "jp": "実際の動作と合わなくなっても言葉どうしの結びつきが不自然でなければ、そのまま残ることが多い",
+              "vi": "dù không còn khớp với động tác thực tế, nếu kết hợp từ không thấy khó nghe thì thường vẫn được giữ lại"
+            }
+          ],
+          "answer": 1,
+          "explanationVi": "Đoạn đầu nói rõ 「意味が同じだからといって、入れ替えられない関係にあるのです。結びつきがおかしいと、日本語として不自然に聞こえます」, đúng với lựa chọn 1, nên đáp án là 1. Lựa chọn 2 sai vì bài mở đầu bằng 「似たような動作でも」, tức động tác thì giống nhau. Lựa chọn 3 đảo thứ tự, bài viết là 「盛る」 rồi 「よそう」 rồi mới 「よそる」. Lựa chọn 4 trái với ví dụ 「回す」, vì khi không còn khớp với thao tác thực tế thì cách nói đã bị đổi thành 「替える」."
+        }
+      ]
+    },
+    {
+      "id": "mondai3",
+      "label": "問題3",
+      "passage": [
+        {
+          "jp": "　猫が家畜化したとされる紀元前三〇〇〇年前頃のエジプトは、現在よりずっと穏やかな気候で（猫には快適な）熱帯性草原・サバンナが広がる（ネズミの集まる）肥沃な※1穀倉地帯※2でした。",
+          "vi": "Ai Cập vào khoảng ba nghìn năm trước Công nguyên, thời điểm được cho là mèo được nuôi thành gia súc, có khí hậu ôn hòa hơn hiện nay rất nhiều, là vùng vựa lúa phì nhiêu với thảo nguyên nhiệt đới và xavan trải rộng, dễ chịu với mèo và cũng là nơi chuột tụ về."
+        },
+        {
+          "jp": "王朝文化が進展し、豊かな都市生活が営まれるようになるにつれ、猫の地位も向上しました。",
+          "vi": "Cùng với việc văn hóa vương triều phát triển và đời sống đô thị trở nên sung túc, vị thế của mèo cũng được nâng lên."
+        },
+        {
+          "jp": "真夏でも過ごしやすい日乾しレンガ※3の家。",
+          "vi": "Những ngôi nhà bằng gạch phơi nắng, ở giữa mùa hè vẫn dễ chịu."
+        },
+        {
+          "jp": "雨はほとんど降らないのに涸れる※4ことのないナイルの恵み。",
+          "vi": "Ân huệ của dòng Nile, mưa hầu như không có mà nước không bao giờ cạn."
+        },
+        {
+          "jp": "カワスズキやコイなど、豊富で美味しい川魚。",
+          "vi": "Cá sông dồi dào và ngon như cá vược sông hay cá chép."
+        },
+        {
+          "jp": "ガンやカモなど、網猟でたくさん捕れる水鳥……猫は暑さや乾燥はさほど苦にしませんが、寒さと雨が大嫌いで、魚や鳥肉が大好きです。",
+          "vi": "Rồi những loài chim nước như ngỗng trời, vịt trời bắt được rất nhiều bằng lưới. Mèo thì không thấy nóng và khô là khổ lắm, nhưng cực kỳ ghét lạnh và mưa, và rất thích cá và thịt chim."
+        },
+        {
+          "jp": "エジプトではすでに、ワインやビールやパンが作られていたといいます。",
+          "vi": "Người ta nói ở Ai Cập khi đó đã làm được rượu vang, bia và bánh mì."
+        },
+        {
+          "jp": "豊かな文化生活をしていたエジプトの人々が、足もとの猫に食べ物を分け与えなかったはずがありません。",
+          "vi": "Người Ai Cập có đời sống văn hóa sung túc như vậy thì không thể nào lại không chia thức ăn cho con mèo ở ngay dưới chân mình."
+        },
+        {
+          "jp": "　エジプトでは、ネズミを捕獲する猫の能力はそれほど重視されなかったようです。",
+          "vi": "Ở Ai Cập, có vẻ như khả năng bắt chuột của mèo không được coi trọng đến thế."
+        },
+        {
+          "jp": "すでに、この地には、毒草をはじめとする、いくつかのネズミ捕りの術があり、気ままな猫に頼る必然性が低かったのかもしれません。",
+          "vi": "Có lẽ vì ở vùng đất này đã có sẵn vài cách bắt chuột, chẳng hạn dùng cỏ độc, nên không nhất thiết phải dựa vào con mèo tùy hứng."
+        },
+        {
+          "jp": "猫はなにより可愛らしさが優先され、警戒心のすくない個体が飼育されたのでしょう。",
+          "vi": "Với mèo thì sự đáng yêu được ưu tiên hơn hết, nên hẳn là những con ít cảnh giác mới được nuôi."
+        },
+        {
+          "jp": "そうして代を重ねるうちに、猫はしだいに可愛らしくなったのです。",
+          "vi": "Và cứ thế qua nhiều thế hệ, mèo dần dần trở nên đáng yêu."
+        },
+        {
+          "jp": "　そうして愛玩※5の座にのぼりつめた猫は、ひそかにヨーロッパやアジアなどの新天地へ持ちこまれました。",
+          "vi": "Con mèo đã leo tới vị trí vật được yêu quý như vậy rồi được lặng lẽ đưa tới những vùng đất mới như châu Âu và châu Á."
+        },
+        {
+          "jp": "猫は新天地でも珍重され、イヌに追いつくかたちで世界に広がり、ついにはイヌと肩を並べる伴侶※6動物となりました。",
+          "vi": "Ở vùng đất mới mèo cũng được quý trọng, lan ra thế giới theo kiểu đuổi theo con chó, và cuối cùng thành con vật đồng hành sánh vai với chó."
+        },
+        {
+          "jp": "　イヌの歴史は、“改造”の歴史といわれています。",
+          "vi": "Lịch sử của chó được nói là lịch sử của sự cải tạo."
+        },
+        {
+          "jp": "人間のいうことをきくイヌは、オオカミから家畜へ変わったのちも、使役の目的に応じて改良されてきました。",
+          "vi": "Con chó biết nghe lời người, sau khi từ sói trở thành gia súc, vẫn tiếp tục được cải tạo tùy theo mục đích sai việc."
+        },
+        {
+          "jp": "　これに対して、猫はヤマネコ時代からさほどライフスタイルを変えずに、人間が折れるかたちで共生してきました。",
+          "vi": "Ngược lại, mèo hầu như không thay đổi lối sống từ thời còn là mèo rừng, và cùng chung sống với người theo kiểu con người phải nhường."
+        },
+        {
+          "jp": "自意識が強く、自分で判断して行動する猫に、人間は畏敬※7と許容の気持ちで接してきました。",
+          "vi": "Với con mèo có ý thức về bản thân mạnh, tự phán đoán rồi hành động, con người đã đối xử bằng tâm thế kính nể và dung thứ."
+        },
+        {
+          "jp": "人間は、猫をより美しく、より可愛らしくさせる愛玩化のための品種改良は盛んに行いました。",
+          "vi": "Con người đã cải tạo giống rất nhiều để mèo đẹp hơn, đáng yêu hơn, tức là để làm vật yêu quý."
+        },
+        {
+          "jp": "しかし、イヌのように使役目的で改良された種は皆無※8です。",
+          "vi": "Nhưng giống mèo được cải tạo vì mục đích sai việc như ở chó thì hoàn toàn không có."
+        },
+        {
+          "jp": "　愛玩動物となった<u>猫の“狩猟対象”は、小動物から人へかわりました</u>。",
+          "vi": "Khi đã thành con vật được yêu quý, đối tượng săn bắt của mèo đã chuyển từ động vật nhỏ sang con người."
+        },
+        {
+          "jp": "上手に甘えて、美味しい餌を獲得する。",
+          "vi": "Nó nhũng nhẽo cho giỏi để giành được thức ăn ngon."
+        },
+        {
+          "jp": "それには狩猟とかわらぬ知恵とエネルギーが必要でした。",
+          "vi": "Việc đó cần trí tuệ và năng lượng không khác gì đi săn."
+        },
+        {
+          "jp": "　小さくて丸くて柔らかいものを抱きしめたいという人の欲求を、猫はじゅうぶんすぎるほど満たしてくれます。",
+          "vi": "Mong muốn của con người là được ôm chặt một thứ nhỏ, tròn và mềm, và mèo đáp ứng mong muốn đó còn hơn cả đủ."
+        }
+      ],
+      "source": "（岩崎るりは著・小山秀一監修『猫のなるほど不思議学 知られざる生態の謎に迫る』講談社による）",
+      "notes": [
+        {
+          "no": 1,
+          "jp": "肥沃（ひよく）：土地に栄養があって、作物がよくできるようす",
+          "vi": "đất giàu dinh dưỡng nên hoa màu phát triển tốt"
+        },
+        {
+          "no": 2,
+          "jp": "穀倉地帯（こくそうちたい）：穀物（米や麦、豆など）がたくさんできる地域",
+          "vi": "vùng sản xuất nhiều ngũ cốc như gạo, lúa mì, đậu"
+        },
+        {
+          "no": 3,
+          "jp": "日乾しレンガ（ひぼしレンガ）：粘土を日光で乾燥させて固めた建築の材料",
+          "vi": "vật liệu xây dựng làm từ đất sét phơi nắng cho khô và cứng lại"
+        },
+        {
+          "no": 4,
+          "jp": "涸れる（かれる）",
+          "vi": "cạn nước"
+        },
+        {
+          "no": 5,
+          "jp": "愛玩（あいがん）：大切にし、可愛がること",
+          "vi": "việc coi trọng và yêu quý"
+        },
+        {
+          "no": 6,
+          "jp": "伴侶（はんりょ）：一緒にいる相手",
+          "vi": "người, con vật ở bên cạnh mình"
+        },
+        {
+          "no": 7,
+          "jp": "畏敬（いけい）：偉大なものや権力のある人をおそれ敬うこと",
+          "vi": "việc vừa e sợ vừa kính trọng cái vĩ đại hay người có quyền lực"
+        },
+        {
+          "no": 8,
+          "jp": "皆無（かいむ）：まったくないこと",
+          "vi": "hoàn toàn không có"
+        }
+      ],
+      "questions": [
+        {
+          "label": "14",
+          "jp": "古代エジプトが猫にとって快適だった理由として<u>正しくないもの</u>はどれか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "熱帯性草原・サバンナが広がっていたから",
+              "vi": "vì thảo nguyên nhiệt đới và xavan trải rộng"
+            },
+            {
+              "no": 2,
+              "jp": "エジプトにはすでにネズミ捕りの術があったから",
+              "vi": "vì ở Ai Cập đã có sẵn cách bắt chuột"
+            },
+            {
+              "no": 3,
+              "jp": "ナイル川には川魚や水鳥がたくさんいたから",
+              "vi": "vì ở sông Nile có nhiều cá sông và chim nước"
+            },
+            {
+              "no": 4,
+              "jp": "現在よりずっと穏やかで雨がほとんど降らない気候だったから",
+              "vi": "vì khí hậu ôn hòa hơn hiện nay rất nhiều và hầu như không mưa"
+            }
+          ],
+          "answer": 2,
+          "explanationVi": "Đoạn đầu liệt kê những gì làm Ai Cập dễ chịu với mèo: 「熱帯性草原・サバンナが広がる」, khí hậu 「現在よりずっと穏やかな」 và 「雨はほとんど降らない」, cùng 「豊富で美味しい川魚」 và 「網猟でたくさん捕れる水鳥」, khớp với các lựa chọn 1, 3, 4. Còn 「いくつかのネズミ捕りの術があり」 là lý do khiến 「ネズミを捕獲する猫の能力はそれほど重視されなかった」, tức nói về vị trí của mèo chứ không phải điều kiện sống dễ chịu của mèo. Vậy phương án không đúng là 2."
+        },
+        {
+          "label": "15",
+          "jp": "「<u>猫の“狩猟対象”は、小動物から人へかわりました</u>」とは、どういうことか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "ネズミのような小さな動物ではなく、人のような大きな動物を攻撃するようになった。",
+              "vi": "mèo bắt đầu tấn công động vật lớn như con người thay vì động vật nhỏ như chuột"
+            },
+            {
+              "no": 2,
+              "jp": "ネズミなどを捕まえるのではなく、人に甘えることによって餌をもらうようになった。",
+              "vi": "mèo không bắt chuột nữa mà nhũng nhẽo với người để được cho ăn"
+            },
+            {
+              "no": 3,
+              "jp": "ネズミなどの小動物を、人に命令されて捕まえるようになった。",
+              "vi": "mèo bắt đầu bắt các động vật nhỏ như chuột theo lệnh của người"
+            },
+            {
+              "no": 4,
+              "jp": "ネズミなどの小動物を、人に甘えることによって餌としてもらうようになった。",
+              "vi": "mèo nhũng nhẽo với người để được cho các động vật nhỏ như chuột làm thức ăn"
+            }
+          ],
+          "answer": 2,
+          "explanationVi": "Ngay sau chỗ gạch chân, bài đọc giải thích 「上手に甘えて、美味しい餌を獲得する。それには狩猟とかわらぬ知恵とエネルギーが必要でした」. Nghĩa là mèo không đi bắt chuột mà nhũng nhẽo với người để lấy được thức ăn, và việc đó cũng cần trí tuệ như đi săn, nên gọi con người là đối tượng săn bắt. Đáp án là 2. Lựa chọn 1 hiểu chữ 「狩猟」 theo nghĩa tấn công, trái với ý nhũng nhẽo. Lựa chọn 3 và 4 vẫn giữ chuột làm đối tượng, không khớp với việc đối tượng đã chuyển sang con người."
+        },
+        {
+          "label": "16",
+          "jp": "品種改良における猫とイヌの違いとして合っているものはどれか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "イヌは使役の目的に応じて改良されたが、猫は人間に従うように改良された。",
+              "vi": "chó được cải tạo theo mục đích sai việc, còn mèo được cải tạo để tuân theo người"
+            },
+            {
+              "no": 2,
+              "jp": "イヌはいろいろな改良を重ねてきたが、猫はほとんど改良されてこなかった。",
+              "vi": "chó đã qua nhiều lần cải tạo, còn mèo thì hầu như không được cải tạo"
+            },
+            {
+              "no": 3,
+              "jp": "イヌは性格に関係なく改良されたが、猫は警戒心のすくない個体が改良された。",
+              "vi": "chó được cải tạo không liên quan tới tính cách, còn mèo thì những con ít cảnh giác được cải tạo"
+            },
+            {
+              "no": 4,
+              "jp": "イヌは使役目的で改良されてきたが、猫は愛玩化の目的で改良されてきた。",
+              "vi": "chó được cải tạo vì mục đích sai việc, còn mèo được cải tạo vì mục đích làm vật yêu quý"
+            }
+          ],
+          "answer": 4,
+          "explanationVi": "Bài đọc nêu về chó: 「使役の目的に応じて改良されてきました」, và về mèo: 「愛玩化のための品種改良は盛んに行いました。しかし、イヌのように使役目的で改良された種は皆無です」. Hai câu này đúng bằng lựa chọn 4, nên đáp án là 4. Lựa chọn 1 sai vì mèo không được cải tạo để tuân theo người, trái lại 「人間が折れるかたちで共生してきました」. Lựa chọn 2 sai vì mèo được cải tạo giống rất nhiều, chỉ là theo hướng khác."
+        },
+        {
+          "label": "17",
+          "jp": "猫と人との関係で合っているものはどれか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "猫はヤマネコ時代からあまりライフスタイルを変えず、人のほうが猫に合わせてきた。",
+              "vi": "mèo hầu như không đổi lối sống từ thời còn là mèo rừng, và người mới là bên phải theo mèo"
+            },
+            {
+              "no": 2,
+              "jp": "人に可愛がられるようになった猫は、イヌよりも先に人の伴侶動物となった。",
+              "vi": "mèo khi được người yêu quý đã trở thành con vật đồng hành của người trước cả chó"
+            },
+            {
+              "no": 3,
+              "jp": "古代エジプトでは、ネズミを捕獲するために、貴族が猫をペットとして飼っていた。",
+              "vi": "ở Ai Cập cổ đại, giới quý tộc nuôi mèo làm thú cảnh để bắt chuột"
+            },
+            {
+              "no": 4,
+              "jp": "人によって品種改良された猫は、人のために忠実に働くようになった。",
+              "vi": "mèo được người cải tạo giống đã trở nên làm việc trung thành vì con người"
+            }
+          ],
+          "answer": 1,
+          "explanationVi": "Bài viết 「猫はヤマネコ時代からさほどライフスタイルを変えずに、人間が折れるかたちで共生してきました」 và 「自分で判断して行動する猫に、人間は畏敬と許容の気持ちで接してきました」, đúng như lựa chọn 1, nên đáp án là 1. Lựa chọn 2 sai vì bài nói mèo lan ra thế giới 「イヌに追いつくかたちで」, tức đi sau chó. Lựa chọn 3 sai vì 「ネズミを捕獲する猫の能力はそれほど重視されなかった」, và bài không nhắc tới giới quý tộc. Lựa chọn 4 trái với câu 「使役目的で改良された種は皆無です」."
+        }
+      ]
+    },
+    {
+      "id": "mondai4",
+      "label": "問題4",
+      "passage": [
+        {
+          "jp": "A",
+          "vi": "Bài A"
+        },
+        {
+          "jp": "　ピアニストのエフゲニー・キーシンが今年で40歳を迎えた。",
+          "vi": "Nghệ sĩ piano Evgeny Kissin năm nay tròn 40 tuổi."
+        },
+        {
+          "jp": "初来日から25年、紅顔※1の天才少年だった彼も、今や押しも押されもせぬ※2巨匠の域に入っている。",
+          "vi": "Đã 25 năm từ lần đầu anh tới Nhật, và cậu bé thần đồng với gương mặt tươi tắn ngày ấy giờ đã bước vào hàng bậc thầy được cả giới công nhận."
+        },
+        {
+          "jp": "そんなキーシンのリサイタルは、今年が生誕200年記念となるリスト・プログラム。",
+          "vi": "Buổi độc tấu của Kissin lần này là chương trình toàn nhạc Liszt, nhân 200 năm ngày sinh của nhà soạn nhạc này."
+        },
+        {
+          "jp": "　一般的にリスト作品の演奏傾向は、完璧なテクニックを駆使しつつ、流れるようなロマンティックな表情をどうつくりだすか、という点にあるように思われるが、この日のキーシンの演奏はそれとはまったく異なるものだった。",
+          "vi": "Xu hướng chung khi chơi tác phẩm của Liszt xem ra là vừa vận dụng kỹ thuật hoàn hảo, vừa tìm cách tạo ra sắc thái lãng mạn trôi chảy, nhưng phần trình diễn của Kissin hôm ấy hoàn toàn khác thế."
+        },
+        {
+          "jp": "ひとことでいうと、これほど構築的なリストを聴いたことはなかった。",
+          "vi": "Nói gọn một câu, tôi chưa từng nghe một Liszt mang tính kiến trúc đến vậy."
+        },
+        {
+          "jp": "音楽作品はしばしば一個の建築物に例えられるが、キーシンのリストは「音楽美」によってつくり上げられた理想的な建築物である。",
+          "vi": "Tác phẩm âm nhạc thường được ví như một công trình kiến trúc, và Liszt của Kissin là một công trình lý tưởng được dựng nên bằng cái đẹp của âm nhạc."
+        },
+        {
+          "jp": "それがもっともよく表れていたのが、前半の休憩前に演奏されたロ短調ピアノ・ソナタである。",
+          "vi": "Điều đó bộc lộ rõ nhất ở bản Sonata cho piano giọng Si thứ được chơi trước lúc nghỉ giữa nửa đầu."
+        },
+        {
+          "jp": "どのような小さな音、休符のひとつひとつにさえも神経の行き届いた演奏は、聴き手の奥深いところを覚醒させる※3もの。",
+          "vi": "Phần trình diễn tinh tế tới từng âm nhỏ, từng dấu lặng một, là thứ làm thức tỉnh chỗ sâu thẳm trong người nghe."
+        },
+        {
+          "jp": "安手の感傷とは無縁のそれは、「音楽美」の理想的な姿を実現していたといえる。",
+          "vi": "Không hề dính tới thứ cảm xúc rẻ tiền, có thể nói nó đã hiện thực hóa hình mẫu lý tưởng của cái đẹp âm nhạc."
+        },
+        {
+          "jp": "B",
+          "vi": "Bài B"
+        },
+        {
+          "jp": "　あの神童※4エフゲニー・キーシンも、いまや40歳。",
+          "vi": "Evgeny Kissin, thần đồng ngày nào, nay đã 40 tuổi."
+        },
+        {
+          "jp": "歩く姿もぐっと紳士のそれになってきたが、ピアノはいよいよ大家の域、である。",
+          "vi": "Dáng đi của anh đã ra dáng một quý ông, và tiếng đàn thì cũng đã vào hàng bậc thầy."
+        },
+        {
+          "jp": "　今回のリサイタルは、作曲家生誕200年を記念してのオール・リスト・プロ。",
+          "vi": "Buổi độc tấu lần này là chương trình toàn nhạc Liszt, nhân 200 năm ngày sinh nhà soạn nhạc."
+        },
+        {
+          "jp": "続けざまに10指がふさがろうかという難曲も多い中、まず、ミスタッチほぼゼロで狙いどおりの響きを最後まで実現する集中力がすごい。（中略）",
+          "vi": "Trong chương trình có nhiều bản khó tới mức mười ngón tay bận liên tục, mà trước hết phải nói sức tập trung của anh thật đáng nể: gần như không đánh sai một nốt và giữ được đúng âm thanh mình nhắm tới cho tới hết buổi."
+        },
+        {
+          "jp": "　ただ、こうした隙※5のなさは、畏怖※6の念とともにある種の無感動をも誘う。",
+          "vi": "Chỉ có điều, sự không một khe hở như vậy vừa gợi lên lòng kính sợ, vừa kéo theo một sự thiếu cảm xúc nào đó."
+        },
+        {
+          "jp": "前半メーンの「ピアノ・ソナタ　ロ短調」など、壮麗にと定められた主題が、本当にその都度いかにも立派な身なりの王様のように現れ、それがこの長大な単一楽章ソナタでよき道標になるとはいえ、「文字どおり」が生む退屈を、評者はわずかに覚えた。",
+          "vi": "Chẳng hạn ở bản Sonata cho piano giọng Si thứ, tác phẩm chính của nửa đầu, chủ đề được ghi là phải chơi tráng lệ thì lần nào cũng hiện ra đúng như một ông vua trang phục lộng lẫy, và dù điều đó thành cột mốc dẫn đường tốt cho bản sonata một chương dài dằng dặc này, người viết bài này vẫn hơi thấy tẻ vì cái sự đúng y như chữ ghi ấy."
+        },
+        {
+          "jp": "　あっと驚くプレイは、「詩的で宗教的な調べ」第7曲〈葬送〉。",
+          "vi": "Phần chơi khiến người ta phải thốt lên vì bất ngờ là khúc thứ 7, mang tên Tang lễ, trong tập Những khúc nhạc thơ mộng và tôn giáo."
+        },
+        {
+          "jp": "楽譜にあえて反し、強大なフォルティシモで始めていた。",
+          "vi": "Anh cố tình đi ngược bản nhạc, mở đầu bằng một fortissimo cực mạnh."
+        },
+        {
+          "jp": "「重く」の指示が、これで現代のホールでも生きる。",
+          "vi": "Nhờ vậy chỉ dẫn phải chơi nặng nề mới sống được cả trong khán phòng hiện đại."
+        },
+        {
+          "jp": "希代の※7ヴィルトゥオーゾ※8として、きっとリストも太鼓判を押す※9であろう。",
+          "vi": "Hẳn chính Liszt cũng sẽ bảo đảm rằng đây là một bậc kỳ tài hiếm có."
+        }
+      ],
+      "source": "A：（室田尚子「クラシック エフゲニー・キーシン リサイタル」日本経済新聞夕刊2011年11月1日による）／B：（舩木篤也「キーシン公演 評 狙い通りの響き 最後まで」読売新聞2011年11月1日による）",
+      "notes": [
+        {
+          "no": 1,
+          "jp": "紅顔（こうがん）：若々しく健康そうな顔",
+          "vi": "gương mặt trẻ trung, trông khỏe khoắn"
+        },
+        {
+          "no": 2,
+          "jp": "押しも押されもせぬ：実力があって、世間で認められている",
+          "vi": "có thực lực và được xã hội công nhận"
+        },
+        {
+          "no": 3,
+          "jp": "覚醒（かくせい）する：目を覚ます",
+          "vi": "thức tỉnh"
+        },
+        {
+          "no": 4,
+          "jp": "神童（しんどう）：きわめて優れた才能を持った子供",
+          "vi": "đứa trẻ có tài năng cực kỳ xuất sắc"
+        },
+        {
+          "no": 5,
+          "jp": "隙（すき）",
+          "vi": "khe hở, chỗ hở"
+        },
+        {
+          "no": 6,
+          "jp": "畏怖（いふ）：圧倒され、おそれること",
+          "vi": "bị áp đảo và cảm thấy kính sợ"
+        },
+        {
+          "no": 7,
+          "jp": "稀代（きだい）の：めったにいない",
+          "vi": "hiếm có, ít khi gặp"
+        },
+        {
+          "no": 8,
+          "jp": "ヴィルトゥオーゾ：演奏の技巧や能力が超一流の演奏家",
+          "vi": "nghệ sĩ có kỹ thuật và năng lực trình diễn thuộc hàng siêu đỉnh"
+        },
+        {
+          "no": 9,
+          "jp": "太鼓判（たいこばん）を押す：その人物や品物の質がいいと保証する",
+          "vi": "bảo đảm rằng người hay vật đó có chất lượng tốt"
+        }
+      ],
+      "questions": [
+        {
+          "label": "18",
+          "jp": "AかBのどちらか一方にしか書いてないことはどれか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "作曲家の生誕200年を記念して、プログラムがリストの曲であったこと",
+              "vi": "việc chương trình gồm các bản của Liszt nhân 200 năm ngày sinh nhà soạn nhạc"
+            },
+            {
+              "no": 2,
+              "jp": "天才少年と言われたキーシンも今年40歳になったこと",
+              "vi": "việc Kissin, người từng được gọi là cậu bé thần đồng, năm nay đã 40 tuổi"
+            },
+            {
+              "no": 3,
+              "jp": "キーシンのピアノの演奏は素晴らしい段階に達していること",
+              "vi": "việc tiếng đàn của Kissin đã đạt tới một trình độ tuyệt vời"
+            },
+            {
+              "no": 4,
+              "jp": "この日のキーシンの演奏にはほとんどミスがなかったこと",
+              "vi": "việc phần trình diễn của Kissin hôm đó gần như không có lỗi"
+            }
+          ],
+          "answer": 4,
+          "explanationVi": "Cả hai bài đều nói tới việc Kissin tròn 40 tuổi, việc chương trình là toàn nhạc Liszt nhân 200 năm ngày sinh, và việc anh đã vào 「巨匠の域」 hay 「大家の域」, tức các lựa chọn 1, 2, 3 đều có ở cả A và B. Riêng 「ミスタッチほぼゼロで狙いどおりの響きを最後まで実現する集中力がすごい」 chỉ xuất hiện ở bài B, nên đáp án là 4."
+        },
+        {
+          "label": "19",
+          "jp": "Aの文章では、キーシンの演奏についてどのように述べているか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "完璧なテクニックを駆使した、流れるようなロマンティックな演奏",
+              "vi": "phần trình diễn lãng mạn, trôi chảy, vận dụng kỹ thuật hoàn hảo"
+            },
+            {
+              "no": 2,
+              "jp": "「音楽美」によってつくられた、理想的な建築物のような演奏",
+              "vi": "phần trình diễn như một công trình kiến trúc lý tưởng dựng nên bằng cái đẹp của âm nhạc"
+            },
+            {
+              "no": 3,
+              "jp": "聴いていると感傷的になるような「音楽美」を実現していた演奏",
+              "vi": "phần trình diễn hiện thực hóa cái đẹp âm nhạc khiến người nghe trở nên đa cảm"
+            },
+            {
+              "no": 4,
+              "jp": "自分の狙いどおりの響きを最後まで実現していた演奏",
+              "vi": "phần trình diễn giữ được đúng âm thanh mình nhắm tới cho tới hết buổi"
+            }
+          ],
+          "answer": 2,
+          "explanationVi": "Bài A viết 「キーシンのリストは「音楽美」によってつくり上げられた理想的な建築物である」, đúng bằng lựa chọn 2, nên đáp án là 2. Lựa chọn 1 chính là 「一般的にリスト作品の演奏傾向」 mà bài A nói phần trình diễn hôm đó 「それとはまったく異なるものだった」. Lựa chọn 3 trái với 「安手の感傷とは無縁のそれは」. Lựa chọn 4 là nội dung của bài B, không phải bài A."
+        },
+        {
+          "label": "20",
+          "jp": "A、Bの文章は「ピアノ・ソナタ　ロ短調」についてどのように述べているか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "A、Bとも肯定的な評価をしている。",
+              "vi": "cả A và B đều đánh giá tích cực"
+            },
+            {
+              "no": 2,
+              "jp": "Aは肯定的、Bは少し否定的な評価をしている。",
+              "vi": "A đánh giá tích cực, B đánh giá hơi phủ định"
+            },
+            {
+              "no": 3,
+              "jp": "Aは少し否定的、Bは肯定的な評価をしている。",
+              "vi": "A đánh giá hơi phủ định, B đánh giá tích cực"
+            },
+            {
+              "no": 4,
+              "jp": "A、Bとも少し否定的な評価をしている。",
+              "vi": "cả A và B đều đánh giá hơi phủ định"
+            }
+          ],
+          "answer": 2,
+          "explanationVi": "Bài A coi bản sonata này là chỗ 「それがもっともよく表れていた」, tức nơi bộc lộ rõ nhất công trình lý tưởng, và kết luận nó 「「音楽美」の理想的な姿を実現していた」, hoàn toàn tích cực. Bài B thì tuy thừa nhận nó 「よき道標になる」 nhưng lại viết 「「文字どおり」が生む退屈を、評者はわずかに覚えた」, tức hơi phủ định. Vậy đáp án là 2. Lựa chọn 1 và 4 sai vì hai bài không cùng chiều, còn lựa chọn 3 thì đảo ngược hai bên."
+        }
+      ]
+    },
+    {
+      "id": "mondai5",
+      "label": "問題5",
+      "passage": [
+        {
+          "jp": "　知り合いの詩人のところへ、最近それぞれ同じような内容の小学生からの手紙が届くようになった。",
+          "vi": "Gần đây, một nhà thơ tôi quen bắt đầu nhận được những lá thư của học sinh tiểu học, thư nào cũng có nội dung giống nhau."
+        },
+        {
+          "jp": "よくある読者からの手紙、というのと、それらは少し色合いが違った。",
+          "vi": "Những lá thư ấy có sắc thái hơi khác so với thư của độc giả thông thường."
+        },
+        {
+          "jp": "その冒頭は、今、学校の総合的な学習の授業でなりたい職業のことについて調べている、私は詩人になりたいと思うので、あなたに質問することにした、質問用紙を作ったのでそれに答えて下さい、と始まり、今までにあなたの出した詩集は何冊か、どうしたら本が出せるのか、何を書いたらいいのか、どうしたら詩になるのか、というような、時には二十を越す質問群で、最後は回答が出来たら次の住所に送るように、という指示で終わっているものだ。",
+          "vi": "Mở đầu thư là: hiện em đang tìm hiểu về nghề mình muốn làm trong giờ học tổng hợp ở trường, em muốn thành nhà thơ nên đã quyết định hỏi cô, em đã làm phiếu câu hỏi nên xin cô trả lời giúp. Rồi tới một loạt câu hỏi, có khi hơn hai mươi câu, kiểu như cho tới nay cô đã ra bao nhiêu tập thơ, làm thế nào để in được sách, nên viết cái gì, làm thế nào để thành thơ. Cuối thư là chỉ dẫn rằng trả lời xong thì gửi tới địa chỉ sau."
+        },
+        {
+          "jp": "詩人は、それを読み、心からこれが訊きたい※1のだというほどの切迫感※2を感じとれなかった。",
+          "vi": "Đọc những lá thư đó, nhà thơ không cảm nhận được sự cấp thiết đến mức thật lòng muốn hỏi cho ra điều này."
+        },
+        {
+          "jp": "質問のための質問。",
+          "vi": "Chỉ là câu hỏi đặt ra để có câu hỏi."
+        },
+        {
+          "jp": "優等生たちなのだろう。",
+          "vi": "Hẳn các em đều là học sinh giỏi."
+        },
+        {
+          "jp": "何の悪気もないのだ。",
+          "vi": "Các em không có chút ý xấu nào."
+        },
+        {
+          "jp": "学校の指導で、自分の将来の職業という「ゴール」を設定しなければならなくなった、それでとりあえず「詩人」と設定した、次はそのゴールに辿り着く※3ためのマニュアル※4作りに着手した、その過程で実際にその職業に就いている者からの情報を収集するように指導されたのだろう。",
+          "vi": "Có lẽ theo hướng dẫn của trường, các em phải đặt ra một cái đích là nghề nghiệp tương lai của mình, nên tạm đặt là nhà thơ, rồi bước tiếp là bắt tay vào làm bản chỉ dẫn để đi tới cái đích ấy, và trong quá trình đó các em được hướng dẫn phải thu thập thông tin từ người thật sự đang làm nghề đó."
+        },
+        {
+          "jp": "　けれどそこには、彼や彼女たちが「なぜ」詩人になりたいのか、またならなければならないのか、という一番本質的なことがすっぽりと抜け落ちていた。",
+          "vi": "Nhưng ở đó, điều bản chất nhất là vì sao các em muốn thành nhà thơ, hay vì sao phải thành nhà thơ, đã bị rơi mất hoàn toàn."
+        },
+        {
+          "jp": "どういうものを書いてゆきたいのだ、という展望もなかった。",
+          "vi": "Cũng không có hình dung nào về việc mình muốn viết những gì."
+        },
+        {
+          "jp": "その中でもとりわけそういう特徴が顕著な手紙を受け取ったとき、詩人は、何か、ひどく焦りのようなものを感じた。",
+          "vi": "Khi nhận được lá thư mà đặc điểm đó bộc lộ rõ hơn cả, nhà thơ cảm thấy có gì đó như một sự sốt ruột ghê gớm."
+        },
+        {
+          "jp": "それで、「本当に詩を書きたいのか、書きたくてたまらないのか」、ということから考えを始めたらどうでしょう、という内容の返事をしたためた※5。",
+          "vi": "Vì thế cô viết thư trả lời với nội dung rằng hay là em hãy bắt đầu suy nghĩ từ chỗ này: em có thật sự muốn viết thơ không, có muốn viết đến mức không chịu được không."
+        },
+        {
+          "jp": "情報収集が成らず、学校の授業で困らないように、彼女の質問にぴったりの答えが掲載された、詩人や作家たちへのインタビュー形式の本も併せて※6紹介したが、返事はなかった。",
+          "vi": "Để em không vì thu thập thông tin không xong mà gặp khó ở giờ học trên trường, cô còn giới thiệu kèm một cuốn sách dạng phỏng vấn các nhà thơ và nhà văn, trong đó có đúng những câu trả lời cho các câu hỏi của em, nhưng không có thư trả lời nào."
+        },
+        {
+          "jp": "情報を得るための質問状の作り方や出版社への（著者へ回してくれるようにとの）手紙の書き方は教えても、それに付随してくる、枝葉のようなコミュニケーションに際して、どう処したらいいかは教師の指導マニュアルにはなかったのかもしれない。",
+          "vi": "Có lẽ trong bản hướng dẫn giảng dạy của giáo viên, người ta dạy cách làm phiếu câu hỏi để lấy thông tin, dạy cách viết thư cho nhà xuất bản để nhờ chuyển tới tác giả, nhưng lại không có phần dạy phải xử sự thế nào khi phát sinh những trao đổi nhỏ như cành lá đi kèm theo đó."
+        },
+        {
+          "jp": "　たぶん、総合学習というものが設置された当初の目的はこういうものではなかっただろう。",
+          "vi": "Có lẽ mục đích ban đầu khi lập ra môn học tổng hợp không phải là như vậy."
+        },
+        {
+          "jp": "その方針に沿った授業も数多く行われているだろうし、また実際耳にもする。",
+          "vi": "Hẳn cũng có rất nhiều giờ học được thực hiện đúng theo phương châm ấy, và tôi cũng có nghe nói tới."
+        },
+        {
+          "jp": "けれど、ふとしたときにこういう教育――目的を設定し、最小の労力でそれに辿り着く最短距離を考える――受験対応型のマニュアル教育が基本にあることがちらちらと見えてくる。",
+          "vi": "Thế nhưng đôi lúc ta lại thấy hé ra rằng nền tảng vẫn là lối giáo dục theo bản chỉ dẫn kiểu ứng thí, tức là đặt ra mục tiêu rồi nghĩ xem đường ngắn nhất để tới đó với ít công sức nhất là đường nào."
+        },
+        {
+          "jp": "何かをしたい、という情熱が育まれる※7以前に、「何かをするためのマニュアル」が与えられてしまう。",
+          "vi": "Trước khi lòng nhiệt tình muốn làm một điều gì được nuôi dưỡng, các em đã bị đưa cho ngay bản chỉ dẫn để làm điều đó."
+        },
+        {
+          "jp": "いつかゆっくり訪れたいと思っていた伊賀上野までも、道があれば準備がなくても簡単に着いてしまうように。",
+          "vi": "Giống như tới cả Iga Ueno, nơi ta từng muốn có ngày đi thăm thật thong thả, chỉ cần có đường là dù chẳng chuẩn bị gì ta cũng đến nơi một cách dễ dàng."
+        },
+        {
+          "jp": "氾濫する※8マニュアルで、社会から、熱が、どんどん奪われてゆく。",
+          "vi": "Bởi những bản chỉ dẫn tràn lan, hơi nóng cứ bị lấy đi khỏi xã hội mỗi lúc một nhiều."
+        }
+      ],
+      "source": "（梨木香歩『ぐるりのこと』新潮文庫刊）",
+      "notes": [
+        {
+          "no": 1,
+          "jp": "訊く（きく）：尋ねる",
+          "vi": "hỏi"
+        },
+        {
+          "no": 2,
+          "jp": "切迫感（せっぱくかん）：期限や危険が迫っていて、緊張している感じ",
+          "vi": "cảm giác căng thẳng vì hạn chót hay nguy hiểm đang tới gần"
+        },
+        {
+          "no": 3,
+          "jp": "辿り着く（たどりつく）",
+          "vi": "lần tới được, đến được"
+        },
+        {
+          "no": 4,
+          "jp": "マニュアル：作業の仕方や順序などをまとめた取扱説明書",
+          "vi": "bản hướng dẫn tổng hợp cách làm và trình tự công việc"
+        },
+        {
+          "no": 5,
+          "jp": "したためる：文章を書く",
+          "vi": "viết bài, viết thư"
+        },
+        {
+          "no": 6,
+          "jp": "併せて（あわせて）",
+          "vi": "kèm theo, cùng lúc"
+        },
+        {
+          "no": 7,
+          "jp": "育む（はぐくむ）：大事に守って育てる",
+          "vi": "nâng niu giữ gìn và nuôi dưỡng"
+        },
+        {
+          "no": 8,
+          "jp": "氾濫（はんらん）する：物事が世の中にたくさん出回ること",
+          "vi": "việc một thứ gì lan tràn khắp xã hội"
+        }
+      ],
+      "questions": [
+        {
+          "label": "21",
+          "jp": "最近、詩人のところに小学生からどのような手紙が届くようになったか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "詩人の詩が好きでたまらないという情熱的な内容の手紙",
+              "vi": "thư có nội dung nhiệt thành nói rằng rất thích thơ của nhà thơ"
+            },
+            {
+              "no": 2,
+              "jp": "総合授業で設定した職業のひとつである詩人についての質問の手紙",
+              "vi": "thư hỏi về nghề nhà thơ, một trong những nghề các em đặt ra trong giờ học tổng hợp"
+            },
+            {
+              "no": 3,
+              "jp": "きれいな色の便せんに書かれた少し変わっている内容の手紙",
+              "vi": "thư viết trên giấy màu đẹp với nội dung hơi khác thường"
+            },
+            {
+              "no": 4,
+              "jp": "自分の書いた詩を読んでアドバイスをしてほしいという詩人志望の手紙",
+              "vi": "thư của người muốn thành nhà thơ, xin được đọc và góp ý cho bài thơ mình viết"
+            }
+          ],
+          "answer": 2,
+          "explanationVi": "Đoạn đầu ghi rõ nội dung mở đầu các lá thư: 「今、学校の総合的な学習の授業でなりたい職業のことについて調べている、私は詩人になりたいと思うので、あなたに質問することにした」, tức thư hỏi về nghề nhà thơ mà các em đặt làm mục tiêu trong giờ học tổng hợp. Đáp án là 2. Lựa chọn 1 và 4 sai vì nhà thơ 「切迫感を感じとれなかった」 và các thư chỉ là 「質問のための質問」, hoàn toàn không nói tới thơ của các em hay tình cảm với thơ của tác giả. Lựa chọn 3 nói tới giấy viết thư, bài đọc không đề cập."
+        },
+        {
+          "label": "22",
+          "jp": "詩人は手紙の内容のどんなところに特に問題を感じているか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "会ったこともないのに、二十以上も質問をしてくるところ",
+              "vi": "chỗ chưa từng gặp mặt mà đã hỏi tới hơn hai mươi câu"
+            },
+            {
+              "no": 2,
+              "jp": "回答ができたら、送るようにと指示を出しているところ",
+              "vi": "chỗ ra chỉ dẫn rằng trả lời xong thì gửi lại"
+            },
+            {
+              "no": 3,
+              "jp": "将来、詩人になるための情報収集をしているところ",
+              "vi": "chỗ các em đang thu thập thông tin để sau này thành nhà thơ"
+            },
+            {
+              "no": 4,
+              "jp": "どうして詩人になりたいのかという理由がないところ",
+              "vi": "chỗ không có lý do vì sao muốn thành nhà thơ"
+            }
+          ],
+          "answer": 4,
+          "explanationVi": "Mở đầu đoạn thứ hai, tác giả chỉ đúng chỗ có vấn đề: 「彼や彼女たちが「なぜ」詩人になりたいのか、またならなければならないのか、という一番本質的なことがすっぽりと抜け落ちていた」, và tiếp đó 「どういうものを書いてゆきたいのだ、という展望もなかった」. Vậy điều nhà thơ thấy có vấn đề nhất là thiếu lý do, đáp án là 4. Lựa chọn 1 và 2 chỉ là chi tiết hình thức của lá thư, không phải điều bị coi là 「一番本質的」. Lựa chọn 3 là việc các em được trường hướng dẫn làm, bài đọc còn nói 「何の悪気もないのだ」."
+        },
+        {
+          "label": "23",
+          "jp": "「22」のような手紙に対する返事で、詩人が最も伝えたかったのは、どういうことか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "「詩人になりたい」という考えはあきらめたほうがいいということ",
+              "vi": "rằng nên từ bỏ ý muốn thành nhà thơ"
+            },
+            {
+              "no": 2,
+              "jp": "最初に「どうしても詩が書きたいのか」を考えたほうがいいということ",
+              "vi": "rằng trước tiên nên nghĩ xem mình có nhất định muốn viết thơ hay không"
+            },
+            {
+              "no": 3,
+              "jp": "詩人や作家へのインタビュー形式の本を参考にしたほうがいいということ",
+              "vi": "rằng nên tham khảo sách dạng phỏng vấn các nhà thơ và nhà văn"
+            },
+            {
+              "no": 4,
+              "jp": "情報を得るための質問状をもっと丁寧に書いたほうがいいということ",
+              "vi": "rằng nên viết phiếu câu hỏi để lấy thông tin cẩn thận hơn"
+            }
+          ],
+          "answer": 2,
+          "explanationVi": "Thư trả lời của nhà thơ được ghi nguyên văn: 「「本当に詩を書きたいのか、書きたくてたまらないのか」、ということから考えを始めたらどうでしょう」, đúng bằng lựa chọn 2, nên đáp án là 2. Lựa chọn 3 là cuốn sách cô chỉ giới thiệu kèm 「情報収集が成らず、学校の授業で困らないように」, không phải điều cô muốn nói nhất. Lựa chọn 1 sai vì cô không khuyên từ bỏ; lựa chọn 4 nói về cách viết phiếu câu hỏi, không phải nội dung thư trả lời."
+        },
+        {
+          "label": "24",
+          "jp": "筆者の考えに近いのはどれか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "マニュアル教育は何かをしたいという情熱を育てない",
+              "vi": "giáo dục theo bản chỉ dẫn không nuôi dưỡng được lòng nhiệt tình muốn làm điều gì đó"
+            },
+            {
+              "no": 2,
+              "jp": "マニュアル教育を行えば子どもの進路が決定しやすくなる",
+              "vi": "làm giáo dục theo bản chỉ dẫn thì trẻ dễ quyết định hướng đi của mình hơn"
+            },
+            {
+              "no": 3,
+              "jp": "総合学習は設置された当初の目的通りの成果を上げている",
+              "vi": "môn học tổng hợp đang đạt thành quả đúng như mục đích ban đầu khi lập ra"
+            },
+            {
+              "no": 4,
+              "jp": "総合学習は教師の指導マニュアル通りには行われていない",
+              "vi": "môn học tổng hợp không được thực hiện đúng theo bản hướng dẫn giảng dạy của giáo viên"
+            }
+          ],
+          "answer": 1,
+          "explanationVi": "Đoạn cuối là chỗ tác giả nêu quan điểm: 「何かをしたい、という情熱が育まれる以前に、「何かをするためのマニュアル」が与えられてしまう」 và 「氾濫するマニュアルで、社会から、熱が、どんどん奪われてゆく」. Đó chính là ý của lựa chọn 1, nên đáp án là 1. Lựa chọn 2 ngược hẳn với lo lắng của tác giả. Lựa chọn 3 trái với câu 「総合学習というものが設置された当初の目的はこういうものではなかっただろう」. Lựa chọn 4 sai vì vấn đề tác giả nêu là chính bản hướng dẫn của giáo viên thiếu phần dạy cách ứng xử, chứ không phải giờ học chệch khỏi bản hướng dẫn."
+        }
+      ]
+    },
+    {
+      "id": "mondai6",
+      "label": "問題6",
+      "passage": [
+        {
+          "jp": "　右の表は生涯学習オープンスクールのリストである。",
+          "vi": "Bảng dưới đây là danh sách các lớp học của chương trình Open School học tập suốt đời."
+        },
+        {
+          "jp": "神岡区専修学校各種学校協会・生涯学習委員会主催　神岡区後援",
+          "vi": "Do Hiệp hội các trường chuyên tu và trường đào tạo các loại quận Kamioka cùng Ủy ban học tập suốt đời tổ chức, quận Kamioka bảo trợ"
+        },
+        {
+          "jp": "生涯学習オープンスクール講座ガイド",
+          "vi": "Hướng dẫn các lớp học của Open School học tập suốt đời"
+        },
+        {
+          "jp": "大学生・フリーターのための就職支援や資格取得支援のための特別プログラム",
+          "vi": "Chương trình đặc biệt hỗ trợ tìm việc và hỗ trợ lấy chứng chỉ dành cho sinh viên đại học và người làm việc tự do"
+        },
+        {
+          "jp": "★生涯学習オープンスクールとは\n　生涯学習オープンスクールは、神岡区内の専修学校・各種学校がそれぞれの専門分野で実施している生涯学習講座の1日体験プログラムです。",
+          "vi": "Open School học tập suốt đời là gì: đó là chương trình trải nghiệm một ngày các lớp học tập suốt đời mà các trường chuyên tu và trường đào tạo các loại trong quận Kamioka tổ chức trong lĩnh vực chuyên môn của mình."
+        },
+        {
+          "jp": "◆講座一覧",
+          "vi": "Danh sách các lớp học"
+        },
+        {
+          "jp": "講座名／内容　｜　定員／対象　｜　開講日時　｜　受講料　｜　会場／申し込み",
+          "vi": "Tên lớp và nội dung ｜ Số lượng và đối tượng ｜ Ngày giờ khai giảng ｜ Học phí ｜ Địa điểm và nơi đăng ký"
+        },
+        {
+          "jp": "就活支援講座【1】　〜キャリア＆進学相談\n大学から先の就職について、どのように準備するのか等を具体的にアドバイスします。\n定員／対象：各30名　大学生・短大生・フリーター\n開講日時：4／21（土）、5／19（土）、6／16（土）、7／14（土）　各回10:00〜12:00\n受講料：無料\n会場／申し込み：神岡トラベルビジネス専門学校　〒XXXXXXX　神岡区高田X-X-X　TEL XX-XXXX-XXXX",
+          "vi": "Lớp hỗ trợ tìm việc số 1, tư vấn nghề nghiệp và học tiếp: tư vấn cụ thể về việc sau đại học thì nên chuẩn bị thế nào cho việc đi làm. Số lượng và đối tượng: mỗi buổi 30 người, sinh viên đại học, sinh viên cao đẳng, người làm việc tự do. Ngày giờ: 21/4 thứ Bảy, 19/5 thứ Bảy, 16/6 thứ Bảy, 14/7 thứ Bảy, mỗi buổi từ 10:00 tới 12:00. Học phí: miễn phí. Địa điểm và nơi đăng ký: Trường chuyên tu Kinh doanh du lịch Kamioka, quận Kamioka, Takada X-X-X, điện thoại XX-XXXX-XXXX."
+        },
+        {
+          "jp": "就活支援講座【2】　〜サービス業界就職への道\nサービス業界への就職を考えている方へ、就活テクニックを伝授します。\n定員／対象：各30名　大学生・短大生・フリーター\n開講日時：4／21（土）、5／19（土）、6／30（土）、7／28（土）　各回14:00〜16:00\n受講料：無料\n会場／申し込み：神岡トラベルビジネス専門学校　〒XXXXXXX　神岡区高田X-X-X　TEL XX-XXXX-XXXX",
+          "vi": "Lớp hỗ trợ tìm việc số 2, con đường vào ngành dịch vụ: truyền đạt các kỹ thuật tìm việc cho người đang tính đi làm trong ngành dịch vụ. Số lượng và đối tượng: mỗi buổi 30 người, sinh viên đại học, sinh viên cao đẳng, người làm việc tự do. Ngày giờ: 21/4 thứ Bảy, 19/5 thứ Bảy, 30/6 thứ Bảy, 28/7 thứ Bảy, mỗi buổi từ 14:00 tới 16:00. Học phí: miễn phí. Địa điểm và nơi đăng ký: Trường chuyên tu Kinh doanh du lịch Kamioka, quận Kamioka, Takada X-X-X, điện thoại XX-XXXX-XXXX."
+        },
+        {
+          "jp": "旅行業界就職特別講座　〜身だしなみから履歴書・面接対策まで\n旅行業界を目指す方のために、服装から面接対策まで指導します。当日は面接にふさわしい服装をして、履歴書等をご持参ください。\n定員／対象：各15名　大学生・短大生・フリーター\n開講日時：7／14（土）、8／10（金）、9／15（土）、10／13（土）　各回10:00〜11:30\n受講料：500円\n会場／申し込み：神岡トラベルビジネス専門学校　〒XXXXXXX　神岡区高田X-X-X　TEL XX-XXXX-XXXX",
+          "vi": "Lớp đặc biệt về tìm việc trong ngành du lịch, từ tác phong bề ngoài tới cách viết sơ yếu lý lịch và đối phó phỏng vấn: hướng dẫn từ trang phục tới cách đối phó phỏng vấn cho người muốn vào ngành du lịch. Hôm học xin mặc trang phục phù hợp với buổi phỏng vấn và mang theo sơ yếu lý lịch. Số lượng và đối tượng: mỗi buổi 15 người, sinh viên đại học, sinh viên cao đẳng, người làm việc tự do. Ngày giờ: 14/7 thứ Bảy, 10/8 thứ Sáu, 15/9 thứ Bảy, 13/10 thứ Bảy, mỗi buổi từ 10:00 tới 11:30. Học phí: 500 yên. Địa điểm và nơi đăng ký: Trường chuyên tu Kinh doanh du lịch Kamioka, quận Kamioka, Takada X-X-X, điện thoại XX-XXXX-XXXX."
+        },
+        {
+          "jp": "仕事で活用できるExcel\n仕事で必須の表計算ソフトExcelの活用講座です。コンピュータの操作方法はすでに習得済みの方を対象に、仕事で使いこなすことを目指します。\n定員／対象：各20名　大学生・短大生・フリーター・社会人\n開講日時：7／3（火）、7／10（火）、7／17（火）　各回18:00〜21:00\n受講料：2000円\n会場／申し込み：大東電子専門学校　〒XXXXXXX　神岡区東X-X-X　TEL XX-XXXX-XXXX",
+          "vi": "Excel dùng được trong công việc: lớp học cách ứng dụng Excel, phần mềm bảng tính không thể thiếu trong công việc. Dành cho người đã biết cách sử dụng máy tính, hướng tới việc dùng thành thạo trong công việc. Số lượng và đối tượng: mỗi buổi 20 người, sinh viên đại học, sinh viên cao đẳng, người làm việc tự do, người đã đi làm. Ngày giờ: 3/7 thứ Ba, 10/7 thứ Ba, 17/7 thứ Ba, mỗi buổi từ 18:00 tới 21:00. Học phí: 2000 yên. Địa điểm và nơi đăng ký: Trường chuyên tu Điện tử Daito, quận Kamioka, Higashi X-X-X, điện thoại XX-XXXX-XXXX."
+        },
+        {
+          "jp": "仕事に活かせるパソコン知識　〜MOS試験対策\nMOSの試験を中心に、仕事で役に立つパソコンの資格試験についてご説明します。\n定員／対象：各30名　フリーター・社会人\n開講日時：8／2（木）、8／9（木）、8／23（木）、8／30（木）　各回18:00〜19:30\n受講料：無料\n会場／申し込み：大東電子専門学校　〒XXXXXXX　神岡区東X-X-X　TEL XX-XXXX-XXXX",
+          "vi": "Kiến thức máy tính dùng được cho công việc, ôn thi MOS: giải thích về các kỳ thi chứng chỉ máy tính hữu ích cho công việc, trọng tâm là kỳ thi MOS. Số lượng và đối tượng: mỗi buổi 30 người, người làm việc tự do và người đã đi làm. Ngày giờ: 2/8 thứ Năm, 9/8 thứ Năm, 23/8 thứ Năm, 30/8 thứ Năm, mỗi buổi từ 18:00 tới 19:30. Học phí: miễn phí. Địa điểm và nơi đăng ký: Trường chuyên tu Điện tử Daito, quận Kamioka, Higashi X-X-X, điện thoại XX-XXXX-XXXX."
+        },
+        {
+          "jp": "就職で迷っている人のためのキャリア進学相談会\n「新卒」として就活にチャレンジするための「キャリア進学」についてご説明します。資格取得も見すえて、考えてみませんか。\n定員／対象：各20名　大学生・短大生・フリーター・社会人\n開講日時：5／12（土）、5／20（日）、6／9（土）、6／17（日）、7／14（土）　各回13:00〜14:30\n受講料：無料\n会場／申し込み：三田外語ビジネスカレッジ　〒XXXXXXX　神岡区本町X-X-X　TEL XX-XXXX-XXXX",
+          "vi": "Buổi tư vấn học tiếp theo định hướng nghề nghiệp, dành cho người còn do dự trong việc tìm việc: giải thích về việc học tiếp theo định hướng nghề nghiệp để thử sức tìm việc với tư cách người mới tốt nghiệp. Bạn thử tính cả tới việc lấy chứng chỉ xem sao. Số lượng và đối tượng: mỗi buổi 20 người, sinh viên đại học, sinh viên cao đẳng, người làm việc tự do, người đã đi làm. Ngày giờ: 12/5 thứ Bảy, 20/5 Chủ nhật, 9/6 thứ Bảy, 17/6 Chủ nhật, 14/7 thứ Bảy, mỗi buổi từ 13:00 tới 14:30. Học phí: miễn phí. Địa điểm và nơi đăng ký: Trường Cao đẳng Ngoại ngữ và Kinh doanh Mita, quận Kamioka, Honcho X-X-X, điện thoại XX-XXXX-XXXX."
+        },
+        {
+          "jp": "資格の取り方・使い方相談会\n就職・転職・スキルアップを考えている方を対象にした、資格に関するセミナーです。\n定員／対象：各50名　大学生・短大生・フリーター・社会人\n開講日時：5／19（土）、7／21（土）、9／15（土）、11／17（土）、1／19（土）　各回12:00〜15:00\n受講料：無料\n会場／申し込み：三田外語ビジネスカレッジ　〒XXXXXXX　神岡区本町X-X-X　TEL XX-XXXX-XXXX",
+          "vi": "Buổi tư vấn cách lấy và cách dùng chứng chỉ: hội thảo về chứng chỉ, dành cho người đang tính tìm việc, chuyển việc hay nâng cao kỹ năng. Số lượng và đối tượng: mỗi buổi 50 người, sinh viên đại học, sinh viên cao đẳng, người làm việc tự do, người đã đi làm. Ngày giờ: 19/5 thứ Bảy, 21/7 thứ Bảy, 15/9 thứ Bảy, 17/11 thứ Bảy, 19/1 thứ Bảy, mỗi buổi từ 12:00 tới 15:00. Học phí: miễn phí. Địa điểm và nơi đăng ký: Trường Cao đẳng Ngoại ngữ và Kinh doanh Mita, quận Kamioka, Honcho X-X-X, điện thoại XX-XXXX-XXXX."
+        },
+        {
+          "jp": "仕事の魅力『介護福祉士』\n介護の仕事に興味がある方に、仕事の魅力と資格の取り方等をお話しします。\n定員／対象：各15名　大学生・短大生・フリーター・社会人\n開講日時：7／11（水）、7／14（土）　各回9:30〜10:50\n受講料：無料\n会場／申し込み：神岡福祉専門学校　〒XXXXXXX　神岡区北森口X-X-X　TEL XX-XXXX-XXXX",
+          "vi": "Nét hấp dẫn của nghề nhân viên chăm sóc phúc lợi: kể về nét hấp dẫn của nghề và cách lấy chứng chỉ, dành cho người quan tâm tới công việc chăm sóc. Số lượng và đối tượng: mỗi buổi 15 người, sinh viên đại học, sinh viên cao đẳng, người làm việc tự do, người đã đi làm. Ngày giờ: 11/7 thứ Tư, 14/7 thứ Bảy, mỗi buổi từ 9:30 tới 10:50. Học phí: miễn phí. Địa điểm và nơi đăng ký: Trường chuyên tu Phúc lợi Kamioka, quận Kamioka, Kitamorikuchi X-X-X, điện thoại XX-XXXX-XXXX."
+        },
+        {
+          "jp": "経理・財務の仕事とは　〜簿記からのステップアップ\n簿記知識を活かして就職したい方や、更なる上位資格を目指している方にお勧めの講座です。\n定員／対象：各20名　大学生・短大生・フリーター・社会人\n開講日時：7／21（土）、11／24（土）、2／16（土）　各回11:00〜15:00\n受講料：1000円\n会場／申し込み：山本簿記会計専門学校　〒XXXXXXX　神岡区志村X-X-X　TEL XX-XXXX-XXXX",
+          "vi": "Công việc kế toán và tài chính là gì, bước tiến lên từ kế toán sổ sách: lớp học phù hợp với người muốn tìm việc bằng kiến thức kế toán sổ sách, hoặc đang nhắm tới chứng chỉ cao hơn nữa. Số lượng và đối tượng: mỗi buổi 20 người, sinh viên đại học, sinh viên cao đẳng, người làm việc tự do, người đã đi làm. Ngày giờ: 21/7 thứ Bảy, 24/11 thứ Bảy, 16/2 thứ Bảy, mỗi buổi từ 11:00 tới 15:00. Học phí: 1000 yên. Địa điểm và nơi đăng ký: Trường chuyên tu Kế toán Yamamoto, quận Kamioka, Shimura X-X-X, điện thoại XX-XXXX-XXXX."
+        },
+        {
+          "jp": "◆申し込み方法\n①希望講座の実施学校に直接電話で申し込むか、もしくは神岡区専修学校各種学校協会のホームページからお申し込みください。\n②各講座とも、開講日の2か月前から募集を開始します。（開始日が日曜・祝祭日の場合は、翌日からの開始になります。）人数は先着順で、定員になり次第、締め切らせていただきます。\n②受講料の納入方法については、各実施学校にお問い合わせください。",
+          "vi": "Cách đăng ký. Một: xin gọi điện trực tiếp cho trường tổ chức lớp mà bạn muốn học để đăng ký, hoặc đăng ký qua trang chủ của Hiệp hội các trường chuyên tu và trường đào tạo các loại quận Kamioka. Hai: mọi lớp đều bắt đầu nhận đăng ký từ hai tháng trước ngày khai giảng; nếu ngày bắt đầu nhận trùng Chủ nhật hoặc ngày lễ thì chuyển sang bắt đầu từ ngày hôm sau. Số người nhận theo thứ tự đăng ký trước, đủ chỉ tiêu là chúng tôi ngừng nhận. Ba: về cách nộp học phí, xin hỏi từng trường tổ chức."
+        }
+      ],
+      "questions": [
+        {
+          "label": "25",
+          "jp": "大学生の佐藤さんは夏休み（7／28〜9／23）の間に、就職に役に立つ講座を受けたいと思っている。できるだけお金をかけたくないので、無料の講座を探している。佐藤さんの条件に合っている講座はいくつあるか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "1つ",
+              "vi": "1 lớp"
+            },
+            {
+              "no": 2,
+              "jp": "2つ",
+              "vi": "2 lớp"
+            },
+            {
+              "no": 3,
+              "jp": "3つ",
+              "vi": "3 lớp"
+            },
+            {
+              "no": 4,
+              "jp": "4つ",
+              "vi": "4 lớp"
+            }
+          ],
+          "answer": 2,
+          "explanationVi": "Điều kiện của anh Sato gồm ba thứ: là sinh viên đại học, học trong khoảng 7／28 tới 9／23, và lớp phải 無料. Xét từng lớp thì chỉ có 就活支援講座【2】 với buổi 7／28（土）và 資格の取り方・使い方相談会 với buổi 9／15（土）là vừa miễn phí, vừa nhận 大学生, vừa có buổi trong kỳ nghỉ hè. Vậy có 2 lớp, đáp án là 2. Lớp 仕事に活かせるパソコン知識 dù miễn phí và mở vào tháng 8 nhưng đối tượng chỉ ghi 「フリーター・社会人」 nên sinh viên đại học không dự được. Lớp 旅行業界就職特別講座 có buổi 8／10 và 9／15 nhưng thu 500円, còn 就活支援講座【1】 và キャリア進学相談会 thì miễn phí mà buổi cuối chỉ tới 7／14, tức trước kỳ nghỉ."
+        },
+        {
+          "label": "26",
+          "jp": "大学生の三木さんは、就職するために新しい資格を取ろうと考えている。場合によっては、資格を取得するために、もう一度専門学校に入ってもいいと思っている。7月1日に問合せをしたところ、申し込みが始まっている講座はすでに定員がいっぱいになっているということだった。これから申し込みをするとして、一番早く申し込みが開始される講座はどれか。",
+          "choices": [
+            {
+              "no": 1,
+              "jp": "旅行業界就職特別講座　〜身だしなみから履歴書・面接対策まで",
+              "vi": "lớp đặc biệt về tìm việc trong ngành du lịch, từ tác phong tới sơ yếu lý lịch và phỏng vấn"
+            },
+            {
+              "no": 2,
+              "jp": "就職で迷っている人のためのキャリア進学相談会",
+              "vi": "buổi tư vấn học tiếp theo định hướng nghề nghiệp dành cho người còn do dự trong việc tìm việc"
+            },
+            {
+              "no": 3,
+              "jp": "資格の取り方・使い方相談会",
+              "vi": "buổi tư vấn cách lấy và cách dùng chứng chỉ"
+            },
+            {
+              "no": 4,
+              "jp": "経理・財務の仕事とは　〜簿記からのステップアップ",
+              "vi": "công việc kế toán và tài chính là gì, bước tiến lên từ kế toán sổ sách"
+            }
+          ],
+          "answer": 3,
+          "explanationVi": "Anh Miki muốn lấy chứng chỉ mới và tính cả việc vào lại trường chuyên tu, nên lựa chọn 1 đã bị loại: lớp đó chỉ dạy 「服装から面接対策まで」 cho người muốn vào ngành du lịch, không liên quan tới chứng chỉ. Theo quy định 「各講座とも、開講日の2か月前から募集を開始します」, tính từ sau ngày 7月1日 thì 資格の取り方・使い方相談会 có buổi 9／15（土）nên mở nhận đăng ký từ 7／15, tức ngay giữa tháng 7, và vì 7／15 là chủ nhật nên chuyển sang ngày hôm sau. Đó là mốc sớm nhất, nên đáp án là 3. Lựa chọn 2 có buổi cuối là 7／14, tức đã mở nhận từ 5／14 và theo lời hỏi đáp thì đã hết chỗ. Lựa chọn 4 có buổi tiếp theo là 11／24, phải tới 9／24 mới mở nhận, muộn hơn."
+        }
+      ]
+    }
+  ]
+}

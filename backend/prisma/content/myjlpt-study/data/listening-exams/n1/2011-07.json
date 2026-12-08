@@ -1,0 +1,2191 @@
+{
+  "id": "n1-2011-07",
+  "level": "N1",
+  "năm": "2011-07",
+  "title": "聴解 2011-07",
+  "mondai": [
+    {
+      "no": 1,
+      "title": "課題理解",
+      "titleVi": "Hiểu nhiệm vụ: nghe hội thoại và xác định việc phải làm tiếp theo",
+      "items": [
+        {
+          "no": 1,
+          "situation": {
+            "jp": "大学で男の留学生と先生が話しています。",
+            "vi": "Một nam du học sinh và cô giáo đang nói chuyện ở trường đại học."
+          },
+          "lines": [
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "先生、先日お渡しした論文ですが、いかがでしたか?",
+              "vi": "Thưa cô, bài luận em đưa cô hôm trước, cô thấy thế nào ạ?"
+            },
+            {
+              "speaker": "先生",
+              "speakerVi": "Giáo viên",
+              "jp": "ああ、見ましたよ。前回見たときは研究の背景のところが不十分だったけど、そこは今回だいぶ良くなったんじゃないかしら。",
+              "vi": "À, cô xem rồi. Lần trước phần bối cảnh nghiên cứu còn sơ sài, nhưng lần này chỗ đó khá hơn nhiều rồi đấy."
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "ありがとうございます。",
+              "vi": "Em cảm ơn cô ạ."
+            },
+            {
+              "speaker": "先生",
+              "speakerVi": "Giáo viên",
+              "jp": "研究の背景が上手くまとまったからだと思いますけど、研究目的も前の原稿より明確になったと思います。",
+              "vi": "Cô nghĩ là nhờ phần bối cảnh được sắp xếp gọn ghẽ nên mục đích nghiên cứu cũng rõ ràng hơn bản thảo trước."
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "あっ、そうですか。",
+              "vi": "À, vậy ạ."
+            },
+            {
+              "speaker": "先生",
+              "speakerVi": "Giáo viên",
+              "jp": "でも、この調査の結果の所、もう少し効果的に示せるようにデータを図やグラフで表したらどうかしら?",
+              "vi": "Nhưng chỗ kết quả khảo sát này, em thử biểu diễn số liệu bằng hình vẽ hay biểu đồ cho dễ thấy hơn xem sao?"
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "ああ、なるほど。そうですね。",
+              "vi": "À, ra vậy. Cô nói đúng ạ."
+            },
+            {
+              "speaker": "先生",
+              "speakerVi": "Giáo viên",
+              "jp": "そうした方が説得力が増すと思いますよ。",
+              "vi": "Làm vậy cô nghĩ sẽ thuyết phục hơn đấy."
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "わかりました、やってみます。それから前回ご指摘を受けた日本語の文法的な間違いについては?",
+              "vi": "Em hiểu rồi, em sẽ thử làm. Còn những lỗi ngữ pháp tiếng Nhật cô chỉ ra lần trước thì sao ạ?"
+            },
+            {
+              "speaker": "先生",
+              "speakerVi": "Giáo viên",
+              "jp": "ああ、今回は特に気になりませんでしたよ。",
+              "vi": "À, lần này cô không thấy chỗ nào đáng bận tâm cả."
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "あっ、そうですか。じゃあ、すぐに修正します。",
+              "vi": "À, vậy ạ. Thế thì em sẽ sửa ngay."
+            }
+          ],
+          "questions": [
+            {
+              "jp": "男の留学生はこの後何をしなければなりませんか?",
+              "vi": "Nam du học sinh sau đó phải làm gì?",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "研究の背景をまとめる",
+                  "vi": "Sắp xếp lại phần bối cảnh nghiên cứu"
+                },
+                {
+                  "no": 2,
+                  "jp": "研究目的を明確にする",
+                  "vi": "Làm rõ mục đích nghiên cứu"
+                },
+                {
+                  "no": 3,
+                  "jp": "調査結果を視覚的に示す",
+                  "vi": "Trình bày trực quan kết quả khảo sát"
+                },
+                {
+                  "no": 4,
+                  "jp": "文法の間違いを直す",
+                  "vi": "Sửa các lỗi ngữ pháp"
+                }
+              ],
+              "answer": 3
+            }
+          ]
+        },
+        {
+          "no": 2,
+          "situation": {
+            "jp": "女の人と男の人が話しています。",
+            "vi": "Một người phụ nữ và một người đàn ông đang nói chuyện."
+          },
+          "lines": [
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "部屋の観葉植物、なんか元気ないんだぁ。",
+              "vi": "Cây cảnh trong phòng tớ trông cứ èo uột thế nào ấy."
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "えっ、ちゃんと水やってる?",
+              "vi": "Ơ, cậu có tưới nước tử tế không đấy?"
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "それが、すぐ忘れちゃって、気がついたら、土がからからってことよくあるんだ。",
+              "vi": "Đấy mới là vấn đề, tớ hay quên lắm, nhiều khi sực nhớ ra thì đất đã khô cong rồi."
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "あのさ、この前ニュースでやってたんだけど、ある大学の研究で、名前を付けて育てた牛と、名前がないまま育てた牛のミルクの出方を調べたら、そしたら、名前を付けた方がミルクの出方がよかったんだって。",
+              "vi": "Này, hôm trước tớ xem thời sự thấy nói, có một trường đại học nghiên cứu, so sánh lượng sữa của bò được đặt tên và bò nuôi mà không đặt tên, kết quả là bò có tên cho sữa nhiều hơn đấy."
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "は?",
+              "vi": "Hả?"
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "名前を付ければ愛着が増して、いろいろ世話をするようになるからって。そうすると、牛のストレスが減って、ミルクの出方もよくなったってわけ。",
+              "vi": "Là vì đặt tên thì thấy gắn bó hơn, nên chăm sóc kỹ hơn. Nhờ thế bò đỡ căng thẳng, sữa cũng ra nhiều hơn."
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "ふーん。",
+              "vi": "Hừm."
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "だから、君もやってみたら?",
+              "vi": "Thế nên cậu cũng thử xem?"
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "えっ、牛を飼うの?",
+              "vi": "Hả, nuôi bò á?"
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "名前だよ。すぐ忘れちゃうんでしょ。水やるの。",
+              "vi": "Đặt tên ấy. Cậu hay quên tưới nước còn gì."
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "あーあ、牛と植物は違う気もするけど、面白いね。やってみよう。",
+              "vi": "Ừm, tớ thấy bò với cây cũng khác nhau, nhưng nghe cũng thú vị. Thử xem nào."
+            }
+          ],
+          "questions": [
+            {
+              "jp": "女の人はどうしますか。",
+              "vi": "Người phụ nữ sẽ làm gì?",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "植物の土を換える",
+                  "vi": "Thay đất cho cây"
+                },
+                {
+                  "no": 2,
+                  "jp": "牛のミルクの出方を調べる",
+                  "vi": "Tìm hiểu lượng sữa của bò"
+                },
+                {
+                  "no": 3,
+                  "jp": "牛に名前を付ける",
+                  "vi": "Đặt tên cho bò"
+                },
+                {
+                  "no": 4,
+                  "jp": "植物に名前を付ける",
+                  "vi": "Đặt tên cho cây"
+                }
+              ],
+              "answer": 4
+            }
+          ]
+        },
+        {
+          "no": 3,
+          "situation": {
+            "jp": "大学で男の学生と女の学生が話しています。",
+            "vi": "Một nam sinh viên và một nữ sinh viên đang nói chuyện ở trường đại học."
+          },
+          "lines": [
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "あのう、先輩、来週の研究発表のことで、相談があるんですが…。",
+              "vi": "Chị ơi, em muốn hỏi chị một chút về buổi báo cáo nghiên cứu tuần sau ạ…"
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "えっ、どうしたの?配布資料がまだできてないとか?",
+              "vi": "Ơ, sao thế? Tài liệu phát cho mọi người vẫn chưa xong à?"
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "いえ、それは昨日、何とか。実は僕、すぐあがってしまうんで、発表が不安で。",
+              "vi": "Không, cái đó hôm qua em cũng xong rồi. Thật ra em hay bị run, nên lo về buổi báo cáo lắm."
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "そんなの、だれだって緊張するもんよ。とにかく、何回も練習して、自信つけるしかないんじゃない?",
+              "vi": "Chuyện đó thì ai chả căng thẳng. Dù sao cũng chỉ có cách luyện tập nhiều lần cho tự tin thôi chứ."
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "それが、原稿を暗記するくらい練習したんですが、本番では頭が真っ白になりそうで。",
+              "vi": "Vấn đề là em luyện đến mức thuộc lòng cả bản thảo rồi, mà vào thật chắc đầu vẫn trắng xóa mất."
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "まあ、原稿を読んでもいいんだから、完璧に覚えなくてもいいって。それより質疑応答でどんな質問が出るか予想して、シミュレーションしておいたほうがいいかもね。",
+              "vi": "Thì cứ nhìn bản thảo mà đọc cũng được mà, đâu cần thuộc hoàn hảo. Hơn thế, em nên đoán trước phần hỏi đáp sẽ có những câu hỏi nào rồi tập dượt thử thì hơn đấy."
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "そっか。とっさに答えるのは難しいですもんね。うわあ、ますます緊張してきた。",
+              "vi": "Ra vậy. Trả lời ngay tại chỗ đúng là khó thật. Ui, em càng lúc càng căng thẳng."
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "大丈夫。自分の研究テーマについては、自分が一番よくわかってるんだから。",
+              "vi": "Không sao đâu. Đề tài nghiên cứu của mình thì mình là người hiểu rõ nhất mà."
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "はい。じゃあ、さっそく、対策を練っておきます。",
+              "vi": "Vâng. Vậy em sẽ chuẩn bị đối sách ngay ạ."
+            }
+          ],
+          "questions": [
+            {
+              "jp": "男の学生はこの後、何をしますか。",
+              "vi": "Nam sinh viên sau đó sẽ làm gì?",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "配布資料を印刷する",
+                  "vi": "In tài liệu phát cho mọi người"
+                },
+                {
+                  "no": 2,
+                  "jp": "発表用の原稿を修正する",
+                  "vi": "Sửa lại bản thảo dùng để báo cáo"
+                },
+                {
+                  "no": 3,
+                  "jp": "発表用の原稿を暗記する",
+                  "vi": "Học thuộc bản thảo dùng để báo cáo"
+                },
+                {
+                  "no": 4,
+                  "jp": "質問を予想して準備する",
+                  "vi": "Đoán trước câu hỏi và chuẩn bị"
+                }
+              ],
+              "answer": 4
+            }
+          ]
+        },
+        {
+          "no": 4,
+          "situation": {
+            "jp": "会社で男の人と女の人が話しています。",
+            "vi": "Một người đàn ông và một người phụ nữ đang nói chuyện ở công ty."
+          },
+          "lines": [
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "田中さん、ちょっといいかな。",
+              "vi": "Cô Tanaka, cho tôi hỏi một chút được không?"
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "はい。",
+              "vi": "Vâng ạ."
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "今度の展示会の件なんだけど、会計課から、明日の朝までにもっと詳しい資料を出せって言われてるんだ。それでねー、悪いんだけど、とりあえず資料を至急作ってくれないかな。",
+              "vi": "Về chuyện triển lãm sắp tới ấy, bên phòng kế toán yêu cầu nộp tài liệu chi tiết hơn trước sáng mai. Nên là, ngại quá, cô làm gấp cho tôi bộ tài liệu đó trước được không?"
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "はい、分かりました。これは、先週の打ち合わせの記録を元に作成すればよろしいでしょうか。",
+              "vi": "Vâng, tôi hiểu rồi. Cái này tôi cứ dựa vào biên bản cuộc họp tuần trước mà làm là được ạ?"
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "うん、そうだね。具体的なこともほとんど決まったから。それを反映させて。",
+              "vi": "Ừ, đúng rồi. Những điểm cụ thể cũng gần như chốt hết rồi. Cô phản ánh những cái đó vào nhé."
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "はい、分かりました。あのう、何時までに…",
+              "vi": "Vâng, tôi hiểu rồi. Dạ, đến mấy giờ thì…"
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "5時くらいまでに頼めるかなあ。今朝頼んだ仕事のほうはおいといてもらってもいいし、ほかの人に引き継いでもらってもいいから。",
+              "vi": "Khoảng 5 giờ được không? Việc tôi nhờ sáng nay thì cô cứ để đấy cũng được, hay bàn giao cho người khác cũng không sao."
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "そうですか。でも、ほかの人に頼むと、かえって時間がかかると思いますので、後でやります。",
+              "vi": "Vậy ạ. Nhưng nhờ người khác thì tôi nghĩ lại còn mất thời gian hơn, nên để tôi làm sau vậy."
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "じゃあ、悪いけど、頼むよ。",
+              "vi": "Thế thì phiền cô nhé, nhờ cô đấy."
+            }
+          ],
+          "questions": [
+            {
+              "jp": "女の人はこの後、まず何をしなければなりませんか。",
+              "vi": "Người phụ nữ sau đó trước tiên phải làm gì?",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "会計課に出す資料を作成する",
+                  "vi": "Soạn tài liệu nộp cho phòng kế toán"
+                },
+                {
+                  "no": 2,
+                  "jp": "打ち合わせの記録を作成する",
+                  "vi": "Soạn biên bản cuộc họp"
+                },
+                {
+                  "no": 3,
+                  "jp": "今朝頼まれた仕事を進める",
+                  "vi": "Tiếp tục công việc được nhờ sáng nay"
+                },
+                {
+                  "no": 4,
+                  "jp": "同僚に仕事を引き継ぐ",
+                  "vi": "Bàn giao công việc cho đồng nghiệp"
+                }
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "no": 5,
+          "situation": {
+            "jp": "レストランで店員と店長が話しています。",
+            "vi": "Một nhân viên và cửa hàng trưởng đang nói chuyện trong nhà hàng."
+          },
+          "lines": [
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "あのう、店長、申し訳ありません。コーヒーをお客様のコートにこぼしちゃったんですが。",
+              "vi": "Dạ, cửa hàng trưởng, em xin lỗi. Em làm đổ cà phê lên áo khoác của khách mất rồi."
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "えっ?!ちゃんと、お詫びした?",
+              "vi": "Hả?! Cậu đã xin lỗi khách tử tế chưa?"
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "はい。",
+              "vi": "Rồi ạ."
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "で?コートはちゃんとお拭きした?",
+              "vi": "Rồi sao? Đã lau áo khoác cho khách chưa?"
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "はい。濡らしたタオルで。ただ、コーヒーだからシミになりそうで...",
+              "vi": "Rồi ạ, bằng khăn ướt. Nhưng vì là cà phê nên chắc sẽ để lại vết ố…"
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "そう...。できれば、こちらでコートをお預かりしたいところだけど、今日は寒いしねぇ。",
+              "vi": "Vậy à… Nếu được thì bên mình nên giữ áo khoác lại, nhưng hôm nay trời lạnh thế này."
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "はい...",
+              "vi": "Vâng…"
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "じゃあ、クリーニング代、後で請求していただきましょう。もし落ちなかったら、弁償ってこともあるし、連絡先だけは、忘れずにお尋ねしてね。",
+              "vi": "Vậy thì mình nhờ khách gửi hóa đơn tiền giặt sau. Nếu không sạch được thì còn phải đền nữa, nên nhớ hỏi thông tin liên lạc của khách nhé."
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "あっ、はい。すみません。僕、後で払います。",
+              "vi": "À, vâng. Em xin lỗi. Để em trả tiền sau ạ."
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "いいのよ、それはお店がするから。さあ、早く。お客様がお帰りになる前に、お願いしますね。私もすぐに謝りに行きますから。",
+              "vi": "Không cần đâu, cái đó cửa hàng lo. Thôi, nhanh lên. Nhờ cậu làm trước khi khách về nhé. Tôi cũng sẽ ra xin lỗi ngay đây."
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "はい。",
+              "vi": "Vâng ạ."
+            }
+          ],
+          "questions": [
+            {
+              "jp": "店員はこの後すぐ、何をしなければなりませんか。",
+              "vi": "Nhân viên ngay sau đó phải làm gì?",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "客のコートをふく",
+                  "vi": "Lau áo khoác của khách"
+                },
+                {
+                  "no": 2,
+                  "jp": "客のコートを預かる",
+                  "vi": "Nhận giữ áo khoác của khách"
+                },
+                {
+                  "no": 3,
+                  "jp": "客の連絡先をたずねる",
+                  "vi": "Hỏi thông tin liên lạc của khách"
+                },
+                {
+                  "no": 4,
+                  "jp": "客のクリーニング代を払う",
+                  "vi": "Trả tiền giặt cho khách"
+                }
+              ],
+              "answer": 3
+            }
+          ]
+        },
+        {
+          "no": 6,
+          "situation": {
+            "jp": "男の人が、プリンターの修理センターに電話しています。",
+            "vi": "Một người đàn ông đang gọi điện tới trung tâm sửa chữa máy in."
+          },
+          "lines": [
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "はい、修理センターでございます。",
+              "vi": "Vâng, trung tâm sửa chữa xin nghe ạ."
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "あのう、すみません。そちらのプリンターのS100を使っているんですが……",
+              "vi": "Dạ, xin lỗi. Tôi đang dùng máy in S100 của bên chị……"
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "あっ、小さいタイプのものですね。どのような状態でしょうか?",
+              "vi": "À, loại máy nhỏ đúng không ạ. Tình trạng máy thế nào ạ?"
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "新しいインクを入れても、インク交換を知らせる赤いランプがずっと点滅していて、全然印刷できないんです。",
+              "vi": "Tôi lắp mực mới rồi mà đèn đỏ báo thay mực cứ nhấp nháy suốt, không in được gì cả."
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "そうですか。一年の保障期間内でしたら、無料で修理いたします。その場合は、保証書をお送りいただくことになりますが。",
+              "vi": "Vậy ạ. Nếu còn trong thời hạn bảo hành một năm thì bên tôi sẽ sửa miễn phí. Trường hợp đó thì quý khách cần gửi phiếu bảo hành cho chúng tôi ạ."
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "ああ、ええと、一年ちょっとになりますね。でも半年くらい前にも同じ状態になって修理してもらってて、その時の修理記録もありますけど。",
+              "vi": "À, để xem, cũng hơn một năm rồi. Nhưng khoảng nửa năm trước máy cũng bị y hệt và đã được sửa, tôi vẫn giữ biên bản sửa chữa lần đó."
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "大変申し訳ございません。それでは、無料で修理させていただきますので、保証書をお送りください。",
+              "vi": "Chúng tôi thành thật xin lỗi. Vậy bên tôi sẽ sửa miễn phí, quý khách vui lòng gửi phiếu bảo hành cho chúng tôi ạ."
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "じゃあ、お願いします。",
+              "vi": "Vậy nhờ chị nhé."
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "それから、説明書の最後にある修理依頼書をご記入の上、プリンターと一緒にお送りください。",
+              "vi": "Ngoài ra, quý khách điền vào phiếu yêu cầu sửa chữa ở cuối sách hướng dẫn rồi gửi kèm cùng máy in ạ."
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "修理記録も送ったほうがいいですか?",
+              "vi": "Biên bản sửa chữa có nên gửi luôn không ạ?"
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "それは、こちらに記録がありますので、結構です。",
+              "vi": "Cái đó bên tôi có lưu rồi nên không cần đâu ạ."
+            }
+          ],
+          "questions": [
+            {
+              "jp": "男の人は、プリンターと一緒に、何を送らなければなりませんか。",
+              "vi": "Người đàn ông phải gửi kèm cùng máy in những gì?",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "保証書",
+                  "vi": "Phiếu bảo hành"
+                },
+                {
+                  "no": 2,
+                  "jp": "修理依頼書",
+                  "vi": "Phiếu yêu cầu sửa chữa"
+                },
+                {
+                  "no": 3,
+                  "jp": "保証書と修理依頼書",
+                  "vi": "Phiếu bảo hành và phiếu yêu cầu sửa chữa"
+                },
+                {
+                  "no": 4,
+                  "jp": "修理依頼書と修理記録",
+                  "vi": "Phiếu yêu cầu sửa chữa và biên bản sửa chữa"
+                }
+              ],
+              "answer": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "ポイント理解",
+      "titleVi": "Hiểu điểm mấu chốt: nghe và nắm đúng ý người nói nhấn mạnh",
+      "items": [
+        {
+          "no": 1,
+          "situation": {
+            "jp": "テレビでアナウンサーと監督が、バスケットボール選手について話しています。",
+            "vi": "Trên truyền hình, một phát thanh viên và một huấn luyện viên đang nói về một vận động viên bóng rổ."
+          },
+          "lines": [
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "監督、最近素晴らしいプレーを見せている若手の山田選手ですが、この調子を維持し、今後、ますます活躍するためには何が必要でしょうか。",
+              "vi": "Thưa huấn luyện viên, cầu thủ trẻ Yamada gần đây thi đấu rất hay, vậy để giữ được phong độ này và tỏa sáng hơn nữa trong tương lai thì cậu ấy cần gì ạ?"
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "山田ですか?そうですね、試合開始から終了まで走り続けられる体力は、すでにトップクラスですね。また、体が柔らかくバネもあり、怪我も少ないですし、ボールを扱う技術も、ほかの選手よりずっと抜きん出ています。まあ、強いて挙げるとすると、試合中に相手の挑発に乗ってしまいがちなので、自分をコントロールし、常に落ち着いてプレーできるようになれるかが鍵になるでしょうね。",
+              "vi": "Yamada à? Để xem nào, thể lực chạy liên tục từ đầu đến cuối trận thì cậu ấy đã thuộc nhóm hàng đầu rồi. Thân thể lại dẻo, bật tốt, ít chấn thương, kỹ thuật xử lý bóng cũng vượt trội hẳn so với các cầu thủ khác. Nếu buộc phải nêu ra một điểm thì trong trận cậu ấy hay bị mắc bẫy khiêu khích của đối phương, nên mấu chốt là có kiểm soát được bản thân và lúc nào cũng chơi bình tĩnh được hay không."
+            }
+          ],
+          "questions": [
+            {
+              "jp": "この選手の今後の課題は何ですか?",
+              "vi": "Vấn đề cầu thủ này cần khắc phục trong thời gian tới là gì?",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "スタミナを向上させること",
+                  "vi": "Nâng cao thể lực"
+                },
+                {
+                  "no": 2,
+                  "jp": "体の柔軟性を高めること",
+                  "vi": "Tăng độ dẻo của cơ thể"
+                },
+                {
+                  "no": 3,
+                  "jp": "テクニックをみがくこと",
+                  "vi": "Mài giũa kỹ thuật"
+                },
+                {
+                  "no": 4,
+                  "jp": "冷静さを常時保つこと",
+                  "vi": "Lúc nào cũng giữ được sự bình tĩnh"
+                }
+              ],
+              "answer": 4
+            }
+          ]
+        },
+        {
+          "no": 2,
+          "situation": {
+            "jp": "会社で女の人と男の人が話しています。",
+            "vi": "Một người phụ nữ và một người đàn ông đang nói chuyện ở công ty."
+          },
+          "lines": [
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "田中さん、昇進おめでとう。来月から、パリ支店の支店長になるんですって?",
+              "vi": "Anh Tanaka, chúc mừng anh được thăng chức. Nghe nói từ tháng sau anh sẽ làm giám đốc chi nhánh Paris?"
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "ああ、ありがとう、以前から海外勤務希望してたんだ。",
+              "vi": "À, cảm ơn cô. Tôi mong được làm việc ở nước ngoài từ lâu rồi."
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "あー、そうですか。",
+              "vi": "À, vậy ạ."
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "ただ、僕も妻もパリは初めてでね、向こうには知り合いもいないし、妻はフランス語できないし、そのことが悩みの種でね。",
+              "vi": "Chỉ có điều cả tôi lẫn vợ đều lần đầu đến Paris, bên đó chẳng có người quen nào, vợ tôi lại không biết tiếng Pháp, đó mới là điều làm tôi đau đầu."
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "うーん、私が海外勤務をしたときは、半年くらいで生活に慣れましたよ、今、引越しの準備で大変じゃないですか?海外への引越しって大変ですよね。",
+              "vi": "Ừm, hồi tôi đi làm ở nước ngoài thì cũng chỉ chừng nửa năm là quen với cuộc sống thôi. Giờ chắc anh đang vất vả chuẩn bị chuyển nhà lắm nhỉ? Chuyển nhà ra nước ngoài cực lắm đấy."
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "うん、まあ、引越しのほうは業者に任せてあるから、何とかなるよ。",
+              "vi": "Ừ, chuyện chuyển nhà thì tôi giao cho công ty dịch vụ rồi nên cũng ổn thôi."
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "お子さんは?うちの子どもは、始め、向こうの学校の授業についていけなくて、大変だったんですよ。",
+              "vi": "Còn con anh thì sao? Con tôi lúc đầu không theo kịp bài trên lớp ở bên đó, khổ lắm."
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "あー、それは僕も心配してたんだけど、幸い、こっちの高校の寮に入れることになってねぇ。",
+              "vi": "À, tôi cũng từng lo chuyện đó, nhưng may là cháu vào được ký túc xá trường cấp ba ở đây rồi."
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "そうですか。よかったですね。",
+              "vi": "Vậy à. May quá anh nhỉ."
+            }
+          ],
+          "questions": [
+            {
+              "jp": "男の人は今、何が心配だと言っていますか。",
+              "vi": "Người đàn ông nói bây giờ anh ấy lo lắng về điều gì?",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "海外の職場で働くこと",
+                  "vi": "Việc đi làm ở nước ngoài"
+                },
+                {
+                  "no": 2,
+                  "jp": "新しい土地で暮らすこと",
+                  "vi": "Việc sinh sống ở vùng đất mới"
+                },
+                {
+                  "no": 3,
+                  "jp": "引っ越しの準備をすること",
+                  "vi": "Việc chuẩn bị chuyển nhà"
+                },
+                {
+                  "no": 4,
+                  "jp": "子供を日本に残して行くこと",
+                  "vi": "Việc để con lại Nhật rồi đi"
+                }
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "no": 3,
+          "situation": {
+            "jp": "男の人と女の人が話しています。",
+            "vi": "Một người đàn ông và một người phụ nữ đang nói chuyện."
+          },
+          "lines": [
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "いいカメラ持ってるね、どんな写真撮るの?",
+              "vi": "Cậu có cái máy ảnh xịn nhỉ, cậu hay chụp ảnh gì thế?"
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "何でも、風景でも、人物でも、気になるものは何でも。自分の作った料理や、町の看板なんかも、なかなか面白い写真になるよ、出来上がった写真は、インターネットでたくさんの人に見てもらえるようにしてるんだ。",
+              "vi": "Gì cũng chụp, phong cảnh cũng được, con người cũng được, cứ thấy để ý là chụp. Món ăn tớ nấu hay biển hiệu ngoài phố cũng thành những bức ảnh khá thú vị đấy. Ảnh chụp xong thì tớ đưa lên mạng cho nhiều người xem."
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "えー、カメラの楽しさって、いろいろな瞬間を後に残せるってことなのかな。",
+              "vi": "Ồ, vậy cái thú của máy ảnh là giữ lại được đủ thứ khoảnh khắc cho về sau đúng không?"
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "うーん、どうかなあ、というより、私はカメラを持つようになって、道端の花とか、雨あがりの空とか、今まで見過ごしていたようなちょっとしたことにも目を向けるようになったの。",
+              "vi": "Ừm, cũng không hẳn. Đúng hơn là từ khi cầm máy ảnh, tớ bắt đầu để mắt tới cả những điều nhỏ nhặt mà trước giờ bỏ qua, như bông hoa ven đường hay bầu trời sau cơn mưa."
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "えー、そうなんだ。",
+              "vi": "Ồ, thế à."
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "うん、カメラのおかげで、何だか毎日が楽しくなってきて、それが、私にとってのカメラの楽しさかな。",
+              "vi": "Ừ, nhờ máy ảnh mà mỗi ngày tự nhiên thấy vui hơn, với tớ thì đó mới là cái thú của máy ảnh."
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "そっか。カメラの魅力は、出来上がった写真だけじゃないんだね。",
+              "vi": "Ra vậy. Sức hút của máy ảnh không chỉ nằm ở bức ảnh chụp xong nhỉ."
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "うん。私の場合は、出来上がりは二の次って感じかな。まあ、いい写真が撮れると、嬉しいけどね。",
+              "vi": "Ừ. Với tớ thì thành phẩm chỉ là thứ yếu thôi. Tất nhiên chụp được ảnh đẹp thì cũng vui."
+            }
+          ],
+          "questions": [
+            {
+              "jp": "女の人は、写真を撮ることの一番の魅力は何だと言っていますか。",
+              "vi": "Người phụ nữ nói sức hút lớn nhất của việc chụp ảnh là gì?",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "インターネットで多くの人に見てもらえること",
+                  "vi": "Được nhiều người xem trên mạng"
+                },
+                {
+                  "no": 2,
+                  "jp": "しゅんかんを形にして後まで残せること",
+                  "vi": "Biến khoảnh khắc thành hình ảnh giữ lại được về sau"
+                },
+                {
+                  "no": 3,
+                  "jp": "日常のささいなことが楽しめること",
+                  "vi": "Cảm nhận được niềm vui từ những điều nhỏ nhặt thường ngày"
+                },
+                {
+                  "no": 4,
+                  "jp": "でき上った写真がかざれること",
+                  "vi": "Có thể trưng bày những bức ảnh đã chụp xong"
+                }
+              ],
+              "answer": 3
+            }
+          ]
+        },
+        {
+          "no": 4,
+          "situation": {
+            "jp": "電気店で、男の社員と女の社員が話しています。",
+            "vi": "Tại một cửa hàng điện máy, một nam nhân viên và một nữ nhân viên đang nói chuyện."
+          },
+          "lines": [
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "今度の決算までに、エアコンの売り上げをもう少し伸ばしたいんだがねー。売り場での手応えはどう?",
+              "vi": "Tôi muốn đẩy doanh số máy điều hòa lên thêm chút nữa trước kỳ quyết toán tới. Ngoài quầy phản hồi thế nào?"
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "そうですね。店にいらっしゃるお客さん、みなさん、近頃は無駄な出費は抑えたいとおっしゃいますね。",
+              "vi": "Dạ, khách đến cửa hàng dạo này ai cũng nói là muốn hạn chế những khoản chi không cần thiết ạ."
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "うーん、イマイチか。",
+              "vi": "Ừm, vẫn chưa ăn thua nhỉ."
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "なかなか…。ポスターを貼ったり、広告も出してみたんですが…。",
+              "vi": "Khó lắm ạ… Bên em cũng đã dán áp phích, thử cả đăng quảng cáo rồi mà…"
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "そうか。値下げは、もう限度ぎりぎり?",
+              "vi": "Vậy à. Giảm giá thì đã sát mức tối đa rồi à?"
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "ええ、もう限界ですね。あとできるのは、配送料の無料化か、取り付け費用を割り引くか…。",
+              "vi": "Vâng, hết cỡ rồi ạ. Còn có thể làm thì chỉ có miễn phí vận chuyển, hoặc giảm giá tiền lắp đặt thôi…"
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "なるほどね。",
+              "vi": "Ra vậy."
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "ライバル店は配送料の割引はしていますが、無料化に踏み切ったところはありません。",
+              "vi": "Các cửa hàng đối thủ có giảm phí vận chuyển, nhưng chưa nơi nào dám miễn phí hẳn ạ."
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "そうか。じゃあ、うちはそれを大々的にアピールしよう。設置のほうは業者の了承がいるからなー。今回は見送るとしよう。",
+              "vi": "Thế à. Vậy bên mình quảng bá rầm rộ cái đó đi. Còn lắp đặt thì phải được bên thi công đồng ý, nên lần này cứ tạm gác lại."
+            }
+          ],
+          "questions": [
+            {
+              "jp": "エアコンを売るために、どうすることにしましたか。",
+              "vi": "Để bán máy điều hòa, họ quyết định làm gì?",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "製品の広告を出す",
+                  "vi": "Đăng quảng cáo sản phẩm"
+                },
+                {
+                  "no": 2,
+                  "jp": "製品の値段を下げる",
+                  "vi": "Hạ giá sản phẩm"
+                },
+                {
+                  "no": 3,
+                  "jp": "配送費用をただにする",
+                  "vi": "Miễn phí vận chuyển"
+                },
+                {
+                  "no": 4,
+                  "jp": "設置費用を割り引く",
+                  "vi": "Giảm giá phí lắp đặt"
+                }
+              ],
+              "answer": 3
+            }
+          ]
+        },
+        {
+          "no": 5,
+          "situation": {
+            "jp": "ラジオで評論家が小説家について話しています。",
+            "vi": "Trên đài phát thanh, một nhà phê bình đang nói về một nhà văn."
+          },
+          "lines": [
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "えー、今日は、最近脚光を浴びている小説家、山田一郎の作品についてお話したいと思います。えー、彼の作品には、たくさんの魅力がありますが、そうですねー、まず、その緻密なストーリー構成を挙げたいと思います。言葉遣いのユニークさをお好きな方も多いようですが、うーん、あれは、彼が外国語に堪能なことに関係しているのでしょう。また、思わず噴き出しそうになるユーモアのセンスや、生き生きとした人物描写も見事ですが、やはり、読者をぐいぐいと引き込んでいく話の展開には、なんとも迫力さえ感じてしまいます。",
+              "vi": "Vâng, hôm nay tôi muốn nói về tác phẩm của Yamada Ichiro, nhà văn đang rất được chú ý gần đây. Tác phẩm của ông có rất nhiều điểm hấp dẫn, nhưng trước hết tôi muốn kể đến kết cấu câu chuyện chặt chẽ, tỉ mỉ. Nhiều người thích lối dùng từ độc đáo của ông, ừm, điều đó chắc có liên quan đến việc ông rất giỏi ngoại ngữ. Ngoài ra, khiếu hài hước khiến người đọc suýt bật cười, hay cách khắc họa nhân vật sống động cũng rất tài tình, nhưng quả thật, ở mạch truyện cứ cuốn người đọc đi, tôi còn cảm nhận được cả một sức mạnh ghê gớm."
+            }
+          ],
+          "questions": [
+            {
+              "jp": "この小説家の作品の、もっとも優れているところはどこだと言っていますか。",
+              "vi": "Người nói cho rằng điểm xuất sắc nhất trong tác phẩm của nhà văn này là gì?",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "ストーリー展開のおもしろさ",
+                  "vi": "Sự hấp dẫn của mạch truyện"
+                },
+                {
+                  "no": 2,
+                  "jp": "言葉づかいのユニークさ",
+                  "vi": "Sự độc đáo trong cách dùng từ"
+                },
+                {
+                  "no": 3,
+                  "jp": "ユーモアのセンス",
+                  "vi": "Khiếu hài hước"
+                },
+                {
+                  "no": 4,
+                  "jp": "人物描写の見事さ",
+                  "vi": "Sự tài tình trong khắc họa nhân vật"
+                }
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "no": 6,
+          "situation": {
+            "jp": "テレビでアナウンサーが男の人にインタビューをしています。",
+            "vi": "Trên truyền hình, một phát thanh viên đang phỏng vấn một người đàn ông."
+          },
+          "lines": [
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "今回は、林電気、田中さんにおいでいただきました。さっそくお尋ねしたいのですが、今年の新入社員の採用では、どのようなことを重視されましたでしょうか。",
+              "vi": "Lần này chúng tôi mời ông Tanaka của Hayashi Denki tới trường quay. Xin được hỏi ngay, trong đợt tuyển nhân viên mới năm nay, ông coi trọng điều gì ạ?"
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "そうですね、例年は積極性を見ていますが、今年は積極性以外も重視しました。熱意だけでは、なかなかうまくいきませんから。",
+              "vi": "Vâng, mọi năm chúng tôi nhìn vào tính chủ động, nhưng năm nay chúng tôi coi trọng cả những mặt khác nữa. Bởi chỉ có nhiệt huyết thôi thì khó mà làm tốt được."
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "なるほど。御社は、海外との取引も増えているとのことですが、やはり、海外経験の有無や、語学力が重要ということでしょうか。",
+              "vi": "Ra vậy. Nghe nói công ty ông đang tăng giao dịch với nước ngoài, vậy hẳn là kinh nghiệm ở nước ngoài và năng lực ngoại ngữ là quan trọng ạ?"
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "まあ、そのような点も大切ですが、入社後でも教育できます。面接では、もっと別の面を見ました。たとえば、周りの人と上手にコミュニケーションできるかどうかです。",
+              "vi": "Những điểm đó cũng quan trọng, nhưng vào công ty rồi vẫn đào tạo được. Khi phỏng vấn, chúng tôi nhìn vào mặt khác hơn. Ví dụ như có giao tiếp tốt với những người xung quanh hay không."
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "最近の若い人は、職場に打ち解けるのに時間がかかると聞きますが...",
+              "vi": "Nghe nói người trẻ gần đây phải mất thời gian mới hòa nhập được với nơi làm việc…"
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "はい。仕事はチームを組んで行うことも多いですし、協調性が不可欠です。リーダーシップも大切ですが、周りが強いストレスを感じるようではうまくいきません。",
+              "vi": "Vâng. Công việc nhiều khi phải làm theo nhóm, nên tinh thần hợp tác là không thể thiếu. Khả năng lãnh đạo cũng quan trọng, nhưng nếu khiến những người xung quanh căng thẳng thì cũng không ổn."
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "そうですね。",
+              "vi": "Đúng vậy ạ."
+            }
+          ],
+          "questions": [
+            {
+              "jp": "男の人は、今年の採用では何を一番重視したと言っていますか。",
+              "vi": "Người đàn ông nói trong đợt tuyển dụng năm nay ông coi trọng nhất điều gì?",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "熱意があり、何事にも積極的なこと",
+                  "vi": "Có nhiệt huyết và chủ động trong mọi việc"
+                },
+                {
+                  "no": 2,
+                  "jp": "語学力があり、海外経験が豊かなこと",
+                  "vi": "Giỏi ngoại ngữ và giàu kinh nghiệm ở nước ngoài"
+                },
+                {
+                  "no": 3,
+                  "jp": "協調性があり、周囲とうまくやれること",
+                  "vi": "Có tinh thần hợp tác, hòa hợp tốt với xung quanh"
+                },
+                {
+                  "no": 4,
+                  "jp": "強いリーダーシップを持っていること",
+                  "vi": "Có khả năng lãnh đạo mạnh mẽ"
+                }
+              ],
+              "answer": 3
+            }
+          ]
+        },
+        {
+          "no": 7,
+          "situation": {
+            "jp": "テレビで女の人が高齢者の介護について話しています。",
+            "vi": "Trên truyền hình, một người phụ nữ đang nói về việc chăm sóc người cao tuổi."
+          },
+          "lines": [
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "政府の調査によると、介護が必要になった場合に、自宅での介護を希望する高齢者は六割を越えるそうです。バリアフリー住宅への改築が増えているのも、住み慣れた自宅で生活を続けたいということの表れでしょう。ですから、在宅での介護サービスを充実させ、安心して自宅で生活ができる環境を創ることを、政府に強く望みたいと思います。もちろん、介護施設を増やすことや、介護施設でのサービス内容を向上させていくことも必要にはなります。しかし今、政府が何に最優先で取り組むべきかは、明らかではないでしょうか。",
+              "vi": "Theo khảo sát của chính phủ, hơn 60% người cao tuổi mong muốn được chăm sóc tại nhà khi cần đến chăm sóc điều dưỡng. Việc cải tạo nhà ở thành nhà không rào cản ngày càng tăng cũng là biểu hiện của mong muốn tiếp tục sống trong ngôi nhà đã quen thuộc. Vì vậy, tôi rất mong chính phủ hoàn thiện dịch vụ chăm sóc tại nhà, tạo ra môi trường để người cao tuổi yên tâm sống tại nhà mình. Tất nhiên, tăng số cơ sở chăm sóc và nâng cao chất lượng dịch vụ tại các cơ sở đó cũng là điều cần thiết. Nhưng hiện giờ, việc chính phủ nên ưu tiên hàng đầu là gì, chẳng phải đã quá rõ ràng rồi sao."
+            }
+          ],
+          "questions": [
+            {
+              "jp": "女の人は、政府は何を最優先にすべきだと言っていますか。",
+              "vi": "Người phụ nữ nói chính phủ nên ưu tiên hàng đầu điều gì?",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "介護についての調査をすること",
+                  "vi": "Tiến hành khảo sát về việc chăm sóc điều dưỡng"
+                },
+                {
+                  "no": 2,
+                  "jp": "在宅での介護サービスを充実させること",
+                  "vi": "Hoàn thiện dịch vụ chăm sóc tại nhà"
+                },
+                {
+                  "no": 3,
+                  "jp": "介護施設の数を増加させること",
+                  "vi": "Tăng số lượng cơ sở chăm sóc"
+                },
+                {
+                  "no": 4,
+                  "jp": "介護施設でのサービスを向上させること",
+                  "vi": "Nâng cao chất lượng dịch vụ tại cơ sở chăm sóc"
+                }
+              ],
+              "answer": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "概要理解",
+      "titleVi": "Hiểu khái quát: nắm chủ đề và ý chính của bài nói",
+      "items": [
+        {
+          "no": 1,
+          "situation": {
+            "jp": "テレビでレポーターが話しています。",
+            "vi": "Một phóng viên đang nói trên truyền hình."
+          },
+          "lines": [
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "はい。こちら、レポーターの山本です。今、私が来ているこの地域には、桜歌舞伎という伝統芸能があります。300年以上の歴史があり、長く人々に親しまれてきたのですが、実は、この伝統芸能、後継者不足で、一度存続が危ぶまれたことがあるんです。そのとき立ち上がったのが、なんと、この町の高校に通う高校生たちだったのです。伝統芸能を継承し、歴史を受け続いでいこうと、放課後、練習を重ねています。伝統芸能の衰退が珍しくない中で、この高校生の奮闘ぶりに、町でも、これが町の活性化に繋がらないか考え始めたようです。",
+              "vi": "Vâng. Tôi là phóng viên Yamamoto đây. Vùng đất tôi đang có mặt lúc này có một loại hình nghệ thuật truyền thống tên là Sakura Kabuki. Nó có lịch sử hơn 300 năm, từ lâu đã được người dân yêu mến, nhưng thật ra loại hình nghệ thuật này từng có lúc bị lo ngại là không duy trì nổi vì thiếu người kế tục. Và người đứng ra lúc đó lại chính là các em học sinh đang học tại trường cấp ba của thị trấn này. Với mong muốn kế thừa nghệ thuật truyền thống và nối tiếp bề dày lịch sử, các em vẫn miệt mài tập luyện sau giờ học. Giữa lúc chuyện nghệ thuật truyền thống mai một chẳng còn hiếm, trước sự nỗ lực của các em học sinh này, cả thị trấn dường như cũng đã bắt đầu nghĩ xem liệu điều đó có dẫn tới việc làm cho thị trấn sôi động trở lại hay không."
+            }
+          ],
+          "questions": [
+            {
+              "jp": "レポーターは主に何について伝えていますか。",
+              "vi": "Phóng viên chủ yếu đang đưa tin về điều gì?",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "伝統芸能の魅力",
+                  "vi": "Sức hấp dẫn của nghệ thuật truyền thống"
+                },
+                {
+                  "no": 2,
+                  "jp": "伝統芸能の継承",
+                  "vi": "Việc kế thừa nghệ thuật truyền thống"
+                },
+                {
+                  "no": 3,
+                  "jp": "地域の歴史",
+                  "vi": "Lịch sử của vùng đất"
+                },
+                {
+                  "no": 4,
+                  "jp": "地域の活性化",
+                  "vi": "Việc làm cho vùng đất sôi động trở lại"
+                }
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "no": 2,
+          "situation": {
+            "jp": "大学で先生がある国について話しています。",
+            "vi": "Ở trường đại học, một giảng viên đang nói về một quốc gia."
+          },
+          "lines": [
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "この国は、今、経済の転換期を迎えています。この国の経済発展を支えているのは、地下に埋蔵されている豊富な天然資源です。しかし、埋蔵されている資源には限りがあります。また、このまま資源の輸出だけに依存していると、資源価格の変動によって、経済情勢が大きく左右されてしまいます。そこで政府は、資源の輸出で得られた豊富な外貨をもとに、新しい産業を育成する計画を立てています。",
+              "vi": "Đất nước này hiện đang bước vào giai đoạn chuyển mình về kinh tế. Thứ nâng đỡ sự phát triển kinh tế của nước này là nguồn tài nguyên thiên nhiên dồi dào nằm trong lòng đất. Nhưng tài nguyên chôn dưới đất thì có hạn. Hơn nữa, nếu cứ tiếp tục chỉ dựa vào xuất khẩu tài nguyên, tình hình kinh tế sẽ bị chi phối rất lớn bởi biến động giá tài nguyên. Vì vậy, chính phủ đang lập kế hoạch dùng nguồn ngoại tệ dồi dào thu được từ xuất khẩu tài nguyên để gây dựng những ngành công nghiệp mới."
+            }
+          ],
+          "questions": [
+            {
+              "jp": "先生はこの国の何について話していますか。",
+              "vi": "Giảng viên đang nói về điều gì của đất nước này?",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "今後の経済政策",
+                  "vi": "Chính sách kinh tế sắp tới"
+                },
+                {
+                  "no": 2,
+                  "jp": "資源価格の変動",
+                  "vi": "Biến động giá tài nguyên"
+                },
+                {
+                  "no": 3,
+                  "jp": "地下資源の埋蔵量",
+                  "vi": "Trữ lượng tài nguyên trong lòng đất"
+                },
+                {
+                  "no": 4,
+                  "jp": "資源の輸出促進",
+                  "vi": "Việc thúc đẩy xuất khẩu tài nguyên"
+                }
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "no": 3,
+          "situation": {
+            "jp": "テレビで男の人が話しています。",
+            "vi": "Một người đàn ông đang nói trên truyền hình."
+          },
+          "lines": [
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "私たちの周りには、毎日、いろんな音が溢れていますが、スーパーや飲食店に行ったとき、店の中に流れている音楽を意識したことがありますか?ほとんどの人は特に気にしていないと思います。ある調査によると、ゆっくりした音楽を流した場合と、テンポの速い音楽を流した場合とでは、客の行動に差があることがわかりました。スーパーなどでは、ゆっくりした音楽を流したときのほうが、客が店の中にいる時間が長くなり、売上が伸びるんだそうです。反対に、行列ができるような混んでいる飲食店では、テンポの速い音楽を流すことで、客の回転を速くすることができるんだそうです。",
+              "vi": "Quanh chúng ta mỗi ngày tràn ngập đủ loại âm thanh, nhưng khi đến siêu thị hay quán ăn, bạn có bao giờ để ý đến thứ nhạc đang phát trong cửa hàng không? Tôi nghĩ phần lớn mọi người không mấy bận tâm. Theo một khảo sát, người ta phát hiện ra rằng hành vi của khách khác nhau giữa lúc phát nhạc chậm rãi và lúc phát nhạc có nhịp nhanh. Ở siêu thị chẳng hạn, khi phát nhạc chậm rãi thì khách ở trong cửa hàng lâu hơn và doanh thu tăng lên. Ngược lại, ở những quán ăn đông đến mức phải xếp hàng, phát nhạc nhịp nhanh sẽ giúp khách ra vào nhanh hơn."
+            }
+          ],
+          "questions": [
+            {
+              "jp": "男の人はどのようなテーマで話をしていますか。",
+              "vi": "Người đàn ông đang nói về chủ đề nào?",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "生活の中の騒音",
+                  "vi": "Tiếng ồn trong đời sống"
+                },
+                {
+                  "no": 2,
+                  "jp": "騒音と音楽の違い",
+                  "vi": "Sự khác nhau giữa tiếng ồn và âm nhạc"
+                },
+                {
+                  "no": 3,
+                  "jp": "音楽と客の行動の関係",
+                  "vi": "Mối quan hệ giữa âm nhạc và hành vi của khách"
+                },
+                {
+                  "no": 4,
+                  "jp": "店の雰囲気と音楽",
+                  "vi": "Không khí cửa hàng và âm nhạc"
+                }
+              ],
+              "answer": 3
+            }
+          ]
+        },
+        {
+          "no": 4,
+          "situation": {
+            "jp": "テレビで農業の専門家がキノコについて話しています。",
+            "vi": "Trên truyền hình, một chuyên gia nông nghiệp đang nói về nấm."
+          },
+          "lines": [
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "キノコにはたくさんの種類がありますが、今日はその代表格であるシイタケについてお話ししたいと思います。シイタケは炒め物や鍋物など、様々な料理に使われていますが、どのように栽培するかは、あまり知られていないかもしれません。質の良いシイタケを収穫するには木を使う方法が良いでしょう。えー、シイタケはシイタケ菌を木に植えつけ、乾燥を避け、十分な湿度を保つと生えてきます。生育には10度から30度の間を保つことが必要とされるので、春か秋が適した季節と言えます。生えてから2週間程度で収穫できる大きさになるでしょう。",
+              "vi": "Nấm có rất nhiều loại, nhưng hôm nay tôi muốn nói về nấm hương, loại tiêu biểu nhất trong số đó. Nấm hương được dùng trong đủ món ăn như món xào hay món lẩu, nhưng có lẽ ít người biết nó được trồng thế nào. Muốn thu hoạch nấm hương chất lượng tốt thì nên dùng cách trồng trên gỗ. Vâng, nấm hương sẽ mọc lên khi ta cấy giống nấm vào thân gỗ, tránh để khô và giữ đủ độ ẩm. Để nấm phát triển cần duy trì nhiệt độ trong khoảng 10 đến 30 độ, nên có thể nói mùa xuân hoặc mùa thu là mùa thích hợp. Sau khi mọc khoảng hai tuần, nấm sẽ đạt kích cỡ có thể thu hoạch."
+            }
+          ],
+          "questions": [
+            {
+              "jp": "専門家の話のテーマはなんですか。",
+              "vi": "Chủ đề bài nói của chuyên gia là gì?",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "質のいいシイタケの選び方",
+                  "vi": "Cách chọn nấm hương chất lượng tốt"
+                },
+                {
+                  "no": 2,
+                  "jp": "シイタケの育て方",
+                  "vi": "Cách trồng nấm hương"
+                },
+                {
+                  "no": 3,
+                  "jp": "シイタケの調理方法",
+                  "vi": "Cách chế biến nấm hương"
+                },
+                {
+                  "no": 4,
+                  "jp": "シイタケの保存方法",
+                  "vi": "Cách bảo quản nấm hương"
+                }
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "no": 5,
+          "situation": {
+            "jp": "大学の授業で先生が話しています。",
+            "vi": "Một giảng viên đang nói trong giờ học ở trường đại học."
+          },
+          "lines": [
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "ええ、今日は初回なので、今学期の授業内容について簡単に説明します。この授業では最新の科学技術に注目します。と言っても、科学技術を難しくとらえるのではなく、生活の中でどのように役立っているか見ていきます。例えば、最近ニュースなどで高齢化社会の問題が取り上げられていますね。日本の場合、2055年には65歳以上の高齢者が人口の40%を超えると予測されていますが、その時に、介護や福祉を担う労働力をどう確保するかが問題です。えー、そこで、高齢者の暮らしを支えると期待されているのが現在開発中の介護ロボットです。最新の科学技術は、私たちの生活に深く結びついているのです。えー、では今日は、このようなロボットに使われている技術について見てみたいと思います。",
+              "vi": "Vâng, hôm nay là buổi đầu tiên nên tôi sẽ giải thích ngắn gọn về nội dung học kỳ này. Môn học này sẽ chú ý đến khoa học kỹ thuật mới nhất. Nói vậy nhưng ta sẽ không nhìn khoa học kỹ thuật như thứ gì cao siêu khó hiểu, mà xem nó đang hữu ích thế nào trong đời sống. Chẳng hạn, gần đây thời sự hay nói đến vấn đề xã hội già hóa. Ở Nhật, người ta dự đoán đến năm 2055 người cao tuổi từ 65 tuổi trở lên sẽ vượt quá 40% dân số, và khi đó vấn đề là làm sao bảo đảm được lực lượng lao động đảm nhận việc chăm sóc và phúc lợi. Vâng, và thứ được kỳ vọng sẽ nâng đỡ đời sống người cao tuổi chính là robot chăm sóc đang được phát triển hiện nay. Khoa học kỹ thuật mới nhất gắn bó rất sâu với đời sống của chúng ta. Vâng, vậy hôm nay tôi muốn cùng các bạn xem về những công nghệ được dùng trong loại robot như thế."
+            }
+          ],
+          "questions": [
+            {
+              "jp": "今学期の授業のテーマはどのようなことですか。",
+              "vi": "Chủ đề của môn học học kỳ này là gì?",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "科学の最新理論",
+                  "vi": "Lý thuyết khoa học mới nhất"
+                },
+                {
+                  "no": 2,
+                  "jp": "生活に役立つ科学技術",
+                  "vi": "Khoa học kỹ thuật hữu ích cho đời sống"
+                },
+                {
+                  "no": 3,
+                  "jp": "高齢化社会の問題",
+                  "vi": "Vấn đề của xã hội già hóa"
+                },
+                {
+                  "no": 4,
+                  "jp": "介護ロボットの開発の課題",
+                  "vi": "Những thách thức trong phát triển robot chăm sóc"
+                }
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "no": 6,
+          "situation": {
+            "jp": "会議で女の人が男の人に意見を聞いています。",
+            "vi": "Trong cuộc họp, một người phụ nữ đang hỏi ý kiến một người đàn ông."
+          },
+          "lines": [
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "では、新しい店舗の設置とメニュー価格の値上げについてご意見をお願いします。",
+              "vi": "Vậy xin mời anh cho ý kiến về việc mở cửa hàng mới và việc tăng giá thực đơn."
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "まず、新店舗の設置についてですが、私は積極的に行くべきだと考えます。この地区には競合するレストランがいくつもあるので、避けたほうがいいという考え方もできると思いますが、駅前の開発事業なども進んでいますので、メニューやサービスで差別化を図れば、お客の獲得は見込める地域だと考えます。で、もう一つの議題の、コストの上昇によるメニュー価格の値上げについては、昨今の景気の動向を考慮すれば、むしろ価格を抑えて、ほかの会社の店舗との差別化を図るべきだと思います。",
+              "vi": "Trước hết là về việc mở cửa hàng mới, tôi cho rằng ta nên chủ động tiến hành. Khu vực này có khá nhiều nhà hàng cạnh tranh nên cũng có thể nghĩ là nên tránh, nhưng dự án phát triển khu trước ga cũng đang triển khai, nên nếu tạo được khác biệt bằng thực đơn và dịch vụ thì tôi cho rằng đây là khu vực có thể trông đợi thu hút được khách. Còn về vấn đề thứ hai, tăng giá thực đơn do chi phí tăng, xét đến xu hướng kinh tế gần đây, tôi cho rằng ngược lại ta nên kìm giá để tạo khác biệt với cửa hàng của các công ty khác."
+            }
+          ],
+          "questions": [
+            {
+              "jp": "男の人はどう考えていますか。",
+              "vi": "Người đàn ông nghĩ thế nào?",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "店舗の新設にも値上げにも賛成。",
+                  "vi": "Tán thành cả việc mở cửa hàng mới lẫn việc tăng giá."
+                },
+                {
+                  "no": 2,
+                  "jp": "店舗の新設にも値上げにも反対。",
+                  "vi": "Phản đối cả việc mở cửa hàng mới lẫn việc tăng giá."
+                },
+                {
+                  "no": 3,
+                  "jp": "店舗の新設は賛成、値上げは反対。",
+                  "vi": "Tán thành mở cửa hàng mới, phản đối tăng giá."
+                },
+                {
+                  "no": 4,
+                  "jp": "店舗の新設は反対、値上げは賛成。",
+                  "vi": "Phản đối mở cửa hàng mới, tán thành tăng giá."
+                }
+              ],
+              "answer": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "title": "即時応答",
+      "titleVi": "Đáp lời tức thì: chọn câu đáp phù hợp với lời vừa nghe",
+      "items": [
+        {
+          "no": 1,
+          "lines": [
+            {
+              "speaker": "",
+              "speakerVi": "",
+              "jp": "今日は忙しいところを手伝わせちゃって悪かったね。",
+              "vi": "Hôm nay cậu đang bận mà tớ lại bắt giúp, ngại quá."
+            }
+          ],
+          "questions": [
+            {
+              "jp": "",
+              "vi": "",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "えっ、忙しくなるんですか?",
+                  "vi": "Ơ, sắp bận lên ạ?"
+                },
+                {
+                  "no": 2,
+                  "jp": "そんなはずはないと思います。",
+                  "vi": "Tôi nghĩ không thể có chuyện đó đâu."
+                },
+                {
+                  "no": 3,
+                  "jp": "いいえ、いつでもおっしゃってください。",
+                  "vi": "Không đâu ạ, lúc nào cần anh cứ nói nhé."
+                }
+              ],
+              "answer": 3
+            }
+          ]
+        },
+        {
+          "no": 2,
+          "lines": [
+            {
+              "speaker": "",
+              "speakerVi": "",
+              "jp": "明日の映画なんだけど、レポートやら、実習やらでそれどころじゃなくなっちゃったんだ。",
+              "vi": "Chuyện đi xem phim ngày mai ấy, tớ vướng nào là báo cáo, nào là thực tập, không còn đầu óc nào cho việc đó nữa."
+            }
+          ],
+          "questions": [
+            {
+              "jp": "",
+              "vi": "",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "きっと面白いよね。",
+                  "vi": "Chắc chắn sẽ hay lắm nhỉ."
+                },
+                {
+                  "no": 2,
+                  "jp": "えー、いけないの?残念。",
+                  "vi": "Ơ, không đi được à? Tiếc ghê."
+                },
+                {
+                  "no": 3,
+                  "jp": "忙しいのに、よく行ったね。",
+                  "vi": "Bận thế mà cậu cũng đi được nhỉ."
+                }
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "no": 3,
+          "lines": [
+            {
+              "speaker": "",
+              "speakerVi": "",
+              "jp": "あのう、こちらの傘、お忘れじゃないですか。",
+              "vi": "Dạ, chiếc ô này, có phải quý khách để quên không ạ?"
+            }
+          ],
+          "questions": [
+            {
+              "jp": "",
+              "vi": "",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "どうぞ、お気をつけください。",
+                  "vi": "Xin mời, anh/chị đi cẩn thận nhé."
+                },
+                {
+                  "no": 2,
+                  "jp": "あっ、どうも恐れ入ります。",
+                  "vi": "À, thật ngại quá, cảm ơn chị."
+                },
+                {
+                  "no": 3,
+                  "jp": "お持ちしましょうか。",
+                  "vi": "Để tôi cầm giúp nhé?"
+                }
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "no": 4,
+          "lines": [
+            {
+              "speaker": "",
+              "speakerVi": "",
+              "jp": "悪いね、預かった資料、まだ見てないんだよ。ずっと電話が鳴りっぱなしで...",
+              "vi": "Ngại quá, tài liệu cậu gửi tôi vẫn chưa xem. Điện thoại cứ réo liên tục…"
+            }
+          ],
+          "questions": [
+            {
+              "jp": "",
+              "vi": "",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "はい、すぐにお電話させますので。",
+                  "vi": "Vâng, tôi sẽ cho gọi điện lại ngay ạ."
+                },
+                {
+                  "no": 2,
+                  "jp": "ただいま席をはずしております。",
+                  "vi": "Hiện anh ấy đang không có ở chỗ ạ."
+                },
+                {
+                  "no": 3,
+                  "jp": "では、お時間のあるときにお願いします。",
+                  "vi": "Vậy khi nào anh có thời gian thì nhờ anh xem giúp ạ."
+                }
+              ],
+              "answer": 3
+            }
+          ]
+        },
+        {
+          "no": 5,
+          "lines": [
+            {
+              "speaker": "",
+              "speakerVi": "",
+              "jp": "今日の先生の講義、ちんぷんかんぷんだったよ。",
+              "vi": "Bài giảng của thầy hôm nay tớ chẳng hiểu mô tê gì cả."
+            }
+          ],
+          "questions": [
+            {
+              "jp": "",
+              "vi": "",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "丁寧で分かりやすかったね。",
+                  "vi": "Thầy giảng kỹ, dễ hiểu nhỉ."
+                },
+                {
+                  "no": 2,
+                  "jp": "難しくて、私も全然・・・。",
+                  "vi": "Khó quá, tớ cũng chẳng hiểu gì…"
+                },
+                {
+                  "no": 3,
+                  "jp": "ああいう話って、わくわくするよね。",
+                  "vi": "Mấy chuyện kiểu đó nghe háo hức thật nhỉ."
+                }
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "no": 6,
+          "lines": [
+            {
+              "speaker": "",
+              "speakerVi": "",
+              "jp": "ああ、あんな負け方するくらいなら、はじめからやるんじゃなかった。",
+              "vi": "Haiz, thua kiểu đó thì thà đừng làm ngay từ đầu còn hơn."
+            }
+          ],
+          "questions": [
+            {
+              "jp": "",
+              "vi": "",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "途中からでもやってみたら?",
+                  "vi": "Hay là bắt đầu từ giữa chừng cũng thử xem?"
+                },
+                {
+                  "no": 2,
+                  "jp": "やってみればよかったね。",
+                  "vi": "Giá mà thử làm thì tốt nhỉ."
+                },
+                {
+                  "no": 3,
+                  "jp": "よく頑張ったと思うよ。",
+                  "vi": "Tớ thấy cậu đã cố gắng lắm rồi đấy."
+                }
+              ],
+              "answer": 3
+            }
+          ]
+        },
+        {
+          "no": 7,
+          "lines": [
+            {
+              "speaker": "",
+              "speakerVi": "",
+              "jp": "あのう、先月の家賃なんですけど、まだ振り込まれてないようですが。",
+              "vi": "Dạ, về tiền nhà tháng trước, hình như vẫn chưa thấy chuyển khoản ạ."
+            }
+          ],
+          "questions": [
+            {
+              "jp": "",
+              "vi": "",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "すみません、うっかりしてて…。",
+                  "vi": "Xin lỗi, tôi lơ đãng quá…"
+                },
+                {
+                  "no": 2,
+                  "jp": "では、そうしていただけますか。",
+                  "vi": "Vậy nhờ anh/chị làm như thế giúp được không ạ?"
+                },
+                {
+                  "no": 3,
+                  "jp": "あ、すぐにいただきますので。",
+                  "vi": "À, tôi sẽ nhận ngay ạ."
+                }
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "no": 8,
+          "lines": [
+            {
+              "speaker": "",
+              "speakerVi": "",
+              "jp": "もしもし、もうすぐ社に戻るけど、留守中何かなかった?",
+              "vi": "Alô, tôi sắp về công ty rồi, lúc tôi đi vắng có chuyện gì không?"
+            }
+          ],
+          "questions": [
+            {
+              "jp": "",
+              "vi": "",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "えっ、どんなご用件でしょうか?",
+                  "vi": "Dạ, anh/chị cần việc gì ạ?"
+                },
+                {
+                  "no": 2,
+                  "jp": "確かに了解いたしました。",
+                  "vi": "Tôi đã nắm rõ ạ."
+                },
+                {
+                  "no": 3,
+                  "jp": "先ほど、田中様がいらっしゃいました。",
+                  "vi": "Lúc nãy có ông Tanaka đến ạ."
+                }
+              ],
+              "answer": 3
+            }
+          ]
+        },
+        {
+          "no": 9,
+          "lines": [
+            {
+              "speaker": "",
+              "speakerVi": "",
+              "jp": "あのう、もう少し席を詰めていただけるとありがたいんですが...。",
+              "vi": "Dạ, anh chị ngồi dịch vào một chút thì tôi cảm ơn lắm ạ…"
+            }
+          ],
+          "questions": [
+            {
+              "jp": "",
+              "vi": "",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "あ、気がつきませんで。",
+                  "vi": "À, tôi không để ý, xin lỗi."
+                },
+                {
+                  "no": 2,
+                  "jp": "おかげさまで助かりました。",
+                  "vi": "Nhờ anh/chị mà tôi đỡ hẳn."
+                },
+                {
+                  "no": 3,
+                  "jp": "いや、まだまだですよ。",
+                  "vi": "Không đâu, tôi còn kém lắm."
+                }
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "no": 10,
+          "lines": [
+            {
+              "speaker": "",
+              "speakerVi": "",
+              "jp": "山本君、まだ来ないね。どういうつもりなんだろう、まったく。",
+              "vi": "Yamamoto vẫn chưa đến nhỉ. Cậu ta định thế nào không biết, thật là."
+            }
+          ],
+          "questions": [
+            {
+              "jp": "",
+              "vi": "",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "また来るつもりだって。。",
+                  "vi": "Cậu ấy bảo là định đến nữa đấy."
+                },
+                {
+                  "no": 2,
+                  "jp": "時間通りに来たことないよね。",
+                  "vi": "Có bao giờ cậu ta đến đúng giờ đâu."
+                },
+                {
+                  "no": 3,
+                  "jp": "やっぱり間に合ったんだ。",
+                  "vi": "Quả nhiên là vẫn kịp giờ."
+                }
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "no": 11,
+          "lines": [
+            {
+              "speaker": "",
+              "speakerVi": "",
+              "jp": "どうしたの?食事もしないで考え込んじゃって。",
+              "vi": "Sao thế? Cơm cũng không ăn mà cứ ngồi nghĩ ngợi vậy."
+            }
+          ],
+          "questions": [
+            {
+              "jp": "",
+              "vi": "",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "いや、それほどでもないと思うよ。",
+                  "vi": "Không, tớ thấy cũng không đến mức đó đâu."
+                },
+                {
+                  "no": 2,
+                  "jp": "ちょっと気になっていること、あってね。",
+                  "vi": "Có chút chuyện tớ đang bận tâm ấy mà."
+                },
+                {
+                  "no": 3,
+                  "jp": "どうしてもこの時間、込んじゃうんだよね。",
+                  "vi": "Giờ này thì kiểu gì cũng đông nghịt."
+                }
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "no": 12,
+          "lines": [
+            {
+              "speaker": "",
+              "speakerVi": "",
+              "jp": "プロジェクトもやっと終わったことだし、ようやく一息付けるね。",
+              "vi": "Dự án cuối cùng cũng xong, rốt cuộc cũng được thở phào nhỉ."
+            }
+          ],
+          "questions": [
+            {
+              "jp": "",
+              "vi": "",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "一時はどうなることかと思ったよね。",
+                  "vi": "Có lúc cũng không biết rồi sẽ ra sao nhỉ."
+                },
+                {
+                  "no": 2,
+                  "jp": "のんびりできるのももう終わりだね。",
+                  "vi": "Những ngày thong thả thế là cũng hết rồi nhỉ."
+                },
+                {
+                  "no": 3,
+                  "jp": "確かにこれからが山場だね。",
+                  "vi": "Đúng là từ giờ mới là lúc căng nhất nhỉ."
+                }
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "no": 13,
+          "lines": [
+            {
+              "speaker": "",
+              "speakerVi": "",
+              "jp": "今度の休み、家族とゆっくり過ごせたらなあと思ってたのにな。",
+              "vi": "Kỳ nghỉ tới tôi đã mong được thong thả bên gia đình cơ mà."
+            }
+          ],
+          "questions": [
+            {
+              "jp": "",
+              "vi": "",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "じゃ、そうしてみましょうか。",
+                  "vi": "Vậy hay là mình thử làm thế nhé?"
+                },
+                {
+                  "no": 2,
+                  "jp": "ああ、それは楽しみですね。",
+                  "vi": "À, thế thì đáng mong chờ quá nhỉ."
+                },
+                {
+                  "no": 3,
+                  "jp": "えっ、仕事でも入ったんですか?",
+                  "vi": "Ơ, có việc gì xen ngang à?"
+                }
+              ],
+              "answer": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "title": "統合理解",
+      "titleVi": "Hiểu tổng hợp: nghe đoạn dài, so sánh nhiều thông tin rồi kết luận",
+      "items": [
+        {
+          "no": 1,
+          "situation": {
+            "jp": "大学の就職課で女の学生と係りの人が話しています。",
+            "vi": "Tại phòng hướng nghiệp của trường đại học, một nữ sinh viên và một cán bộ phụ trách đang nói chuyện."
+          },
+          "lines": [
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "来年から就職活動を始めるんですが、インターンシップって就職に有利って聞いたんですけど…。",
+              "vi": "Sang năm em bắt đầu đi xin việc, em nghe nói đi thực tập thì có lợi cho việc xin việc ạ…"
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "有利っていうことはありませんけどね。でも、働くことを実際に体験できるいいチャンスではありますよ。いくつかタイプがあります。",
+              "vi": "Cũng không hẳn là có lợi đâu. Nhưng đúng là cơ hội tốt để trải nghiệm thực tế việc đi làm. Có mấy loại hình khác nhau đấy."
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "あっ、そうですか。あのう、実は私、まだ職種が絞れてなくて、できるだけ広く見たいなと思ってるんですけど…。",
+              "vi": "À, vậy ạ. Dạ, thật ra em vẫn chưa khoanh vùng được ngành nghề, nên em muốn xem càng rộng càng tốt ạ…"
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "ええ。",
+              "vi": "Ừ."
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "それと、お金がもらえるのもあるって聞いたんですけど。",
+              "vi": "Với lại em nghe nói có loại còn được trả tiền nữa ạ."
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "ああ、それは社員とほぼ同じ仕事をする実践タイプです。数週間から数ヶ月が一般的ですね。特別な技能やハイレベルの知識が必要で、誰でもってわけにはいかないけど。",
+              "vi": "À, đó là loại thực chiến, làm công việc gần như nhân viên chính thức. Thường kéo dài từ vài tuần đến vài tháng. Nhưng cần kỹ năng đặc thù và kiến thức trình độ cao, không phải ai cũng tham gia được."
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "はぁ、ワープロとかじゃ、だめですよね。",
+              "vi": "Dạ, chỉ biết soạn thảo văn bản thôi thì chắc không được đâu nhỉ."
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "そうですね。",
+              "vi": "Đúng vậy."
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "できれば、短時間でいろいろ体験できるといいんですけど。",
+              "vi": "Nếu được thì em muốn trong thời gian ngắn mà trải nghiệm được nhiều thứ ạ."
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "そうですか。いろんな企業を見たいなら、セミナータイプがいいですよ。平日の一日か二日で会社の中を見て回ったり、セミナーに参加したりするんですよ。ええと、それから、一、二週間程度なら、体験タイプがあります。営業の人と一緒に外回りしたりします。あ、ただ、これはある程度やりたい仕事が決まっている人に向いていますね。",
+              "vi": "Vậy à. Nếu muốn xem nhiều doanh nghiệp thì loại hội thảo hợp đấy. Trong một hai ngày làm việc trong tuần, em sẽ đi tham quan bên trong công ty rồi tham gia hội thảo. À, còn nếu chừng một, hai tuần thì có loại trải nghiệm. Em sẽ cùng nhân viên kinh doanh đi gặp khách bên ngoài. À, nhưng loại này hợp với người đã xác định được phần nào công việc mình muốn làm."
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "いろいろあるんですね。",
+              "vi": "Có nhiều loại thật đấy ạ."
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "あとは、あそこにポスターが貼ってありますけど、出身地に帰って、そこの企業で研修する、地元タイプもあります。一ヶ月程度が一般的かな。",
+              "vi": "Ngoài ra, như tấm áp phích dán ở đằng kia, còn có loại về quê, thực tập tại doanh nghiệp ở địa phương mình. Thường là khoảng một tháng."
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "同じところに一ヶ月ですか。それなら、いろんな会社を見てみたいから、これにします。",
+              "vi": "Một tháng ở cùng một nơi ạ. Vậy thì em muốn xem nhiều công ty hơn, nên em chọn cái này ạ."
+            }
+          ],
+          "questions": [
+            {
+              "jp": "女の学生はどのタイプのインターンシップに応募しますか。",
+              "vi": "Nữ sinh viên sẽ đăng ký loại hình thực tập nào?",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "実践タイプ",
+                  "vi": "Loại thực chiến"
+                },
+                {
+                  "no": 2,
+                  "jp": "セミナータイプ",
+                  "vi": "Loại hội thảo"
+                },
+                {
+                  "no": 3,
+                  "jp": "体験タイプ",
+                  "vi": "Loại trải nghiệm"
+                },
+                {
+                  "no": 4,
+                  "jp": "地元タイプ",
+                  "vi": "Loại về địa phương"
+                }
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "no": 2,
+          "situation": {
+            "jp": "運送会社の会議で話しています。",
+            "vi": "Mọi người đang trao đổi trong cuộc họp của một công ty vận tải."
+          },
+          "lines": [
+            {
+              "speaker": "男1",
+              "speakerVi": "Nam 1",
+              "jp": "最近、荷物の配送の遅れが目立っているようなんだ。何かいい案はないかね。",
+              "vi": "Dạo này việc giao hàng chậm trễ có vẻ thấy rõ. Có ai có ý tưởng gì hay không?"
+            },
+            {
+              "speaker": "男2",
+              "speakerVi": "Nam 2",
+              "jp": "今の配達ルートを使うと、渋滞に巻き込まれるようですよ。安全検収の時にドライバーが言ってました。",
+              "vi": "Đi theo tuyến giao hàng hiện nay thì hay bị kẹt xe ạ. Hôm kiểm tra an toàn các tài xế có nói vậy."
+            },
+            {
+              "speaker": "男1",
+              "speakerVi": "Nam 1",
+              "jp": "そうか。",
+              "vi": "Vậy à."
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "じゃあ、別のルートを考えて、渋滞を避けるようにしたらどうでしょうか。",
+              "vi": "Vậy hay là ta tính tuyến khác để tránh kẹt xe ạ?"
+            },
+            {
+              "speaker": "男1",
+              "speakerVi": "Nam 1",
+              "jp": "他にいい道はあるかな。",
+              "vi": "Liệu có đường nào khác tốt hơn không nhỉ."
+            },
+            {
+              "speaker": "男2",
+              "speakerVi": "Nam 2",
+              "jp": "それより、朝やってる荷物の積み込みを、夕方帰宅前にすれば、一時間は早く配達に出られますよね。",
+              "vi": "Hơn thế, nếu chuyển việc xếp hàng lên xe từ buổi sáng sang chiều tối trước khi về, thì có thể đi giao sớm hơn được một tiếng ạ."
+            },
+            {
+              "speaker": "男1",
+              "speakerVi": "Nam 1",
+              "jp": "一時間ぐらい早く出てもなあ。あの渋滞はもっと早くから始まってるからね。",
+              "vi": "Sớm chừng một tiếng thì cũng chẳng ăn thua. Chỗ kẹt xe đó bắt đầu từ sớm hơn nhiều mà."
+            },
+            {
+              "speaker": "男2",
+              "speakerVi": "Nam 2",
+              "jp": "だったら、出勤時間も早くすればどうでしょう。",
+              "vi": "Vậy thì hay là cho giờ đi làm sớm lên luôn ạ?"
+            },
+            {
+              "speaker": "男1",
+              "speakerVi": "Nam 1",
+              "jp": "しかしね、出勤時間が早くなるのは、いろいろ難しいんじゃないかな。",
+              "vi": "Nhưng mà, đẩy giờ đi làm sớm lên thì e là vướng nhiều thứ lắm."
+            },
+            {
+              "speaker": "男2",
+              "speakerVi": "Nam 2",
+              "jp": "ああ、そうですね。うん。",
+              "vi": "À, đúng thế ạ. Vâng."
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "あのう、でしたら、今の配達ルートを決めたのは、もう随分前ですから。",
+              "vi": "Dạ, nếu vậy thì… tuyến giao hàng hiện nay được ấn định từ khá lâu rồi ạ."
+            },
+            {
+              "speaker": "男1",
+              "speakerVi": "Nam 1",
+              "jp": "そうか、じゃあ、やっぱりそこを検討だな。",
+              "vi": "Ừ nhỉ, vậy thì đúng là phải xem lại chỗ đó thôi."
+            }
+          ],
+          "questions": [
+            {
+              "jp": "問題を解決するために、何を見直すことにしましたか。",
+              "vi": "Để giải quyết vấn đề, họ quyết định xem xét lại điều gì?",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "ドライバーの検収方法",
+                  "vi": "Cách kiểm tra của tài xế"
+                },
+                {
+                  "no": 2,
+                  "jp": "配達ルート",
+                  "vi": "Tuyến giao hàng"
+                },
+                {
+                  "no": 3,
+                  "jp": "荷物を積み込む時間",
+                  "vi": "Giờ xếp hàng lên xe"
+                },
+                {
+                  "no": 4,
+                  "jp": "朝の出勤時間",
+                  "vi": "Giờ đi làm buổi sáng"
+                }
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "no": 3,
+          "situation": {
+            "jp": "テレビで男の人が話しています。",
+            "vi": "Một người đàn ông đang nói trên truyền hình."
+          },
+          "lines": [
+            {
+              "speaker": "男1",
+              "speakerVi": "Nam 1",
+              "jp": "携帯電話会社が未来の携帯電話のアイディアを募集したところ、1万点を上回る応募があったそうです。今日はその中から、優秀賞に選ばれた四つのアイディアについてご紹介しましょう。まず、一番のアイディアは、腕時計型です。一見普通の時計に見えますが、ベルト部分が電話になっています。二番はペン型のもの。すこし大きめのペンという感じで、ポケットに挿しておけます。もちろん、ペンとしても使えます。三番は、名刺サイズのカード型のものです。薄いですし、ちょっと見ただけでは、カードと間違ってしまいそうですね。最後の四番のアイディアは、ハンカチ型の携帯です。ハンカチを広げたサイズなので、画面はとても大きいです。でも、素材はやわらかいので、折りたたんで、ポケットなどに入れられます。以上四つご紹介しましたが、こんな携帯が本当に出来たら、楽しそうですね。",
+              "vi": "Nghe nói khi một công ty điện thoại di động tổ chức cuộc thi ý tưởng về điện thoại của tương lai, đã có hơn 10.000 bài dự thi. Hôm nay tôi xin giới thiệu bốn ý tưởng được chọn trao giải xuất sắc. Trước hết, ý tưởng số một là kiểu đồng hồ đeo tay. Thoạt nhìn trông như đồng hồ bình thường, nhưng phần dây đeo chính là điện thoại. Số hai là kiểu cây bút. Cảm giác như một cây bút hơi to, có thể cài trong túi áo. Tất nhiên vẫn dùng để viết được. Số ba là kiểu thẻ cỡ danh thiếp. Nó mỏng, nhìn thoáng qua dễ nhầm là tấm thẻ. Ý tưởng cuối cùng, số bốn, là điện thoại kiểu khăn mùi soa. Vì to bằng chiếc khăn trải ra nên màn hình rất lớn. Nhưng chất liệu mềm nên có thể gấp lại, bỏ vào túi áo. Trên đây là bốn ý tưởng tôi vừa giới thiệu, nếu những chiếc điện thoại như thế thành hiện thực thì thú vị lắm nhỉ."
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "いろんなアイディアがあるものね。",
+              "vi": "Đủ kiểu ý tưởng luôn nhỉ."
+            },
+            {
+              "speaker": "男2",
+              "speakerVi": "Nam 2",
+              "jp": "本当だね。でも、どれも小さくなっていく方向だね。",
+              "vi": "Ừ thật đấy. Nhưng cái nào cũng theo hướng nhỏ dần đi nhỉ."
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "そうね。今以上にどこかに置き忘れちゃいそう。この前も喫茶店に忘れてきちゃって、大変だったのよ。",
+              "vi": "Ừ. Thế thì càng dễ bỏ quên ở đâu đó hơn bây giờ. Hôm trước em cũng để quên ở quán cà phê, khổ ghê."
+            },
+            {
+              "speaker": "男2",
+              "speakerVi": "Nam 2",
+              "jp": "そうだったね。君なら、どれがいい?",
+              "vi": "Ừ nhỉ. Còn em thì thích cái nào?"
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "腕に直接付けられるのだったら、安心だから。わたしなら、これね。",
+              "vi": "Đeo thẳng lên tay thì yên tâm hơn. Em thì em chọn cái này."
+            },
+            {
+              "speaker": "男2",
+              "speakerVi": "Nam 2",
+              "jp": "そうだね。ジョギングの時も便利そうだしね。僕は、画面が大きくて、見やすいのがいいな。字が小さいのはなあ。",
+              "vi": "Ừ nhỉ. Lúc chạy bộ chắc cũng tiện. Còn anh thì thích loại màn hình to, dễ nhìn. Chữ nhỏ thì chịu thôi."
+            }
+          ],
+          "questions": [
+            {
+              "label": "質問1",
+              "jp": "女の人はどの携帯が気に入っていますか。",
+              "vi": "Người phụ nữ thích chiếc điện thoại nào?",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "1ばんのけいたい",
+                  "vi": "Điện thoại số 1"
+                },
+                {
+                  "no": 2,
+                  "jp": "2ばんのけいたい",
+                  "vi": "Điện thoại số 2"
+                },
+                {
+                  "no": 3,
+                  "jp": "3ばんのけいたい",
+                  "vi": "Điện thoại số 3"
+                },
+                {
+                  "no": 4,
+                  "jp": "4ばんのけいたい",
+                  "vi": "Điện thoại số 4"
+                }
+              ],
+              "answer": 1
+            },
+            {
+              "label": "質問2",
+              "jp": "男の人はどの携帯が気に入っていますか。",
+              "vi": "Người đàn ông thích chiếc điện thoại nào?",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "1ばんのけいたい",
+                  "vi": "Điện thoại số 1"
+                },
+                {
+                  "no": 2,
+                  "jp": "2ばんのけいたい",
+                  "vi": "Điện thoại số 2"
+                },
+                {
+                  "no": 3,
+                  "jp": "3ばんのけいたい",
+                  "vi": "Điện thoại số 3"
+                },
+                {
+                  "no": 4,
+                  "jp": "4ばんのけいたい",
+                  "vi": "Điện thoại số 4"
+                }
+              ],
+              "answer": 4
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
