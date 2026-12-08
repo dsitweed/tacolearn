@@ -74,21 +74,29 @@ v0.1 chỉ có module **Luyện tập**, với ba loại nội dung và năm mà
 Giới hạn đã biết: đề nghe N1 chỉ có transcript, không có file âm thanh; nội
 dung hiện có N1, N2, N3, không có N4/N5.
 
-## 4. Cắt bỏ khỏi v0.1
+## 4. Cắt khỏi v0.1, làm sau v0.1
 
-Các phần sau **không được xây mới, không được mở rộng** trong v0.1:
+v0.1 chỉ giữ vòng lặp **chọn nội dung → làm bài → xem kết quả → ôn lại**.
+Các phần dưới đây **không làm trong v0.1**, nhưng vẫn nằm trong định hướng
+sản phẩm và được mở lại theo phiên bản ở mục 8. Đây là **hoãn**, không phải
+loại bỏ vĩnh viễn.
 
-- AI: gợi ý lộ trình, giải thích lỗi, chat, sinh câu hỏi, chấm tự luận.
-- Khoá học, bài giảng video, lớp học, giáo viên, trường, điểm danh, báo cáo.
-- Quản trị hệ thống, marketplace, mạng xã hội, chat học viên, livestream.
-- Thông báo realtime, email hàng loạt, socket.
-- Thanh toán, subscription, coupon, invoice.
-- Upload file, quản lý media, CDN.
-- Dashboard mastery, daily plan, SRS nâng cao, analytics.
-- Đa ngôn ngữ nội dung (chỉ giữ tiếng Việt cho UI/nghĩa; tiếng Nhật là dữ liệu).
+| Nhóm | Cụ thể | Trong v0.1 | Làm sau 0.1 |
+|---|---|---|---|
+| AI | Gợi ý lộ trình, giải thích lỗi, chat, sinh câu hỏi, chấm tự luận | Không có | 0.7 |
+| Khoá học / lớp | Khoá học, bài giảng video, lớp học, giáo viên, trường, điểm danh, báo cáo | Không có | 0.4 |
+| Quản trị | Quản trị hệ thống, phân quyền người dùng | Không có | 0.4 |
+| Cộng đồng | Marketplace, mạng xã hội, chat học viên, livestream | Không có | 0.6 |
+| Thông báo | Thông báo realtime, email hàng loạt, socket | Không có | 0.5 |
+| Thanh toán | Thanh toán, subscription, coupon, invoice | Không có | 0.6 |
+| Media | Upload file, quản lý media, CDN | Không có | 0.5 |
+| Ôn tập / phân tích | Dashboard mastery, daily plan, SRS nâng cao, analytics | Không có | 0.2 |
+| Ngôn ngữ | Đa ngôn ngữ nội dung | Chỉ tiếng Việt cho UI/nghĩa; tiếng Nhật là dữ liệu | 0.3 |
 
-Schema/API/UI cũ của các phần này được **đóng băng**: không sửa, không thêm
-endpoint, không thêm màn hình. Chỉ xoá khi có task riêng.
+Trong v0.1, schema/API/UI cũ của các phần này bị **đóng băng**: không sửa,
+không thêm endpoint, không thêm màn hình. Sau 0.1, chỉ mở lại khi có task
+trong `harness/feature_list.json`, acceptance rõ ràng và ADR nếu đổi kiến
+trúc; ưu tiên tái dùng schema/service hiện có, không xoá hàng loạt.
 
 ## 5. Điều kiện hoàn thành v0.1
 
@@ -105,7 +113,8 @@ Không có tiêu chí nào về AI, lớp học, doanh thu hay dashboard trong v
 
 ## 6. Quy tắc quyết định
 
-1. Tính năng này có nằm trong năm màn hình ở mục 2? Không → không làm.
+1. Tính năng này có nằm trong năm màn hình ở mục 2? Không → không làm trong
+   v0.1; nếu thuộc mục 4 thì ghi vào phiên bản tương ứng ở mục 8.
 2. Có dùng lại được nội dung/dữ liệu đã nhập? Không → cân nhắc lại.
 3. Có cần thêm bảng, service, hạ tầng mới? Mặc định không; ưu tiên schema hiện có.
 4. Có làm chậm vòng lặp chọn → làm → xem → ôn? Có → cắt.
@@ -128,10 +137,12 @@ phải backlog:
 
 | Phiên bản | Phạm vi dự kiến | Điều kiện mở |
 |---|---|---|
-| 0.2 | Ôn tập có lịch: SRS cơ bản, lịch sử làm bài, lọc câu sai | v0.1 ổn định, có dữ liệu sử dụng thật |
-| 0.3 | Nội dung N4/N5 + audio đề nghe | Nguồn nội dung có bản quyền rõ ràng |
-| 0.4 | Tài khoản nâng cao: phân quyền, lớp/học sinh | Có nhu cầu từ người dùng thật |
-| Sau 0.4 | AI gợi ý lộ trình, dashboard mastery, thanh toán | Có ADR + bằng chứng chi phí/vận hành |
+| 0.2 | Ôn tập / phân tích: SRS cơ bản → nâng cao, dashboard mastery, daily plan, analytics, lịch sử làm bài, lọc câu sai | v0.1 ổn định, có dữ liệu sử dụng thật |
+| 0.3 | Nội dung: N4/N5, audio đề nghe, đa ngôn ngữ nội dung | Nguồn nội dung có bản quyền rõ ràng |
+| 0.4 | Khoá học / lớp: khoá học, bài giảng video, lớp, giáo viên, trường, điểm danh, báo cáo; quản trị hệ thống, phân quyền | Có nhu cầu từ người dùng thật |
+| 0.5 | Hạ tầng thông báo / media: realtime, email hàng loạt, socket; upload file, quản lý media, CDN | 0.2–0.4 ổn định, có ADR hạ tầng |
+| 0.6 | Thương mại / cộng đồng: thanh toán, subscription, coupon, invoice; marketplace, mạng xã hội, chat học viên, livestream | Có pháp lý/thanh toán và kiểm duyệt nội dung |
+| 0.7 | AI: gợi ý lộ trình, giải thích lỗi, chat, sinh câu hỏi, chấm tự luận | Có ADR + bằng chứng chi phí/vận hành |
 
 Nguyên tắc giữ nguyên qua các phiên bản:
 
