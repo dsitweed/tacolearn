@@ -2,6 +2,7 @@ import { ConflictException } from '@nestjs/common';
 import { ConfigService } from '@nestjs/config';
 import { JwtService } from '@nestjs/jwt';
 import { Test, TestingModule } from '@nestjs/testing';
+import type { RegisterInput } from '@tacolearn/contracts';
 import * as argon from 'argon2';
 import { EmailService } from 'communication/email/email.service';
 import { PrismaService } from 'core/prisma/prisma.service';
@@ -10,7 +11,6 @@ import { UserRole } from 'generated/prisma/enums';
 import { UsersService } from 'identify/users/users.service';
 
 import { AuthService } from './auth.service';
-import type { RegisterAuthDto } from './dto';
 
 jest.mock('argon2');
 
@@ -120,6 +120,7 @@ describe('AuthService', () => {
       mockJwtService.signAsync
         .mockResolvedValueOnce(accessToken)
         .mockResolvedValueOnce(refreshToken);
+      mockPrismaService.user.findUnique.mockResolvedValue(mockUser);
 
       mockConfigService.get
         .mockReturnValueOnce('secret')
@@ -170,7 +171,7 @@ describe('AuthService', () => {
   });
 
   describe('register', () => {
-    const registerDto: RegisterAuthDto = {
+    const registerDto: RegisterInput = {
       email: 'newuser@example.com',
       password: 'Password123',
       role: UserRole.STUDENT,
@@ -178,7 +179,7 @@ describe('AuthService', () => {
       lastName: 'Smith',
       phone: '+84901234567',
       avatar: 'https://avatar.com/jane.jpg',
-      dateOfBirth: new Date('1995-05-15'),
+      dateOfBirth: '1995-05-15',
       occupation: 'Designer',
       workplace: 'Design Studio',
     };
@@ -206,12 +207,13 @@ describe('AuthService', () => {
               lastName: registerDto.lastName,
               phone: registerDto.phone,
               avatar: registerDto.avatar,
-              dateOfBirth: registerDto.dateOfBirth,
+              dateOfBirth: new Date(registerDto.dateOfBirth),
               occupation: registerDto.occupation,
               workplace: registerDto.workplace,
             },
           },
         },
+        include: { profile: true },
       });
 
       expect(mockPrismaService.account.create).toHaveBeenCalledWith({
@@ -223,13 +225,9 @@ describe('AuthService', () => {
         },
       });
 
-      expect(result).toEqual(
-        expect.objectContaining({
-          id: mockUser.id,
-          email: mockUser.email,
-          role: mockUser.role,
-        }),
-      );
+      expect(result.user.id).toBe(mockUser.id);
+      expect(result.user.email).toBe(mockUser.email);
+      expect(result.user.role).toBe(mockUser.role);
     });
 
     it('should throw ConflictException if email already exists', async () => {

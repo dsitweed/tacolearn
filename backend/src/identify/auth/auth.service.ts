@@ -5,21 +5,22 @@ import {
 } from '@nestjs/common';
 import { ConfigService } from '@nestjs/config';
 import { JwtService, JwtSignOptions } from '@nestjs/jwt';
+import type {
+  LoginInput,
+  RegisterInput,
+  RequestEmailInput,
+  ResetPasswordInput,
+  VerifyEmailInput,
+} from '@tacolearn/contracts';
 import * as argon from 'argon2';
 import { EmailService } from 'communication/email/email.service';
+import { toUserView } from 'core/common/presenters/user.presenter';
 import { PrismaService } from 'core/prisma/prisma.service';
 import { createHash, randomUUID } from 'crypto';
 import { User } from 'generated/prisma/client';
 import { TransactionClient } from 'generated/prisma/internal/prismaNamespace';
 import { ACTIVE_USER_WHERE } from 'identify/users/users.constants';
 
-import {
-  LoginAuthDto,
-  RegisterAuthDto,
-  RequestEmailDto,
-  ResetPasswordDto,
-  VerifyEmailDto,
-} from './dto';
 import { JwtPayload } from './strategies';
 import {
   VerificationIdentifier,
@@ -52,15 +53,20 @@ export class AuthService {
 
     await this.createSession(user.id, refreshTokenId);
 
+    const safeUser = await this.validateJwtUser(user.id);
+    if (!safeUser) {
+      throw new UnauthorizedException();
+    }
+
     return {
       accessToken,
       refreshToken,
-      user,
+      user: toUserView(safeUser),
     };
   }
 
-  async register(registerAuthDto: RegisterAuthDto) {
-    const { email, password, role, ...userProfileDto } = registerAuthDto;
+  async register(registerInput: RegisterInput) {
+    const { email, password, role, ...userProfile } = registerInput;
 
     const existingUser = await this.prisma.user.findUnique({
       where: { email },
@@ -78,10 +84,12 @@ export class AuthService {
         role,
         profile: {
           create: {
-            ...userProfileDto,
+            ...userProfile,
+            dateOfBirth: new Date(userProfile.dateOfBirth),
           },
         },
       },
+      include: { profile: true },
     });
 
     await this.prisma.account.create({
@@ -105,11 +113,16 @@ export class AuthService {
       verification.token,
     );
 
-    return { ...newUser, ...(developmentToken ?? {}) };
+    return {
+      user: toUserView(newUser),
+      ...(developmentToken
+        ? { developmentToken: verification.token }
+        : undefined),
+    };
   }
 
-  async requestEmailVerification(requestEmailDto: RequestEmailDto) {
-    const { email } = requestEmailDto;
+  async requestEmailVerification(requestEmailInput: RequestEmailInput) {
+    const { email } = requestEmailInput;
 
     const user = await this.prisma.user.findUnique({ where: { email } });
     const replyMessage =
@@ -131,12 +144,14 @@ export class AuthService {
 
     return {
       message: replyMessage,
-      ...(developmentToken ?? {}),
+      ...(developmentToken
+        ? { developmentToken: verification.token }
+        : undefined),
     };
   }
 
-  async verifyEmail(verifyEmailDto: VerifyEmailDto) {
-    const { token } = verifyEmailDto;
+  async verifyEmail(verifyEmailInput: VerifyEmailInput) {
+    const { token } = verifyEmailInput;
 
     await this.prisma.$transaction(async (transactionClient) => {
       const verification = await this.consumeVerificationToken(
@@ -155,8 +170,8 @@ export class AuthService {
     return { message: 'Email verified successfully' };
   }
 
-  async requestPasswordReset(requestEmailDto: RequestEmailDto) {
-    const { email } = requestEmailDto;
+  async requestPasswordReset(requestEmailInput: RequestEmailInput) {
+    const { email } = requestEmailInput;
 
     const replyMessage =
       'If the account exists, a reset email was sent. Please check your inbox.';
@@ -176,10 +191,15 @@ export class AuthService {
       verification.token,
     );
 
-    return { message: replyMessage, ...(developmentToken ?? {}) };
+    return {
+      message: replyMessage,
+      ...(developmentToken
+        ? { developmentToken: verification.token }
+        : undefined),
+    };
   }
 
-  async resetPassword({ token, password }: ResetPasswordDto) {
+  async resetPassword({ token, password }: ResetPasswordInput) {
     const hashedPassword = await argon.hash(password);
 
     await this.prisma.$transaction(async (transactionClient) => {
@@ -248,7 +268,7 @@ export class AuthService {
   async validateLocalUser({
     email,
     password,
-  }: LoginAuthDto): Promise<User | null> {
+  }: LoginInput): Promise<User | null> {
     const user = await this.prisma.user.findUnique({
       where: {
         email,

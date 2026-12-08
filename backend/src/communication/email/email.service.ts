@@ -18,7 +18,7 @@ export class EmailService {
   // TODO: Implement actual email sending logic for production environment
   // Now just simulate email sending in development environment
   private getDevelopmentToken(email: string, token: string) {
-    if (this.config.get('AUTH_EXPOSE_DEV_TOKENS')) {
+    if (!this.config.get('AUTH_EXPOSE_DEV_TOKENS')) {
       return Promise.resolve(undefined);
     }
 

@@ -14,7 +14,7 @@ export class GoogleStrategy extends PassportStrategy(Strategy) {
     super({
       clientID: config.get('GOOGLE_CLIENT_ID'),
       clientSecret: config.get('GOOGLE_CLIENT_SECRET'),
-      callbackURL: `${process.env.APP_URL}/api/v1/auth/google/callback`,
+      callbackURL: `${config.getOrThrow<string>('APP_URL')}/api/v1/auth/google/callback`,
       scope: ['profile', 'email'],
     });
   }
