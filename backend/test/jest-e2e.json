@@ -7,6 +7,9 @@
     "^.+\\.(t|j)s$": "ts-jest"
   },
   "moduleNameMapper": {
-    "^src/(.*)": "<rootDir>/../src/$1"
+    "^(\\.{1,2}/.*)\\.js$": "$1",
+    "^src/(.*)": "<rootDir>/../src/$1",
+    "^app\\.(controller|service)$": "<rootDir>/../src/app.$1",
+    "^(auth|common|communication|config|core|generated|identify|infrastructure|practice|prisma|storage|types|uploads|users)/(.*)$": "<rootDir>/../src/$1/$2"
   }
 }
