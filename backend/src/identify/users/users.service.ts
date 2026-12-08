@@ -4,18 +4,23 @@ import {
   NotFoundException,
   UnauthorizedException,
 } from '@nestjs/common';
+import type {
+  MessageResponse,
+  UpdatePasswordInput,
+  UpdateProfileInput,
+  UserView,
+} from '@tacolearn/contracts';
 import * as argon from 'argon2';
+import { toUserView } from 'core/common/presenters/user.presenter';
 import { PrismaService } from 'core/prisma/prisma.service';
 import { User } from 'generated/prisma/client';
 import { UserWhereUniqueInput } from 'generated/prisma/models';
-
-import { UpdatePasswordDto, UpdateUserProfileDto } from './dto';
 
 @Injectable()
 export class UsersService {
   constructor(private prisma: PrismaService) {}
 
-  async findOne(currentUser: User, id: string): Promise<User | null> {
+  async findOne(currentUser: User, id: string): Promise<UserView> {
     if (currentUser.id === id) {
       throw new BadRequestException(
         'Use GET /users/me to retrieve your own profile',
@@ -37,18 +42,21 @@ export class UsersService {
       throw new NotFoundException('User not found');
     }
 
-    return user;
+    return toUserView(user);
   }
 
-  async updateUserProfile(
-    id: string,
-    updateUserProfileDto: UpdateUserProfileDto,
-  ) {
+  async updateUserProfile(id: string, updateProfileInput: UpdateProfileInput) {
+    const { dateOfBirth, ...profile } = updateProfileInput;
     const updatedUser = await this.prisma.user.update({
       where: { id },
       data: {
         profile: {
-          update: updateUserProfileDto,
+          update: {
+            ...profile,
+            ...(dateOfBirth !== undefined && {
+              dateOfBirth: new Date(dateOfBirth),
+            }),
+          },
         },
       },
       include: { profile: true },
@@ -58,16 +66,19 @@ export class UsersService {
       throw new NotFoundException();
     }
 
-    return updatedUser;
+    return toUserView(updatedUser);
   }
 
   // TODO: [OPTIONAL] Cancel old token or request re-login
-  async updatePassword(userId: string, updatePasswordDto: UpdatePasswordDto) {
+  async updatePassword(
+    userId: string,
+    updatePasswordInput: UpdatePasswordInput,
+  ): Promise<MessageResponse> {
     const {
       currentPassword,
       confirmPassword,
       password: newPassword,
-    } = updatePasswordDto;
+    } = updatePasswordInput;
 
     const account = await this.prisma.account.findUnique({
       where: {

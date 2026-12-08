@@ -1,8 +1,8 @@
 'use client';
 
+import type { ExamSummaryView as Exam } from '@tacolearn/contracts';
 import { useQuery } from '@tanstack/react-query';
 
-import { Exam } from '@/generated/model/exam';
 import { apiClient, queryKeys } from '@/libs';
 import { ExamDetail, ExamSessionResult } from '@/types';
 

@@ -6,13 +6,24 @@ import {
   ApiResponse,
   ApiTags,
 } from '@nestjs/swagger';
+import {
+  type CreatePresignedUrlsInput,
+  createPresignedUrlsInputSchema,
+  type DeleteObjectInput,
+  deleteObjectInputSchema,
+  type DeleteObjectsByPrefixInput,
+  deleteObjectsByPrefixInputSchema,
+  presignedUrlSchema,
+} from '@tacolearn/contracts';
 import { CurrentUser } from 'core/common/decorators';
+import {
+  apiEnvelopeSchema,
+  inputSchema,
+  outputSchema,
+} from 'core/common/openapi/zod-openapi';
+import { ZodValidationPipe } from 'core/common/pipes/zod-validation.pipe';
 import type { User } from 'generated/prisma/client';
 
-import { CreatePresignedUrlsDto } from './dto/create-presigned-urls.dto';
-import { DeleteObjectDto } from './dto/delete-object.dto';
-import { DeleteObjectsByPrefixDto } from './dto/delete-objects-by-prefix.dto';
-import { PresignedUrl } from './entities/presigned-url.entity';
 import { UploadsService } from './uploads.service';
 
 @ApiTags('Uploads')
@@ -25,12 +36,11 @@ export class UploadsController {
   @ApiOperation({
     summary: 'Tạo presigned URL để upload file trực tiếp lên storage',
   })
-  @ApiBody({ type: CreatePresignedUrlsDto })
+  @ApiBody({ schema: inputSchema(createPresignedUrlsInputSchema) })
   @ApiResponse({
     status: 201,
     description: 'Tạo presigned URL thành công.',
-    type: PresignedUrl,
-    isArray: true,
+    schema: apiEnvelopeSchema(outputSchema(presignedUrlSchema.array())),
   })
   @ApiResponse({
     status: 400,
@@ -39,11 +49,12 @@ export class UploadsController {
   })
   presignedUrls(
     @CurrentUser() currentUser: User,
-    @Body() createPresignedUrlsDto: CreatePresignedUrlsDto,
+    @Body(new ZodValidationPipe(createPresignedUrlsInputSchema))
+    createPresignedUrlsInput: CreatePresignedUrlsInput,
   ) {
     return this.uploadsService.presignedUrls(
       currentUser,
-      createPresignedUrlsDto,
+      createPresignedUrlsInput,
     );
   }
 
@@ -54,9 +65,10 @@ export class UploadsController {
   })
   deleteObject(
     @CurrentUser() user: User,
-    @Query() deleteObjectDto: DeleteObjectDto,
+    @Query(new ZodValidationPipe(deleteObjectInputSchema))
+    deleteObjectInput: DeleteObjectInput,
   ) {
-    return this.uploadsService.deleteObject(user, deleteObjectDto);
+    return this.uploadsService.deleteObject(user, deleteObjectInput);
   }
 
   @Delete('prefix')
@@ -70,11 +82,12 @@ export class UploadsController {
   })
   deleteObjectsByPrefix(
     @CurrentUser() user: User,
-    @Query() deleteObjectsByPrefix: DeleteObjectsByPrefixDto,
+    @Query(new ZodValidationPipe(deleteObjectsByPrefixInputSchema))
+    deleteObjectsByPrefixInput: DeleteObjectsByPrefixInput,
   ) {
     return this.uploadsService.deleteObjectsByPrefix(
       user,
-      deleteObjectsByPrefix,
+      deleteObjectsByPrefixInput,
     );
   }
 }

@@ -1,75 +1,68 @@
-import { Injectable, NotFoundException } from '@nestjs/common';
+import { Injectable } from '@nestjs/common';
+import type { QuestionStatsView, QuestionView } from '@tacolearn/contracts';
+import { toQuestionView } from 'core/common/presenters/question.presenter';
 import { PrismaService } from 'core/prisma/prisma.service';
-import { Question } from 'generated/prisma/client';
+import type { JlptLevel, QuestionSection } from 'generated/prisma/client';
 
 @Injectable()
 export class QuestionsService {
   constructor(private prisma: PrismaService) {}
 
   async findManyByLevelAndSection(
-    jlptLevel: string,
-    section: string,
+    jlptLevel: JlptLevel,
+    section: QuestionSection,
     limit: number = 10,
-  ): Promise<Question[]> {
+  ): Promise<QuestionView[]> {
     const questions = await this.prisma.question.findMany({
       where: {
-        jlptLevel: jlptLevel as any,
-        section: section as any,
+        jlptLevel,
+        section,
       },
       take: limit,
       orderBy: { createdAt: 'desc' },
-      include: {
-        attempts: {
-          take: 1,
-          orderBy: { attemptedAt: 'desc' },
-        },
-      },
     });
-    return questions;
+    return questions.map((question) => toQuestionView(question));
   }
 
   async findManyByLevel(
-    jlptLevel: string,
+    jlptLevel: JlptLevel,
     limit: number = 10,
-  ): Promise<Question[]> {
+  ): Promise<QuestionView[]> {
     const questions = await this.prisma.question.findMany({
       where: {
-        jlptLevel: jlptLevel as any,
+        jlptLevel,
       },
       take: limit,
       orderBy: { createdAt: 'desc' },
     });
-    return questions;
+    return questions.map((question) => toQuestionView(question));
   }
 
-  async findOne(id: string): Promise<Question | null> {
+  async findOne(id: string): Promise<QuestionView | null> {
     const question = await this.prisma.question.findUnique({
       where: { id },
     });
-    return question;
+    return question ? toQuestionView(question) : null;
   }
 
   async findRandomByLevelAndSection(
-    jlptLevel: string,
-    section: string,
+    jlptLevel: JlptLevel,
+    section: QuestionSection,
     count: number,
-  ): Promise<Question[]> {
+  ): Promise<QuestionView[]> {
     const questions = await this.prisma.question.findMany({
       where: {
-        jlptLevel: jlptLevel as any,
-        section: section as any,
+        jlptLevel,
+        section,
       },
       take: count,
       orderBy: { createdAt: 'desc' },
     });
-    return questions;
+    return questions.map((question) => toQuestionView(question));
   }
 
-  async getStats(jlptLevel?: string): Promise<{
-    total: number;
-    bySection: Record<string, number>;
-  }> {
-    const where = jlptLevel ? { jlptLevel: jlptLevel as any } : {};
+  async getStats(jlptLevel?: JlptLevel): Promise<QuestionStatsView> {
+    const where = jlptLevel ? { jlptLevel } : {};
     const total = await this.prisma.question.count({ where });
     const bySection = await this.prisma.question.groupBy({
       by: ['section'],

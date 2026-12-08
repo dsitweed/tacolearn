@@ -4,6 +4,17 @@ import {
   Injectable,
   NotFoundException,
 } from '@nestjs/common';
+import type {
+  ExamDetailView,
+  ExamQuestionView,
+  ExamResultItem,
+  ExamSectionBreakdown,
+  ExamSessionResult,
+  ExamSubmitInput,
+  ExamSubmitResponse,
+  ExamSummaryView,
+} from '@tacolearn/contracts';
+import { parseChoices } from 'core/common/presenters/question.presenter';
 import { PrismaService } from 'core/prisma/prisma.service';
 import {
   Exam,
@@ -16,77 +27,12 @@ import {
   UserRole,
 } from 'generated/prisma/client';
 
-import { SubmitExamDto } from './dto/submit-exam.dto';
-
-export type ExamChoice = { code: string; text: string };
-
-// Question payload sent to the client while the exam is being taken.
-// Deliberately omits correctAnswerCode/explanation so answers are not leaked.
-export type ExamQuestionView = {
-  id: string;
-  jlptLevel: Question['jlptLevel'];
-  section: Question['section'];
-  skill: string;
-  questionType: Question['questionType'];
-  difficulty: Question['difficulty'];
-  content: string;
-  imageUrl: string | null;
-  choices: ExamChoice[];
-  tags: string[];
-  orderInExam: number | null;
-};
-
-export type ExamResultItem = {
-  questionId: string;
-  orderInExam: number | null;
-  section: Question['section'];
-  skill: string;
-  content: string;
-  imageUrl: string | null;
-  choices: ExamChoice[];
-  selectedAnswer: string | null;
-  correctAnswer: string;
-  explanation: string;
-  isCorrect: boolean;
-};
-
-export type ExamSectionBreakdown = {
-  section: string;
-  total: number;
-  correct: number;
-  accuracy: number;
-};
-
 const JLPT_LEVELS = Object.values(JlptLevel) as string[];
 
 const QUESTION_ORDER: Prisma.QuestionOrderByWithRelationInput[] = [
   { orderInExam: 'asc' },
   { createdAt: 'asc' },
 ];
-
-function parseChoices(value: Prisma.JsonValue): ExamChoice[] {
-  if (!Array.isArray(value)) {
-    return [];
-  }
-
-  return value.flatMap((item) => {
-    if (typeof item !== 'object' || item === null || Array.isArray(item)) {
-      return [];
-    }
-
-    const { code, text } = item as Record<string, unknown>;
-    if (typeof code !== 'string') {
-      return [];
-    }
-
-    return [
-      {
-        code,
-        text: typeof text === 'string' ? text : '',
-      },
-    ];
-  });
-}
 
 function round2(value: number): number {
   return Math.round(value * 100) / 100;
@@ -96,7 +42,7 @@ function round2(value: number): number {
 export class ExamsService {
   constructor(private readonly prisma: PrismaService) {}
 
-  async findPublishedExams(jlptLevel?: string): Promise<Exam[]> {
+  async findPublishedExams(jlptLevel?: string): Promise<ExamSummaryView[]> {
     const where: Prisma.ExamWhereInput = { isPublished: true };
 
     if (jlptLevel && JLPT_LEVELS.includes(jlptLevel)) {
@@ -109,13 +55,12 @@ export class ExamsService {
       include: { _count: { select: { questions: true } } },
     });
 
-    return exams.map(({ _count, ...exam }) => ({
-      ...exam,
-      totalQuestions: _count.questions,
-    }));
+    return exams.map(({ _count, ...exam }) =>
+      this.toSummaryView(exam, _count.questions),
+    );
   }
 
-  async findExamById(id: string) {
+  async findExamById(id: string): Promise<ExamDetailView> {
     const exam = await this.prisma.exam.findUnique({
       where: { id },
       include: { questions: { orderBy: QUESTION_ORDER } },
@@ -128,13 +73,16 @@ export class ExamsService {
     const { questions, ...examInfo } = exam;
 
     return {
-      ...examInfo,
-      totalQuestions: questions.length,
+      ...this.toSummaryView(examInfo, questions.length),
       questions: questions.map((question) => this.toQuestionView(question)),
     };
   }
 
-  async submitExam(examId: string, submitExamDto: SubmitExamDto, user: User) {
+  async submitExam(
+    examId: string,
+    submitExamInput: ExamSubmitInput,
+    user: User,
+  ): Promise<ExamSubmitResponse> {
     const exam = await this.prisma.exam.findUnique({
       where: { id: examId },
       include: { questions: { orderBy: QUESTION_ORDER } },
@@ -157,7 +105,7 @@ export class ExamsService {
     }
 
     const selectedByQuestionId = new Map(
-      submitExamDto.answers.map((answer) => [
+      submitExamInput.answers.map((answer) => [
         answer.questionId,
         answer.selectedAnswer,
       ]),
@@ -180,7 +128,7 @@ export class ExamsService {
       .map((result) => result.questionId);
     const score = round2((correctCount / totalQuestions) * 100);
     const timePerQuestion = Math.floor(
-      submitExamDto.timeSpent / totalQuestions,
+      submitExamInput.timeSpent / totalQuestions,
     );
     const completedAt = new Date();
 
@@ -194,10 +142,10 @@ export class ExamsService {
           totalQuestions,
           questionsCompleted: answeredIds.length,
           correctAnswers: correctCount,
-          totalTimeSeconds: submitExamDto.timeSpent,
+          totalTimeSeconds: submitExamInput.timeSpent,
           status: SessionStatus.COMPLETED,
           startedAt: new Date(
-            completedAt.getTime() - submitExamDto.timeSpent * 1000,
+            completedAt.getTime() - submitExamInput.timeSpent * 1000,
           ),
           completedAt,
         },
@@ -245,12 +193,15 @@ export class ExamsService {
       correctCount,
       totalQuestions,
       answeredCount: answeredIds.length,
-      timeSpent: submitExamDto.timeSpent,
+      timeSpent: submitExamInput.timeSpent,
       results,
     };
   }
 
-  async findSessionResult(sessionId: string, user: User) {
+  async findSessionResult(
+    sessionId: string,
+    user: User,
+  ): Promise<ExamSessionResult> {
     const session = await this.prisma.practiceSession.findUnique({
       where: { id: sessionId },
       include: {
@@ -298,10 +249,30 @@ export class ExamsService {
       totalQuestions,
       answeredCount,
       timeSpent: session.totalTimeSeconds ?? 0,
-      startedAt: session.startedAt,
-      completedAt: session.completedAt,
+      startedAt: session.startedAt.toISOString(),
+      completedAt: session.completedAt
+        ? session.completedAt.toISOString()
+        : null,
       sections: this.buildSectionBreakdown(results),
       results,
+    };
+  }
+
+  private toSummaryView(exam: Exam, totalQuestions: number): ExamSummaryView {
+    return {
+      id: exam.id,
+      title: exam.title,
+      description: exam.description,
+      jlptLevel: exam.jlptLevel,
+      type: exam.type,
+      year: exam.year,
+      month: exam.month,
+      durationMinutes: exam.durationMinutes,
+      totalQuestions,
+      isPublished: exam.isPublished,
+      createdById: exam.createdById,
+      createdAt: exam.createdAt.toISOString(),
+      updatedAt: exam.updatedAt.toISOString(),
     };
   }
 

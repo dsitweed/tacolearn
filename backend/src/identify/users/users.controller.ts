@@ -9,16 +9,33 @@ import {
 } from '@nestjs/common';
 import {
   ApiBearerAuth,
+  ApiBody,
   ApiOperation,
   ApiResponse,
   ApiTags,
 } from '@nestjs/swagger';
+import type {
+  MessageResponse,
+  UpdatePasswordInput,
+  UpdateProfileInput,
+  UserView,
+} from '@tacolearn/contracts';
+import {
+  updatePasswordInputSchema,
+  updateProfileInputSchema,
+  userViewSchema,
+} from '@tacolearn/contracts';
 import { CurrentUser, Roles } from 'core/common/decorators';
 import { JwtAuthGuard, RolesGuard } from 'core/common/guards';
-import { User as UserEntity } from 'generated/nestjs-dto';
+import {
+  apiEnvelopeSchema,
+  inputSchema,
+  outputSchema,
+} from 'core/common/openapi/zod-openapi';
+import { ZodValidationPipe } from 'core/common/pipes/zod-validation.pipe';
+import { toUserView } from 'core/common/presenters/user.presenter';
 import { type User, UserRole } from 'generated/prisma/client';
 
-import { UpdatePasswordDto, UpdateUserProfileDto } from './dto';
 import { UsersService } from './users.service';
 
 @ApiTags('Users')
@@ -35,10 +52,10 @@ export class UsersController {
   @ApiResponse({
     status: 200,
     description: 'User profile retrieved',
-    type: UserEntity,
+    schema: apiEnvelopeSchema(outputSchema(userViewSchema)),
   })
-  getCurrentUser(@CurrentUser() user: User) {
-    return user;
+  getCurrentUser(@CurrentUser() user: User): UserView {
+    return toUserView(user);
   }
 
   @Get(':id')
@@ -47,7 +64,7 @@ export class UsersController {
   @ApiResponse({
     status: 200,
     description: 'User profile retrieved',
-    type: UserEntity,
+    schema: apiEnvelopeSchema(outputSchema(userViewSchema)),
   })
   getUserById(@CurrentUser() currentUser: User, @Param('id') id: string) {
     return this.usersService.findOne(currentUser, id);
@@ -55,29 +72,39 @@ export class UsersController {
 
   @Patch('me')
   @ApiOperation({ summary: 'Update current user profile' })
+  @ApiBody({ schema: inputSchema(updateProfileInputSchema) })
   @ApiResponse({
     status: 200,
     description: 'Profile updated successfully',
-    type: UserEntity,
+    schema: apiEnvelopeSchema(outputSchema(userViewSchema)),
   })
   update(
     @CurrentUser() currentUser: User,
-    @Body() updateUserProfileDto: UpdateUserProfileDto,
+    @Body(new ZodValidationPipe(updateProfileInputSchema))
+    updateProfileInput: UpdateProfileInput,
   ) {
     return this.usersService.updateUserProfile(
       currentUser.id,
-      updateUserProfileDto,
+      updateProfileInput,
     );
   }
 
   @Post('me/change-password')
   @ApiOperation({ summary: 'Change user password' })
-  @ApiResponse({ status: 200, description: 'Password changed successfully' })
+  @ApiBody({ schema: inputSchema(updatePasswordInputSchema) })
+  @ApiResponse({
+    status: 200,
+    description: 'Password changed successfully',
+  })
   @ApiResponse({ status: 400, description: 'Invalid current password' })
   changePassword(
     @CurrentUser() currentUser: User,
-    @Body() updatePassword: UpdatePasswordDto,
-  ) {
-    return this.usersService.updatePassword(currentUser.id, updatePassword);
+    @Body(new ZodValidationPipe(updatePasswordInputSchema))
+    updatePasswordInput: UpdatePasswordInput,
+  ): Promise<MessageResponse> {
+    return this.usersService.updatePassword(
+      currentUser.id,
+      updatePasswordInput,
+    );
   }
 }

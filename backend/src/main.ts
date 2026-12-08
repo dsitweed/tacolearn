@@ -1,6 +1,5 @@
-import { ValidationPipe } from '@nestjs/common';
 import { NestFactory } from '@nestjs/core';
-import { DocumentBuilder, SwaggerModule } from '@nestjs/swagger';
+import { SwaggerModule } from '@nestjs/swagger';
 import cookieParser from 'cookie-parser';
 import { PrismaClientExceptionFilter } from 'core/common/filters';
 import {
@@ -11,6 +10,7 @@ import * as fs from 'fs';
 import * as path from 'path';
 
 import { AppModule } from './app.module';
+import { buildSwaggerConfig } from './core/config/swagger.config';
 
 async function bootstrap() {
   const app = await NestFactory.create(AppModule);
@@ -52,44 +52,8 @@ async function bootstrap() {
 
   app.use(cookieParser());
 
-  app.useGlobalPipes(
-    new ValidationPipe({
-      transform: true,
-      whitelist: true,
-      forbidNonWhitelisted: true,
-      transformOptions: {
-        enableImplicitConversion: true,
-      },
-    }),
-  );
-
   // Swagger Configuration
-  const config = new DocumentBuilder()
-    .setTitle('TacoLearn API')
-    .setDescription(
-      'Backend API template for the TacoLearn application.\n\n' +
-        '## Response Format\n' +
-        'All responses follow a standardized format:\n' +
-        '- **status**: HTTP status code\n' +
-        '- **message**: Human-readable message\n' +
-        '- **data**: Response data (object or array)\n' +
-        '- **pagination**: (Optional) Pagination metadata for list endpoints',
-    )
-    .setVersion('1.0.0')
-    .addServer(APP_URL, 'Development server')
-    .addBearerAuth(
-      {
-        type: 'http',
-        scheme: 'bearer',
-        bearerFormat: 'JWT',
-        description: 'Enter JWT token',
-      },
-      'JWT-auth',
-    )
-    .addTag('Auth', 'Authentication endpoints')
-    .addTag('Users', 'User management endpoints')
-    .addTag('Uploads', 'File upload endpoints')
-    .build();
+  const config = buildSwaggerConfig(APP_URL);
 
   const document = SwaggerModule.createDocument(app, config);
   SwaggerModule.setup('api/docs', app, document, {

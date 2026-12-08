@@ -9,7 +9,7 @@ import {
 import { getSignedUrl } from '@aws-sdk/s3-request-presigner';
 import { Injectable } from '@nestjs/common';
 import { ConfigService } from '@nestjs/config';
-import { PresignedUrl } from 'infrastructure/uploads/entities/presigned-url.entity';
+import type { PresignedUrlView } from '@tacolearn/contracts';
 
 @Injectable()
 export class R2StorageService {
@@ -38,7 +38,7 @@ export class R2StorageService {
     contentType: string,
     fileId: string,
     isPublic: boolean,
-  ): Promise<PresignedUrl> {
+  ): Promise<PresignedUrlView> {
     const command = new PutObjectCommand({
       Bucket: isPublic ? this.publicBucketName : this.privateBucketName,
       Key: uniqueKey,

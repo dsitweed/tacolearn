@@ -7,16 +7,20 @@
     "build": "next build --turbopack",
     "start": "next start",
     "lint": "eslint \"src/**/*.{ts,tsx}\" --fix",
+    "lint:check": "eslint \"src/**/*.{ts,tsx}\"",
+    "typecheck": "tsc --noEmit",
     "prettier": "prettier --write \"src/**/*.{ts,tsx}\"",
     "format": "pnpm run lint && pnpm run prettier",
-    "generate:api": "orval --config orval.config.ts && pnpm run format",
     "test": "jest",
     "test:watch": "jest --watch",
-    "test:cov": "jest --coverage"
+    "test:cov": "jest --coverage",
+    "test:e2e": "playwright test",
+    "test:e2e:ui": "playwright test --ui"
   },
   "dependencies": {
     "@base-ui/react": "^1.7.0",
     "@hookform/resolvers": "^5.7.1",
+    "@tacolearn/contracts": "file:../packages/contracts",
     "@tanstack/react-query": "^5.101.4",
     "@tanstack/react-query-devtools": "^5.101.4",
     "@tanstack/react-table": "^9.1.2",
@@ -54,6 +58,7 @@
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3",
+    "@playwright/test": "1.65.2",
     "@tailwindcss/postcss": "^4",
     "@testing-library/dom": "^10.4.2",
     "@testing-library/jest-dom": "^7.0.1",
@@ -72,7 +77,6 @@
     "eslint-plugin-simple-import-sort": "^12.1.1",
     "jest": "^30.5.2",
     "jest-environment-jsdom": "^30.5.2",
-    "orval": "^8.23.0",
     "prettier": "^3.9.6",
     "prettier-plugin-tailwindcss": "^0.8.1",
     "tailwindcss": "^4",

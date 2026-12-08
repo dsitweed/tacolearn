@@ -3,17 +3,19 @@ import {
   ForbiddenException,
   Injectable,
 } from '@nestjs/common';
+import type {
+  CreatePresignedUrlsInput,
+  DeleteObjectInput,
+  DeleteObjectsByPrefixInput,
+  PresignedUrlView,
+} from '@tacolearn/contracts';
 import { PrismaService } from 'core/prisma/prisma.service';
 import { randomUUID } from 'crypto';
-import { User } from 'generated/nestjs-dto';
+import type { User } from 'generated/prisma/client';
 import { UserRole } from 'generated/prisma/enums';
 import { R2StorageService } from 'infrastructure/storage/r2-storage.service';
 import { extname } from 'path';
 
-import { CreatePresignedUrlsDto } from './dto/create-presigned-urls.dto';
-import { DeleteObjectDto } from './dto/delete-object.dto';
-import { DeleteObjectsByPrefixDto } from './dto/delete-objects-by-prefix.dto';
-import { PresignedUrl } from './entities/presigned-url.entity';
 import { UPLOAD_CONFIG, UploadPurpose } from './upload.config';
 
 @Injectable()
@@ -41,14 +43,14 @@ export class UploadsService {
    */
   async presignedUrls(
     currentUser: User,
-    createPresignedUrlsDto: CreatePresignedUrlsDto,
-  ): Promise<PresignedUrl[]> {
-    const { files, resourceId, purpose } = createPresignedUrlsDto;
+    createPresignedUrlsInput: CreatePresignedUrlsInput,
+  ): Promise<PresignedUrlView[]> {
+    const { files, resourceId, purpose } = createPresignedUrlsInput;
     const config = UPLOAD_CONFIG[purpose];
 
-    const isHavePermission = await this.checkPermission(
+    const isHavePermission = this.checkPermission(
       currentUser,
-      purpose,
+      purpose as UploadPurpose,
       resourceId,
     );
 
@@ -83,11 +85,11 @@ export class UploadsService {
     );
   }
 
-  async deleteObject(user: User, deleteObjectDto: DeleteObjectDto) {
-    const { purpose, resourceId, key } = deleteObjectDto;
-    const isHavePermission = await this.checkPermission(
+  async deleteObject(user: User, deleteObjectInput: DeleteObjectInput) {
+    const { purpose, resourceId, key } = deleteObjectInput;
+    const isHavePermission = this.checkPermission(
       user,
-      purpose,
+      purpose as UploadPurpose,
       resourceId,
     );
 
@@ -105,12 +107,12 @@ export class UploadsService {
 
   async deleteObjectsByPrefix(
     user: User,
-    deleteObjectByPrefixDto: DeleteObjectsByPrefixDto,
+    deleteObjectsByPrefixInput: DeleteObjectsByPrefixInput,
   ) {
-    const { purpose, resourceId, prefix } = deleteObjectByPrefixDto;
-    const isHavePermission = await this.checkPermission(
+    const { purpose, resourceId, prefix } = deleteObjectsByPrefixInput;
+    const isHavePermission = this.checkPermission(
       user,
-      purpose,
+      purpose as UploadPurpose,
       resourceId,
     );
 
@@ -126,11 +128,11 @@ export class UploadsService {
     );
   }
 
-  async checkPermission(
+  checkPermission(
     currentUser: User,
     purpose: UploadPurpose,
     resourceId: string,
-  ): Promise<boolean> {
+  ): boolean {
     if (currentUser.role === UserRole.ADMIN) return true;
 
     switch (purpose) {

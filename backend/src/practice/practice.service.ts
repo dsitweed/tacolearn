@@ -1,54 +1,46 @@
-import { Injectable } from '@nestjs/common';
+import {
+  ForbiddenException,
+  Injectable,
+  NotFoundException,
+} from '@nestjs/common';
+import type {
+  CreatePracticeSessionInput,
+  PracticeSessionDetailView,
+  PracticeSessionResult,
+  PracticeSessionView,
+  QuestionAttemptView,
+  SubmitPracticeAnswerInput,
+  SubmitPracticeAnswerResponse,
+} from '@tacolearn/contracts';
+import { toQuestionView } from 'core/common/presenters/question.presenter';
 import { PrismaService } from 'core/prisma/prisma.service';
-import { Question } from 'generated/prisma/client';
+import { randomUUID } from 'crypto';
+import type {
+  PracticeSession,
+  QuestionAttempt,
+  StudentProfile,
+} from 'generated/prisma/client';
 
 @Injectable()
 export class PracticeService {
   constructor(private prisma: PrismaService) {}
 
-  async getQuestions(
-    level: string,
-    section: string,
-    count: number,
-  ): Promise<Question[]> {
-    return this.prisma.question.findMany({
-      where: {
-        jlptLevel: level as any,
-        section: section as any,
-      },
-      take: count,
-      orderBy: { createdAt: 'desc' },
-    });
-  }
-
-  async createSession(data: {
-    studentId: string;
-    sessionType: string;
-    jlptLevel?: string;
-    skill?: string;
-    examId?: string;
-    totalQuestions: number;
-    questionIds: string[];
-  }) {
-    const {
-      studentId,
-      sessionType,
-      jlptLevel,
-      skill,
-      examId,
-      totalQuestions,
-      questionIds,
-    } = data;
+  async createSession(
+    userId: string,
+    input: CreatePracticeSessionInput,
+  ): Promise<PracticeSessionView> {
+    const student = await this.requireStudent(userId);
+    const questionIds = input.questionIds ?? [];
 
     const session = await this.prisma.practiceSession.create({
       data: {
-        id: this.generateId(),
-        studentId,
-        sessionType: sessionType as any,
-        examId: examId || null,
-        jlptLevel: (jlptLevel as any) || null,
-        skill: skill || null,
-        totalQuestions,
+        id: randomUUID(),
+        studentId: student.id,
+        sessionType: input.sessionType,
+        examId: input.examId ?? null,
+        jlptLevel: input.jlptLevel ?? null,
+        skill: input.skill ?? null,
+        totalQuestions: input.totalQuestions,
         questionsCompleted: 0,
         correctAnswers: 0,
         status: 'IN_PROGRESS',
@@ -57,72 +49,79 @@ export class PracticeService {
     });
 
     if (questionIds.length > 0) {
-      const attempts = questionIds.map((questionId) => ({
-        id: this.generateId(),
-        studentId,
-        questionId,
-        sessionId: session.id,
-        studentAnswerCode: '',
-        isCorrect: false,
-        timeSpentSeconds: 0,
-        attemptedAt: new Date(),
-      }));
-      await this.prisma.questionAttempt.createMany({ data: attempts });
+      await this.prisma.questionAttempt.createMany({
+        data: questionIds.map((questionId) => ({
+          id: randomUUID(),
+          studentId: student.id,
+          questionId,
+          sessionId: session.id,
+          studentAnswerCode: '',
+          isCorrect: false,
+          timeSpentSeconds: 0,
+        })),
+      });
     }
 
-    return session;
+    return this.toSessionView(session);
   }
 
-  async findSession(id: string) {
+  async findSession(
+    id: string,
+    userId: string,
+  ): Promise<PracticeSessionDetailView> {
     const session = await this.prisma.practiceSession.findUnique({
       where: { id },
-      include: {
-        attempts: { include: { question: true } },
-        exam: true,
-      },
+      include: { attempts: true },
     });
+
     if (!session) {
-      throw new Error('Practice session not found');
+      throw new NotFoundException('Practice session not found');
     }
-    return session;
+
+    await this.assertSessionOwner(session.studentId, userId);
+
+    return {
+      ...this.toSessionView(session),
+      attempts: session.attempts.map((attempt) => this.toAttemptView(attempt)),
+    };
   }
 
-  async submitAnswer(data: {
-    sessionId: string;
-    questionId: string;
-    answerCode: string;
-    timeSpentSeconds: number;
-  }) {
-    const { sessionId, questionId, answerCode, timeSpentSeconds } = data;
+  async submitAnswer(
+    sessionId: string,
+    userId: string,
+    input: SubmitPracticeAnswerInput,
+  ): Promise<SubmitPracticeAnswerResponse> {
+    const session = await this.requireSession(sessionId);
+    await this.assertSessionOwner(session.studentId, userId);
 
     const question = await this.prisma.question.findUnique({
-      where: { id: questionId },
+      where: { id: input.questionId },
     });
     if (!question) {
-      throw new Error('Question not found');
+      throw new NotFoundException('Question not found');
     }
 
-    const isCorrect = answerCode === question.correctAnswerCode;
+    const isCorrect = input.answerCode === question.correctAnswerCode;
 
     const updated = await this.prisma.questionAttempt.updateMany({
       where: {
         sessionId,
-        questionId,
+        questionId: input.questionId,
         studentAnswerCode: '',
       },
       data: {
-        studentAnswerCode: answerCode,
+        studentAnswerCode: input.answerCode,
         isCorrect,
-        timeSpentSeconds,
+        timeSpentSeconds: input.timeSpentSeconds,
         attemptedAt: new Date(),
       },
     });
 
     if (updated.count === 0) {
-      throw new Error('Attempt not found or already answered');
+      throw new NotFoundException('Attempt not found or already answered');
     }
 
-    const session = await this.prisma.practiceSession.update({
+    await this.prisma.practiceSession.update({
       where: { id: sessionId },
       data: {
         questionsCompleted: { increment: 1 },
@@ -130,23 +129,36 @@ export class PracticeService {
       },
     });
 
-    return { isCorrect, question };
+    return { isCorrect, question: toQuestionView(question) };
   }
 
-  async completeSession(sessionId: string) {
-    return this.prisma.practiceSession.update({
+  async completeSession(
+    sessionId: string,
+    userId: string,
+  ): Promise<PracticeSessionView> {
+    const session = await this.requireSession(sessionId);
+    await this.assertSessionOwner(session.studentId, userId);
+
+    const completed = await this.prisma.practiceSession.update({
       where: { id: sessionId },
       data: {
         status: 'COMPLETED',
         completedAt: new Date(),
       },
     });
+
+    return this.toSessionView(completed);
   }
 
-  async getSessionResults(sessionId: string) {
-    const session = await this.findSession(sessionId);
+  async getSessionResults(
+    sessionId: string,
+    userId: string,
+  ): Promise<PracticeSessionResult> {
+    const session = await this.findSession(sessionId, userId);
     const totalAttempts = session.attempts.length;
-    const correctAttempts = session.attempts.filter((a) => a.isCorrect).length;
+    const correctAttempts = session.attempts.filter(
+      (attempt) => attempt.isCorrect,
+    ).length;
     const accuracy =
       totalAttempts > 0
         ? Math.round((correctAttempts / totalAttempts) * 100)
@@ -161,7 +173,73 @@ export class PracticeService {
     };
   }
 
-  private generateId(): string {
-    return Math.random().toString(36).substring(2) + Date.now().toString(36);
+  private async requireStudent(userId: string): Promise<StudentProfile> {
+    const student = await this.prisma.studentProfile.findUnique({
+      where: { userId },
+    });
+
+    if (!student) {
+      throw new ForbiddenException('Only student accounts can practice');
+    }
+
+    return student;
+  }
+
+  private async requireSession(sessionId: string): Promise<PracticeSession> {
+    const session = await this.prisma.practiceSession.findUnique({
+      where: { id: sessionId },
+    });
+
+    if (!session) {
+      throw new NotFoundException('Practice session not found');
+    }
+
+    return session;
+  }
+
+  private async assertSessionOwner(studentId: string, userId: string) {
+    const student = await this.requireStudent(userId);
+
+    if (student.id !== studentId) {
+      throw new ForbiddenException('You cannot access this practice session');
+    }
+  }
+
+  private toSessionView(session: PracticeSession): PracticeSessionView {
+    return {
+      id: session.id,
+      studentId: session.studentId,
+      sessionType: session.sessionType,
+      examId: session.examId,
+      jlptLevel: session.jlptLevel,
+      skill: session.skill,
+      totalQuestions: session.totalQuestions,
+      questionsCompleted: session.questionsCompleted,
+      correctAnswers: session.correctAnswers,
+      totalTimeSeconds: session.totalTimeSeconds,
+      status: session.status,
+      startedAt: session.startedAt.toISOString(),
+      completedAt: session.completedAt
+        ? session.completedAt.toISOString()
+        : null,
+      createdAt: session.createdAt.toISOString(),
+    };
+  }
+
+  private toAttemptView(attempt: QuestionAttempt): QuestionAttemptView {
+    return {
+      id: attempt.id,
+      studentId: attempt.studentId,
+      questionId: attempt.questionId,
+      sessionId: attempt.sessionId,
+      studentAnswerCode: attempt.studentAnswerCode,
+      isCorrect: attempt.isCorrect,
+      timeSpentSeconds: attempt.timeSpentSeconds,
+      confidenceLevel: attempt.confidenceLevel,
+      hintUsed: attempt.hintUsed,
+      markedForReview: attempt.markedForReview,
+      mistakeType: attempt.mistakeType,
+      attemptedAt: attempt.attemptedAt.toISOString(),
+    };
   }
 }

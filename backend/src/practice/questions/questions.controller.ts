@@ -1,13 +1,34 @@
-import { Controller, Get, Param, Query, UseGuards } from '@nestjs/common';
+import {
+  Controller,
+  Get,
+  NotFoundException,
+  Param,
+  Query,
+  UseGuards,
+} from '@nestjs/common';
 import {
   ApiBearerAuth,
   ApiOperation,
   ApiResponse,
   ApiTags,
 } from '@nestjs/swagger';
-import { CurrentUser } from 'core/common/decorators';
+import {
+  type QuestionsListQuery,
+  questionsListQuerySchema,
+  type QuestionsRandomQuery,
+  questionsRandomQuerySchema,
+  type QuestionsStatsQuery,
+  questionsStatsQuerySchema,
+  questionStatsViewSchema,
+  type QuestionView,
+  questionViewSchema,
+} from '@tacolearn/contracts';
 import { JwtAuthGuard } from 'core/common/guards';
-import { Question } from 'generated/nestjs-dto';
+import {
+  apiEnvelopeSchema,
+  outputSchema,
+} from 'core/common/openapi/zod-openapi';
+import { ZodValidationPipe } from 'core/common/pipes/zod-validation.pipe';
 
 import { QuestionsService } from './questions.service';
 
@@ -23,18 +44,16 @@ export class QuestionsController {
   @ApiResponse({
     status: 200,
     description: 'Questions retrieved',
-    type: [Question],
+    schema: apiEnvelopeSchema(outputSchema(questionViewSchema.array())),
   })
   async getQuestions(
-    @Query('level') level: string,
-    @Query('section') section: string,
-    @Query('limit') limit: string,
-    @CurrentUser() user: any,
+    @Query(new ZodValidationPipe(questionsListQuerySchema))
+    query: QuestionsListQuery,
   ) {
     return this.questionsService.findManyByLevelAndSection(
-      level,
-      section,
-      parseInt(limit || '10', 10),
+      query.level,
+      query.section,
+      query.limit,
     );
   }
 
@@ -43,19 +62,31 @@ export class QuestionsController {
   @ApiResponse({
     status: 200,
     description: 'Random questions retrieved',
-    type: [Question],
+    schema: apiEnvelopeSchema(outputSchema(questionViewSchema.array())),
   })
   async getRandomQuestions(
-    @Query('level') level: string,
-    @Query('section') section: string,
-    @Query('count') count: string,
-    @CurrentUser() user: any,
+    @Query(new ZodValidationPipe(questionsRandomQuerySchema))
+    query: QuestionsRandomQuery,
   ) {
     return this.questionsService.findRandomByLevelAndSection(
-      level,
-      section,
-      parseInt(count || '10', 10),
+      query.level,
+      query.section,
+      query.count,
     );
+  }
+
+  @Get('stats')
+  @ApiOperation({ summary: 'Get question statistics' })
+  @ApiResponse({
+    status: 200,
+    description: 'Stats retrieved',
+    schema: apiEnvelopeSchema(outputSchema(questionStatsViewSchema)),
+  })
+  async getStats(
+    @Query(new ZodValidationPipe(questionsStatsQuerySchema))
+    query: QuestionsStatsQuery,
+  ) {
+    return this.questionsService.getStats(query.level);
   }
 
   @Get(':id')
@@ -63,20 +94,13 @@ export class QuestionsController {
   @ApiResponse({
     status: 200,
     description: 'Question retrieved',
-    type: Question,
+    schema: apiEnvelopeSchema(outputSchema(questionViewSchema)),
   })
-  async getQuestion(@Param('id') id: string) {
+  async getQuestion(@Param('id') id: string): Promise<QuestionView> {
     const question = await this.questionsService.findOne(id);
     if (!question) {
-      throw { statusCode: 404, message: 'Question not found' };
+      throw new NotFoundException('Question not found');
     }
     return question;
-  }
-
-  @Get('stats')
-  @ApiOperation({ summary: 'Get question statistics' })
-  @ApiResponse({ status: 200, description: 'Stats retrieved' })
-  async getStats(@Query('level') level?: string) {
-    return this.questionsService.getStats(level);
   }
 }

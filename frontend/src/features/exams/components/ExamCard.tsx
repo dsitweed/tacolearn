@@ -1,4 +1,5 @@
-import { BookOpen, Clock, FileText, Users } from 'lucide-react';
+import type { ExamSummaryView as Exam } from '@tacolearn/contracts';
+import { BookOpen, Clock, FileText } from 'lucide-react';
 import Link from 'next/link';
 
 import { Badge } from '@/components/ui/badge';
@@ -10,7 +11,6 @@ import {
   CardHeader,
   CardTitle,
 } from '@/components/ui/card';
-import { Exam } from '@/generated/model/exam';
 
 interface ExamCardProps {
   exam: Exam;
@@ -113,20 +113,6 @@ export function ExamCard({ exam }: ExamCardProps) {
               </div>
             </div>
           </div>
-
-          {/* Created Info */}
-          {exam.createdBy && (
-            <div className="flex items-center gap-2 border-t pt-2">
-              <Users className="text-muted-foreground h-4 w-4" />
-              <div className="text-sm">
-                <span className="text-muted-foreground">Tạo bởi: </span>
-                <span className="font-medium">
-                  {exam.createdBy.profile?.firstName}{' '}
-                  {exam.createdBy.profile?.lastName}
-                </span>
-              </div>
-            </div>
-          )}
         </div>
       </CardContent>
 

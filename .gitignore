@@ -56,3 +56,16 @@ pids
 report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
 
 /generated/prisma
+
+# Harness worktrees (tools/harness/worktree.sh)
+/.worktrees/
+
+# Playwright (frontend/e2e)
+/frontend/test-results/
+/frontend/playwright-report/
+/frontend/blob-report/
+/frontend/playwright/.cache/
+
+# packages/contracts build output
+/packages/*/node_modules/
+/packages/*/dist/

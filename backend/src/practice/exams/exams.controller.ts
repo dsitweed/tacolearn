@@ -9,16 +9,31 @@ import {
 } from '@nestjs/common';
 import {
   ApiBearerAuth,
+  ApiBody,
   ApiOperation,
   ApiResponse,
   ApiTags,
 } from '@nestjs/swagger';
+import {
+  examDetailViewSchema,
+  examSessionResultSchema,
+  type ExamsListQuery,
+  examsListQuerySchema,
+  type ExamSubmitInput,
+  examSubmitInputSchema,
+  examSubmitResponseSchema,
+  examSummaryViewSchema,
+} from '@tacolearn/contracts';
 import { CurrentUser } from 'core/common/decorators';
 import { JwtAuthGuard } from 'core/common/guards';
-import { Exam } from 'generated/nestjs-dto';
+import {
+  apiEnvelopeSchema,
+  inputSchema,
+  outputSchema,
+} from 'core/common/openapi/zod-openapi';
+import { ZodValidationPipe } from 'core/common/pipes/zod-validation.pipe';
 import type { User } from 'generated/prisma/client';
 
-import { SubmitExamDto } from './dto/submit-exam.dto';
 import { ExamsService } from './exams.service';
 
 @ApiTags('Exams')
@@ -33,10 +48,13 @@ export class ExamsController {
   @ApiResponse({
     status: 200,
     description: 'Exams retrieved',
-    type: [Exam],
+    schema: apiEnvelopeSchema(outputSchema(examSummaryViewSchema.array())),
   })
-  async getExams(@Query('level') level?: string) {
-    return this.examsService.findPublishedExams(level);
+  async getExams(
+    @Query(new ZodValidationPipe(examsListQuerySchema))
+    query: ExamsListQuery,
+  ) {
+    return this.examsService.findPublishedExams(query.level);
   }
 
   @Get('sessions/:sessionId')
@@ -44,6 +62,7 @@ export class ExamsController {
   @ApiResponse({
     status: 200,
     description: 'Exam session result retrieved',
+    schema: apiEnvelopeSchema(outputSchema(examSessionResultSchema)),
   })
   async getSessionResult(
     @Param('sessionId') sessionId: string,
@@ -59,6 +78,7 @@ export class ExamsController {
   @ApiResponse({
     status: 200,
     description: 'Exam retrieved',
+    schema: apiEnvelopeSchema(outputSchema(examDetailViewSchema)),
   })
   async getExamById(@Param('id') id: string) {
     return this.examsService.findExamById(id);
@@ -66,15 +86,18 @@ export class ExamsController {
 
   @Post(':id/submit')
   @ApiOperation({ summary: 'Submit exam answers' })
+  @ApiBody({ schema: inputSchema(examSubmitInputSchema) })
   @ApiResponse({
     status: 200,
     description: 'Exam submitted successfully',
+    schema: apiEnvelopeSchema(outputSchema(examSubmitResponseSchema)),
   })
   async submitExam(
     @Param('id') id: string,
-    @Body() submitExamDto: SubmitExamDto,
+    @Body(new ZodValidationPipe(examSubmitInputSchema))
+    submitExamInput: ExamSubmitInput,
     @CurrentUser() user: User,
   ) {
-    return this.examsService.submitExam(id, submitExamDto, user);
+    return this.examsService.submitExam(id, submitExamInput, user);
   }
 }

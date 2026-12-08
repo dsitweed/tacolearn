@@ -1,5 +1,4 @@
 import { ApiProperty } from '@nestjs/swagger';
-
 import { User } from './user.entity';
 
 export class UserProfile {
@@ -40,6 +39,31 @@ export class UserProfile {
     nullable: true,
   })
   dateOfBirth: Date | null;
+  @ApiProperty({
+    type: 'string',
+    nullable: true,
+  })
+  occupation: string | null;
+  @ApiProperty({
+    type: 'string',
+    nullable: true,
+  })
+  workplace: string | null;
+  @ApiProperty({
+    type: 'string',
+    nullable: true,
+  })
+  idCardFrontPhoto: string | null;
+  @ApiProperty({
+    type: 'string',
+    nullable: true,
+  })
+  idCardBackPhoto: string | null;
+  @ApiProperty({
+    type: 'string',
+    nullable: true,
+  })
+  portraitPhoto: string | null;
   @ApiProperty({
     type: 'string',
     format: 'date-time',

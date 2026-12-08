@@ -1,13 +1,31 @@
 import { Body, Controller, Get, Param, Post, UseGuards } from '@nestjs/common';
 import {
   ApiBearerAuth,
+  ApiBody,
   ApiOperation,
   ApiResponse,
   ApiTags,
 } from '@nestjs/swagger';
+import {
+  type CreatePracticeSessionInput,
+  createPracticeSessionInputSchema,
+  practiceSessionDetailViewSchema,
+  practiceSessionResultSchema,
+  type PracticeSessionView,
+  practiceSessionViewSchema,
+  type SubmitPracticeAnswerInput,
+  submitPracticeAnswerInputSchema,
+  submitPracticeAnswerResponseSchema,
+} from '@tacolearn/contracts';
 import { CurrentUser } from 'core/common/decorators';
 import { JwtAuthGuard } from 'core/common/guards';
-import { PracticeSession } from 'generated/nestjs-dto';
+import {
+  apiEnvelopeSchema,
+  inputSchema,
+  outputSchema,
+} from 'core/common/openapi/zod-openapi';
+import { ZodValidationPipe } from 'core/common/pipes/zod-validation.pipe';
+import type { User } from 'generated/prisma/client';
 
 import { PracticeService } from './practice.service';
 
@@ -20,29 +38,21 @@ export class PracticeController {
 
   @Post('sessions')
   @ApiOperation({ summary: 'Create a new practice session' })
+  @ApiBody({ schema: inputSchema(createPracticeSessionInputSchema) })
   @ApiResponse({
     status: 201,
     description: 'Practice session created',
-    type: PracticeSession,
+    schema: apiEnvelopeSchema(outputSchema(practiceSessionViewSchema)),
   })
   async createSession(
-    @Body()
-    body: {
-      sessionType: string;
-      jlptLevel?: string;
-      skill?: string;
-      examId?: string;
-      totalQuestions: number;
-      questionIds: string[];
-      studentId: string;
-    },
-    @CurrentUser() user: any,
-  ) {
-    return this.practiceService.createSession({
-      ...body,
-      studentId: user.id,
-      questionIds: body.questionIds || [],
-    });
+    @Body(new ZodValidationPipe(createPracticeSessionInputSchema))
+    createPracticeSessionInput: CreatePracticeSessionInput,
+    @CurrentUser() user: User,
+  ): Promise<PracticeSessionView> {
+    return this.practiceService.createSession(
+      user.id,
+      createPracticeSessionInput,
+    );
   }
 
   @Get('sessions/:id')
@@ -50,42 +60,52 @@ export class PracticeController {
   @ApiResponse({
     status: 200,
     description: 'Session retrieved',
-    type: PracticeSession,
+    schema: apiEnvelopeSchema(outputSchema(practiceSessionDetailViewSchema)),
   })
-  async getSession(@Param('id') id: string) {
-    return this.practiceService.findSession(id);
+  async getSession(@Param('id') id: string, @CurrentUser() user: User) {
+    return this.practiceService.findSession(id, user.id);
   }
 
   @Post('sessions/:id/answers')
   @ApiOperation({ summary: 'Submit an answer for a question' })
-  @ApiResponse({ status: 200, description: 'Answer submitted' })
+  @ApiBody({ schema: inputSchema(submitPracticeAnswerInputSchema) })
+  @ApiResponse({
+    status: 201,
+    description: 'Answer submitted',
+    schema: apiEnvelopeSchema(outputSchema(submitPracticeAnswerResponseSchema)),
+  })
   async submitAnswer(
     @Param('id') id: string,
-    @Body()
-    body: {
-      questionId: string;
-      answerCode: string;
-      timeSpentSeconds: number;
-    },
-    @CurrentUser() user: any,
+    @Body(new ZodValidationPipe(submitPracticeAnswerInputSchema))
+    submitPracticeAnswerInput: SubmitPracticeAnswerInput,
+    @CurrentUser() user: User,
   ) {
-    return this.practiceService.submitAnswer({
-      ...body,
-      sessionId: id,
-    });
+    return this.practiceService.submitAnswer(
+      id,
+      user.id,
+      submitPracticeAnswerInput,
+    );
   }
 
   @Post('sessions/:id/complete')
   @ApiOperation({ summary: 'Complete a practice session' })
-  @ApiResponse({ status: 200, description: 'Session completed' })
-  async completeSession(@Param('id') id: string) {
-    return this.practiceService.completeSession(id);
+  @ApiResponse({
+    status: 201,
+    description: 'Session completed',
+    schema: apiEnvelopeSchema(outputSchema(practiceSessionViewSchema)),
+  })
+  async completeSession(@Param('id') id: string, @CurrentUser() user: User) {
+    return this.practiceService.completeSession(id, user.id);
   }
 
   @Get('sessions/:id/results')
   @ApiOperation({ summary: 'Get practice session results' })
-  @ApiResponse({ status: 200, description: 'Results retrieved' })
-  async getResults(@Param('id') id: string) {
-    return this.practiceService.getSessionResults(id);
+  @ApiResponse({
+    status: 200,
+    description: 'Results retrieved',
+    schema: apiEnvelopeSchema(outputSchema(practiceSessionResultSchema)),
+  })
+  async getResults(@Param('id') id: string, @CurrentUser() user: User) {
+    return this.practiceService.getSessionResults(id, user.id);
   }
 }

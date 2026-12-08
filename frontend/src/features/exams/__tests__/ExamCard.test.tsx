@@ -1,6 +1,5 @@
+import type { ExamSummaryView as Exam } from '@tacolearn/contracts';
 import { render, screen } from '@testing-library/react';
-
-import { Exam } from '@/generated/model/exam';
 
 import { ExamCard } from '../components/ExamCard';
 

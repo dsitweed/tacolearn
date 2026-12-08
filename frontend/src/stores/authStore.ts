@@ -1,8 +1,8 @@
 import { create } from 'zustand';
 import { devtools, persist } from 'zustand/middleware';
 
-import { User } from '@/generated/model';
 import { apiClient } from '@/libs/apiClient';
+import type { User } from '@/types';
 
 /**
  * Auth Store - Simplified for httpOnly cookie authentication
