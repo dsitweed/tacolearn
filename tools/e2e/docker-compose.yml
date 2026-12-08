@@ -1,0 +1,30 @@
+# Postgres dùng-một-lần cho gate backend e2e.
+# Không dùng Supabase remote cho test: gate phải chạy được trên máy dev và CI.
+#
+#   docker compose -f tools/e2e/docker-compose.yml up -d
+#   export DATABASE_URL=postgresql://tacolearn:tacolearn123@127.0.0.1:54339/tacolearn_e2e?schema=public
+#   tools/harness/verify.sh backend
+#   docker compose -f tools/e2e/docker-compose.yml down -v
+#
+# Mỗi worktree có thể đặt HARNESS_DB_PORT riêng; project name đi theo port
+# nên các container không giẫm nhau.
+#
+# Mật khẩu chỉ dùng cho container local bind 127.0.0.1; không phải secret.
+name: tacolearn-harness-${HARNESS_DB_PORT:-54339}
+
+services:
+  postgres:
+    image: postgres:15-alpine
+    environment:
+      POSTGRES_USER: tacolearn
+      POSTGRES_PASSWORD: tacolearn123
+      POSTGRES_DB: tacolearn_e2e
+    ports:
+      - '127.0.0.1:${HARNESS_DB_PORT:-54339}:5432'
+    tmpfs:
+      - /var/lib/postgresql/data
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U tacolearn -d tacolearn_e2e']
+      interval: 2s
+      timeout: 5s
+      retries: 20
