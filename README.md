@@ -200,7 +200,7 @@ tacolearn/
 │   ├── prisma/
 │   │   ├── schema.prisma    # Database schema
 │   │   ├── migrations/      # Database migrations
-│   │   └── seeds/           # Seed data (questions, vocabulary, etc.)
+│   │   └── seeds/           # Scraped-content importers (no demo users)
 │   └── package.json
 ├── documents/               # System design documentation
 │   ├── 0.App_description.md
@@ -209,10 +209,11 @@ tacolearn/
 │   ├── 3.screenTransactionDiagram.md
 │   ├── 4.systemArchitectureDocument.md
 │   ├── 5.dataTableDesignDocument.md
-│   ├── 6.tacolearn-api-spec.yaml
+│   ├── 6a.tacolearn-api-spec-legacy.yaml
 │   ├── 6.api-enhancement-summary.md
 │   ├── 7.securityDesignDocument.md
-│   ├── 8.shared-types-guide.md
+│   ├── 8a.shared-types-guide-legacy.md
+│   ├── 8.typeDesignDocument.md
 │   └── 9.deployment-guide.md
 ├── docker-compose.yml       # Local development services
 ├── pnpm-workspace.yaml      # pnpm workspace config
@@ -283,8 +284,9 @@ pnpm db:migrate       # Run Prisma migrations
 pnpm db:seed          # Seed database with initial data
 pnpm db:studio        # Open Prisma Studio
 
-# Orval (API Type Generation)
-pnpm orval            # Generate TypeScript types từ OpenAPI spec
+# Contracts (API types + zod schemas)
+cd packages/contracts && pnpm run build
+cd backend && pnpm run openapi:generate   # regenerate tracked swagger.json
 ```
 
 ## 6. Database Schema
@@ -353,8 +355,8 @@ pnpm orval            # Generate TypeScript types từ OpenAPI spec
 - [Tài liệu Database Design](documents/5.dataTableDesignDocument.md)
 
 ### 8.6. API Specification Document
-- OpenAPI 3.0 specification với 50+ endpoints
-- [Tài liệu OpenAPI YAML](documents/6.tacolearn-api-spec.yaml)
+- Nguồn sự thật: `backend/swagger.json` (30 path hiện có)
+- [Bản đồ API](documents/6.api-enhancement-summary.md)
 - [Tài liệu API Summary](documents/6.api-enhancement-summary.md)
 - API documentation is available at:
   - Development: `http://localhost:3005/api/docs`
@@ -367,8 +369,8 @@ pnpm orval            # Generate TypeScript types từ OpenAPI spec
 - Includes: JWT, encryption, HTTPS, GDPR compliance, data privacy
 
 ### 8.8. Shared Types Guide
-- Hướng dẫn sử dụng shared types từ Prisma cho BE & FE
-- [Tài liệu Shared Types](documents/8.shared-types-guide.md)
+- Type sinh từ Prisma (BE) và OpenAPI (FE)
+- [Tài liệu Type Design](documents/8.typeDesignDocument.md)
 - Setup, workflow, best practices, examples
 
 ### 8.9. Deployment Guide
@@ -459,7 +461,7 @@ NEXT_PUBLIC_APP_URL=https://tacolearn.com
 
 ## 11. License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License.
 
 ## 12. Support
 

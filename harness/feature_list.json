@@ -1,0 +1,207 @@
+{
+  "repo": "tacolearn",
+  "updatedAt": "2026-12-08",
+  "features": [
+    {
+      "id": "H-01",
+      "title": "Harness entrypoints: doctor, init, verify, checks",
+      "status": "DONE",
+      "dependsOn": [],
+      "acceptance": "`doctor.sh` reports every prerequisite with a pass/fail line; `init.sh --with-db` boots local Postgres, installs both apps, generates Prisma, migrates and seeds; `verify.sh` runs checks/unit/typecheck/lint/backend/full",
+      "evidence": "init exit 0 (migrate 20260920020728_init + full seed); verify checks 5/5 ok; verify unit backend 10 suites/34 tests + frontend 2 suites/8 tests; verify full exit 0 incl. nest build (08/12/2026)",
+      "files": [
+        "tools/harness/doctor.sh",
+        "tools/harness/init.sh",
+        "tools/harness/verify.sh",
+        "tools/harness/checks.sh",
+        "tools/e2e/docker-compose.yml"
+      ],
+      "owner": "agent"
+    },
+    {
+      "id": "H-02",
+      "title": "Throwaway database per e2e run with remote guard",
+      "status": "DONE",
+      "dependsOn": [
+        "H-01"
+      ],
+      "acceptance": "`verify.sh backend` creates a fresh `tacolearn_e2e_<ts>_<pid>` database, migrates, seeds, runs e2e and drops it; non-loopback host or non-`tacolearn_e2e*` name is refused",
+      "evidence": "verify backend: DB created, seed complete, 1 suite/1 test passed, DB dropped; guards in tools/harness/db.mjs + verify.sh lines 16-19 (08/12/2026)",
+      "files": [
+        "tools/harness/db.mjs",
+        "tools/harness/verify.sh"
+      ],
+      "owner": "agent"
+    },
+    {
+      "id": "H-03",
+      "title": "Backend e2e resolves aliases and runs Prisma 7 client engine",
+      "status": "DONE",
+      "dependsOn": [
+        "H-02"
+      ],
+      "acceptance": "`pnpm --dir backend test:e2e` resolves `app.*`, `core/*`, `generated/*`, relative `.js` specifiers, and instantiates PrismaService under Jest",
+      "evidence": "jest-e2e moduleNameMapper extended; NODE_OPTIONS=--experimental-vm-modules added to test:e2e; 1 suite/1 test passed via verify backend (08/12/2026)",
+      "files": [
+        "backend/test/jest-e2e.json",
+        "backend/package.json",
+        "tools/harness/init.sh"
+      ],
+      "owner": "agent"
+    },
+    {
+      "id": "H-04",
+      "title": "Agent guide and state files",
+      "status": "DONE",
+      "dependsOn": [
+        "H-01"
+      ],
+      "acceptance": "A new agent can resume from AGENTS.md + feature_list.json + HANDOFF.md without conversation history",
+      "evidence": "AGENTS.md, harness/feature_list.json, harness/HANDOFF.md, harness/README.md, harness/07-tacolearn.md added (08/12/2026)",
+      "files": [
+        "AGENTS.md",
+        "harness/README.md",
+        "harness/07-tacolearn.md",
+        "harness/feature_list.json",
+        "harness/HANDOFF.md"
+      ],
+      "owner": "agent"
+    },
+    {
+      "id": "H-05",
+      "title": "Frontend typecheck cleanup",
+      "status": "DONE",
+      "dependsOn": [
+        "H-04"
+      ],
+      "acceptance": "`pnpm --dir frontend run typecheck` exits 0; `verify.sh typecheck` becomes part of `full`",
+      "evidence": "backend + frontend `tsc --noEmit` exit 0; `verify.sh typecheck` joined `verify.sh full` (08/12/2026)",
+      "files": [
+        "frontend/src/app/[locale]/dashboard/settings/page.tsx",
+        "frontend/src/app/[locale]/layout.tsx",
+        "frontend/src/components/ProgressFileUpload.tsx",
+        "frontend/src/components/compass.tsx",
+        "frontend/src/components/MessageCircle.tsx"
+      ],
+      "owner": "agent"
+    },
+    {
+      "id": "H-06",
+      "title": "ESLint debt in both apps",
+      "status": "DONE",
+      "dependsOn": [
+        "H-04"
+      ],
+      "acceptance": "`pnpm --dir backend run lint:check` and `pnpm --dir frontend run lint:check` exit 0; `verify.sh lint` joins `full`",
+      "evidence": "backend 20 lint errors fixed (typed enums, unused params, sync permission check); frontend purity/unused fixes; both `lint:check` exit 0; lint joined `full` (08/12/2026)",
+      "files": [
+        "backend/eslint.config.mjs",
+        "frontend/eslint.config.mjs"
+      ],
+      "owner": "agent"
+    },
+    {
+      "id": "H-07",
+      "title": "Backend e2e depth",
+      "status": "DONE",
+      "dependsOn": [
+        "H-02"
+      ],
+      "acceptance": "E2e covers auth guard, one authenticated CRUD path, and one DB assertion; runs on the throwaway database",
+      "evidence": "test/app.e2e-spec.ts: 1 suite/3 tests on throwaway DB - unauthenticated /users/me 401, registers a unique student + login sets cookies, GET /users/me returns the registered profile, PATCH /users/me persists to DB; plus enveloped GET /api/v1 (08/12/2026)",
+      "files": [
+        "backend/test/app.e2e-spec.ts"
+      ],
+      "owner": "agent"
+    },
+    {
+      "id": "H-08",
+      "title": "Frontend e2e",
+      "status": "DONE",
+      "dependsOn": [
+        "H-07"
+      ],
+      "acceptance": "Playwright is installed with a headless config; it registers a unique student through the API, logs in -> dashboard against the harness backend (no demo seed users)",
+      "evidence": "verify frontend: 1 passed (13.7s) against a throwaway DB seeded with real content; frontend/e2e/login-dashboard.spec.ts (08/12/2026)",
+      "files": [
+        "frontend/package.json",
+        "frontend/playwright.config.ts",
+        "frontend/e2e/login-dashboard.spec.ts"
+      ],
+      "owner": "agent"
+    },
+    {
+      "id": "H-09",
+      "title": "CI runs the harness gate",
+      "status": "DONE",
+      "dependsOn": [
+        "H-01"
+      ],
+      "acceptance": "GitHub Actions starts the compose Postgres, runs init + verify unit + verify backend, and fails on red",
+      "evidence": ".github/workflows/harness.yml added; local `verify.sh full` exit 0; remote first run pending (08/12/2026)",
+      "files": [
+        ".github/workflows/harness.yml"
+      ],
+      "owner": "agent"
+    },
+    {
+      "id": "H-10",
+      "title": "Route runtime env through config",
+      "status": "DONE",
+      "dependsOn": [
+        "H-04"
+      ],
+      "acceptance": "Auth cookie/redirect logic reads from ConfigService; only main.ts keeps direct process.env reads",
+      "evidence": "auth.controller.ts and google.strategy.ts read ConfigService; verify checks 5/5 (08/12/2026)",
+      "files": [
+        "backend/src/identify/auth/auth.controller.ts",
+        "backend/src/identify/auth/strategies/google.strategy.ts"
+      ],
+      "owner": "agent"
+    },
+    {
+      "id": "H-11",
+      "title": "Real JLPT content: scrape + normalize + seed import",
+      "status": "DONE",
+      "dependsOn": [
+        "H-02"
+      ],
+      "acceptance": "Scrapers mirror myjlpt-study JSON and N2/N3 past papers into normalized content dirs; Prisma seed imports the content and creates no demo users/classes",
+      "evidence": "myjlpt scrape 688 JSON files / 27 MB, inventory missing=0; normalized 66 exams, 231 dokkai, 33 listening; seed imported 27,589 MyJLPT rows + 57 papers/4,170 questions; DB totals vocabulary=16442 grammarPoints=97 exams=330 lessons=334 questions=10386; verify backend 3/3, verify frontend 1/1, checks 5/5 (08/12/2026)",
+      "files": [
+        "backend/scripts/scrape-myjlpt-study.mjs",
+        "backend/scripts/normalize-myjlpt-study.mjs",
+        "backend/scripts/scrape-jlptpracticetest.mjs",
+        "backend/prisma/seeds/import-myjlpt-study.ts",
+        "backend/prisma/seeds/import-jlpt-practice-test.ts",
+        "backend/prisma/seeds/index.ts",
+        "backend/prisma/schema.prisma",
+        "backend/test/app.e2e-spec.ts"
+      ],
+      "owner": "agent"
+    },
+    {
+      "id": "H-12",
+      "title": "Single contract source and generated OpenAPI",
+      "status": "DONE",
+      "dependsOn": [
+        "H-01",
+        "H-05",
+        "H-06"
+      ],
+      "acceptance": "`@tacolearn/contracts` owns every request/response schema; backend validates and documents endpoints from it; frontend imports its types; `swagger.json` regenerates deterministically; no orval/nestjs-dto artifacts remain",
+      "evidence": "packages/contracts zod schemas wired into backend pipes + Swagger and frontend types; orval, generated/api, nestjs-dto generator/deps removed; `pnpm run openapi:generate` wrote swagger.json from contracts; verify checks 6/6, typecheck/lint/unit/backend/frontend green (08/12/2026)",
+      "files": [
+        "packages/contracts/src",
+        "backend/src/openapi.ts",
+        "backend/src/core/config/swagger.config.ts",
+        "backend/src/core/common/openapi/zod-openapi.ts",
+        "backend/swagger.json",
+        "frontend/src/types/api.ts",
+        "tools/harness/init.sh",
+        "tools/harness/verify.sh"
+      ],
+      "owner": "agent"
+    }
+  ]
+}

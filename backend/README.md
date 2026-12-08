@@ -82,6 +82,202 @@ pnpm dlx prisma migrate deploy
 pnpm dlx prisma migrate reset
 ```
 
+`prisma db seed` imports only the scraped content below
+(`prisma/seeds/import-*.ts`). It creates no demo users or classes; register
+through the API instead.
+
+### JLPT content scope
+
+Only N3, N2 and N1 are supported. N4 and N5 are intentionally out of scope
+until the product asks for them; their candidate sources are listed below but
+no scraper targets them.
+
+| Level | Status | Source | Content |
+|---|---|---|---|
+| N3 | supported | jlptpracticetest.com | vocabulary/kanji, grammar/reading |
+| N2 | supported | jlptpracticetest.com | vocabulary/kanji, grammar/reading |
+| N1 | supported | myjlpt-study.web.app | exams, vocab, grammar, moji-goi, reading, listening |
+| N4 | not supported | - | - |
+| N5 | not supported | - | - |
+
+Neither pipeline copies listening audio. `jlptpracticetest.com` has no listening
+section, and the MyJLPT bundle is imported as transcript-based questions.
+
+### N3/N2 past papers (jlptpracticetest.com)
+
+Scraped official-format N3/N2 papers live in
+`prisma/content/jlpt-practice-tests/<level>/<YYYY-MM>.json`. The source is a
+Next.js app; it embeds the complete question set (including correct answers) in
+the server-rendered payload, so no browser automation or login is needed.
+
+**Source shape**
+
+- Sitemap: `https://www.jlptpracticetest.com/sitemap.xml`.
+- Dated papers: `https://www.jlptpracticetest.com/<level>/<YYYYMM>`.
+- Section pages: `.../<level>/<YYYYMM>/vocabulary` and
+  `.../<level>/<YYYYMM>/grammar`.
+- Current sitemap has 28 dated N3 papers and 29 dated N2 papers.
+- The `grammar` page also contains the reading section. Each paper is stored
+  once, with sections merged across the two pages.
+- The same site exposes N1 vocabulary pages (44-45 questions, vocabulary plus
+  grammar) but no N1 reading section. N1 is therefore sourced from MyJLPT, not
+  from this scraper.
+
+**How the scraper works** (`scripts/scrape-jlptpracticetest.mjs`)
+
+1. Read `sitemap.xml` and collect `/<level>/<YYYYMM>` URLs for the requested
+   levels (`--levels n3,n2` by default).
+2. Fetch the vocabulary and grammar pages with a 1 s delay, a descriptive
+   `User-Agent`, a 30 s timeout and 3 retries with backoff.
+3. Concatenate the Next.js RSC chunks (`self.__next_f.push([1, "..."])`), then
+   parse the JSON object after `"initialTest":`.
+4. Resolve RSC text references: long strings are stored as
+   `<id>:T<hex-byte-length>,<text>` and referenced as `$<id>`.
+5. Sanitize the light HTML to plain text (block tags → newlines, cells → `|`,
+   `[[br]]` → newline, entities decoded), then classify each group as
+   `KANJI`, `VOCABULARY`, `GRAMMAR` or `READING` and assign a stable skill name.
+6. Merge sections by `sectionNumber`, verify both pages agree, and number
+   questions in exam order.
+
+The crawl is resumable: an existing JSON file is reused only when
+`questions.length === totalQuestions`. Delete a file to force a refetch.
+
+**Stored JSON**
+
+```text
+prisma/content/jlpt-practice-tests/n3/2018-12.json
+{
+  "source": "https://www.jlptpracticetest.com",
+  "level": "N3",
+  "date": "2018-12",
+  "year": 2018,
+  "month": 12,
+  "totalQuestions": 72,
+  "sourceUrls": [
+    "https://www.jlptpracticetest.com/n3/201812/vocabulary",
+    "https://www.jlptpracticetest.com/n3/201812/grammar"
+  ],
+  "questions": [{
+    "order": 1,
+    "section": "KANJI",
+    "skill": "Kanji Reading",
+    "instruction": "問題1: ___の言葉の読み方として最もよいものを、1・2・3・4から一つ選びなさい。",
+    "problemNumber": 1,
+    "content": "息子は来年卒業します。",
+    "choices": [
+      { "code": "A", "text": "さつきょう" },
+      { "code": "B", "text": "そつぎょう" },
+      { "code": "C", "text": "そつきょう" },
+      { "code": "D", "text": "さつぎょう" }
+    ],
+    "correctAnswerCode": "B",
+    "starOrder": null,
+    "sourceReference": "jlptpracticetest.com/n3/201812 #1"
+  }]
+}
+```
+
+Re-crawl (resumable, ~1 s between requests):
+
+```bash
+pnpm prisma:scrape:jlpt
+# or a subset: node scripts/scrape-jlptpracticetest.mjs --levels n2
+```
+
+**Import**
+
+```bash
+pnpm prisma:import:jlpt
+```
+
+The importer is idempotent and uses deterministic ids:
+`jlpt-pt-<level>-<YYYY-MM>` for the exam and `...-q001` for questions. It maps:
+
+- `type: OFFICIAL`, title `JLPT N3 - 2018 December`, duration 155 min (N2) or
+  140 min (N3), `isPublished: true`.
+- `source: OFFICIAL_PAST_PAPER`, tags `jlpt`, level, `year-month`,
+  `official-past-paper`.
+- `questionType: MULTIPLE_CHOICE`, `difficulty: MEDIUM`, and an explanation of
+  the form `Đáp án đúng: <choice text>`.
+- Each paper runs in one transaction: upsert exam, delete questions no longer
+  present, upsert current questions. Re-runs refresh only these rows.
+
+### N1 content (myjlpt-study.web.app)
+
+The public JSON of myjlpt-study.web.app (`/data/**`, ~23 MB) is mirrored into
+`prisma/content/myjlpt-study/data/`. The site is static; Firebase is only used
+for auth, so no cookies or tokens are required. The source is N1-only.
+
+**How the scraper works** (`scripts/scrape-myjlpt-study.mjs`)
+
+- Starts at `/data/manifest.json`, then follows the same file graph as the site
+  bundle: `vocab/textbooks.json` → lessons → entries; `exams/index.json` →
+  `exams/<id>.json`; `grammar/books.json` → grammars/lessons; `moji-goi/books`;
+  `dokkai/exams.json` and `dokkai-books/*`; `listening/index.json`.
+- Downloads JSON only, then `scripts/normalize-myjlpt-study.mjs` rewrites the
+  tree into readable paths (UUID folders and `YYYYMM` dates are not kept).
+  Media asset URLs go to `inventory.json` instead of being downloaded.
+- Concurrency 6, 120 ms delay, 4 attempts, 60 s timeout. Optional 404s are
+  recorded as `optionalMissing`, not treated as failures.
+- Output: `prisma/content/myjlpt-study/data/**` plus
+  `prisma/content/myjlpt-study/inventory.json` (counts, bytes, missing files,
+  asset references).
+
+Normalized layout:
+
+```text
+data/
+  manifest.json
+  vocabulary-books/books.json + <book-slug>/{lessons.json,lesson-NN.json}
+  grammar-books/books.json + <book-slug>/{lessons.json,grammar-points.json,lesson-NN.json}
+  question-books/books.json + <book-slug>/{lessons.json,lesson-NN.json}
+  reading-books/books.json + <book-slug>/{sections.json,<section>.json}
+  exams/index.json + exams/<level>/{vocabulary,grammar}/<YYYY-MM>.json
+  reading-exams/index.json + reading-exams/<level>/<YYYY-MM>/mondai-NN.json
+  listening-exams/index.json + listening-exams/<level>/<YYYY-MM>.json
+```
+
+Each index entry carries `file`; each book carries `directory`.
+
+Re-crawl (no auth/cookies needed):
+
+```bash
+pnpm prisma:scrape:myjlpt
+```
+
+**Import**
+
+```bash
+pnpm prisma:import:myjlpt
+```
+
+Every row gets a deterministic `mjl-` id, so re-running refreshes imported
+content without touching the other imported rows. The
+importer maps textbooks → `Vocabulary`/`Lesson`, grammar books →
+`GrammarPoint`/`Lesson`, moji-goi word cards → `Vocabulary`, and every exam,
+lesson question, reading passage and listening transcript → `Exam`/`Question`.
+
+### N4/N5 sources (evaluated, not scraped)
+
+No scraper targets N4/N5. These were checked while looking for sources; keep
+them as future options, not as an invitation to crawl:
+
+| Source | Levels | What it has | Blocker |
+|---|---|---|---|
+| `okjlpt.com/en/n4/papers`, `/en/n5/papers` | N4, N5 | full free papers | `robots.txt` disallows `/try` and exam routes |
+| `trilu.edu.vn/de-thi-jlpt/n4`, `/n5` | N4, N5 | Vietnamese papers with answers | answers need an account; robots blocks AI agents |
+| `nihonez.com/jlpt-n5-test`, `HosnainRafi/jlpt-n5-resource-pack` | N5 | 9 tests / 719 structured questions with answers | N5 out of scope; copyright belongs to source |
+| `5Mcv4He/jlpt-freq` | N1-N5 | 158 sessions (1992-2023); N4 23 sessions (43% answers), N5 10 (20%) | raw text, no choices; not exam-ready |
+| `kosei.vn`, `jlpt247.com` | N4, N5 | Vietnamese posts + Google Drive PDFs/answers | PDF parsing/OCR required |
+| `migii.net` | N5 | 6 PDFs on Google Drive | PDF parsing required |
+| `minnanihongo.com` | N4, N5 | 5 free mocks each | answers hidden from guests |
+| `jlpt.jp/e/samples/sampleindex.html` | all | official sample questions + practice workbook | legally cleanest; site is sometimes under maintenance |
+
+JLPT does not publish full past papers. Every "past paper" above is a
+reconstruction/scan, so check licensing before importing into a commercial
+product. The official practice workbook is the safest fallback if N4/N5 become
+required.
+
 ## Logic tạo room và upload ảnh
 https://chatgpt.com/s/t_6a85c59fd5d08191b3b801139cdb6a63
 

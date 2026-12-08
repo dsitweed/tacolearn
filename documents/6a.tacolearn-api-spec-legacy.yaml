@@ -1,3 +1,5 @@
+# LEGACY spec (2026-09-10) — superseded by backend/swagger.json.
+# Read documents/6.api-enhancement-summary.md; do not implement from this file.
 openapi: 3.0.3
 info:
   title: TacoLearn - Adaptive Japanese JLPT Learning Platform API
