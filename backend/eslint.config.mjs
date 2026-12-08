@@ -8,8 +8,8 @@ import { defineConfig } from 'eslint/config';
 
 export default defineConfig(
   {
-    //  'src/generated/**'
-    ignores: ['eslint.config.mjs', 'jest.config.js'],
+    // Prisma emits the client into src/generated; linting it only adds noise.
+    ignores: ['eslint.config.mjs', 'jest.config.js', 'src/generated/**'],
   },
   eslint.configs.recommended,
   ...tseslint.configs.recommendedTypeChecked,
