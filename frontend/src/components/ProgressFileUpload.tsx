@@ -4,12 +4,6 @@ import { DragEvent, useEffect, useRef, useState } from 'react';
 import { toast } from 'sonner';
 
 import {
-  type ExistingImageItem,
-  ImageFormState,
-  type NewImageItem,
-} from '@/types';
-
-import {
   Button,
   Card,
   CardContent,
@@ -21,6 +15,24 @@ import {
 } from './ui';
 
 const MB_SIZE = 1024 * 1024;
+
+type NewImageItem = {
+  status: 'new';
+  id: string;
+  file: File;
+  url: string;
+};
+
+type ExistingImageItem = {
+  id: string;
+  url: string;
+  file?: File;
+};
+
+type ImageFormState = {
+  existingImages: ExistingImageItem[];
+  newImages: NewImageItem[];
+};
 
 type ProgressFileUploadProps = {
   value: ImageFormState;
@@ -139,14 +151,14 @@ export default function ProgressFileUpload({
 
       <div className="space-y-3">
         {uploadFiles.existingImages.map((imageItem) => (
-          <ExistingImageItem
+          <ExistingImageRow
             key={imageItem.id}
             imageItem={imageItem}
             onRemove={removeImageFromState}
           />
         ))}
         {uploadFiles.newImages.map((imageItem) => (
-          <NewImageItem
+          <NewImageRow
             key={imageItem.id}
             imageItem={imageItem}
             onRemove={removeImageFromState}
@@ -161,7 +173,7 @@ type NewImageItemProps = {
   onRemove: (fileId: string) => void;
 };
 
-function NewImageItem({ imageItem, onRemove }: NewImageItemProps) {
+function NewImageRow({ imageItem, onRemove }: NewImageItemProps) {
   const [progress, setProgress] = useState(0);
 
   useEffect(() => {
@@ -229,7 +241,7 @@ type ExistingImageItemProps = {
   onRemove: (fileId: string) => void;
 };
 
-function ExistingImageItem({ imageItem, onRemove }: ExistingImageItemProps) {
+function ExistingImageRow({ imageItem, onRemove }: ExistingImageItemProps) {
   const imageUrl = imageItem.url.startsWith('http')
     ? imageItem.url
     : `${process.env.NEXT_PUBLIC_CLOUDFLARE_R2_PUBLIC_DOMAIN}/${imageItem.url}`;

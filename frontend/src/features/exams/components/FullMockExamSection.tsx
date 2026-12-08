@@ -1,11 +1,11 @@
 'use client';
 
-import { ArrowRight, RotateCcw, Star, Timer, Volume2 } from 'lucide-react';
+import { ArrowRight, Star, Timer } from 'lucide-react';
 import Link from 'next/link';
 
 import { Badge, Button, Card } from '@/components/ui';
 import { useExams } from '@/hooks/api';
-import { Exam, JlptLevel } from '@/types';
+import { JlptLevel } from '@/types';
 
 interface FullMockExamSectionProps {
   level?: JlptLevel;

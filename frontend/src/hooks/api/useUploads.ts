@@ -1,30 +1,30 @@
+import type {
+  CreatePresignedUrlsInput,
+  DeleteObjectInput,
+  DeleteObjectsByPrefixInput,
+  PresignedUrlView,
+} from '@tacolearn/contracts';
 import { useMutation, useQueryClient } from '@tanstack/react-query';
 
-import {
-  CreatePresignedUrlsDto,
-  PresignedUrl,
-  UploadsControllerDeleteObjectParams,
-  UploadsControllerDeleteObjectsByPrefixParams,
-} from '@/generated/model';
 import { apiClient, queryKeys } from '@/libs';
 
 export const uploadsApi = {
-  presignedUrls: async (data: CreatePresignedUrlsDto) => {
-    const response = await apiClient.post<PresignedUrl[]>(
+  presignedUrls: async (data: CreatePresignedUrlsInput) => {
+    const response = await apiClient.post<PresignedUrlView[]>(
       '/uploads/presigned-urls',
       data,
     );
     return response.data;
   },
-  deleteObject: async (query: UploadsControllerDeleteObjectParams) => {
+  deleteObject: async (query: DeleteObjectInput) => {
     return apiClient.delete('/uploads/object', {
       params: query,
     });
   },
   deleteObjectsByPrefix: async (
-    query: UploadsControllerDeleteObjectsByPrefixParams,
+    query: DeleteObjectsByPrefixInput,
   ) => {
-    return apiClient.delete('/uploads/object', {
+    return apiClient.delete('/uploads/prefix', {
       params: query,
     });
   },

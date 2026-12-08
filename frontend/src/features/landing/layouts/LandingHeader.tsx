@@ -55,7 +55,7 @@ export function LandingHeader() {
           {user ? (
             <>
               {/* Management dashboard */}
-              {(user.role === 'ADMIN' || user.role === 'LANDLORD') && (
+              {(user.role === 'ADMIN') && (
                 <Link href="/dashboard">
                   <Button variant="outline">
                     <LayoutDashboard className="size-4" />

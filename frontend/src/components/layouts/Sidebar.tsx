@@ -1,20 +1,11 @@
 'use client';
 
-import {
-  Bell,
-  BookOpen,
-  CalendarDays,
-  FileCheck2,
-  GraduationCap,
-  LayoutDashboard,
-  RotateCcw,
-  Settings,
-} from 'lucide-react';
+import { UserRole } from '@tacolearn/contracts';
+import { BookOpen, FileCheck2, LayoutDashboard } from 'lucide-react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 
 import { Avatar, AvatarFallback, AvatarImage, Badge } from '@/components/ui';
-import { UserRole } from '@/generated/model';
 import { useAuthStore } from '@/stores/authStore';
 import { cn, getPathWithoutLocale } from '@/utils';
 

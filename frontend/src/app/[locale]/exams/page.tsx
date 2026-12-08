@@ -4,7 +4,6 @@ import { BookOpen, Clock, Filter, Search } from 'lucide-react';
 import { useState } from 'react';
 
 import {
-  Button,
   Card,
   CardContent,
   Input,
@@ -15,7 +14,6 @@ import {
   SelectValue,
 } from '@/components/ui';
 import { ExamCard } from '@/features/exams/components/ExamCard';
-import { Exam } from '@/generated/model/exam';
 import { useExams } from '@/hooks/api';
 
 export default function ExamsPage() {

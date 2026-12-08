@@ -1,7 +1,7 @@
 'use client';
 
 import { useRouter } from 'next/navigation';
-import { useCallback, useState } from 'react';
+import { useState } from 'react';
 import { toast } from 'sonner';
 
 import { PracticeHeader } from '@/features/practice';
@@ -14,7 +14,6 @@ import {
   useCreatePracticeSession,
 } from '@/features/practice/hooks/useQuestions';
 import { apiClient } from '@/libs/apiClient';
-import { ApiResponse } from '@/types';
 
 export default function PracticeHubPage() {
   const router = useRouter();
@@ -29,17 +28,14 @@ export default function PracticeHubPage() {
   const createSessionMutation = useCreatePracticeSession();
   const completeSessionMutation = useCompletePracticeSession();
 
-  const fetchRandomQuestions = useCallback(async () => {
-    const response = await apiClient.get<ApiResponse<Question[]>>(
-      '/questions/random',
-      {
-        params: { level, section, count: questionCount },
-      },
-    );
-    return response.data as unknown as Question[];
-  }, [level, section, questionCount]);
+  const fetchRandomQuestions = async () => {
+    const response = await apiClient.get<Question[]>('/questions/random', {
+      params: { level, section, count: questionCount },
+    });
+    return response.data;
+  };
 
-  const handleRefreshQuestions = useCallback(async () => {
+  const handleRefreshQuestions = async () => {
     try {
       const data = await fetchRandomQuestions();
       if (data && data.length > 0) {
@@ -53,45 +49,9 @@ export default function PracticeHubPage() {
     } catch {
       toast.error('Không thể tải câu hỏi');
     }
-  }, [fetchRandomQuestions]);
+  };
 
-  const handleStartPractice = useCallback(async () => {
-    if (questions.length === 0) {
-      toast.info('Vui lòng tải câu hỏi trước');
-      return;
-    }
-
-    try {
-      const questionIds = questions.map((q) => q.id);
-      const result = await createSessionMutation.mutateAsync({
-        sessionType: mode === 'weakness' ? 'TARGETED' : 'MIXED',
-        jlptLevel: level,
-        totalQuestions: questions.length,
-        questionIds,
-        studentId: 'user-1',
-      });
-      setSessionId((result as any).id);
-      toast.success('Đã bắt đầu phiên luyện tập!');
-    } catch {
-      toast.error('Không thể tạo phiên luyện tập');
-    }
-  }, [questions, level, mode, createSessionMutation]);
-
-  const handleNextQuestion = useCallback(() => {
-    if (currentIndex < questions.length - 1) {
-      setCurrentIndex((prev) => prev + 1);
-    } else {
-      handleCompletePractice();
-    }
-  }, [currentIndex, questions.length]);
-
-  const handlePrevQuestion = useCallback(() => {
-    if (currentIndex > 0) {
-      setCurrentIndex((prev) => prev - 1);
-    }
-  }, [currentIndex]);
-
-  const handleCompletePractice = useCallback(async () => {
+  const handleCompletePractice = async () => {
     if (sessionId) {
       try {
         await completeSessionMutation.mutateAsync(sessionId);
@@ -102,9 +62,44 @@ export default function PracticeHubPage() {
     } else {
       router.push('/dashboard/practice-result');
     }
-  }, [sessionId, completeSessionMutation, router]);
+  };
 
-  const handleResetConfig = useCallback(() => {
+  const handleStartPractice = async () => {
+    if (questions.length === 0) {
+      toast.info('Vui lòng tải câu hỏi trước');
+      return;
+    }
+
+    try {
+      const questionIds = questions.map((q) => q.id);
+      const result = await createSessionMutation.mutateAsync({
+        sessionType: mode === 'weakness' ? 'TARGETED' : 'MIXED',
+        jlptLevel: level as 'N1' | 'N2' | 'N3' | 'N4' | 'N5',
+        totalQuestions: questions.length,
+        questionIds,
+      });
+      setSessionId(result.id);
+      toast.success('Đã bắt đầu phiên luyện tập!');
+    } catch {
+      toast.error('Không thể tạo phiên luyện tập');
+    }
+  };
+
+  const handleNextQuestion = () => {
+    if (currentIndex < questions.length - 1) {
+      setCurrentIndex((prev) => prev + 1);
+    } else {
+      void handleCompletePractice();
+    }
+  };
+
+  const handlePrevQuestion = () => {
+    if (currentIndex > 0) {
+      setCurrentIndex((prev) => prev - 1);
+    }
+  };
+
+  const handleResetConfig = () => {
     setLevel('N2');
     setSection('dokkai');
     setMode('weakness');
@@ -113,7 +108,7 @@ export default function PracticeHubPage() {
     setCurrentIndex(0);
     setSessionId(null);
     toast.info('Đã đặt lại cấu hình mặc định');
-  }, []);
+  };
 
   return (
     <div className="flex w-full flex-col pb-16">
@@ -173,7 +168,9 @@ export default function PracticeHubPage() {
           <p className="text-lg font-semibold dark:text-white">
             Chọn cấu hình và tải câu hỏi
           </p>
-          <p className="text-sm">Nhấn "Làm mới bộ câu hỏi" để bắt đầu</p>
+          <p className="text-sm">
+            Nhấn &ldquo;Làm mới bộ câu hỏi&rdquo; để bắt đầu
+          </p>
         </div>
       )}
     </div>

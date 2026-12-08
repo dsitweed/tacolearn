@@ -1,5 +1,5 @@
-import { Bookmark, Clock, Flag, Languages } from 'lucide-react';
-import { useCallback, useState } from 'react';
+import { Clock, Languages } from 'lucide-react';
+import { useEffect, useState } from 'react';
 
 import { Badge, Button, Card } from '@/components/ui';
 import type { Question } from '@/features/practice/hooks/useQuestions';
@@ -32,15 +32,26 @@ export function QuestionInterface({
   const [answers, setAnswers] = useState<Record<number, AnswerState>>({});
   const [showFurigana, setShowFurigana] = useState(true);
   const [fontSize, setFontSize] = useState<'md' | 'lg'>('md');
-  const [questionStartTime] = useState(Date.now());
+  const [questionStartTime] = useState(() => Date.now());
+  const [now, setNow] = useState(() => Date.now());
 
   const question = questions[currentIndex];
   const totalQuestions = questions.length;
   const progressPercent = Math.round(
     ((currentIndex + 1) / totalQuestions) * 100,
   );
+  const formatTime = (seconds: number) => {
+    const mins = Math.floor(seconds / 60);
+    const secs = seconds % 60;
+    return `${mins}:${secs.toString().padStart(2, '0')}`;
+  };
 
   const submitAnswerMutation = useSubmitAnswer();
+
+  useEffect(() => {
+    const interval = setInterval(() => setNow(Date.now()), 1000);
+    return () => clearInterval(interval);
+  }, [currentIndex]);
 
   if (!question) return null;
 
@@ -51,67 +62,49 @@ export function QuestionInterface({
   const answer = answers[currentIndex];
   const isAnswered =
     answer?.isCorrect !== null && answer?.isCorrect !== undefined;
-  const timeSpent = Math.round((Date.now() - questionStartTime) / 1000);
+  const timeSpent = Math.round((now - questionStartTime) / 1000);
 
-  const handleSelectOption = useCallback(
-    (optionKey: string) => {
-      if (answer?.selectedAnswer) return;
+  const handleSelectOption = (optionKey: string) => {
+    if (answer?.selectedAnswer) return;
 
-      const isCorrect = optionKey === correctAnswerCode;
-      const timeSpentSeconds = Math.round(
-        (Date.now() - questionStartTime) / 1000,
-      );
+    const isCorrect = optionKey === correctAnswerCode;
+    const timeSpentSeconds = Math.round((now - questionStartTime) / 1000);
 
-      setAnswers((prev) => ({
-        ...prev,
-        [currentIndex]: {
-          selectedAnswer: optionKey,
-          isCorrect,
-          timeSpent: timeSpentSeconds,
-          showExplanation: true,
-        },
-      }));
+    setAnswers((prev) => ({
+      ...prev,
+      [currentIndex]: {
+        selectedAnswer: optionKey,
+        isCorrect,
+        timeSpent: timeSpentSeconds,
+        showExplanation: true,
+      },
+    }));
 
-      if (sessionId) {
-        submitAnswerMutation.mutate({
-          sessionId,
-          questionId: question.id,
-          answerCode: optionKey,
-          timeSpentSeconds,
-        });
-      }
-    },
-    [
-      currentIndex,
-      correctAnswerCode,
-      question.id,
-      sessionId,
-      questionStartTime,
-      answer?.selectedAnswer,
-    ],
-  );
+    if (sessionId) {
+      submitAnswerMutation.mutate({
+        sessionId,
+        questionId: question.id,
+        answerCode: optionKey,
+        timeSpentSeconds,
+      });
+    }
+  };
 
-  const handleNext = useCallback(() => {
+  const handleNext = () => {
     if (currentIndex < totalQuestions - 1) {
       onNext();
     } else {
       onComplete();
     }
-  }, [currentIndex, totalQuestions, onNext, onComplete]);
+  };
 
-  const handlePrev = useCallback(() => {
+  const handlePrev = () => {
     if (currentIndex > 0) {
       onPrev();
     }
-  }, [currentIndex, onPrev]);
-
-  const formatTime = (seconds: number) => {
-    const mins = Math.floor(seconds / 60);
-    const secs = seconds % 60;
-    return `${mins}:${secs.toString().padStart(2, '0')}`;
   };
 
-  const elapsedTime = Math.round((Date.now() - questionStartTime) / 1000);
+  const elapsedTime = timeSpent;
 
   return (
     <Card className="bg-surface-container-lowest flex flex-col gap-6 rounded-2xl border-slate-100 p-6 shadow-xs sm:p-8 dark:border-slate-800 dark:bg-slate-900">
@@ -218,8 +211,6 @@ export function QuestionInterface({
           choices.map((opt) => {
             const isSelected = answer?.selectedAnswer === opt.code;
             const isCorrect = opt.code === correctAnswerCode && isAnswered;
-            const isWrong =
-              answer?.selectedAnswer === opt.code && !answer.isCorrect;
 
             let cardStyle =
               'bg-surface-container-low/50 hover:bg-surface-container border-slate-100 dark:border-slate-800 dark:bg-slate-800/40';

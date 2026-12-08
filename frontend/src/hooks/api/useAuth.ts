@@ -1,24 +1,30 @@
+import type {
+  LoginInput,
+  LoginResponse,
+  MessageResponse,
+  RegisterInput,
+  RegisterResponse,
+  UpdatePasswordInput,
+  UpdateProfileInput,
+  UserView,
+} from '@tacolearn/contracts';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 
-import {
-  LoginAuthDto,
-  RegisterAuthDto,
-  UpdatePasswordDto,
-  UpdateUserProfileDto,
-  User,
-} from '@/generated/model';
 import { apiClient, handleApiError, queryKeys } from '@/libs';
 import { authLogout, useAuthStore } from '@/stores/authStore';
 
 // Auth API functions
 const authApi = {
-  login: async (data: LoginAuthDto) => {
-    const response = await apiClient.post<User>('/auth/login', data);
-    return response.data;
+  login: async (data: LoginInput) => {
+    const response = await apiClient.post<LoginResponse>('/auth/login', data);
+    return response.data.user;
   },
-  register: async (data: RegisterAuthDto) => {
-    const response = await apiClient.post<User>('/auth/register', data);
-    return response.data;
+  register: async (data: RegisterInput) => {
+    const response = await apiClient.post<RegisterResponse>(
+      '/auth/register',
+      data,
+    );
+    return response.data.user;
   },
 
   logout: async () => {
@@ -26,17 +32,17 @@ const authApi = {
   },
 
   getProfile: async () => {
-    const response = await apiClient.get<User>('/users/me');
+    const response = await apiClient.get<UserView>('/users/me');
     return response.data;
   },
 
-  updateProfile: async (data: UpdateUserProfileDto) => {
-    const response = await apiClient.patch<User>('/users/me', data);
+  updateProfile: async (data: UpdateProfileInput) => {
+    const response = await apiClient.patch<UserView>('/users/me', data);
     return response.data;
   },
 
-  changePassword: async (data: UpdatePasswordDto) => {
-    const response = await apiClient.post<User>(
+  changePassword: async (data: UpdatePasswordInput) => {
+    const response = await apiClient.post<MessageResponse>(
       '/users/me/change-password',
       data,
     );

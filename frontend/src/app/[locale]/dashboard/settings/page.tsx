@@ -11,7 +11,9 @@ import {
   CardHeader,
   CardTitle,
 } from '@/components/ui/card';
+import { Field, FieldLabel } from '@/components/ui/field';
 import { Input } from '@/components/ui/input';
+import { Spinner } from '@/components/ui/spinner';
 import { useChangePassword, useUpdateProfile } from '@/hooks/api/useAuth';
 import { useAuthStore } from '@/stores/authStore';
 
@@ -88,36 +90,49 @@ export default function SettingsPage() {
         <CardContent>
           <form onSubmit={handleUpdateProfile} className="space-y-4">
             <div className="grid grid-cols-2 gap-4">
-              <Input
-                label="Họ"
-                value={profileData.lastName}
-                onChange={(e) =>
-                  setProfileData({ ...profileData, lastName: e.target.value })
-                }
-              />
-              <Input
-                label="Tên"
-                value={profileData.firstName}
-                onChange={(e) =>
-                  setProfileData({ ...profileData, firstName: e.target.value })
-                }
-              />
+              <Field>
+                <FieldLabel htmlFor="lastName">Họ</FieldLabel>
+                <Input
+                  id="lastName"
+                  value={profileData.lastName}
+                  onChange={(e) =>
+                    setProfileData({ ...profileData, lastName: e.target.value })
+                  }
+                />
+              </Field>
+              <Field>
+                <FieldLabel htmlFor="firstName">Tên</FieldLabel>
+                <Input
+                  id="firstName"
+                  value={profileData.firstName}
+                  onChange={(e) =>
+                    setProfileData({ ...profileData, firstName: e.target.value })
+                  }
+                />
+              </Field>
             </div>
-            <Input
-              label="Email"
-              type="email"
-              value={user?.email || ''}
-              disabled
-            />
-            <Input
-              label="Số điện thoại"
-              type="tel"
-              value={profileData.phone}
-              onChange={(e) =>
-                setProfileData({ ...profileData, phone: e.target.value })
-              }
-            />
-            <Button type="submit" isLoading={updateProfileMutation.isPending}>
+            <Field>
+              <FieldLabel htmlFor="email">Email</FieldLabel>
+              <Input
+                id="email"
+                type="email"
+                value={user?.email || ''}
+                disabled
+              />
+            </Field>
+            <Field>
+              <FieldLabel htmlFor="phone">Số điện thoại</FieldLabel>
+              <Input
+                id="phone"
+                type="tel"
+                value={profileData.phone}
+                onChange={(e) =>
+                  setProfileData({ ...profileData, phone: e.target.value })
+                }
+              />
+            </Field>
+            <Button type="submit" disabled={updateProfileMutation.isPending}>
+              {updateProfileMutation.isPending && <Spinner />}
               Lưu thay đổi
             </Button>
           </form>
@@ -135,43 +150,57 @@ export default function SettingsPage() {
         </CardHeader>
         <CardContent>
           <form onSubmit={handleChangePassword} className="space-y-4">
-            <Input
-              label="Mật khẩu hiện tại"
-              type="password"
-              value={passwordData.currentPassword}
-              onChange={(e) =>
-                setPasswordData({
-                  ...passwordData,
-                  currentPassword: e.target.value,
-                })
-              }
-              required
-            />
-            <Input
-              label="Mật khẩu mới"
-              type="password"
-              value={passwordData.newPassword}
-              onChange={(e) =>
-                setPasswordData({
-                  ...passwordData,
-                  newPassword: e.target.value,
-                })
-              }
-              required
-            />
-            <Input
-              label="Xác nhận mật khẩu mới"
-              type="password"
-              value={passwordData.confirmPassword}
-              onChange={(e) =>
-                setPasswordData({
-                  ...passwordData,
-                  confirmPassword: e.target.value,
-                })
-              }
-              required
-            />
-            <Button type="submit" isLoading={changePasswordMutation.isPending}>
+            <Field>
+              <FieldLabel htmlFor="currentPassword">
+                Mật khẩu hiện tại
+              </FieldLabel>
+              <Input
+                id="currentPassword"
+                type="password"
+                value={passwordData.currentPassword}
+                onChange={(e) =>
+                  setPasswordData({
+                    ...passwordData,
+                    currentPassword: e.target.value,
+                  })
+                }
+                required
+              />
+            </Field>
+            <Field>
+              <FieldLabel htmlFor="newPassword">Mật khẩu mới</FieldLabel>
+              <Input
+                id="newPassword"
+                type="password"
+                value={passwordData.newPassword}
+                onChange={(e) =>
+                  setPasswordData({
+                    ...passwordData,
+                    newPassword: e.target.value,
+                  })
+                }
+                required
+              />
+            </Field>
+            <Field>
+              <FieldLabel htmlFor="confirmPassword">
+                Xác nhận mật khẩu mới
+              </FieldLabel>
+              <Input
+                id="confirmPassword"
+                type="password"
+                value={passwordData.confirmPassword}
+                onChange={(e) =>
+                  setPasswordData({
+                    ...passwordData,
+                    confirmPassword: e.target.value,
+                  })
+                }
+                required
+              />
+            </Field>
+            <Button type="submit" disabled={changePasswordMutation.isPending}>
+              {changePasswordMutation.isPending && <Spinner />}
               Đổi mật khẩu
             </Button>
           </form>
