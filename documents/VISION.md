@@ -1,6 +1,8 @@
 # Tầm nhìn sản phẩm TacoLearn
 
-> **Trạng thái:** PRODUCT DIRECTION cho v0.1.
+> **Phiên bản:** 0.1
+> **Cập nhật:** 2026-12-08
+> **Trạng thái:** PRODUCT DIRECTION cho v0.1 và định hướng sau v0.1.
 > **Phạm vi:** một sản phẩm luyện thi JLPT cá nhân, chạy được với dữ liệu thật.
 > **Nguồn sự thật:** `harness/feature_list.json` cho task/acceptance; file này chỉ
 > chốt hướng sản phẩm.
@@ -114,3 +116,26 @@ Không có tiêu chí nào về AI, lớp học, doanh thu hay dashboard trong v
 - Giữ: Next.js + NestJS + PostgreSQL + Prisma.
 - Không thêm Redis, Socket.IO, BullMQ, Stripe, CDN/WAF cho v0.1.
 - Một instance local là đủ; không tối ưu cho multi-tenant.
+
+## 8. Sau v0.1
+
+v0.1 là mốc chốt, không phải bản nháp. Chỉ mở phiên bản tiếp theo khi mục 5
+đã đạt đủ trên dữ liệu thật và `harness/feature_list.json` không còn task
+`DOING`/`BLOCKED`.
+
+Các phiên bản sau chưa được cam kết; thứ tự dưới đây là hướng ưu tiên, không
+phải backlog:
+
+| Phiên bản | Phạm vi dự kiến | Điều kiện mở |
+|---|---|---|
+| 0.2 | Ôn tập có lịch: SRS cơ bản, lịch sử làm bài, lọc câu sai | v0.1 ổn định, có dữ liệu sử dụng thật |
+| 0.3 | Nội dung N4/N5 + audio đề nghe | Nguồn nội dung có bản quyền rõ ràng |
+| 0.4 | Tài khoản nâng cao: phân quyền, lớp/học sinh | Có nhu cầu từ người dùng thật |
+| Sau 0.4 | AI gợi ý lộ trình, dashboard mastery, thanh toán | Có ADR + bằng chứng chi phí/vận hành |
+
+Nguyên tắc giữ nguyên qua các phiên bản:
+
+1. Nội dung thật, không seed dữ liệu demo.
+2. Không thêm hạ tầng mới nếu schema/service hiện có làm được.
+3. Mỗi tính năng mới phải có acceptance và evidence trong `feature_list.json`.
+4. Thay đổi kiến trúc thật sự phải có ADR trước khi code.
