@@ -1,14 +1,15 @@
 # Harness
 
 Local, deterministic infrastructure for the tacolearn gates. Adapted from
-`taco-beauty/tools/harness` to this repo's layout: three independent pnpm
-packages (`packages/contracts/`, `backend/`, `frontend/`) and a local Postgres.
+`taco-beauty/tools/harness` to this repo's layout: one pnpm workspace with
+`packages/contracts/`, `backend/`, `frontend/`, and a local Postgres.
 
 ## Commands
 
 ```bash
 tools/harness/doctor.sh            # preflight: tools, local DB URL, ports, env, state
-tools/harness/init.sh --with-db    # install all packages + Playwright browser, Postgres, generate, migrate, seed, OpenAPI
+pnpm install                       # one root lockfile
+tools/harness/init.sh --with-db    # install + Playwright browser, Postgres, generate, migrate, seed, OpenAPI
 tools/harness/verify.sh checks     # source invariants (git grep)
 tools/harness/verify.sh unit       # backend typecheck + backend unit + frontend unit
 tools/harness/verify.sh backend    # backend e2e on a throwaway Postgres
@@ -34,8 +35,9 @@ State files: `harness/feature_list.json` (task status/evidence) and
 - `verify.sh backend` creates `tacolearn_e2e_<timestamp>_<pid>`, migrates and
   seeds it, runs the suite, then drops it. `init.sh` migrates and seeds the base
   `tacolearn_e2e` database only.
-- Three packages, three lockfiles. Install and run commands from
-  `packages/contracts/`, `backend/`, or `frontend/`; there is no root workspace.
+- One workspace, one root `pnpm-lock.yaml`. Run `pnpm install` at the root;
+  target a package with `pnpm --filter ./apps/backend ...` (same for `apps/frontend`,
+  `packages/contracts`). Do not add per-package lockfiles.
 - Both apps consume `@tacolearn/contracts` through its built `dist/`. `verify.sh`
   builds contracts once before every non-`checks` mode.
 - `backend/src/generated/prisma` is a git-ignored generated artifact and must

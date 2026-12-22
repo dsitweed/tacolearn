@@ -1,0 +1,1120 @@
+[
+  {
+    "wordId": "6c56e8b9-46e5-4dd6-b09f-2e3ebd769cf2",
+    "type": "m1",
+    "stem": "台風のため、予定を変更して<u>急遽</u>中止することになった。",
+    "options": [
+      "きゅうきょ",
+      "きゅうぎょ",
+      "きゅきょ",
+      "きゅうこ"
+    ],
+    "answer": 1,
+    "explanation": "Vội vàng, khẩn cấp, đột xuất\nVì bão, kế hoạch bị thay đổi và phải hủy đột xuất."
+  },
+  {
+    "wordId": "34826c49-387f-4d35-831c-7102a15423e3",
+    "type": "m1",
+    "stem": "合格者の一覧に自分の名前がないのを見て、<u>愕然と</u>した。",
+    "options": [
+      "かくぜんと",
+      "がっくぜんと",
+      "がくぜんと",
+      "がくせんと"
+    ],
+    "answer": 3,
+    "explanation": "Sửng sốt, kinh ngạc, điếng người\nNhìn danh sách người đỗ không thấy tên mình, tôi sững sờ."
+  },
+  {
+    "wordId": "f4bcb5eb-d954-4c3d-a5ee-af843cb69b12",
+    "type": "m2",
+    "stem": "新曲の発表に、会場に集まった（　　）なファンから大きな歓声が上がった。",
+    "options": [
+      "排他的",
+      "消極的",
+      "熱狂的",
+      "打算的"
+    ],
+    "answer": 3,
+    "explanation": "Khi ca khúc mới được công bố, những người hâm mộ cuồng nhiệt tụ tập tại hội trường đã reo hò rất lớn.\n  A. はいたてき： loại trừ người ngoài, độc chiếm\n  B. しょうきょくてき： thiếu chủ động, rụt rè\n  C. ねっきょうてき： cuồng nhiệt, say mê đến mức phấn khích ✅\n  D. ださんてき： tính toán thiệt hơn, vụ lợi"
+  },
+  {
+    "wordId": "be047dc8-3d15-4a0e-97d7-e1f18a299caf",
+    "type": "m2",
+    "stem": "兄は明るく社交的だが、弟は兄とは（　　）に、物静かで一人でいるのを好む。",
+    "options": [
+      "具体的に",
+      "対照的に",
+      "画一的に",
+      "感情的に"
+    ],
+    "answer": 2,
+    "explanation": "Anh trai thì vui vẻ, hòa đồng, còn em trai thì trái ngược với anh, trầm lặng và thích ở một mình.\n  A. ぐたいてきに： một cách cụ thể, chi tiết\n  B. たいしょうてきに： một cách tương phản, trái ngược ✅\n  C. かくいつてきに： một cách đồng loạt, theo một khuôn\n  D. かんじょうてきに： một cách cảm tính, theo cảm xúc"
+  },
+  {
+    "wordId": "5b25bfc7-1fe3-4c28-b7f5-bbd37a4d20de",
+    "type": "m2",
+    "stem": "絶対的な基準はなく、豊かさとは周りと比べてどうかという（　　）なものだ。",
+    "options": [
+      "受動的",
+      "相対的",
+      "作為的",
+      "驚異的"
+    ],
+    "answer": 2,
+    "explanation": "Không có tiêu chuẩn tuyệt đối, sự giàu có là thứ mang tính tương đối, tùy vào việc so với xung quanh thế nào.\n  A. じゅどうてき： thụ động, chịu tác động từ bên ngoài\n  B. そうたいてき： tương đối, xét trong sự so sánh với cái khác ✅\n  C. さくいてき： có chủ ý, gượng ép\n  D. きょういてき： đáng kinh ngạc, phi thường"
+  },
+  {
+    "wordId": "622329e5-a661-401b-a4a1-bb0a3edeed55",
+    "type": "m2",
+    "stem": "この建築家は、従来の常識にとらわれない（　　）なデザインで世界的に注目されている。",
+    "options": [
+      "典型的",
+      "保守的",
+      "組織的",
+      "独創的"
+    ],
+    "answer": 4,
+    "explanation": "Kiến trúc sư này được thế giới chú ý nhờ những thiết kế độc đáo, không bị trói buộc bởi lẽ thường trước nay.\n  A. てんけいてき： điển hình, tiêu biểu\n  B. ほしゅてき： bảo thủ, thích giữ nguyên cái cũ\n  C. そしきてき： có tổ chức, theo hệ thống\n  D. どくそうてき： độc đáo, tự mình sáng tạo, không bắt chước ai ✅"
+  },
+  {
+    "wordId": "ac1fdfd0-7640-4a70-a84c-6b9f68248a3a",
+    "type": "m2",
+    "stem": "この（　　）な発明によって、それまで数日かかっていた作業が数分で終わるようになった。",
+    "options": [
+      "伝統的",
+      "受動的",
+      "常識的",
+      "画期的"
+    ],
+    "answer": 4,
+    "explanation": "Nhờ phát minh mang tính bước ngoặt này, công việc trước đây mất mấy ngày giờ chỉ còn vài phút là xong.\n  A. でんとうてき： mang tính truyền thống\n  B. じゅどうてき： thụ động, chịu tác động từ bên ngoài\n  C. じょうしきてき： hợp lẽ thường, bình thường\n  D. かっきてき： mang tính bước ngoặt, mở ra một thời kỳ mới ✅"
+  },
+  {
+    "wordId": "62a6043d-9f5b-4a72-87df-a29d87717cdb",
+    "type": "m2",
+    "stem": "どんなに努力しても、（　　）素人の考えることだと笑われてしまうだろう。",
+    "options": [
+      "日夜",
+      "一躍",
+      "所詮",
+      "即刻"
+    ],
+    "answer": 3,
+    "explanation": "Dù nỗ lực đến mấy thì rốt cuộc cũng chỉ bị cười là suy nghĩ của người ngoại đạo.\n  A. にちや： ngày đêm, suốt ngày đêm\n  B. いちやく： một bước vươn lên, bất ngờ nổi tiếng\n  C. しょせん： rốt cuộc cũng chỉ là, suy cho cùng ✅\n  D. そっこく： ngay lập tức, tức khắc"
+  },
+  {
+    "wordId": "b2cda6e3-dc85-4ffa-bb50-e735ff52bddc",
+    "type": "m2",
+    "stem": "消防士たちは逃げ遅れた人を助けようと、（　　）救助活動を続けた。",
+    "options": [
+      "漠然と",
+      "懸命に",
+      "一概に",
+      "即座に"
+    ],
+    "answer": 2,
+    "explanation": "Các lính cứu hỏa dốc hết sức tiếp tục công tác cứu hộ để cứu những người chưa kịp chạy thoát.\n  A. ばくぜんと： mập mờ, không rõ ràng\n  B. けんめいに： gắng hết sức, dốc hết sức ✅\n  C. いちがいに： đánh đồng, nói chung chung\n  D. そくざに： ngay lập tức"
+  },
+  {
+    "wordId": "18890d32-1eaf-45d1-90b6-09ddff598eb7",
+    "type": "m2",
+    "stem": "全財産を失ったと知り、彼はしばらく（　　）立ち尽くしていた。",
+    "options": [
+      "堂々と",
+      "呆然と",
+      "整然と",
+      "閑散と"
+    ],
+    "answer": 2,
+    "explanation": "Biết mình mất toàn bộ tài sản, anh ấy đứng sững sờ một lúc lâu.\n  A. どうどうと： đường hoàng, oai vệ, không rụt rè\n  B. ぼうぜんと： sững sờ, đờ người ra ✅\n  C. せいぜんと： ngăn nắp, trật tự, đâu ra đấy\n  D. かんさんと： vắng vẻ, vắng khách"
+  },
+  {
+    "wordId": "d956f248-4744-4295-8f1d-ac1f3c84d4f1",
+    "type": "m2",
+    "stem": "医師たちは患者を救うため、（　　）治療に当たっている。",
+    "options": [
+      "日夜",
+      "一躍",
+      "無論",
+      "元来"
+    ],
+    "answer": 1,
+    "explanation": "Các bác sĩ ngày đêm lo điều trị để cứu bệnh nhân.\n  A. にちや： ngày đêm, suốt ngày đêm ✅\n  B. いちやく： một bước vươn lên, bất ngờ nổi tiếng\n  C. むろん： đương nhiên, không cần nói\n  D. がんらい： vốn dĩ, ngay từ gốc"
+  },
+  {
+    "wordId": "922df2fc-05e3-4cc7-a695-72fa67c48750",
+    "type": "m2",
+    "stem": "私は動きのある映像より、絵画のような（　　）な作品のほうが好きだ。",
+    "options": [
+      "静的",
+      "人道的",
+      "系統的",
+      "作為的"
+    ],
+    "answer": 1,
+    "explanation": "So với hình ảnh chuyển động, tôi thích những tác phẩm tĩnh như tranh vẽ hơn.\n  A. せいてき： tĩnh, không có chuyển động ✅\n  B. じんどうてき： nhân đạo, đối xử tử tế với con người\n  C. けいとうてき： có hệ thống, theo trình tự\n  D. さくいてき： có chủ ý, gượng ép"
+  },
+  {
+    "wordId": "b9c55218-7095-4ab2-86e6-f15c2293f8fc",
+    "type": "m2",
+    "stem": "この症状は、過労が原因で起こる（　　）な例として医学書にも紹介されている。",
+    "options": [
+      "典型的",
+      "抜本的",
+      "流動的",
+      "独創的"
+    ],
+    "answer": 1,
+    "explanation": "Triệu chứng này được giới thiệu cả trong sách y học như một ví dụ điển hình do làm việc quá sức gây ra.\n  A. てんけいてき： điển hình, tiêu biểu (cho một loại) ✅\n  B. ばっぽんてき： tận gốc, triệt để từ nền tảng\n  C. りゅうどうてき： hay thay đổi, chưa ngã ngũ\n  D. どくそうてき： độc đáo, do tự mình sáng tạo"
+  },
+  {
+    "wordId": "d7ded709-1d05-40ad-be24-c38fa1afcf38",
+    "type": "m2",
+    "stem": "彼の説明は（　　）で、具体的な例がないため、何を言いたいのかよく分からなかった。",
+    "options": [
+      "徹底的",
+      "抽象的",
+      "排他的",
+      "楽天的"
+    ],
+    "answer": 2,
+    "explanation": "Lời giải thích của anh ấy rất trừu tượng, không có ví dụ cụ thể nên tôi không hiểu rõ anh ấy muốn nói gì.\n  A. てっていてき： triệt để, đến nơi đến chốn\n  B. ちゅうしょうてき： trừu tượng, chung chung, thiếu ví dụ cụ thể ✅\n  C. はいたてき： loại trừ người ngoài, độc chiếm\n  D. らくてんてき： lạc quan, nghĩ gì cũng thấy tốt"
+  },
+  {
+    "wordId": "28a30b24-ec0d-4a48-9246-d8b85c72c991",
+    "type": "m2",
+    "stem": "捕虜に対しては、国際法に基づいて（　　）な扱いをしなければならない。",
+    "options": [
+      "本格的",
+      "受動的",
+      "人道的",
+      "今日的"
+    ],
+    "answer": 3,
+    "explanation": "Đối với tù binh, phải đối xử nhân đạo theo luật quốc tế.\n  A. ほんかくてき： chính thức, bài bản, đúng nghĩa\n  B. じゅどうてき： thụ động, chịu tác động từ bên ngoài\n  C. じんどうてき： nhân đạo, tôn trọng quyền con người ✅\n  D. こんにちてき： mang tính thời đại hiện nay"
+  },
+  {
+    "wordId": "5c32e9f8-9006-4879-ae60-730584fabf50",
+    "type": "m2",
+    "stem": "年齢が高いからといって、（　　）仕事が遅いとは言えない。",
+    "options": [
+      "一挙に",
+      "一応",
+      "一概に",
+      "一旦"
+    ],
+    "answer": 3,
+    "explanation": "Không thể nói một cách đánh đồng rằng cứ người cao tuổi thì làm việc chậm.\n  A. いっきょに： một mạch, trong một lần\n  B. いちおう： tạm thời, cứ cho là, đại khái\n  C. いちがいに： nói chung chung một cách đơn giản, đánh đồng (hay đi với phủ định: không thể nói là…) ✅\n  D. いったん： một khi, tạm một lần"
+  },
+  {
+    "wordId": "f03c62a0-f1f6-4cf6-8650-44edddb2cbc3",
+    "type": "m2",
+    "stem": "この問題は（　　）簡単そうに見えるが、実際に解いてみると意外に難しい。",
+    "options": [
+      "一概",
+      "一挙",
+      "一切",
+      "一見"
+    ],
+    "answer": 4,
+    "explanation": "Bài này thoạt nhìn có vẻ đơn giản nhưng khi thực sự giải thì khó bất ngờ.\n  A. いちがい： (một cách) đánh đồng, nói chung chung\n  B. いっきょ： một mạch, một lần\n  C. いっさい： hoàn toàn, tất cả (đi với phủ định)\n  D. いっけん： thoạt nhìn, nhìn qua một lần ✅"
+  },
+  {
+    "wordId": "adbf71d3-5eae-4ab8-b3a3-a1e9995e1988",
+    "type": "m2",
+    "stem": "平日の昼間の商店街は、客の姿もまばらで（　　）している。",
+    "options": [
+      "騒然と",
+      "堂々と",
+      "整然と",
+      "閑散と"
+    ],
+    "answer": 4,
+    "explanation": "Phố mua sắm ban ngày ngày thường vắng vẻ, khách thưa thớt.\n  A. そうぜんと： ồn ào náo động, bất ổn\n  B. どうどうと： đường hoàng, oai vệ, không rụt rè\n  C. せいぜんと： ngăn nắp, trật tự, đâu ra đấy\n  D. かんさんと： vắng vẻ, vắng khách ✅"
+  },
+  {
+    "wordId": "c44181eb-8352-4032-aff8-44ad1b713468",
+    "type": "m2",
+    "stem": "同じ値段なら、こちらの店のほうが（　　）お得だ。",
+    "options": [
+      "断固",
+      "別途",
+      "逐一",
+      "断然"
+    ],
+    "answer": 4,
+    "explanation": "Nếu cùng giá thì cửa hàng này hời hơn hẳn.\n  A. だんこ： kiên quyết, nhất định không nhượng bộ\n  B. べっと： riêng, tách ra tính riêng\n  C. ちくいち： từng việc một, không bỏ sót\n  D. だんぜん： hơn hẳn, vượt trội hẳn (so sánh); dứt khoát ✅"
+  },
+  {
+    "wordId": "b58c45ba-4dd6-4ce1-897d-4bc5bf0dfbf5",
+    "type": "m2",
+    "stem": "薬を飲んで三日たつが、熱は（　　）下がる気配がない。",
+    "options": [
+      "一律に",
+      "一向に",
+      "一斉に",
+      "一躍"
+    ],
+    "answer": 2,
+    "explanation": "Uống thuốc đã ba ngày mà cơn sốt vẫn chẳng có dấu hiệu hạ chút nào.\n  A. いちりつに： đồng loạt, như nhau, không phân biệt\n  B. いっこうに： hoàn toàn (không), chẳng chút nào (đi với phủ định) ✅\n  C. いっせいに： đồng thời, cùng một lúc (nhiều người, nhiều vật)\n  D. いちやく： một bước vươn lên, bất ngờ nổi tiếng"
+  },
+  {
+    "wordId": "334c65a4-5447-4805-aca5-319ca64dd1fb",
+    "type": "m2",
+    "stem": "専門家の多くは、その新しい学説の信頼性に（　　）な見方を示している。",
+    "options": [
+      "意欲的",
+      "圧倒的",
+      "先天的",
+      "懐疑的"
+    ],
+    "answer": 4,
+    "explanation": "Phần lớn các chuyên gia tỏ ra hoài nghi về độ tin cậy của học thuyết mới đó.\n  A. いよくてき： đầy nhiệt huyết, tích cực\n  B. あっとうてき： áp đảo, vượt trội hẳn\n  C. せんてんてき： bẩm sinh, có từ lúc sinh ra\n  D. かいぎてき： hoài nghi, nghi ngờ ✅"
+  },
+  {
+    "wordId": "92a53708-425a-4b77-8e05-8f47ce551d3a",
+    "type": "m2",
+    "stem": "一度失敗しただけで会社を辞めると決めるのは、あまりにも（　　）な考えだ。",
+    "options": [
+      "抽象的",
+      "流動的",
+      "排他的",
+      "短絡的"
+    ],
+    "answer": 4,
+    "explanation": "Chỉ thất bại một lần đã quyết định nghỉ việc thì quả là một suy nghĩ quá thiển cận.\n  A. ちゅうしょうてき： trừu tượng, chung chung\n  B. りゅうどうてき： hay thay đổi, chưa ngã ngũ\n  C. はいたてき： loại trừ người ngoài, độc chiếm\n  D. たんらくてき： thiển cận, nối thẳng nguyên nhân với kết quả mà không nghĩ sâu ✅"
+  },
+  {
+    "wordId": "5d2c8829-60a8-41c1-b0c6-68531a9ae1a0",
+    "type": "m2",
+    "stem": "事故の目撃者から得られた情報は（　　）で、全体の状況をつかむにはまだ足りない。",
+    "options": [
+      "断片的",
+      "徹底的",
+      "組織的",
+      "典型的"
+    ],
+    "answer": 1,
+    "explanation": "Thông tin thu được từ nhân chứng vụ tai nạn chỉ là những mảnh rời rạc, vẫn chưa đủ để nắm toàn bộ tình hình.\n  A. だんぺんてき： rời rạc, chắp vá, chỉ là từng mảnh ✅\n  B. てっていてき： triệt để, đến nơi đến chốn\n  C. そしきてき： có tổ chức, theo hệ thống\n  D. てんけいてき： điển hình, tiêu biểu"
+  },
+  {
+    "wordId": "4b680645-01f5-4bf3-8407-7141e84863dd",
+    "type": "m2",
+    "stem": "設計の段階で（　　）なミスが見つかり、製品の発売を延期せざるを得なくなった。",
+    "options": [
+      "感情的",
+      "閉鎖的",
+      "致命的",
+      "保守的"
+    ],
+    "answer": 3,
+    "explanation": "Ở giai đoạn thiết kế người ta phát hiện một lỗi chí mạng nên buộc phải hoãn việc phát hành sản phẩm.\n  A. かんじょうてき： dễ xúc động, theo cảm xúc\n  B. へいさてき： khép kín, không cởi mở\n  C. ちめいてき： chí mạng, đủ gây hậu quả nghiêm trọng không cứu vãn được ✅\n  D. ほしゅてき： bảo thủ, thích giữ nguyên"
+  },
+  {
+    "wordId": "67579480-0e12-4bda-9943-dd4f6617d390",
+    "type": "m2",
+    "stem": "語彙を（　　）に学ぶには、テーマ別に分類して覚えるのが効果的だ。",
+    "options": [
+      "感情的に",
+      "恣意的に",
+      "先天的に",
+      "系統的に"
+    ],
+    "answer": 4,
+    "explanation": "Để học từ vựng một cách có hệ thống, phân loại theo chủ đề rồi ghi nhớ là cách hiệu quả.\n  A. かんじょうてきに： một cách cảm tính, theo cảm xúc\n  B. しいてきに： một cách tùy tiện\n  C. せんてんてきに： một cách bẩm sinh\n  D. けいとうてきに： một cách có hệ thống, theo trình tự ✅"
+  },
+  {
+    "wordId": "43dbd744-8289-4740-aafb-d8bf3ae0b28f",
+    "type": "m2",
+    "stem": "交通費は支給されないので、（　　）ご負担ください。",
+    "options": [
+      "別途",
+      "重々",
+      "断然",
+      "日夜"
+    ],
+    "answer": 1,
+    "explanation": "Vì không hỗ trợ phí đi lại nên xin quý vị tự chi trả riêng.\n  A. べっと： riêng, tách ra tính riêng ✅\n  B. じゅうじゅう： đầy đủ, rất rõ (biết, hiểu rõ)\n  C. だんぜん： hơn hẳn, vượt trội hẳn (so sánh); dứt khoát\n  D. にちや： ngày đêm, suốt ngày đêm"
+  },
+  {
+    "wordId": "4caefd81-7f43-49ce-9611-71021560ce7d",
+    "type": "m3",
+    "stem": "警察は事件の原因を<u>徹底的</u>に調べる方針だ。",
+    "options": [
+      "ざっと",
+      "ひそかに",
+      "隅々まで",
+      "急いで"
+    ],
+    "answer": 3,
+    "explanation": "Cảnh sát có phương châm điều tra nguyên nhân vụ án một cách triệt để.\n徹底的（てっていてき）に ≒ 隅々（すみずみ）まで = làm đến nơi đến chốn, không bỏ sót chỗ nào.\n  A. ざっと： qua loa, đại khái\n  B. ひそかに： âm thầm, lén lút\n  C. すみずみまで： đến từng ngóc ngách, không bỏ sót ✅\n  D. いそいで： vội vàng, gấp gáp"
+  },
+  {
+    "wordId": "49eddfe1-2a43-4543-bc90-d12e60bcd0c7",
+    "type": "m3",
+    "stem": "違反が見つかった場合は、<u>即刻</u>退場を命じられる。",
+    "options": [
+      "後日改めて",
+      "すぐに",
+      "話し合ったうえで",
+      "少しずつ段階的に"
+    ],
+    "answer": 2,
+    "explanation": "Nếu bị phát hiện vi phạm thì sẽ bị lệnh rời sân ngay lập tức.\n即刻（そっこく） ≒ すぐに = ngay lập tức, tức khắc.\n  A. 後日改めて： vài hôm sau mới làm lại\n  B. すぐに： ngay lập tức ✅\n  C. 話し合ったうえで： sau khi bàn bạc\n  D. 少しずつ段階的に： từng chút một theo giai đoạn"
+  },
+  {
+    "wordId": "2d3a5f04-6ba8-46a5-bfee-3d0b5a78382b",
+    "type": "m3",
+    "stem": "彼の失敗の原因を<u>端的に</u>言えば、準備不足だ。",
+    "options": [
+      "順を追って詳しく",
+      "遠まわしにやんわりと",
+      "感情をこめて強く",
+      "手短にはっきりと"
+    ],
+    "answer": 4,
+    "explanation": "Nếu nói thẳng vào trọng tâm thì nguyên nhân thất bại của anh ấy là thiếu chuẩn bị.\n端的（たんてき）に ≒ 手短にはっきりと = nói thẳng vào điểm cốt lõi, ngắn gọn rõ ràng.\n  A. じゅんをおってくわしく： theo trình tự và chi tiết\n  B. とおまわしにやんわりと： nói vòng, nhẹ nhàng, tránh nói thẳng\n  C. かんじょうをこめてつよく： nói mạnh mẽ, đầy cảm xúc\n  D. てみじかにはっきりと： ngắn gọn, nói thẳng vào điểm chính ✅"
+  },
+  {
+    "wordId": "8d6a341a-c79e-4287-b765-5ac6c1ac7655",
+    "type": "m3",
+    "stem": "君の頼みなら、<u>無論</u>協力するよ。",
+    "options": [
+      "もちろん",
+      "しかたなく",
+      "時間があれば",
+      "決して"
+    ],
+    "answer": 1,
+    "explanation": "Nếu là lời nhờ của cậu thì đương nhiên tớ sẽ giúp.\n無論（むろん） ≒ もちろん = đương nhiên, không cần phải nói.\n  A. もちろん： đương nhiên ✅\n  B. しかたなく： miễn cưỡng, bất đắc dĩ\n  C. 時間があれば： nếu có thời gian\n  D. 決して： tuyệt đối không (đi với phủ định)"
+  },
+  {
+    "wordId": "6e161a4a-d0bd-418e-af46-1146a3c85047",
+    "type": "m3",
+    "stem": "値段が<u>常識的</u>な店を探している。",
+    "options": [
+      "ふつうで妥当な",
+      "極端に安い",
+      "目をみはるほど高級な",
+      "日によって一定しない"
+    ],
+    "answer": 1,
+    "explanation": "Tôi đang tìm một cửa hàng có giá cả hợp lý.\n常識的（じょうしきてき）な ≒ ふつうで妥当な = nằm trong mức người bình thường thấy hợp lý.\n  A. ふつうでだとうな： bình thường và hợp lý ✅\n  B. きょくたんにやすい： rẻ cực đoan\n  C. めをみはるほどこうきゅうな： cao cấp đến choáng ngợp\n  D. ひによっていっていしない： thay đổi không ổn định theo ngày"
+  },
+  {
+    "wordId": "f0af8a5d-570e-47a0-b188-e585a3b31e02",
+    "type": "m3",
+    "stem": "生徒たちは<u>一様に</u>驚いた表情を浮かべた。",
+    "options": [
+      "次々と順番に",
+      "みんな同じように",
+      "たいへん激しく",
+      "しばらくの間"
+    ],
+    "answer": 2,
+    "explanation": "Các học sinh đều lộ vẻ mặt ngạc nhiên như nhau.\n一様に（いちように） ≒ みんな同じように = như nhau, đồng đều, không ai khác ai.\n  A. 次々と順番に： lần lượt, theo thứ tự\n  B. みんな同じように： như nhau, đồng đều ✅\n  C. たいへん激しく： rất dữ dội, mạnh mẽ\n  D. しばらくの間： trong một khoảng thời gian"
+  },
+  {
+    "wordId": "a89feebf-5228-43e1-a589-c8bbaa3a58c5",
+    "type": "m3",
+    "stem": "突然の停電で、会場は<u>騒然となった</u>。",
+    "options": [
+      "静まり返った",
+      "ひっそりと暗くなった",
+      "ざわめいて落ち着きを失った",
+      "活気づいて盛り上がった"
+    ],
+    "answer": 3,
+    "explanation": "Vì mất điện đột ngột, hội trường trở nên ồn ào náo động.\n騒然となる（そうぜんとなる） ≒ ざわめいて落ち着きを失う = ồn ào, xáo động, mất bình tĩnh.\n  A. 静まり返った： im phăng phắc\n  B. ひっそりと暗くなった： tối đi và lặng lẽ\n  C. ざわめいて落ち着きを失った： ồn ào và mất bình tĩnh ✅\n  D. 活気づいて盛り上がった： sôi nổi, náo nhiệt vui vẻ"
+  },
+  {
+    "wordId": "8739ea57-8cef-4998-bf1e-32340777bcba",
+    "type": "m4",
+    "stem": "排他的",
+    "options": [
+      "このゲームは複雑なルールが多く、初心者には<u>排他的</u>で理解しにくい。",
+      "彼は<u>排他的</u>な性格で、どんな人とも気軽に話すので友達がとても多い。",
+      "健康のために、<u>排他的</u>に運動を続けたおかげで、体調がすっかりよくなった。",
+      "その団体は<u>排他的</u>な体質で、外部の人間が意見を述べる余地はほとんどなかった。"
+    ],
+    "answer": 4,
+    "explanation": "はいたてき： loại trừ người ngoài, không chấp nhận người khác ngoài nhóm mình (nhóm, tổ chức, thái độ)\nD. Tổ chức đó có thể chất bài ngoại, hầu như không có chỗ cho người bên ngoài phát biểu ý kiến.\n(1→専門的 trò chơi có nhiều luật chuyên sâu nên người mới khó hiểu; 2→社交的 anh ấy hòa đồng, nói chuyện thoải mái với ai cũng được nên có nhiều bạn; 3→定期的 nhờ duy trì tập thể dục đều đặn mà sức khỏe đã tốt hẳn lên)"
+  },
+  {
+    "wordId": "a07c31d5-ee5e-4143-ab30-fe8131e5f1f2",
+    "type": "m4",
+    "stem": "革新的",
+    "options": [
+      "祖父は<u>革新的</u>な考え方の持ち主で、新しい機械には一切手を触れない。",
+      "この寺は<u>革新的</u>な建築様式で、千年前の姿をそのまま残している。",
+      "来月から<u>革新的</u>に新しい店舗を増やしていく予定だ。",
+      "彼らは<u>革新的</u>な技術を取り入れ、業界の常識を覆した。"
+    ],
+    "answer": 4,
+    "explanation": "かくしんてき： đổi mới, cách tân, phá bỏ cái cũ để tạo ra cái mới (kỹ thuật, tư duy, phương pháp)\nD. Họ đưa vào công nghệ đổi mới và đã đảo lộn lẽ thường của ngành.\n(1→保守的な cách nghĩ bảo thủ; 2→伝統的な kiểu kiến trúc truyền thống; 3→本格的に mở thêm cửa hàng một cách bài bản)"
+  },
+  {
+    "wordId": "38eefc83-0dba-47fa-88c8-70af59625358",
+    "type": "m4",
+    "stem": "驚異的",
+    "options": [
+      "彼は<u>驚異的</u>な回復力を見せ、予定より早く退院した。",
+      "突然の<u>驚異的</u>な物音に目が覚めた。",
+      "彼は<u>驚異的</u>な人で、頼まれたことは何でも引き受けてくれる。",
+      "彼女は<u>驚異的</u>な顔をして、突然の知らせを聞いていた。"
+    ],
+    "answer": 1,
+    "explanation": "きょういてき： đáng kinh ngạc, phi thường vượt xa mức bình thường (năng lực, tốc độ, kết quả)\nA. Anh ấy cho thấy khả năng hồi phục đáng kinh ngạc và xuất viện sớm hơn dự kiến.\n(2→大きな tiếng động lớn đột ngột; 3→親切な người tốt bụng nhận mọi việc nhờ vả; 4→驚いた gương mặt ngạc nhiên)"
+  },
+  {
+    "wordId": "dc2e6f37-23ee-4dd3-81c1-3c0ce515d963",
+    "type": "m4",
+    "stem": "組織的",
+    "options": [
+      "入社以来、彼は<u>組織的</u>に残業を続けて、とうとう体を壊してしまった。",
+      "ボールが飛んできて、彼は<u>組織的</u>に顔を両手で覆った。",
+      "犯人グループは役割を分担し、<u>組織的</u>に詐欺を繰り返していたとみられる。",
+      "彼女は何事にも<u>組織的</u>に腹を立て、すぐ周りの人にあたってしまう。"
+    ],
+    "answer": 3,
+    "explanation": "そしきてき： có tổ chức, theo hệ thống, có sự phối hợp của cả một nhóm (dùng cho hành động của tập thể, tổ chức)\nC. Nhóm tội phạm chia vai trò và được cho là đã liên tục lừa đảo một cách có tổ chức.\n(1→慢性的 anh ấy làm thêm giờ triền miên đến hỏng người; 2→反射的 quả bóng bay tới, anh ấy phản xạ che mặt; 4→感情的 cô ấy chuyện gì cũng nổi nóng theo cảm xúc, hay trút lên người khác)"
+  },
+  {
+    "wordId": "ca75efea-6f51-4ace-a927-97aeb568e3fe",
+    "type": "m4",
+    "stem": "重々",
+    "options": [
+      "ご迷惑をおかけしたことは、<u>重々</u>承知しております。",
+      "この道は<u>重々</u>狭くて、車は通れない。",
+      "彼は部下の失敗を<u>重々</u>叱りつけ、部屋を出て行った。",
+      "荷物が<u>重々</u>なので、台車を使って運んだ。"
+    ],
+    "answer": 1,
+    "explanation": "じゅうじゅう： rất rõ, đầy đủ, hết lòng (dùng với 承知・分かる・反省 trong lời xin lỗi, nhờ vả)\nA. Tôi hoàn toàn hiểu rõ rằng đã gây phiền hà cho quý vị.\n(2→非常に Con đường này rất hẹp nên xe không đi được; 3→厳しく Anh ta mắng thuộc hạ thậm tệ rồi bỏ ra khỏi phòng; 4→非常に重い Hành lý nặng nên đã dùng xe đẩy để chở)"
+  },
+  {
+    "wordId": "f6f05f68-aa69-46a3-aa90-9f7b67f79acf",
+    "type": "m4",
+    "stem": "道徳的",
+    "options": [
+      "他人の物を黙って持ち帰るのは、法律以前に<u>道徳的</u>に許されない行為だ。",
+      "彼は営業成績が悪く、<u>道徳的</u>に追い詰められて眠れない日が続いた。",
+      "この薬の効果は<u>道徳的</u>に証明されており、安全性も高いと評価されている。",
+      "あの店の価格は、品質を考えれば<u>道徳的</u>に見て妥当だと思う。"
+    ],
+    "answer": 1,
+    "explanation": "どうとくてき： có đạo đức, thuộc về đạo đức (đánh giá việc làm đúng hay sai về mặt luân lý)\nA. Lấy đồ của người khác mang về mà không nói là hành vi không thể chấp nhận về mặt đạo đức, chưa nói đến chuyện luật pháp.\n(2→精神的 anh ấy bị dồn ép về mặt tinh thần đến mất ngủ; 3→科学的 hiệu quả của thuốc được chứng minh một cách khoa học; 4→客観的 xét một cách khách quan thì giá của quán đó là hợp lý)"
+  },
+  {
+    "wordId": "956e41f2-920d-45e0-abb1-148b8b801b02",
+    "type": "m4",
+    "stem": "作為的",
+    "options": [
+      "彼は<u>作為的</u>に走るのが速く、陸上の大会で何度も優勝している。",
+      "写真に写る人物の配置は、どこか<u>作為的</u>で、自然な印象を受けない。",
+      "新入社員は<u>作為的</u>に仕事に取り組み、先輩から信頼されている。",
+      "彼女は<u>作為的</u>な天才で、教えなくてもすぐに理解してしまう。"
+    ],
+    "answer": 2,
+    "explanation": "さくいてき： cố ý tạo ra, gượng ép, có dấu vết sắp đặt nên thiếu tự nhiên\nB. Cách bố trí người trong bức ảnh có gì đó gượng ép, không tạo cảm giác tự nhiên.\n(1→圧倒的に chạy nhanh vượt trội; 3→意欲的に làm việc hăng hái; 4→先天的な thiên tài bẩm sinh)"
+  },
+  {
+    "wordId": "e5a8f8bb-9043-4072-a304-3d0ceb98ed69",
+    "type": "m4",
+    "stem": "圧倒的",
+    "options": [
+      "父は<u>圧倒的</u>な料理が得意で、休日にはよく家族にふるまってくれる。",
+      "彼は初対面の人にも<u>圧倒的</u>に話しかける、社交的な人だ。",
+      "与党が<u>圧倒的</u>な多数を占めているため、法案はすぐに可決された。",
+      "毎日<u>圧倒的</u>に練習を続けた結果、ようやく上達してきた。"
+    ],
+    "answer": 3,
+    "explanation": "あっとうてき： áp đảo, vượt trội hẳn so với đối phương (số lượng, sức mạnh, mức chênh lệch)\nC. Vì đảng cầm quyền chiếm đa số áp đảo nên dự luật được thông qua ngay.\n(1→本格的 món ăn bài bản, chuẩn vị; 2→積極的 chủ động bắt chuyện; 4→地道に luyện tập miệt mài đều đặn)"
+  },
+  {
+    "wordId": "2328f6d4-ee5c-41ef-b0b1-ecf33e112b1e",
+    "type": "m4",
+    "stem": "類型的",
+    "options": [
+      "ここは夏は蒸し暑く冬は雪が多い、<u>類型的</u>な盆地の気候だと言える。",
+      "この映画は筋書きも登場人物も<u>類型的</u>で、新鮮味がまったく感じられなかった。",
+      "救急隊員が<u>類型的</u>な判断で、重症の患者から順に病院へ搬送していった。",
+      "あの人は<u>類型的</u>に遅刻する癖があって、周囲からの信頼を失っている。"
+    ],
+    "answer": 2,
+    "explanation": "るいけいてき： theo khuôn mẫu, rập khuôn, na ná những thứ đã có (thường hàm ý thiếu sự mới mẻ)\nB. Bộ phim này cốt truyện lẫn nhân vật đều rập khuôn nên không hề có cảm giác mới mẻ.\n(1→典型的 đây có thể nói là khí hậu điển hình của vùng bồn địa; 3→合理的 đội cứu thương phán đoán hợp lý và chuyển bệnh nhân nặng đi trước; 4→常習的 người đó có thói quen đi trễ thường xuyên nên mất lòng tin của mọi người)"
+  },
+  {
+    "wordId": "a9d85b54-fdcc-490b-8a2b-d2544bb341e0",
+    "type": "m4",
+    "stem": "随時",
+    "options": [
+      "彼は遅刻の常習犯で、<u>随時</u>会議に遅れてくる。",
+      "質問は<u>随時</u>受け付けておりますので、お気軽にご連絡ください。",
+      "先月のセールで、商品は<u>随時</u>売り切れてしまった。",
+      "この会社は創業以来、<u>随時</u>成長を続けている。"
+    ],
+    "answer": 2,
+    "explanation": "ずいじ： tùy lúc, bất cứ lúc nào cần (nhận, thực hiện không cố định thời điểm)\nB. Chúng tôi nhận câu hỏi bất cứ lúc nào, xin cứ thoải mái liên hệ.\n(1→いつも Anh ta là người hay đi trễ, lúc nào cũng đến họp muộn; 3→次々と Trong đợt giảm giá tháng trước, hàng bán hết liên tiếp; 4→着実に Công ty này từ khi thành lập vẫn tăng trưởng vững chắc)"
+  },
+  {
+    "wordId": "d6737e03-33d8-45e3-85d8-d81eef8e1e0c",
+    "type": "m1",
+    "stem": "政府は年金制度の<u>抜本的</u>な改革に着手した。",
+    "options": [
+      "はっぽんてき",
+      "ばつほんてき",
+      "ばっぽんてき",
+      "ばっぽうてき"
+    ],
+    "answer": 3,
+    "explanation": "Triệt để, tận gốc, từ nền tảng\nChính phủ đã bắt tay vào cải cách tận gốc chế độ lương hưu."
+  },
+  {
+    "wordId": "4d26eaf5-0146-4ec1-91a7-9f35ec85502b",
+    "type": "m1",
+    "stem": "工場で<u>突発的</u>な事故が起こり、生産が一時止まった。",
+    "options": [
+      "とつはつてき",
+      "とっぱつてき",
+      "どっぱつてき",
+      "とっはつてき"
+    ],
+    "answer": 2,
+    "explanation": "Đột nhiên xảy ra, bất ngờ, ngoài dự kiến\nỞ nhà máy đã xảy ra một sự cố bất ngờ nên sản xuất tạm thời dừng lại."
+  },
+  {
+    "wordId": "2e17852f-4b3d-491d-87fe-fd8f62b85353",
+    "type": "m2",
+    "stem": "交渉はまだ途中で、最終的な契約の内容は（　　）な部分が多い。",
+    "options": [
+      "道徳的",
+      "排他的",
+      "致命的",
+      "流動的"
+    ],
+    "answer": 4,
+    "explanation": "Cuộc đàm phán vẫn đang giữa chừng nên nội dung hợp đồng cuối cùng còn nhiều phần có thể thay đổi.\n  A. どうとくてき： có đạo đức, thuộc về đạo đức\n  B. はいたてき： loại trừ người ngoài, độc chiếm\n  C. ちめいてき： chí mạng, nghiêm trọng không cứu vãn được\n  D. りゅうどうてき： hay thay đổi, chưa ngã ngũ, còn có thể biến động ✅"
+  },
+  {
+    "wordId": "dffeea47-e388-455b-9094-055710aeda2e",
+    "type": "m2",
+    "stem": "市長は、不正な取引には（　　）反対するという姿勢を明らかにした。",
+    "options": [
+      "逐一",
+      "日夜",
+      "別途",
+      "断固"
+    ],
+    "answer": 4,
+    "explanation": "Thị trưởng nêu rõ lập trường kiên quyết phản đối các giao dịch gian lận.\n  A. ちくいち： từng việc một, không bỏ sót\n  B. にちや： ngày đêm, suốt ngày đêm\n  C. べっと： riêng, tách ra tính riêng\n  D. だんこ： kiên quyết, nhất định không nhượng bộ ✅"
+  },
+  {
+    "wordId": "13478258-46f1-486d-ba75-c43919eaa102",
+    "type": "m2",
+    "stem": "色の見分けにくさは、生まれつきの（　　）なものと、病気や事故による後天的なものに分けられる。",
+    "options": [
+      "先天的",
+      "恣意的",
+      "意欲的",
+      "今日的"
+    ],
+    "answer": 1,
+    "explanation": "Tình trạng khó phân biệt màu sắc được chia thành loại bẩm sinh và loại hậu thiên do bệnh tật hay tai nạn.\n  A. せんてんてき： bẩm sinh, có từ lúc sinh ra ✅\n  B. しいてき： tùy tiện, theo ý riêng\n  C. いよくてき： đầy nhiệt huyết, tích cực\n  D. こんにちてき： mang tính thời đại hiện nay"
+  },
+  {
+    "wordId": "3c82df7f-a1c7-4f5a-bdfa-844772bedaca",
+    "type": "m2",
+    "stem": "来月から（　　）な冬が始まるので、そろそろ暖房器具を準備しておこう。",
+    "options": [
+      "感情的",
+      "意図的",
+      "本格的",
+      "画一的"
+    ],
+    "answer": 3,
+    "explanation": "Từ tháng sau mùa đông thực sự sẽ bắt đầu, nên cũng đến lúc chuẩn bị đồ sưởi rồi.\n  A. かんじょうてき： cảm tính, theo cảm xúc\n  B. いとてき： có chủ ý, cố tình\n  C. ほんかくてき： chính thức, bài bản, đúng nghĩa ✅\n  D. かくいつてき： đồng loạt, theo một khuôn"
+  },
+  {
+    "wordId": "c8e9a5c8-d8be-4ffc-bd93-1ae230cef913",
+    "type": "m2",
+    "stem": "新入社員は（　　）に研修に取り組み、毎日のように質問に来る。",
+    "options": [
+      "受動的に",
+      "懐疑的に",
+      "意欲的に",
+      "恣意的に"
+    ],
+    "answer": 3,
+    "explanation": "Nhân viên mới tham gia buổi đào tạo một cách hăng hái, ngày nào cũng đến hỏi.\n  A. じゅどうてきに： một cách thụ động\n  B. かいぎてきに： một cách hoài nghi\n  C. いよくてきに： một cách đầy nhiệt huyết, tích cực ✅\n  D. しいてきに： một cách tùy tiện"
+  },
+  {
+    "wordId": "68a27155-cda3-4e6b-9604-070509980345",
+    "type": "m2",
+    "stem": "少女は神社の前で、病気の母の回復を（　　）祈り続けた。",
+    "options": [
+      "一心に",
+      "一気に",
+      "一律に",
+      "一斉に"
+    ],
+    "answer": 1,
+    "explanation": "Cô bé cứ chuyên tâm cầu nguyện trước đền cho mẹ bị bệnh mau bình phục.\n  A. いっしんに： chuyên tâm, dốc một lòng ✅\n  B. いっきに： một hơi, liền một mạch\n  C. いちりつに： đồng loạt, như nhau, không phân biệt\n  D. いっせいに： đồng thời, cùng một lúc (nhiều người, nhiều vật)"
+  },
+  {
+    "wordId": "495046d0-4571-4f61-97bd-6837a59f3298",
+    "type": "m2",
+    "stem": "環境問題は、一国だけでなく世界全体で取り組むべき（　　）な課題だ。",
+    "options": [
+      "今日的",
+      "先天的",
+      "静的",
+      "作為的"
+    ],
+    "answer": 1,
+    "explanation": "Vấn đề môi trường là một đề tài mang tính thời đại mà không chỉ một nước mà cả thế giới cần cùng giải quyết.\n  A. こんにちてき： mang tính thời đại hiện nay, của ngày nay ✅\n  B. せんてんてき： bẩm sinh, có từ lúc sinh ra\n  C. せいてき： tĩnh, không có chuyển động\n  D. さくいてき： có chủ ý, gượng ép"
+  },
+  {
+    "wordId": "3059777f-29a4-4324-9b8e-b62e81963c23",
+    "type": "m2",
+    "stem": "事故で大破した車から、乗っていた全員が（　　）に無傷で救出された。",
+    "options": [
+      "圧倒的に",
+      "奇跡的に",
+      "意図的に",
+      "受動的に"
+    ],
+    "answer": 2,
+    "explanation": "Từ chiếc xe hỏng nặng sau tai nạn, tất cả những người trên xe đã được cứu ra mà không hề hấn gì, như một phép màu.\n  A. あっとうてきに： một cách áp đảo\n  B. きせきてきに： một cách kỳ diệu, như phép màu ✅\n  C. いとてきに： một cách có chủ ý, cố tình\n  D. じゅどうてきに： một cách thụ động"
+  },
+  {
+    "wordId": "130db7cb-7871-4742-a739-e3e865826de1",
+    "type": "m2",
+    "stem": "環境への影響を（　　）抑えるため、新しい工場には最新の設備が導入された。",
+    "options": [
+      "無論",
+      "極力",
+      "所詮",
+      "逐一"
+    ],
+    "answer": 2,
+    "explanation": "Để hạn chế hết mức ảnh hưởng đến môi trường, nhà máy mới được trang bị thiết bị hiện đại nhất.\n  A. むろん： đương nhiên, không cần nói\n  B. きょくりょく： hết sức có thể, cố gắng tối đa ✅\n  C. しょせん： rốt cuộc cũng chỉ là, suy cho cùng\n  D. ちくいち： từng việc một, không bỏ sót"
+  },
+  {
+    "wordId": "db777add-d913-4ae3-9756-4c4e07818cf1",
+    "type": "m2",
+    "stem": "会員の年会費は、利用回数にかかわらず（　　）一万円と定められている。",
+    "options": [
+      "一概に",
+      "一向に",
+      "一律に",
+      "一躍"
+    ],
+    "answer": 3,
+    "explanation": "Phí hội viên hằng năm được quy định đồng loạt là một vạn yên, bất kể số lần sử dụng.\n  A. いちがいに： nói chung một mạch, gộp chung (đi với phủ định: không thể nói gộp)\n  B. いっこうに： hoàn toàn (không), chẳng chút nào (đi với phủ định)\n  C. いちりつに： đồng loạt, như nhau, không phân biệt ✅\n  D. いちやく： một bước vươn lên, bất ngờ nổi tiếng"
+  },
+  {
+    "wordId": "3658c656-cb5f-4025-8bda-63cbedc4eee5",
+    "type": "m2",
+    "stem": "対策が取られたにもかかわらず、事故の件数は（　　）減っていない。",
+    "options": [
+      "依然として",
+      "懸命に",
+      "突如",
+      "一概に"
+    ],
+    "answer": 1,
+    "explanation": "Dù đã áp dụng đối sách, số vụ tai nạn vẫn chưa giảm.\n  A. いぜんとして： vẫn như trước, vẫn y nguyên ✅\n  B. けんめいに： gắng hết sức\n  C. とつじょ： đột nhiên, bất ngờ\n  D. いちがいに： đánh đồng, nói chung chung"
+  },
+  {
+    "wordId": "d6f8a209-fc96-4ed1-a60a-677792d4e76c",
+    "type": "m2",
+    "stem": "地方の銀行は新しい事業への融資に（　　）で、なかなか資金を出してくれない。",
+    "options": [
+      "保守的",
+      "突発的",
+      "熱狂的",
+      "独創的"
+    ],
+    "answer": 1,
+    "explanation": "Các ngân hàng địa phương bảo thủ trong việc cho vay vào dự án mới, mãi mà không chịu rót vốn.\n  A. ほしゅてき： bảo thủ, ngại thay đổi và rủi ro ✅\n  B. とっぱつてき： đột nhiên xảy ra, bất ngờ\n  C. ねっきょうてき： cuồng nhiệt, say mê\n  D. どくそうてき： độc đáo, tự mình sáng tạo"
+  },
+  {
+    "wordId": "5be81375-3e34-4f27-80d8-8e341a678793",
+    "type": "m2",
+    "stem": "「もっと頑張ります」では分からないので、何をどうするのかを（　　）に説明してください。",
+    "options": [
+      "根本的に",
+      "画期的に",
+      "具体的に",
+      "感情的に"
+    ],
+    "answer": 3,
+    "explanation": "Nói 「sẽ cố gắng hơn」 thì không hiểu được, nên hãy giải thích cụ thể sẽ làm gì và làm như thế nào.\n  A. こんぽんてきに： một cách căn bản, tận gốc\n  B. かっきてきに： một cách mang tính bước ngoặt\n  C. ぐたいてきに： một cách cụ thể, chi tiết ✅\n  D. かんじょうてきに： một cách cảm tính, theo cảm xúc"
+  },
+  {
+    "wordId": "44d2b100-26ec-4d42-bf18-3bf82408bf86",
+    "type": "m2",
+    "stem": "静止画よりも（　　）な映像のほうが、製品の使い方が伝わりやすい。",
+    "options": [
+      "常識的",
+      "動的",
+      "恣意的",
+      "先天的"
+    ],
+    "answer": 2,
+    "explanation": "Hình ảnh chuyển động dễ truyền đạt cách dùng sản phẩm hơn là ảnh tĩnh.\n  A. じょうしきてき： hợp lẽ thường, bình thường\n  B. どうてき： động, có chuyển động ✅\n  C. しいてき： tùy tiện, theo ý riêng\n  D. せんてんてき： bẩm sinh, có từ lúc sinh ra"
+  },
+  {
+    "wordId": "bf7fdf17-4ee4-4679-9c66-75d07ad3b1eb",
+    "type": "m2",
+    "stem": "この量の仕事を明日までに終わらせるのは、（　　）無理だ。",
+    "options": [
+      "一概に",
+      "懸命に",
+      "到底",
+      "即座に"
+    ],
+    "answer": 3,
+    "explanation": "Muốn hoàn thành khối lượng công việc này trước ngày mai thì dù thế nào cũng bất khả thi.\n  A. いちがいに： đánh đồng, nói chung chung\n  B. けんめいに： gắng hết sức\n  C. とうてい： dù thế nào cũng (không thể), đi với phủ định hoặc ý bất khả thi ✅\n  D. そくざに： ngay lập tức"
+  },
+  {
+    "wordId": "e1812f89-ed20-44c6-8f25-bb6a62006b99",
+    "type": "m2",
+    "stem": "話し合いの場では、（　　）になって声を荒らげるのではなく、冷静に事実を述べるべきだ。",
+    "options": [
+      "感情的",
+      "系統的",
+      "伝統的",
+      "先天的"
+    ],
+    "answer": 1,
+    "explanation": "Trong buổi thảo luận, không nên nổi nóng lên giọng mà phải bình tĩnh trình bày sự thật.\n  A. かんじょうてき： cảm tính, dễ bị cảm xúc chi phối ✅\n  B. けいとうてき： có hệ thống, theo trình tự\n  C. でんとうてき： mang tính truyền thống\n  D. せんてんてき： bẩm sinh, có từ lúc sinh ra"
+  },
+  {
+    "wordId": "f5b4f12f-b69a-4e5f-8850-7fdda331ad48",
+    "type": "m2",
+    "stem": "江戸時代から受け継がれてきた（　　）な手法で、この地方では今も布が染められている。",
+    "options": [
+      "革新的",
+      "劇的",
+      "伝統的",
+      "作為的"
+    ],
+    "answer": 3,
+    "explanation": "Ở vùng này, vải vẫn được nhuộm bằng phương pháp truyền thống được kế thừa từ thời Edo.\n  A. かくしんてき： đổi mới, mang tính cách tân\n  B. げきてき： kịch tính, thay đổi ngoạn mục\n  C. でんとうてき： mang tính truyền thống ✅\n  D. さくいてき： có chủ ý, gượng ép"
+  },
+  {
+    "wordId": "3d5e2fb2-3903-47a0-9a9b-ae76ec0b3eb7",
+    "type": "m2",
+    "stem": "あの人は年配ながら考え方が（　　）で、若手の新しい提案にも耳を傾けてくれる。",
+    "options": [
+      "保守的",
+      "進歩的",
+      "閉鎖的",
+      "消極的"
+    ],
+    "answer": 2,
+    "explanation": "Dù đã lớn tuổi nhưng cách nghĩ của ông ấy rất tiến bộ, ông ấy vẫn lắng nghe cả những đề xuất mới của người trẻ.\n  A. ほしゅてき： bảo thủ, muốn giữ nguyên cái cũ\n  B. しんぽてき： tiến bộ, có cách nghĩ mới, cởi mở với cái mới ✅\n  C. へいさてき： khép kín, không cởi mở với bên ngoài\n  D. しょうきょくてき： thiếu chủ động, rụt rè"
+  },
+  {
+    "wordId": "f59ae9d4-4adb-4ff6-81f1-6d45de3776a2",
+    "type": "m2",
+    "stem": "長い小説だったが、休まずに（　　）読み終えた。",
+    "options": [
+      "一概に",
+      "一向に",
+      "一斉に",
+      "一気に"
+    ],
+    "answer": 4,
+    "explanation": "Dù là cuốn tiểu thuyết dài, tôi đã đọc xong liền một mạch không nghỉ.\n  A. いちがいに： nói chung một mạch, gộp chung (đi với phủ định: không thể nói gộp)\n  B. いっこうに： hoàn toàn (không), chẳng chút nào (đi với phủ định)\n  C. いっせいに： đồng thời, cùng một lúc (nhiều người, nhiều vật)\n  D. いっきに： một hơi, liền một mạch ✅"
+  },
+  {
+    "wordId": "c9aa6c1a-17e6-4a45-96b1-24617ff24e0e",
+    "type": "m2",
+    "stem": "その村は外部の人間を受け入れようとしない（　　）な雰囲気があり、移住者も少ない。",
+    "options": [
+      "画一的",
+      "閉鎖的",
+      "開放的",
+      "楽天的"
+    ],
+    "answer": 2,
+    "explanation": "Ngôi làng đó có bầu không khí khép kín, không chịu tiếp nhận người ngoài nên cũng có ít người đến định cư.\n  A. かくいつてき： đồng loạt giống nhau, rập khuôn\n  B. へいさてき： khép kín, không chịu tiếp nhận bên ngoài ✅\n  C. かいほうてき： cởi mở, thoáng, sẵn sàng tiếp nhận\n  D. らくてんてき： lạc quan, nghĩ gì cũng thấy tốt"
+  },
+  {
+    "wordId": "c9993c0d-7c1c-42ae-860d-34685f061483",
+    "type": "m2",
+    "stem": "新しい監督が就任してから、チームの成績は（　　）に改善した。",
+    "options": [
+      "感情的に",
+      "先天的に",
+      "人道的に",
+      "劇的に"
+    ],
+    "answer": 4,
+    "explanation": "Từ khi huấn luyện viên mới nhậm chức, thành tích của đội đã được cải thiện một cách ngoạn mục.\n  A. かんじょうてきに： một cách cảm tính, theo cảm xúc\n  B. せんてんてきに： một cách bẩm sinh\n  C. じんどうてきに： một cách nhân đạo\n  D. げきてきに： một cách kịch tính, thay đổi ngoạn mục ✅"
+  },
+  {
+    "wordId": "a0ee5f16-bf3e-4474-b6fc-f2288de2d8a5",
+    "type": "m2",
+    "stem": "無名だった新人歌手は、映画の主題歌が大ヒットして（　　）スターになった。",
+    "options": [
+      "一躍",
+      "一律",
+      "一向",
+      "一斉"
+    ],
+    "answer": 1,
+    "explanation": "Ca sĩ mới vô danh nhờ ca khúc chủ đề phim ăn khách mà một bước trở thành ngôi sao.\n  A. いちやく： một bước vươn lên, bất ngờ nổi tiếng ✅\n  B. いちりつ： đồng loạt, như nhau, không phân biệt\n  C. いっこう： hoàn toàn (không), chẳng chút nào (đi với phủ định)\n  D. いっせい： đồng thời, cùng một lúc"
+  },
+  {
+    "wordId": "3f03697e-be84-4f06-a107-b6bde9393452",
+    "type": "m2",
+    "stem": "この地方は、（　　）雨が少なく、農業には不向きな土地だった。",
+    "options": [
+      "極力",
+      "随時",
+      "元来",
+      "即刻"
+    ],
+    "answer": 3,
+    "explanation": "Vùng này vốn dĩ ít mưa, là vùng đất không thích hợp cho nông nghiệp.\n  A. きょくりょく： hết sức có thể, cố gắng tối đa\n  B. ずいじ： bất cứ lúc nào, tùy lúc cần\n  C. がんらい： vốn dĩ, ngay từ gốc ✅\n  D. そっこく： ngay lập tức, tức khắc"
+  },
+  {
+    "wordId": "f994e8e4-3b37-4b07-a4ca-3b847e6b0f3a",
+    "type": "m2",
+    "stem": "ベルリンの壁の崩壊は、冷戦の終結という時代の変化を示す（　　）な出来事だった。",
+    "options": [
+      "受動的",
+      "象徴的",
+      "先天的",
+      "静的"
+    ],
+    "answer": 2,
+    "explanation": "Sự sụp đổ của Bức tường Berlin là một sự kiện mang tính biểu tượng, cho thấy sự thay đổi của thời đại là chiến tranh lạnh kết thúc.\n  A. じゅどうてき： thụ động, chịu tác động từ bên ngoài\n  B. しょうちょうてき： mang tính biểu tượng, tượng trưng ✅\n  C. せんてんてき： bẩm sinh, có từ lúc sinh ra\n  D. せいてき： tĩnh, không có chuyển động"
+  },
+  {
+    "wordId": "65270139-c21e-4769-bcd2-3cee23650856",
+    "type": "m2",
+    "stem": "校長先生の話は（　　）続き、生徒たちはすっかり疲れてしまった。",
+    "options": [
+      "一気に",
+      "堂々と",
+      "延々と",
+      "整然と"
+    ],
+    "answer": 3,
+    "explanation": "Bài phát biểu của thầy hiệu trưởng kéo dài lê thê khiến học sinh mệt rã rời.\n  A. いっきに： một hơi, liền một mạch\n  B. どうどうと： đường hoàng, oai vệ, không rụt rè\n  C. えんえんと： kéo dài lê thê, mãi không dứt ✅\n  D. せいぜんと： ngăn nắp, trật tự, đâu ra đấy"
+  },
+  {
+    "wordId": "f324bc01-5349-44d5-9884-921b7d7e0e12",
+    "type": "m3",
+    "stem": "彼は大勢の前でも<u>堂々と</u>意見を述べた。",
+    "options": [
+      "怒りをあらわにして",
+      "慎重に言葉を選んで",
+      "手短に簡単に",
+      "自信を持って立派な態度で"
+    ],
+    "answer": 4,
+    "explanation": "Anh ấy trình bày ý kiến một cách đường hoàng ngay cả trước đông người.\n堂々と（どうどうと） ≒ 自信を持って立派な態度で = đường hoàng, tự tin, không rụt rè.\n  A. 怒りをあらわにして： lộ rõ cơn giận\n  B. 慎重に言葉を選んで： chọn lời cẩn thận\n  C. 手短に簡単に： ngắn gọn, đơn giản\n  D. 自信を持って立派な態度で： tự tin với thái độ đàng hoàng ✅"
+  },
+  {
+    "wordId": "c24795d9-8240-45af-a409-4d4126cb90dc",
+    "type": "m3",
+    "stem": "会議の最中、照明が<u>突如</u>消えた。",
+    "options": [
+      "徐々に",
+      "予定どおり",
+      "突然",
+      "完全に"
+    ],
+    "answer": 3,
+    "explanation": "Đang giữa buổi họp thì đèn bỗng nhiên tắt.\n突如（とつじょ）≒ 突然（とつぜん）= đột nhiên, bất ngờ, không có dấu hiệu báo trước.\n  A. じょじょに： dần dần\n  B. よていどおり： đúng như dự định\n  C. とつぜん： đột nhiên, bất ngờ ✅\n  D. かんぜんに： hoàn toàn"
+  },
+  {
+    "wordId": "e2f8ad15-1a1f-4721-8233-b1e59d83e195",
+    "type": "m3",
+    "stem": "新しい制度が導入され、手続きが<u>一挙に</u>簡単になった。",
+    "options": [
+      "少しずつ",
+      "次第に",
+      "ようやく",
+      "一気に"
+    ],
+    "answer": 4,
+    "explanation": "Nhờ chế độ mới được áp dụng, thủ tục trở nên đơn giản chỉ trong một lượt.\n一挙（いっきょ）に ≒ 一気（いっき）に = một mạch, trong một lần, không chia ra từng bước.\n  A. すこしずつ： từng chút một\n  B. しだいに： dần dần\n  C. ようやく： mãi mới, cuối cùng thì\n  D. いっきに： một mạch, trong một lần ✅"
+  },
+  {
+    "wordId": "0aee0be3-af9e-4d1c-abed-5a4396e80373",
+    "type": "m3",
+    "stem": "教育が<u>画一的</u>だと、子どもの個性が伸びにくい。",
+    "options": [
+      "ひとりひとりに合わせた",
+      "みんな同じ型にはめた",
+      "時代の先を行く",
+      "費用のかからない"
+    ],
+    "answer": 2,
+    "explanation": "Nếu giáo dục mang tính đồng loạt thì cá tính của trẻ khó phát triển.\n画一的（かくいつてき）≒ みんな同じ型にはめた = đối xử, làm theo một khuôn mẫu như nhau, bỏ qua sự khác biệt.\n  A. ひとりひとりにあわせた： điều chỉnh theo từng người\n  B. みんなおなじかたにはめた： bó mọi người vào cùng một khuôn ✅\n  C. じだいのさきをいく： đi trước thời đại\n  D. ひようのかからない： không tốn chi phí"
+  },
+  {
+    "wordId": "00c60e5a-b571-45c8-9e97-c83fa9d67bc5",
+    "type": "m3",
+    "stem": "質問されると、彼は<u>即座に</u>答えた。",
+    "options": [
+      "迷いながら",
+      "すぐに",
+      "しぶしぶ",
+      "控えめに"
+    ],
+    "answer": 2,
+    "explanation": "Khi bị hỏi, anh ấy trả lời ngay lập tức.\n即座（そくざ）に ≒ すぐに = ngay lập tức, không để chậm trễ.\n  A. まよいながら： vừa phân vân vừa\n  B. すぐに： ngay lập tức, không chậm trễ ✅\n  C. しぶしぶ： miễn cưỡng, không muốn\n  D. ひかえめに： khiêm tốn, kín đáo"
+  },
+  {
+    "wordId": "2119846a-797f-4620-84d7-6788851b669b",
+    "type": "m3",
+    "stem": "彼は何事も<u>楽天的</u>に考える性格だ。",
+    "options": [
+      "明るく前向きに",
+      "深刻に",
+      "慎重に",
+      "否定的に"
+    ],
+    "answer": 1,
+    "explanation": "Anh ấy là người cái gì cũng nghĩ theo hướng lạc quan.\n楽天的（らくてんてき）に ≒ 明るく前向きに = nghĩ mọi việc theo hướng tốt, không lo lắng quá mức.\n  A. あかるくまえむきに： tươi sáng, theo hướng tích cực ✅\n  B. しんこくに： nghiêm trọng, nặng nề\n  C. しんちょうに： thận trọng, cân nhắc kỹ\n  D. ひていてきに： theo hướng phủ định, tiêu cực"
+  },
+  {
+    "wordId": "6f66d689-241a-4f9d-a816-fd2c46cae576",
+    "type": "m4",
+    "stem": "恣意的",
+    "options": [
+      "審査員の<u>恣意的</u>な判断で合否が決まるのは、公平とは言えない。",
+      "彼の説明は<u>恣意的</u>で、聞き手の誰もが内容をすぐに理解できた。",
+      "山の天気は<u>恣意的</u>に変わりやすいので、登る前に確認しておこう。",
+      "この会社は<u>恣意的</u>な製品を次々に生み出し、業界を驚かせている。"
+    ],
+    "answer": 1,
+    "explanation": "しいてき： tùy tiện, theo ý riêng không có tiêu chuẩn khách quan (phán đoán, giải thích, quyết định)\nA. Việc đỗ hay trượt bị quyết định bởi phán đoán tùy tiện của giám khảo thì không thể gọi là công bằng.\n(2→具体的 lời giải thích cụ thể; 3→急に thời tiết núi dễ thay đổi đột ngột; 4→画期的な sản phẩm mang tính bước ngoặt)"
+  },
+  {
+    "wordId": "46e59bc6-2fd3-4de3-9c9f-0670282d0bb2",
+    "type": "m4",
+    "stem": "整然と",
+    "options": [
+      "彼は新人ながら、社長の前でも<u>整然と</u>胸を張って話した。",
+      "机の上には書類が<u>整然と</u>散らばっていて、探し物が見つからない。",
+      "避難訓練では、児童たちが<u>整然と</u>列を作って校庭へ移動した。",
+      "突然の解雇を告げられ、彼はしばらく<u>整然と</u>立ち尽くしていた。"
+    ],
+    "answer": 3,
+    "explanation": "せいぜん： ngăn nắp, trật tự, đâu ra đấy (cách sắp xếp, di chuyển, lời lẽ có thứ tự)\nC. Trong buổi diễn tập sơ tán, các em học sinh xếp hàng ngay ngắn và di chuyển ra sân trường.\n(1→堂々と Anh ấy dù là người mới vẫn ưỡn ngực nói đường hoàng trước mặt giám đốc; 2→雑然と Giấy tờ vứt bừa bộn trên bàn nên không tìm được đồ; 4→呆然と Bị báo sa thải đột ngột, anh ấy đứng sững sờ một lúc)"
+  },
+  {
+    "wordId": "5017e55f-e5ed-4923-a665-0460f51add68",
+    "type": "m4",
+    "stem": "意図的",
+    "options": [
+      "彼とは<u>意図的</u>に同じ電車に乗り合わせ、お互いに驚いた。",
+      "事故の原因は、担当者が<u>意図的</u>にデータを書き換えたことだった。",
+      "昨夜から<u>意図的</u>に熱が出て、今日は会社を休んだ。",
+      "彼女の<u>意図的</u>なデザインが、業界で大きな話題になっている。"
+    ],
+    "answer": 2,
+    "explanation": "いとてき： có chủ ý, cố tình làm việc gì với mục đích rõ ràng (hành động của con người)\nB. Nguyên nhân tai nạn là nhân viên phụ trách đã cố ý sửa lại dữ liệu.\n(1→偶然 tình cờ đi chung chuyến tàu; 3→急に đột nhiên bị sốt; 4→画期的な thiết kế mang tính bước ngoặt)"
+  },
+  {
+    "wordId": "cc3cc8e1-6b98-4832-b823-9203e25d608d",
+    "type": "m4",
+    "stem": "漠然と",
+    "options": [
+      "彼は<u>漠然</u>と準備を重ねたので、試験当日も落ち着いて臨むことができた。",
+      "彼女は発表の内容を<u>漠然</u>と覚えていたので、質問にも正確に答えられた。",
+      "将来について、私は<u>漠然</u>と不安を感じているだけで、具体的な計画はまだない。",
+      "彼は上司の指示を<u>漠然</u>と実行に移し、その日のうちにすべて終わらせた。"
+    ],
+    "answer": 3,
+    "explanation": "ばくぜんと： mập mờ, mơ hồ, không rõ ràng (cảm giác, suy nghĩ, ấn tượng không có hình hài cụ thể)\nC. Về tương lai, tôi chỉ cảm thấy bất an một cách mơ hồ, vẫn chưa có kế hoạch cụ thể.\n(1→着実に anh ấy chuẩn bị chắc chắn từng bước nên ngày thi vẫn bình tĩnh; 2→しっかり cô ấy nhớ kỹ nội dung nên trả lời chính xác cả câu hỏi; 4→速やかに anh ấy thực hiện chỉ thị của sếp ngay và làm xong hết trong ngày)"
+  },
+  {
+    "wordId": "51683ec4-31c8-4869-8fd7-5414d3c6f4b8",
+    "type": "m4",
+    "stem": "故意に",
+    "options": [
+      "満員電車で、<u>故意に</u>足を踏んでしまったので、すぐに謝った。",
+      "先生は生徒の成長を<u>故意に</u>喜んでくださった。",
+      "この会社の製品は<u>故意に</u>品質が高いと評判だ。",
+      "彼は<u>故意に</u>私の書類を隠したとしか思えない。"
+    ],
+    "answer": 4,
+    "explanation": "こい： cố ý, cố tình (làm điều xấu hoặc sai trái với ý thức rõ ràng)\nD. Tôi không thể nghĩ khác ngoài việc anh ta cố ý giấu tài liệu của tôi.\n(1→誤って Trên tàu đông nghẹt tôi lỡ giẫm lên chân người ta nên xin lỗi ngay; 2→心から Thầy vui mừng thật lòng trước sự trưởng thành của học sinh; 3→非常に Sản phẩm của công ty này nổi tiếng là chất lượng rất cao)"
+  },
+  {
+    "wordId": "f9b1d169-b3fe-4b31-b542-fcbebf521d35",
+    "type": "m4",
+    "stem": "逐一",
+    "options": [
+      "長年の<u>逐一</u>の努力が実り、彼はついに試験に合格した。",
+      "彼は新しいゲームに夢中になり、<u>逐一</u>朝まで遊んでいた。",
+      "現場の状況は、担当者から<u>逐一</u>報告を受けている。",
+      "台風で窓ガラスが<u>逐一</u>割れてしまい、片づけが大変だった。"
+    ],
+    "answer": 3,
+    "explanation": "ちくいち： từng việc một, từng điểm một, không bỏ sót (báo cáo, kiểm tra, ghi lại)\nC. Tình hình hiện trường, tôi nhận báo cáo từng chút một từ người phụ trách.\n(1→日々の Nỗ lực nhiều năm cuối cùng được đền đáp, anh ấy đỗ kỳ thi; 2→一晩中 Mê trò chơi mới nên anh ấy chơi suốt đến sáng; 4→次々と Bão làm kính cửa sổ vỡ hàng loạt nên dọn dẹp rất vất vả)"
+  },
+  {
+    "wordId": "f4d107ad-f7bb-49ff-93b0-bd63003d6ab5",
+    "type": "m4",
+    "stem": "一切",
+    "options": [
+      "彼は借金の話には<u>一切</u>触れず、ただ黙って笑っていた。",
+      "試験まで時間がなかったが、<u>一切</u>準備したので落ち着いて受けられた。",
+      "この店のラーメンは<u>一切</u>おいしくて、遠くから食べに来る客も多い。",
+      "山頂からの景色は、疲れを<u>一切</u>忘れさせてくれるほど美しかった。"
+    ],
+    "answer": 1,
+    "explanation": "いっさい： hoàn toàn, tuyệt nhiên (đi với phủ định: hoàn toàn không…)\nA. Anh ấy tuyệt nhiên không nhắc đến chuyện nợ nần, chỉ im lặng mỉm cười.\n(2→一通り tuy ít thời gian nhưng anh ấy đã chuẩn bị đại khái đủ phần nên thi rất bình tĩnh; 3→格別に ramen của quán này ngon đặc biệt nên nhiều khách từ xa đến ăn; 4→すっかり phong cảnh từ đỉnh núi đẹp đến mức khiến người ta quên sạch mệt mỏi)"
+  },
+  {
+    "wordId": "6b0cffcb-99e1-4916-a74f-1fd0d0bbff96",
+    "type": "m4",
+    "stem": "受動的",
+    "options": [
+      "冷蔵庫の中が<u>受動的</u>に整理されていて、何がどこにあるかすぐ分かる。",
+      "彼女は<u>受動的</u>な人で、会議では誰よりも先に意見を述べる。",
+      "駅前の通りは<u>受動的</u>な混雑で、歩くのも大変だった。",
+      "指示を待つだけの<u>受動的</u>な姿勢では、仕事の幅は広がらない。"
+    ],
+    "answer": 4,
+    "explanation": "じゅどうてき： thụ động, chỉ chờ tác động từ bên ngoài chứ không tự chủ động\nD. Với thái độ thụ động chỉ chờ chỉ thị thì phạm vi công việc sẽ không mở rộng được.\n(1→系統的に sắp xếp có hệ thống; 2→積極的な người chủ động nêu ý kiến trước nhất; 3→ひどい cảnh đông đúc khủng khiếp)"
+  },
+  {
+    "wordId": "06ce9a57-752e-425e-994b-8b4978ebc258",
+    "type": "m4",
+    "stem": "根本的",
+    "options": [
+      "駅の改札を出たら、<u>根本的</u>に右へ曲がると郵便局がある。",
+      "上司の<u>根本的</u>な指示のおかげで、作業がスムーズに進んだ。",
+      "この問題を解決するには、制度を<u>根本的</u>に見直す必要がある。",
+      "風邪が治ったばかりなので、<u>根本的</u>に運動するのは控えている。"
+    ],
+    "answer": 3,
+    "explanation": "こんぽんてき： căn bản, tận gốc rễ, đi vào nền tảng của vấn đề (cách giải quyết, thay đổi, xem xét lại)\nC. Để giải quyết vấn đề này, cần xem xét lại chế độ một cách căn bản.\n(1→すぐ ra khỏi cửa soát vé là rẽ phải ngay; 2→的確な chỉ thị chính xác; 4→激しく vận động mạnh)"
+  },
+  {
+    "wordId": "85336349-fbb9-4cc1-8dfb-09d82e92c7ec",
+    "type": "m4",
+    "stem": "適宜",
+    "options": [
+      "彼の<u>適宜</u>な指示のおかげで、プロジェクトは無事に終わった。",
+      "資料は各自で<u>適宜</u>コピーして、お使いください。",
+      "彼は大事な試合に、<u>適宜</u>遅刻してしまった。",
+      "台風が接近しているため、全社員に<u>適宜</u>帰宅を命じた。"
+    ],
+    "answer": 2,
+    "explanation": "てきぎ： tùy nghi, làm tùy theo tình hình cho thích hợp (trạng từ, đi với hành động tự quyết)\nB. Về tài liệu, mỗi người cứ tùy nghi photo rồi sử dụng.\n(1→適切な Nhờ chỉ thị thích hợp của anh ấy mà dự án kết thúc suôn sẻ; 3→うっかり Anh ấy lỡ đến muộn trong trận đấu quan trọng; 4→一斉に Vì bão đang đến gần nên ra lệnh toàn thể nhân viên về nhà cùng lúc)"
+  }
+]

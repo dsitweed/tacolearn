@@ -1,0 +1,639 @@
+[
+  {
+    "wordId": "e7334127-9660-49b0-a21d-33ad84444264",
+    "type": "m1",
+    "stem": "世界から<u>貧困</u>をなくすための活動に参加している。",
+    "options": [
+      "ひんこん",
+      "ひんしつ",
+      "ひんしゅ",
+      "ひんど"
+    ],
+    "answer": 1,
+    "explanation": "Bần khốn, nghèo túng\nTôi đang tham gia hoạt động xóa đói nghèo trên thế giới."
+  },
+  {
+    "wordId": "13208d70-2afe-485e-99c4-864604c02207",
+    "type": "m1",
+    "stem": "彼は<u>軽快</u>な足取りで坂道を上っていった。",
+    "options": [
+      "けいさい",
+      "けいかい",
+      "けいかく",
+      "けいかん"
+    ],
+    "answer": 2,
+    "explanation": "Nhẹ nhàng, nhanh nhẹn; vui tươi (nhạc)\nAnh ấy bước lên con dốc với những bước chân nhanh nhẹn."
+  },
+  {
+    "wordId": "f7f8a09a-09fe-41b4-8ff8-b1939d8affce",
+    "type": "m1",
+    "stem": "彼の<u>怠慢</u>が原因で、納期に間に合わなかった。",
+    "options": [
+      "たいへん",
+      "たいはん",
+      "たいまん",
+      "たいめん"
+    ],
+    "answer": 3,
+    "explanation": "Lười biếng, tắc trách, chểnh mảng\nVì sự chểnh mảng của anh ta nên đã không kịp hạn giao."
+  },
+  {
+    "wordId": "07a7e7cd-66f6-421a-a028-2f0bbac170c8",
+    "type": "m1",
+    "stem": "黒い猫が前を横切るのは<u>不吉</u>だと信じる人もいる。",
+    "options": [
+      "ふきつ",
+      "ふきゅう",
+      "ふきん",
+      "ふきそく"
+    ],
+    "answer": 1,
+    "explanation": "Điềm gở, chẳng lành\nCũng có người tin rằng mèo đen chạy ngang qua là điềm gở."
+  },
+  {
+    "wordId": "ea0a83c5-3b75-44ef-a8f8-248b656bd051",
+    "type": "m1",
+    "stem": "評論家はその映画を<u>駄作</u>だと切り捨てた。",
+    "options": [
+      "たさく",
+      "かさく",
+      "ふさく",
+      "ださく"
+    ],
+    "answer": 4,
+    "explanation": "Tác phẩm rẻ tiền, đồ bỏ đi\nNhà phê bình gạt phăng bộ phim đó là tác phẩm tồi."
+  },
+  {
+    "wordId": "6952321e-3184-4aff-b9e2-bd305a0f32bc",
+    "type": "m1",
+    "stem": "年度末は<u>多忙</u>を極め、休む暇もない。",
+    "options": [
+      "たほう",
+      "ていぼう",
+      "たいぼう",
+      "たぼう"
+    ],
+    "answer": 4,
+    "explanation": "Rất bận rộn\nCuối năm tài chính cực kỳ bận rộn, không có thời gian nghỉ."
+  },
+  {
+    "wordId": "0b0c0c02-4c54-4f94-95f8-7e30b21fc762",
+    "type": "m1",
+    "stem": "成功しても<u>謙虚</u>な姿勢を忘れない人を尊敬する。",
+    "options": [
+      "けんきょ",
+      "けんこう",
+      "けんぎょう",
+      "げんきょう"
+    ],
+    "answer": 1,
+    "explanation": "Khiêm tốn, khiêm nhường\nTôi kính trọng những người thành công mà vẫn không quên thái độ khiêm nhường."
+  },
+  {
+    "wordId": "2daf2890-8a71-45d4-b7ec-8e501917075e",
+    "type": "m1",
+    "stem": "新しい住所は東京都港区三<u>丁目</u>にある。",
+    "options": [
+      "ちょうめん",
+      "ちょうめい",
+      "ちょうめ",
+      "ちょうみ"
+    ],
+    "answer": 3,
+    "explanation": "Khu phố\nĐịa chỉ mới nằm ở khu 3 quận Minato, Tokyo."
+  },
+  {
+    "wordId": "c39ff2c0-6ab1-413b-9d1e-525d90a8b6af",
+    "type": "m1",
+    "stem": "戦争の<u>残酷</u>さを伝える写真展が開かれた。",
+    "options": [
+      "ざんぎょう",
+      "ざんこく",
+      "さんこう",
+      "ざんがい"
+    ],
+    "answer": 2,
+    "explanation": "Tàn khốc\nMột triển lãm ảnh truyền tải sự tàn khốc của chiến tranh đã được mở."
+  },
+  {
+    "wordId": "253ec747-c511-4d1c-99fd-5ff52c79ca0b",
+    "type": "m1",
+    "stem": "店員は商品を<u>丁寧</u>に包んでくれた。",
+    "options": [
+      "ていねい",
+      "ていねん",
+      "ていめい",
+      "ていけい"
+    ],
+    "answer": 1,
+    "explanation": "Lịch sự, cẩn thận\nNhân viên cửa hàng đã gói hàng cẩn thận cho tôi."
+  },
+  {
+    "wordId": "7014d8e4-b040-4848-82bd-5aff3fcb708d",
+    "type": "m1",
+    "stem": "事故を防ぐため、<u>慎重</u>に作業を進めてください。",
+    "options": [
+      "しんちょく",
+      "しんちょう",
+      "しんじゅう",
+      "しんちょ"
+    ],
+    "answer": 2,
+    "explanation": "Thận trọng\nĐể tránh tai nạn, hãy tiến hành công việc một cách thận trọng."
+  },
+  {
+    "wordId": "15afb59b-3b2c-4aa5-a4a2-ce032f85cceb",
+    "type": "m1",
+    "stem": "赤ちゃんは周りの音に<u>敏感</u>に反応する。",
+    "options": [
+      "びんせん",
+      "びんわん",
+      "びんかん",
+      "びんぼう"
+    ],
+    "answer": 3,
+    "explanation": "Nhạy cảm\nEm bé phản ứng nhạy cảm với âm thanh xung quanh."
+  },
+  {
+    "wordId": "e025bdae-3775-4bec-b79f-2258d06a2a01",
+    "type": "m1",
+    "stem": "彼は人の悩みに<u>冷淡</u>な態度を取りがちだ。",
+    "options": [
+      "れいぼう",
+      "れいたん",
+      "れいてん",
+      "れいせい"
+    ],
+    "answer": 2,
+    "explanation": "Lạnh lùng\nAnh ta hay có thái độ lạnh nhạt trước nỗi phiền muộn của người khác."
+  },
+  {
+    "wordId": "82f65210-8fdd-4485-9027-bbb614582e44",
+    "type": "m1",
+    "stem": "調理場はいつも<u>清潔</u>に保たなければならない。",
+    "options": [
+      "せいげん",
+      "せいかつ",
+      "せいけい",
+      "せいけつ"
+    ],
+    "answer": 4,
+    "explanation": "Sạch sẽ\nBếp phải luôn được giữ sạch sẽ."
+  },
+  {
+    "wordId": "a5dd0b86-3f3a-42d9-b941-1a92d6e55d37",
+    "type": "m1",
+    "stem": "彼は大学を<u>優秀</u>な成績で卒業した。",
+    "options": [
+      "ゆうしょう",
+      "ゆうしゅう",
+      "ゆうじゅう",
+      "ゆうせい"
+    ],
+    "answer": 2,
+    "explanation": "Ưu tú, xuất sắc\nAnh ấy tốt nghiệp đại học với thành tích xuất sắc."
+  },
+  {
+    "wordId": "17cf2acf-a517-4f02-8f9d-b84e36fd81a9",
+    "type": "m1",
+    "stem": "<u>厄介</u>な問題が起きて、解決に時間がかかった。",
+    "options": [
+      "やっかい",
+      "やっきょく",
+      "やかい",
+      "やくわり"
+    ],
+    "answer": 1,
+    "explanation": "Rắc rối\nMột vấn đề rắc rối nảy sinh nên mất thời gian giải quyết."
+  },
+  {
+    "wordId": "df52b594-bffb-42b2-a16e-d10cf10fad71",
+    "type": "m1",
+    "stem": "彼女は<u>真剣</u>な表情で面接官の質問に答えた。",
+    "options": [
+      "しんけい",
+      "しんげん",
+      "しんけん",
+      "しんせん"
+    ],
+    "answer": 3,
+    "explanation": "Nghiêm túc\nCô ấy trả lời câu hỏi của người phỏng vấn với vẻ mặt nghiêm túc."
+  },
+  {
+    "wordId": "d8112935-d6fd-45e1-acc2-7ed7e6a091be",
+    "type": "m1",
+    "stem": "確認せずに発言するのは<u>軽率</u>だった。",
+    "options": [
+      "けいぞく",
+      "けいせつ",
+      "けいそう",
+      "けいそつ"
+    ],
+    "answer": 4,
+    "explanation": "Khinh suất\nPhát ngôn mà không kiểm tra lại là khinh suất."
+  },
+  {
+    "wordId": "b12ec83b-1c5e-4155-bba1-9986e60f5687",
+    "type": "m1",
+    "stem": "子どもの<u>純粋</u>な疑問に、大人は答えに困った。",
+    "options": [
+      "じゅんすい",
+      "じゅんじょ",
+      "じゅんしん",
+      "じゅんしょく"
+    ],
+    "answer": 1,
+    "explanation": "Thuần túy\nNgười lớn lúng túng trước câu hỏi thuần khiết của trẻ con."
+  },
+  {
+    "wordId": "e095d3de-7e9b-4876-b4d8-822274eb9f92",
+    "type": "m1",
+    "stem": "彼は<u>冷酷</u>な顔で部下に解雇を告げた。",
+    "options": [
+      "れいぞう",
+      "れいがい",
+      "れいこく",
+      "れいこん"
+    ],
+    "answer": 3,
+    "explanation": "Tàn nhẫn, lạnh lùng\nAnh ta lạnh lùng tuyên bố sa thải với vẻ mặt tàn nhẫn."
+  },
+  {
+    "wordId": "12f90098-5fb1-4904-8e27-c4dec4be90af",
+    "type": "m1",
+    "stem": "これは日本料理の<u>粋</u>を集めた一品だ。",
+    "options": [
+      "すう",
+      "すえ",
+      "すみ",
+      "すい"
+    ],
+    "answer": 4,
+    "explanation": "Tinh túy, tinh hoa\nĐây là món tập hợp tinh túy của ẩm thực Nhật."
+  },
+  {
+    "wordId": "1dd124ea-c72c-4626-a7a5-45f212e1cbf5",
+    "type": "m1",
+    "stem": "この棚は<u>丈夫</u>な木で作られていて、壊れにくい。",
+    "options": [
+      "じょうふ",
+      "しょうぶ",
+      "じょうほ",
+      "じょうぶ"
+    ],
+    "answer": 4,
+    "explanation": "Chắc, khỏe\nCái kệ này làm từ gỗ chắc nên khó hỏng."
+  },
+  {
+    "wordId": "b2822be3-a6c3-4544-9bde-c28f94b7c11b",
+    "type": "m1",
+    "stem": "祖父は<u>高尚</u>な趣味として能を楽しんでいる。",
+    "options": [
+      "こうじょう",
+      "こうしょ",
+      "こうしょう",
+      "こうせい"
+    ],
+    "answer": 3,
+    "explanation": "Cao thượng, tao nhã\nÔng tôi thưởng thức kịch Nô như một thú vui tao nhã."
+  },
+  {
+    "wordId": "9b86ae1b-e41f-46cb-a88d-629ac2610505",
+    "type": "m1",
+    "stem": "彼は嘘をつく人を<u>軽蔑</u>している。",
+    "options": [
+      "けいべつ",
+      "けいひ",
+      "けいぶ",
+      "けいばつ"
+    ],
+    "answer": 1,
+    "explanation": "Khinh thường\nAnh ấy khinh thường những người nói dối."
+  },
+  {
+    "wordId": "70823075-d59a-4c3e-983a-0ae323caa996",
+    "type": "m1",
+    "stem": "周りの空気に<u>鈍感</u>な人は、場を白けさせることがある。",
+    "options": [
+      "どんてん",
+      "どんよく",
+      "どんかん",
+      "どんぶり"
+    ],
+    "answer": 3,
+    "explanation": "Vô tâm, kém nhạy cảm, chậm nhận biết\nNgười kém nhạy cảm với không khí xung quanh đôi khi làm mất hứng buổi họp."
+  },
+  {
+    "wordId": "a8baa02e-7cfc-40d5-a639-7ea4a76ec59d",
+    "type": "m1",
+    "stem": "お客様に対して<u>誠実</u>に対応することが信頼につながる。",
+    "options": [
+      "せいじょう",
+      "せいじつ",
+      "せいしつ",
+      "せいじ"
+    ],
+    "answer": 2,
+    "explanation": "Thành thực\nĐối xử thành thật với khách hàng sẽ dẫn đến sự tin tưởng."
+  },
+  {
+    "wordId": "e5fb3eca-e191-4856-a3b8-7bda3312041a",
+    "type": "m1",
+    "stem": "この池は<u>淡水</u>魚が多く生息している。",
+    "options": [
+      "たんすい",
+      "たんしん",
+      "たんじょう",
+      "たんじゅん"
+    ],
+    "answer": 1,
+    "explanation": "Nước ngọt\nCái ao này có nhiều loài cá nước ngọt sinh sống."
+  },
+  {
+    "wordId": "383c9ff4-f2ff-435a-afef-3e5c68504691",
+    "type": "m1",
+    "stem": "災害時には<u>迅速</u>な対応が求められる。",
+    "options": [
+      "しんそく",
+      "じんぞう",
+      "じんそく",
+      "じんせい"
+    ],
+    "answer": 3,
+    "explanation": "Nhanh chóng\nKhi có thiên tai, cần có sự ứng phó nhanh chóng."
+  },
+  {
+    "wordId": "d2c852e8-b973-4072-a0c6-ce09bcc3fa65",
+    "type": "m1",
+    "stem": "衝動買いの<u>無駄遣い</u>をやめて、貯金を始めた。",
+    "options": [
+      "かなづかい",
+      "むだづかい",
+      "こづかい",
+      "ことばづかい"
+    ],
+    "answer": 2,
+    "explanation": "Phí tiền, phí công vô ích\nTôi bỏ việc mua sắm bốc đồng lãng phí và bắt đầu tiết kiệm."
+  },
+  {
+    "wordId": "5be65ce5-1097-48d6-8970-db662312bce8",
+    "type": "m1",
+    "stem": "試験に合格できるよう、最後まで<u>頑張る</u>つもりだ。",
+    "options": [
+      "ふんばる",
+      "ひっぱる",
+      "はびこる",
+      "がんばる"
+    ],
+    "answer": 4,
+    "explanation": "Cố gắng\nTôi định cố gắng đến cùng để đỗ kỳ thi."
+  },
+  {
+    "wordId": "462d5f61-5b1a-475c-97f1-ab3e1f2b921e",
+    "type": "m1",
+    "stem": "手を洗わずに食べるのは<u>不潔</u>だと言われた。",
+    "options": [
+      "ふけつ",
+      "ふきつ",
+      "ふけい",
+      "ふそく"
+    ],
+    "answer": 1,
+    "explanation": "Không sạch\nTôi bị bảo rằng ăn mà không rửa tay là mất vệ sinh."
+  },
+  {
+    "wordId": "f4e750a6-e5fe-458b-ae8b-575c35306798",
+    "type": "m1",
+    "stem": "政府は低所得者の税負担を<u>軽減</u>する方針だ。",
+    "options": [
+      "けいけん",
+      "けいこう",
+      "けいげん",
+      "けいかん"
+    ],
+    "answer": 3,
+    "explanation": "Giảm nhẹ\nChính phủ có chủ trương giảm nhẹ gánh nặng thuế cho người thu nhập thấp."
+  },
+  {
+    "wordId": "709f9447-abf5-457e-8e26-3ac1366a6ab9",
+    "type": "m1",
+    "stem": "雨続きで部屋の中まで<u>陰気</u>な雰囲気になった。",
+    "options": [
+      "いんき",
+      "いんしょう",
+      "いんかん",
+      "いんえい"
+    ],
+    "answer": 1,
+    "explanation": "Âm u, u ám, ảm đạm\nMưa liên tục khiến cả trong phòng cũng có bầu không khí ảm đạm."
+  },
+  {
+    "wordId": "2237a45b-85a9-4c9b-8a1e-def7d2fe2e8c",
+    "type": "m1",
+    "stem": "みんなで<u>愉快</u>に語り合い、楽しい夜を過ごした。",
+    "options": [
+      "ゆうかい",
+      "ゆうがい",
+      "ゆうわく",
+      "ゆかい"
+    ],
+    "answer": 4,
+    "explanation": "Vui vẻ, thú vị, vui nhộn\nMọi người trò chuyện vui vẻ và có một buổi tối thú vị."
+  },
+  {
+    "wordId": "7f9c6e8a-8bfc-401b-a8e9-e1554a84c022",
+    "type": "m1",
+    "stem": "報告書は<u>簡潔</u>にまとめるのが基本だ。",
+    "options": [
+      "かんげき",
+      "かんせつ",
+      "かんけつ",
+      "かんけい"
+    ],
+    "answer": 3,
+    "explanation": "Ngắn gọn\nBáo cáo về cơ bản cần được tóm tắt ngắn gọn."
+  },
+  {
+    "wordId": "bc1199ad-a003-489f-9b48-7e69c58a2103",
+    "type": "m1",
+    "stem": "朝礼で長く立っていて<u>貧血</u>を起こした。",
+    "options": [
+      "ひんぱん",
+      "ひんしつ",
+      "ひんしゅ",
+      "ひんけつ"
+    ],
+    "answer": 4,
+    "explanation": "Thiếu máu\nĐứng lâu trong buổi chào cờ buổi sáng nên tôi bị thiếu máu."
+  },
+  {
+    "wordId": "46bab4ca-e682-4dc9-a912-60c882982dea",
+    "type": "m1",
+    "stem": "彼は賞を取っても<u>謙遜</u>して、自分の力ではないと語った。",
+    "options": [
+      "げんそん",
+      "けんぞく",
+      "けんさく",
+      "けんそん"
+    ],
+    "answer": 4,
+    "explanation": "Khiêm tốn\nDù nhận giải, anh ấy vẫn khiêm tốn nói rằng đó không phải nhờ sức mình."
+  },
+  {
+    "wordId": "c6f289d3-ccd1-4664-84e3-e1f07076a856",
+    "type": "m1",
+    "stem": "彼は<u>勇敢</u>に火の中へ飛び込み、子どもを救い出した。",
+    "options": [
+      "ゆうかん",
+      "ゆうかい",
+      "ゆうこう",
+      "ゆうだい"
+    ],
+    "answer": 1,
+    "explanation": "Dũng cảm\nAnh ấy dũng cảm lao vào đám lửa và cứu đứa trẻ ra."
+  },
+  {
+    "wordId": "70f951d9-7105-4998-98ad-d406502bdbd3",
+    "type": "m1",
+    "stem": "学生時代は<u>貧乏</u>で、毎日同じものを食べていた。",
+    "options": [
+      "びんせん",
+      "びんわん",
+      "びんぼう",
+      "びんかん"
+    ],
+    "answer": 3,
+    "explanation": "Nghèo\nThời sinh viên tôi nghèo nên ngày nào cũng ăn cùng một món."
+  },
+  {
+    "wordId": "5e8cd2e1-c386-4201-aada-7b755dd6e338",
+    "type": "m1",
+    "stem": "この町の公共施設は<u>貧弱</u>で、改善が必要だ。",
+    "options": [
+      "ひんぱん",
+      "ひんじゃく",
+      "ひんど",
+      "ひんしつ"
+    ],
+    "answer": 2,
+    "explanation": "Yếu ớt, gầy gò; nghèo nàn, sơ sài\nCơ sở công cộng của thị trấn này nghèo nàn, cần được cải thiện."
+  },
+  {
+    "wordId": "cbd0d06a-b450-4276-aae1-714c92495339",
+    "type": "m1",
+    "stem": "急がなければ時間が<u>無駄</u>になってしまう。",
+    "options": [
+      "むだ",
+      "むり",
+      "むし",
+      "むら"
+    ],
+    "answer": 1,
+    "explanation": "Lãng phí, phung phí\nNếu không nhanh lên thì thời gian sẽ bị lãng phí."
+  },
+  {
+    "wordId": "395d0c7d-c7c6-4079-b88e-34433102620b",
+    "type": "m1",
+    "stem": "この金庫は<u>頑丈</u>に作られていて、簡単には開かない。",
+    "options": [
+      "がんじつ",
+      "がんしょ",
+      "がんじょう",
+      "かんじょう"
+    ],
+    "answer": 3,
+    "explanation": "Vững chắc\nChiếc két sắt này được làm vững chắc nên không dễ mở."
+  },
+  {
+    "wordId": "67c4a657-605c-49c5-808e-17c689f4edb9",
+    "type": "m1",
+    "stem": "今回は計画を見直すという<u>賢明</u>な判断を下した。",
+    "options": [
+      "げんめい",
+      "けんめい",
+      "けんかい",
+      "けんやく"
+    ],
+    "answer": 2,
+    "explanation": "Khôn ngoan\nLần này đã đưa ra phán đoán khôn ngoan là xem lại kế hoạch."
+  },
+  {
+    "wordId": "b6956100-8f75-47f6-ab65-7ffc291b607e",
+    "type": "m1",
+    "stem": "多少遅れても<u>大丈夫</u>ですから、慌てないでください。",
+    "options": [
+      "だいじょうぶ",
+      "だいぶぶん",
+      "だいがくぶ",
+      "だいじんぶつ"
+    ],
+    "answer": 1,
+    "explanation": "Không sao, ổn\nCó chậm một chút cũng không sao, nên xin đừng vội."
+  },
+  {
+    "wordId": "8907491c-dda0-44ad-adea-c7c2d0015ee5",
+    "type": "m1",
+    "stem": "祖父は<u>頑固</u>で、一度決めたことは変えない。",
+    "options": [
+      "げんこう",
+      "がんこ",
+      "かんこう",
+      "がんぐ"
+    ],
+    "answer": 2,
+    "explanation": "Cứng đầu, bảo thủ\nÔng tôi rất cứng đầu, đã quyết điều gì là không đổi."
+  },
+  {
+    "wordId": "6ae166b6-8f66-49e7-8628-7ddbce5e0e26",
+    "type": "m1",
+    "stem": "料理人は切れ味の良い<u>包丁</u>を丁寧に研いだ。",
+    "options": [
+      "ほうこう",
+      "ほうてい",
+      "ほうじょう",
+      "ほうちょう"
+    ],
+    "answer": 4,
+    "explanation": "Dao\nĐầu bếp cẩn thận mài con dao sắc bén."
+  },
+  {
+    "wordId": "44e9cb30-37ae-4332-abf8-3172233bdd57",
+    "type": "m1",
+    "stem": "変化の激しい時代には<u>柔軟</u>な発想が欠かせない。",
+    "options": [
+      "じゅうだん",
+      "じゅうなん",
+      "じゅうたん",
+      "じゅうてん"
+    ],
+    "answer": 2,
+    "explanation": "Linh hoạt\nTrong thời đại biến động mạnh, tư duy linh hoạt là không thể thiếu."
+  },
+  {
+    "wordId": "c94f4724-af5d-4c99-9940-296c3be35c42",
+    "type": "m1",
+    "stem": "上司は部下の失敗に対して<u>寛容</u>な態度を示した。",
+    "options": [
+      "かいよう",
+      "かんよう",
+      "かんゆう",
+      "かんしょう"
+    ],
+    "answer": 2,
+    "explanation": "Khoan dung\nCấp trên tỏ thái độ khoan dung trước thất bại của cấp dưới."
+  },
+  {
+    "wordId": "2e02f587-f163-4930-a8b1-81fc24ce98d2",
+    "type": "m1",
+    "stem": "彼女は<u>大胆</u>な発想で新しい商品を生み出した。",
+    "options": [
+      "だいたい",
+      "だいがく",
+      "だんたい",
+      "だいたん"
+    ],
+    "answer": 4,
+    "explanation": "Táo bạo\nCô ấy tạo ra sản phẩm mới bằng ý tưởng táo bạo."
+  }
+]

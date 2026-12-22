@@ -1,0 +1,522 @@
+[
+  {
+    "wordId": "1baf5a0b-a700-49d8-b93d-f08342c1f2bf",
+    "type": "m1",
+    "stem": "経営陣は業務の効率化を<u>図る</u>ため、組織を再編した。",
+    "options": [
+      "はかる",
+      "はまる",
+      "ひかる",
+      "たかる"
+    ],
+    "answer": 1,
+    "explanation": "Tìm cách, mưu tính, nhằm đạt\nBan lãnh đạo đã tái cơ cấu tổ chức nhằm tìm cách nâng cao hiệu quả công việc."
+  },
+  {
+    "wordId": "010b62a5-0680-40fc-bedc-84fcda66cb43",
+    "type": "m1",
+    "stem": "この山道は、冬になると人通りが<u>絶える</u>。",
+    "options": [
+      "たれる",
+      "たえる",
+      "たべる",
+      "たてる"
+    ],
+    "answer": 2,
+    "explanation": "Dứt, tuyệt, hết hẳn\nCon đường núi này vào mùa đông thì người qua lại vắng bặt."
+  },
+  {
+    "wordId": "29a103e5-2850-4ae3-be31-6fb2b62ef667",
+    "type": "m1",
+    "stem": "自らの言動を<u>省みる</u>ことなく、他人ばかり責めてはいけない。",
+    "options": [
+      "こころみる",
+      "かいまみる",
+      "かえりみる",
+      "あらためる"
+    ],
+    "answer": 3,
+    "explanation": "Tự nhìn lại mình, tự kiểm điểm, phản tỉnh\nKhông nên chỉ trách người khác mà không tự nhìn lại lời nói và hành vi của mình."
+  },
+  {
+    "wordId": "0d59cd19-615a-49c3-93b1-5ac760b37688",
+    "type": "m1",
+    "stem": "床の間に季節の花を<u>生ける</u>のが祖母の日課だ。",
+    "options": [
+      "うける",
+      "いける",
+      "おける",
+      "いじける"
+    ],
+    "answer": 2,
+    "explanation": "Cắm (hoa), tồn tại, sống\nCắm hoa theo mùa trong hốc tường là việc thường ngày của bà tôi."
+  },
+  {
+    "wordId": "ca701ad5-67bf-49a8-a61a-549b13376d6c",
+    "type": "m1",
+    "stem": "バーゲン会場には開店前から大勢の客が<u>群がる</u>。",
+    "options": [
+      "ひろがる",
+      "むらがる",
+      "つながる",
+      "あがる"
+    ],
+    "answer": 2,
+    "explanation": "Tập hợp lại, kết thành đàn\nTừ trước giờ mở cửa, rất đông khách đã tụ tập tại hội trường giảm giá."
+  },
+  {
+    "wordId": "6ecaffb4-fecd-409c-936b-6211ac9602ca",
+    "type": "m1",
+    "stem": "反対の理由として、彼はコストの問題を<u>挙げる</u>に違いない。",
+    "options": [
+      "かかげる",
+      "ひろげる",
+      "さげる",
+      "あげる"
+    ],
+    "answer": 4,
+    "explanation": "Đưa ra, nêu (ví dụ); giơ (tay); tổ chức (lễ)\nChắc chắn anh ấy sẽ nêu vấn đề chi phí làm lý do phản đối."
+  },
+  {
+    "wordId": "08c66412-034a-483c-891f-21c4222af679",
+    "type": "m1",
+    "stem": "新商品の販売戦略をじっくり<u>練る</u>ことが成功の鍵だ。",
+    "options": [
+      "ぬる",
+      "ねる",
+      "なる",
+      "のる"
+    ],
+    "answer": 2,
+    "explanation": "Trau chuốt, hoạch định, nhào trộn\nHoạch định kỹ chiến lược bán hàng cho sản phẩm mới là chìa khóa thành công."
+  },
+  {
+    "wordId": "4536cf2f-e4f8-4dcc-beda-4b5503ce83cd",
+    "type": "m1",
+    "stem": "専門家は痛みを<u>和らげる</u>ための新しい方法を紹介した。",
+    "options": [
+      "なごませる",
+      "やわらげる",
+      "ひろげる",
+      "ふせげる"
+    ],
+    "answer": 2,
+    "explanation": "Làm nguôi, làm dịu đi\nChuyên gia đã giới thiệu một phương pháp mới để làm dịu cơn đau."
+  },
+  {
+    "wordId": "96a14a87-88ee-4969-b1fe-a9c25f272243",
+    "type": "m1",
+    "stem": "校長先生は卒業生一人ひとりに卒業証書を<u>授ける</u>。",
+    "options": [
+      "たすける",
+      "さずける",
+      "あずける",
+      "つける"
+    ],
+    "answer": 2,
+    "explanation": "Ban, tặng, trao tặng\nHiệu trưởng trao bằng tốt nghiệp cho từng học sinh ra trường."
+  },
+  {
+    "wordId": "dce791be-3394-44f4-99b0-0498716014b7",
+    "type": "m1",
+    "stem": "<u>老いる</u>ことを恐れず、自分らしく生きたいと語った。",
+    "options": [
+      "おいる",
+      "くいる",
+      "しいる",
+      "むくいる"
+    ],
+    "answer": 1,
+    "explanation": "Lão, già\nBà nói muốn sống đúng là mình mà không sợ già đi."
+  },
+  {
+    "wordId": "65129441-c535-4d64-ae33-0e9692b429ca",
+    "type": "m1",
+    "stem": "ボランティアを<u>募る</u>ポスターが駅の掲示板に貼られている。",
+    "options": [
+      "つくる",
+      "つもる",
+      "こもる",
+      "つのる"
+    ],
+    "answer": 4,
+    "explanation": "Tuyển mộ, quyên góp; (cảm xúc) ngày càng tăng\nÁp phích tuyển tình nguyện viên được dán trên bảng thông báo ở nhà ga."
+  },
+  {
+    "wordId": "1329dedd-6d36-4227-a561-00b246e1821c",
+    "type": "m1",
+    "stem": "その研究は、世界的な賞に<u>値する</u>画期的な成果だと評価された。",
+    "options": [
+      "あいする",
+      "かんする",
+      "ほっする",
+      "あたいする"
+    ],
+    "answer": 4,
+    "explanation": "Xứng đáng, đáng (được)\nNghiên cứu đó được đánh giá là thành quả mang tính đột phá, xứng đáng với giải thưởng thế giới."
+  },
+  {
+    "wordId": "6bffa024-ff44-4a33-a9a4-3773f3196f0a",
+    "type": "m1",
+    "stem": "猛勉強の末、念願の志望校に<u>受かる</u>ことができた。",
+    "options": [
+      "うかる",
+      "ひかる",
+      "はかる",
+      "つかる"
+    ],
+    "answer": 1,
+    "explanation": "Thi đỗ, vượt qua\nSau thời gian học cật lực, tôi đã đỗ vào ngôi trường mong ước."
+  },
+  {
+    "wordId": "b19906ff-d2f4-4b19-bc5c-b5e1879f9023",
+    "type": "m1",
+    "stem": "部下に長時間の残業を<u>強いる</u>上司は、厳しく批判された。",
+    "options": [
+      "くいる",
+      "しいる",
+      "おいる",
+      "もちいる"
+    ],
+    "answer": 2,
+    "explanation": "Ép buộc, cưỡng ép\nVị cấp trên ép cấp dưới làm thêm giờ dài bị chỉ trích gay gắt."
+  },
+  {
+    "wordId": "0963e23c-4d34-48f0-b2b0-fa8b139b1f80",
+    "type": "m1",
+    "stem": "夜が<u>更ける</u>につれ、通りの人影もまばらになった。",
+    "options": [
+      "ふれる",
+      "ふせる",
+      "ふくれる",
+      "ふける"
+    ],
+    "answer": 4,
+    "explanation": "Về khuya\nĐêm càng về khuya, bóng người trên phố càng thưa thớt."
+  },
+  {
+    "wordId": "cc75b728-c3ca-4197-84e7-0ad80e7d2748",
+    "type": "m1",
+    "stem": "その発言は次第に政治的な色合いを<u>帯びる</u>ようになった。",
+    "options": [
+      "あびる",
+      "おびる",
+      "のびる",
+      "ほろびる"
+    ],
+    "answer": 2,
+    "explanation": "Mang, nhuốm (màu sắc/tính chất); đeo\nPhát ngôn đó dần dần mang sắc thái chính trị."
+  },
+  {
+    "wordId": "25c9d888-4b99-46ec-8d7a-b75403d3e4ef",
+    "type": "m1",
+    "stem": "彼の努力は才能に<u>勝る</u>ものがあると誰もが認めている。",
+    "options": [
+      "まざる",
+      "まさる",
+      "まわる",
+      "すぐる"
+    ],
+    "answer": 2,
+    "explanation": "Hơn được\nAi cũng thừa nhận nỗ lực của anh ấy có phần vượt trội hơn cả tài năng."
+  },
+  {
+    "wordId": "b0f0a67f-9f08-4c27-b101-91e24adb8618",
+    "type": "m1",
+    "stem": "二本の道が<u>交わる</u>地点に、小さな交番がある。",
+    "options": [
+      "まわる",
+      "かわる",
+      "まざる",
+      "まじわる"
+    ],
+    "answer": 4,
+    "explanation": "Giao nhau, cắt nhau, lẫn\nTại điểm hai con đường giao nhau có một đồn cảnh sát nhỏ."
+  },
+  {
+    "wordId": "99147246-7587-4eb1-b185-28ebdba28870",
+    "type": "m1",
+    "stem": "自分の過ちを<u>恥じる</u>気持ちがあれば、人は必ず成長できる。",
+    "options": [
+      "ねじる",
+      "よじる",
+      "もじる",
+      "はじる"
+    ],
+    "answer": 4,
+    "explanation": "Ngượng ngùng, cảm thấy xấu hổ\nNếu biết xấu hổ về lỗi lầm của mình thì con người nhất định sẽ trưởng thành."
+  },
+  {
+    "wordId": "e9c5c0c1-2a68-428d-b074-eeb8f3479a42",
+    "type": "m1",
+    "stem": "法律は、労働時間の上限を<u>定める</u>ものでなければならない。",
+    "options": [
+      "ためる",
+      "きめる",
+      "せめる",
+      "さだめる"
+    ],
+    "answer": 4,
+    "explanation": "Định ra\nLuật pháp phải là thứ quy định giới hạn tối đa của thời gian lao động."
+  },
+  {
+    "wordId": "9e75e83c-bf14-41e6-afca-8787dc8a6db6",
+    "type": "m1",
+    "stem": "春が<u>訪れる</u>と、公園には多くの家族連れが集まる。",
+    "options": [
+      "たずねる",
+      "おとろえる",
+      "おとずれる",
+      "たとえる"
+    ],
+    "answer": 3,
+    "explanation": "Thăm, đến\nKhi mùa xuân đến, nhiều gia đình tụ tập ở công viên."
+  },
+  {
+    "wordId": "1fb2d488-00d1-4cd8-8863-16131a3d7681",
+    "type": "m1",
+    "stem": "熟練の職人は機械を自在に<u>操る</u>ことができる。",
+    "options": [
+      "あやまる",
+      "あつまる",
+      "あやつる",
+      "あやかる"
+    ],
+    "answer": 3,
+    "explanation": "Thao tác, vận hành, điều khiển\nNgười thợ lành nghề có thể vận hành máy móc một cách tự do."
+  },
+  {
+    "wordId": "7ba34c6c-170d-465c-be98-715e4d9c60b6",
+    "type": "m1",
+    "stem": "新しい治療法を<u>試みる</u>医師が、少しずつ増えている。",
+    "options": [
+      "かえりみる",
+      "かいまみる",
+      "あらためる",
+      "こころみる"
+    ],
+    "answer": 4,
+    "explanation": "Thử\nSố bác sĩ thử áp dụng phương pháp điều trị mới đang tăng dần."
+  },
+  {
+    "wordId": "f60c04d0-95ef-4025-942d-5335f3118ae8",
+    "type": "m1",
+    "stem": "この会社は社員の自主性を<u>重んじる</u>社風で知られている。",
+    "options": [
+      "おもんじる",
+      "あんじる",
+      "ほうじる",
+      "めいじる"
+    ],
+    "answer": 1,
+    "explanation": "Coi trọng, xem trọng, tôn trọng\nCông ty này nổi tiếng với văn hóa coi trọng tính tự chủ của nhân viên."
+  },
+  {
+    "wordId": "6c6df166-cc3c-43ed-b1d0-472190d32e47",
+    "type": "m1",
+    "stem": "決勝戦で惜しくも強豪チームに<u>敗れる</u>結果となった。",
+    "options": [
+      "やぶる",
+      "やぶれる",
+      "あばれる",
+      "よごれる"
+    ],
+    "answer": 2,
+    "explanation": "Bị đánh bại\nKết quả là ở trận chung kết, họ tiếc nuối thua đội mạnh."
+  },
+  {
+    "wordId": "98d70152-b1a8-428a-99d3-2ec7e73c8ee4",
+    "type": "m1",
+    "stem": "市は高齢者向けの相談窓口を新たに<u>設ける</u>方針を発表した。",
+    "options": [
+      "ひらける",
+      "あずける",
+      "もうける",
+      "つける"
+    ],
+    "answer": 3,
+    "explanation": "Lập ra\nThành phố công bố phương châm lập thêm quầy tư vấn dành cho người cao tuổi."
+  },
+  {
+    "wordId": "eb58c16d-c4d1-49ec-93a5-f01851418358",
+    "type": "m1",
+    "stem": "彼は駅前に小さな店を<u>構える</u>ことを夢見ている。",
+    "options": [
+      "かぞえる",
+      "かかえる",
+      "かなえる",
+      "かまえる"
+    ],
+    "answer": 4,
+    "explanation": "Thủ thế, cầm sẵn (tư thế); dựng (nhà), mở (cửa hàng)\nAnh ấy mơ ước mở một cửa hàng nhỏ trước nhà ga."
+  },
+  {
+    "wordId": "4e526032-acd1-4364-a00e-319bbe901434",
+    "type": "m1",
+    "stem": "細かい雨に<u>煙る</u>街並みを、窓からぼんやりと眺めていた。",
+    "options": [
+      "くもる",
+      "けずる",
+      "けむる",
+      "こもる"
+    ],
+    "answer": 3,
+    "explanation": "Bốc khói, mù khói; mờ mịt (mưa, sương)\nTôi thẫn thờ ngắm phố xá mờ mịt trong mưa phùn qua khung cửa sổ."
+  },
+  {
+    "wordId": "2a85e733-6fb5-4dbb-a430-65d19650e4f6",
+    "type": "m1",
+    "stem": "台風の影響で、電車のダイヤが大きく<u>乱れる</u>恐れがある。",
+    "options": [
+      "みだれる",
+      "たれる",
+      "あばれる",
+      "くずれる"
+    ],
+    "answer": 1,
+    "explanation": "Bị xáo trộn, rối loạn, rối bời\nDo ảnh hưởng của bão, có nguy cơ lịch tàu bị xáo trộn lớn."
+  },
+  {
+    "wordId": "3e9585df-c1e0-498a-b1b8-cab3d5c58819",
+    "type": "m1",
+    "stem": "彼は十人の隊員を<u>率いる</u>リーダーとして遠征に参加した。",
+    "options": [
+      "もちいる",
+      "むくいる",
+      "ひきいる",
+      "くいる"
+    ],
+    "answer": 3,
+    "explanation": "Dẫn dắt\nAnh ấy tham gia cuộc thám hiểm với tư cách thủ lĩnh dẫn dắt mười đội viên."
+  },
+  {
+    "wordId": "b369ec05-d5cf-47f3-8bf7-aa95fdefe5c2",
+    "type": "m1",
+    "stem": "古い狐が美しい女性に<u>化ける</u>という昔話を読んだ。",
+    "options": [
+      "かける",
+      "はける",
+      "ばける",
+      "ばれる"
+    ],
+    "answer": 3,
+    "explanation": "Hóa thành\nTôi đã đọc truyện cổ kể về con cáo già hóa thành người phụ nữ xinh đẹp."
+  },
+  {
+    "wordId": "6ec381d6-a15b-4be3-b98e-e9654524f067",
+    "type": "m1",
+    "stem": "彼女は静かに別れを<u>告げる</u>と、部屋を出て行った。",
+    "options": [
+      "つげる",
+      "ひろげる",
+      "はげる",
+      "まげる"
+    ],
+    "answer": 1,
+    "explanation": "Báo, thông báo, nói (lời từ biệt)\nCô ấy lặng lẽ nói lời từ biệt rồi rời khỏi phòng."
+  },
+  {
+    "wordId": "e2cb038a-b5ae-456b-8a2a-5ee05b89ea6a",
+    "type": "m1",
+    "stem": "湿気で木の板が<u>反る</u>のを防ぐため、倉庫の換気を徹底した。",
+    "options": [
+      "そる",
+      "かる",
+      "はる",
+      "さる"
+    ],
+    "answer": 1,
+    "explanation": "Cong, vênh; ưỡn (người) ra sau\nĐể ngăn tấm ván gỗ bị cong vênh vì độ ẩm, họ đã thông gió kho hàng triệt để."
+  },
+  {
+    "wordId": "98126356-f38d-4a18-ac34-f7d2706e6e01",
+    "type": "m1",
+    "stem": "長い旅の末、彼はついに力尽きて<u>果てる</u>寸前だった。",
+    "options": [
+      "かてる",
+      "はれる",
+      "はてる",
+      "はげる"
+    ],
+    "answer": 3,
+    "explanation": "Cùng tận, hoàn tất\nSau chuyến đi dài, anh ấy cuối cùng đã kiệt sức đến mức sắp gục ngã."
+  },
+  {
+    "wordId": "878f6a6e-a41f-4dcb-b126-cd91bf1cc387",
+    "type": "m1",
+    "stem": "苦労が多かったせいか、彼は年齢より<u>老ける</u>のが早い。",
+    "options": [
+      "ふける",
+      "ふれる",
+      "ふせる",
+      "ふやける"
+    ],
+    "answer": 1,
+    "explanation": "Già, lão\nCó lẽ vì vất vả nhiều nên anh ấy già nhanh hơn tuổi."
+  },
+  {
+    "wordId": "9b4f5c45-4715-47a1-a3c7-d75791c6858f",
+    "type": "m1",
+    "stem": "操作を<u>誤る</u>と、データがすべて消えてしまう恐れがある。",
+    "options": [
+      "あやつる",
+      "あつまる",
+      "あばれる",
+      "あやまる"
+    ],
+    "answer": 4,
+    "explanation": "Sai, nhầm, mắc lỗi\nNếu thao tác sai, có nguy cơ toàn bộ dữ liệu bị xóa mất."
+  },
+  {
+    "wordId": "0ab8bd7f-6819-4158-8d07-589ef46a6f65",
+    "type": "m1",
+    "stem": "十年の歳月を<u>経る</u>うちに、町の様子はすっかり変わった。",
+    "options": [
+      "へる",
+      "ける",
+      "くる",
+      "える"
+    ],
+    "answer": 1,
+    "explanation": "Trải qua\nTrải qua mười năm, diện mạo của thị trấn đã thay đổi hoàn toàn."
+  },
+  {
+    "wordId": "e03ccbf1-ac57-4482-8ce9-17f7b733e661",
+    "type": "m1",
+    "stem": "山頂から、雪を頂いた山々が<u>連なる</u>様子が一望できた。",
+    "options": [
+      "つながる",
+      "つとまる",
+      "つらなる",
+      "わたる"
+    ],
+    "answer": 3,
+    "explanation": "Chạy dài, xếp thành hàng dài (~ dãy núi)\nTừ đỉnh núi có thể nhìn bao quát cảnh những dãy núi phủ tuyết nối dài."
+  },
+  {
+    "wordId": "c9101179-47c6-4571-bdce-e4e116146695",
+    "type": "m1",
+    "stem": "先代の社長に長年<u>仕える</u>忠実な秘書が、最後まで支えた。",
+    "options": [
+      "つかえる",
+      "つたえる",
+      "つとめる",
+      "ささえる"
+    ],
+    "answer": 1,
+    "explanation": "Phụng sự\nNgười thư ký trung thành phụng sự lâu năm cho vị giám đốc tiền nhiệm đã hỗ trợ đến phút cuối."
+  },
+  {
+    "wordId": "caaefb50-c4fd-4258-a31a-f8ba8e4991fb",
+    "type": "m1",
+    "stem": "夕日を浴びて赤く<u>映える</u>紅葉が、観光客を魅了した。",
+    "options": [
+      "はれる",
+      "はげる",
+      "はえる",
+      "はなれる"
+    ],
+    "answer": 3,
+    "explanation": "Rực rỡ, nổi bật lên (dưới ánh sáng)\nLá đỏ rực rỡ dưới nắng chiều đã làm say lòng du khách."
+  }
+]

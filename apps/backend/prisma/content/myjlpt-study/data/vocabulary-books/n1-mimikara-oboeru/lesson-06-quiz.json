@@ -1,0 +1,977 @@
+[
+  {
+    "wordId": "33743dd3-5aa8-414a-8833-30a15021d997",
+    "type": "m2",
+    "stem": "屋根に太陽光（　　）を取り付けたところ、毎月の電気代が大幅に下がった。",
+    "options": [
+      "タイル",
+      "パネル",
+      "レンズ",
+      "フレーム"
+    ],
+    "answer": 2,
+    "explanation": "Sau khi lắp tấm pin năng lượng mặt trời lên mái nhà, tiền điện hằng tháng giảm hẳn.\n  A. タイル： gạch men ốp lát\n  B. パネル： tấm, bảng phẳng lắp ghép (太陽光パネル: tấm pin mặt trời) ✅\n  C. レンズ： thấu kính, ống kính\n  D. フレーム： khung, gọng (kính, tranh)"
+  },
+  {
+    "wordId": "740775ce-ff1e-420f-8423-e65fe02d1e4f",
+    "type": "m2",
+    "stem": "私は卵に（　　）があるので、ケーキやマヨネーズが食べられない。",
+    "options": [
+      "アレルギー",
+      "ショック",
+      "ストレス",
+      "ウイルス"
+    ],
+    "answer": 1,
+    "explanation": "Tôi bị dị ứng trứng nên không ăn được bánh kem hay sốt mayonnaise.\n  A. アレルギー： dị ứng (với thức ăn, phấn hoa…) ✅\n  B. ショック： cú sốc, chấn động\n  C. ストレス： căng thẳng, áp lực\n  D. ウイルス： virus"
+  },
+  {
+    "wordId": "a450fff5-03e8-415d-9435-bbc4e75ac512",
+    "type": "m2",
+    "stem": "彼女は十六歳のときに歌手として（　　）し、たちまち人気者になった。",
+    "options": [
+      "リタイア",
+      "デビュー",
+      "リハーサル",
+      "エントリー"
+    ],
+    "answer": 2,
+    "explanation": "Cô ấy ra mắt với tư cách ca sĩ năm mười sáu tuổi và nhanh chóng trở nên nổi tiếng.\n  A. リタイア： giải nghệ, nghỉ hưu, bỏ cuộc\n  B. デビュー： ra mắt, xuất hiện lần đầu trước công chúng ✅\n  C. リハーサル： buổi tập dượt trước khi diễn\n  D. エントリー： đăng ký tham gia (cuộc thi)"
+  },
+  {
+    "wordId": "9c01a04d-5e80-4078-aa1a-d00656319111",
+    "type": "m2",
+    "stem": "この大学は、世界の大学ランキングで初めて上位に（　　）された。",
+    "options": [
+      "カウント",
+      "ノミネート",
+      "セレクト",
+      "ランク"
+    ],
+    "answer": 4,
+    "explanation": "Trường đại học này lần đầu được xếp vào nhóm đầu trong bảng xếp hạng đại học thế giới.\n  A. カウント： đếm, tính vào\n  B. ノミネート： đề cử (vào danh sách ứng viên giải thưởng)\n  C. セレクト： chọn lựa\n  D. ランク： xếp hạng, xếp vào thứ bậc ✅"
+  },
+  {
+    "wordId": "9bf6f7b6-62df-4474-92ce-0224b983ffbc",
+    "type": "m2",
+    "stem": "脂肪分が少なく栄養のバランスもよい和食は、（　　）な食事として海外でも人気がある。",
+    "options": [
+      "フレッシュ",
+      "ヘルシー",
+      "マイルド",
+      "リッチ"
+    ],
+    "answer": 2,
+    "explanation": "Món Nhật ít chất béo, cân bằng dinh dưỡng nên được ưa chuộng cả ở nước ngoài như một bữa ăn tốt cho sức khỏe.\n  A. フレッシュ： tươi, mới (nguyên liệu, rau quả, cảm giác)\n  B. ヘルシー： tốt cho sức khỏe (món ăn, lối sống) ✅\n  C. マイルド： dịu, êm, không gắt (vị, mùi, tính cách)\n  D. リッチ： giàu có; (món ăn) đậm đà, béo ngậy"
+  },
+  {
+    "wordId": "ba69c87a-5780-4fca-ac69-036fb038a863",
+    "type": "m2",
+    "stem": "祖母から教わった煮物の（　　）を、忘れないようにノートに書き留めておいた。",
+    "options": [
+      "メニュー",
+      "カタログ",
+      "マニュアル",
+      "レシピ"
+    ],
+    "answer": 4,
+    "explanation": "Tôi đã ghi lại vào sổ công thức món kho mà bà dạy để khỏi quên.\n  A. メニュー： thực đơn, danh sách món của quán\n  B. カタログ： catalogue, sách giới thiệu sản phẩm\n  C. マニュアル： sách hướng dẫn sử dụng, quy trình làm việc\n  D. レシピ： công thức nấu ăn (nguyên liệu, cách làm một món) ✅"
+  },
+  {
+    "wordId": "c3137407-9813-44b8-b938-88ca4c54ca17",
+    "type": "m2",
+    "stem": "大学3年の夏休みに、IT企業の（　　）に参加して、実際の業務を体験した。",
+    "options": [
+      "オリエンテーション",
+      "インターンシップ",
+      "キャンペーン",
+      "リクルート"
+    ],
+    "answer": 2,
+    "explanation": "Kỳ nghỉ hè năm ba đại học, tôi tham gia chương trình thực tập của một công ty IT và được trải nghiệm công việc thực tế.\n  A. オリエンテーション： buổi định hướng, giới thiệu ban đầu\n  B. インターンシップ： chương trình thực tập tại doanh nghiệp ✅\n  C. キャンペーン： chiến dịch (quảng cáo, khuyến mãi, vận động)\n  D. リクルート： tuyển dụng; hoạt động tìm việc"
+  },
+  {
+    "wordId": "72f6d2fc-4544-4353-a669-21114e277063",
+    "type": "m2",
+    "stem": "視聴率が低迷して広告を出す（　　）がつかず、その番組は半年で打ち切られた。",
+    "options": [
+      "パートナー",
+      "スポンサー",
+      "スタッフ",
+      "オーナー"
+    ],
+    "answer": 2,
+    "explanation": "Tỷ suất người xem thấp, không có nhà tài trợ nào chịu đặt quảng cáo nên chương trình bị dừng sau nửa năm.\n  A. パートナー： đối tác, bạn đời\n  B. スポンサー： nhà tài trợ (bỏ tiền quảng cáo, tài trợ chương trình, sự kiện) ✅\n  C. スタッフ： nhân viên, ê kíp làm việc\n  D. オーナー： chủ sở hữu (cửa hàng, công ty)"
+  },
+  {
+    "wordId": "dbbedab7-e8c9-4e11-9ec9-9ed95fbe06c7",
+    "type": "m2",
+    "stem": "クリスマスが近づき、デパートのショーウインドーには華やかな商品が（　　）されている。",
+    "options": [
+      "ディスプレイ",
+      "デザイン",
+      "プリント",
+      "リフォーム"
+    ],
+    "answer": 1,
+    "explanation": "Giáng sinh đến gần, trong tủ kính của trung tâm thương mại hàng hóa lộng lẫy được bày ra.\n  A. ディスプレイ： trưng bày, bày biện hàng hóa cho đẹp mắt ✅\n  B. デザイン： thiết kế (kiểu dáng sản phẩm)\n  C. プリント： in (lên giấy, vải)\n  D. リフォーム： sửa sang, cải tạo nhà cửa"
+  },
+  {
+    "wordId": "ebe1e52b-a473-4129-8c84-9c4687e06f76",
+    "type": "m2",
+    "stem": "好きなバンドの（　　）に初めて行ったら、生の演奏の迫力に圧倒された。",
+    "options": [
+      "ライブ",
+      "ドラマ",
+      "レコード",
+      "ラジオ"
+    ],
+    "answer": 1,
+    "explanation": "Lần đầu đi xem buổi diễn trực tiếp của ban nhạc mình thích, tôi bị choáng ngợp trước uy lực của tiếng nhạc sống.\n  A. ライブ： buổi biểu diễn trực tiếp, nhạc sống ✅\n  B. ドラマ： phim truyền hình\n  C. レコード： đĩa hát, bản thu âm\n  D. ラジオ： đài phát thanh"
+  },
+  {
+    "wordId": "e11820dd-e911-4f03-8e16-7c65f1c4ec14",
+    "type": "m2",
+    "stem": "相手が田中太郎さんなら「T.T.」というように、名前の（　　）を刺しゅうしたハンカチを贈るのが人気だ。",
+    "options": [
+      "サイン",
+      "ロゴ",
+      "イニシャル",
+      "スペル"
+    ],
+    "answer": 3,
+    "explanation": "Nếu người nhận là anh Tanaka Taro thì thêu chữ cái đầu của tên như \"T.T.\" lên khăn tay rồi tặng, kiểu quà này đang được ưa chuộng.\n  A. サイン： chữ ký (tự tay ký tên)\n  B. ロゴ： logo, biểu trưng của công ty, nhãn hàng\n  C. イニシャル： chữ cái đầu của họ tên ✅\n  D. スペル： cách đánh vần, cách viết bằng chữ cái"
+  },
+  {
+    "wordId": "91e31a53-b08d-4628-b813-5eee5f6c86c7",
+    "type": "m2",
+    "stem": "出張の際は、いつも駅前のビジネスホテルの（　　）ルームを予約している。",
+    "options": [
+      "シングル",
+      "ソロ",
+      "ワンマン",
+      "ユニット"
+    ],
+    "answer": 1,
+    "explanation": "Mỗi lần đi công tác, tôi luôn đặt phòng đơn ở khách sạn thương gia trước ga.\n  A. シングル： đơn, dành cho một người (シングルルーム: phòng đơn) ✅\n  B. ソロ： đơn ca, độc tấu, làm một mình\n  C. ワンマン： độc đoán; xe buýt một người lái\n  D. ユニット： đơn vị, cụm (ユニットバス: phòng tắm lắp ghép)"
+  },
+  {
+    "wordId": "875a77b5-1e1d-4436-9d63-3ec464677a97",
+    "type": "m2",
+    "stem": "就職活動の一環として、企業が開く面接対策の（　　）に参加した。",
+    "options": [
+      "セミナー",
+      "シンポジウム",
+      "コンテスト",
+      "リハーサル"
+    ],
+    "answer": 1,
+    "explanation": "Trong quá trình tìm việc, tôi đã tham gia buổi hội thảo luyện phỏng vấn do doanh nghiệp tổ chức.\n  A. セミナー： buổi hội thảo, lớp học ngắn về một chủ đề thực dụng ✅\n  B. シンポジウム： hội thảo chuyên đề, nhiều chuyên gia cùng phát biểu, thảo luận\n  C. コンテスト： cuộc thi\n  D. リハーサル： buổi tổng duyệt, diễn tập trước buổi chính"
+  },
+  {
+    "wordId": "45dc40df-fdd9-4188-b342-772865a521b4",
+    "type": "m2",
+    "stem": "旅行会社の（　　）ツアーを利用すれば、航空券もホテルも一度に手配できる。",
+    "options": [
+      "セット",
+      "ケース",
+      "パック",
+      "コース"
+    ],
+    "answer": 3,
+    "explanation": "Nếu dùng tour trọn gói của công ty du lịch thì có thể đặt cả vé máy bay lẫn khách sạn một lần.\n  A. セット： bộ, combo (đồ ăn, đồ dùng)\n  B. ケース： hộp đựng; trường hợp\n  C. パック： trọn gói (パックツアー: tour trọn gói); gói, hộp ✅\n  D. コース： lộ trình, khóa học, suất món"
+  },
+  {
+    "wordId": "9d7105d1-1b1f-46b1-8266-3375613ae9eb",
+    "type": "m2",
+    "stem": "この試合に勝てたのは、個人の力ではなく、選手たちの（　　）がよかったからだ。",
+    "options": [
+      "フットワーク",
+      "ネットワーク",
+      "チームワーク",
+      "フレームワーク"
+    ],
+    "answer": 3,
+    "explanation": "Thắng được trận này không phải nhờ sức cá nhân mà vì các cầu thủ phối hợp ăn ý với nhau.\n  A. フットワーク： bộ pháp, sự nhanh nhẹn (của từng người)\n  B. ネットワーク： mạng lưới (máy tính, quan hệ)\n  C. チームワーク： tinh thần đồng đội, sự phối hợp nhóm ✅\n  D. フレームワーク： khung, cấu trúc nền (lý thuyết, hệ thống)"
+  },
+  {
+    "wordId": "3476eed2-e9f8-4e4b-a062-a9293398e9c0",
+    "type": "m2",
+    "stem": "人気アニメの映画公開に合わせて、キャラクター（　　）が次々と発売された。",
+    "options": [
+      "ブランド",
+      "メーカー",
+      "グッズ",
+      "スポンサー"
+    ],
+    "answer": 3,
+    "explanation": "Nhân dịp bộ phim hoạt hình nổi tiếng ra rạp, hàng loạt món đồ in hình nhân vật được tung ra bán.\n  A. ブランド： nhãn hiệu, thương hiệu\n  B. メーカー： hãng sản xuất\n  C. グッズ： vật phẩm, món đồ (đồ lưu niệm, đồ dùng theo chủ đề) ✅\n  D. スポンサー： nhà tài trợ"
+  },
+  {
+    "wordId": "a6587125-7019-4585-a6d8-163d04beedd5",
+    "type": "m3",
+    "stem": "田中さんは、周りがどんなに急いでいても、いつも<u>マイペース</u>だ。",
+    "options": [
+      "仕事がとても速い",
+      "何事にも落ち着きがない",
+      "細かいことに気を配る",
+      "周りに流されない"
+    ],
+    "answer": 4,
+    "explanation": "Dù xung quanh có vội đến đâu, anh Tanaka lúc nào cũng giữ nhịp riêng của mình.\nマイペース ≒ 周りに流されない（まわりにながされない） = làm theo nhịp độ của riêng mình, không bị người khác cuốn theo.\n  A. しごとがとてもはやい： làm việc rất nhanh\n  B. なにごとにもおちつきがない： việc gì cũng hấp tấp, không điềm tĩnh\n  C. こまかいことにきをくばる： để ý đến từng chi tiết nhỏ, chu đáo\n  D. まわりにながされない： không bị người xung quanh cuốn theo ✅"
+  },
+  {
+    "wordId": "76db86b5-e302-47dc-a03f-d62ddb7078a6",
+    "type": "m3",
+    "stem": "兄は<u>アウトドア派</u>で、週末はたいてい山か海に出かけている。",
+    "options": [
+      "家で過ごすのが好きな人",
+      "屋外で過ごすのが好きな人",
+      "旅行するのが好きな人",
+      "運動するのが得意な人"
+    ],
+    "answer": 2,
+    "explanation": "Anh trai tôi thuộc tuýp thích hoạt động ngoài trời, cuối tuần thường đi núi hoặc đi biển.\nアウトドア派（は） ≒ 屋外で過ごすのが好きな人（おくがいですごすのがすきなひと） = người thích hoạt động ngoài trời.\n  A. いえですごすのがすきなひと： người thích ở nhà\n  B. おくがいですごすのがすきなひと： người thích ở ngoài trời ✅\n  C. りょこうするのがすきなひと： người thích đi du lịch\n  D. うんどうするのがとくいなひと： người giỏi thể thao"
+  },
+  {
+    "wordId": "12b43b29-571d-4835-8747-86c72a653dba",
+    "type": "m3",
+    "stem": "これはこの地方で最も<u>ポピュラーな</u>料理の一つだ。",
+    "options": [
+      "昔から伝わっている",
+      "広く親しまれている",
+      "値段が手ごろな",
+      "見た目が華やかな"
+    ],
+    "answer": 2,
+    "explanation": "Đây là một trong những món ăn phổ biến nhất ở vùng này.\nポピュラーな ≒ 広く親しまれている（ひろくしたしまれている） = phổ biến, được nhiều người biết và ưa chuộng.\n  A. むかしからつたわっている： được truyền lại từ xưa, lâu đời\n  B. ひろくしたしまれている： được nhiều người yêu thích, quen thuộc rộng rãi ✅\n  C. ねだんがてごろな： giá cả phải chăng\n  D. みためがはなやかな： vẻ ngoài rực rỡ, bắt mắt"
+  },
+  {
+    "wordId": "f8a54be6-ce32-4351-9731-1cf0e80d15e1",
+    "type": "m3",
+    "stem": "兄は大学を卒業してから、ずっと<u>フリーター</u>をしている。",
+    "options": [
+      "正社員にならずアルバイトで生活する人",
+      "自分で会社を経営する人",
+      "仕事を探そうとしない人",
+      "会社に属さず専門技術で仕事を請け負う人"
+    ],
+    "answer": 1,
+    "explanation": "Từ khi tốt nghiệp đại học, anh tôi cứ sống bằng việc làm thêm suốt.\nフリーター ≒ 正社員にならずアルバイトで生活する人（せいしゃいんにならずアルバイトでせいかつするひと） = người không vào biên chế, sống bằng việc làm thêm.\n  A. せいしゃいんにならずアルバイトでせいかつするひと： người không làm nhân viên chính thức, sống bằng việc làm thêm ✅\n  B. じぶんでかいしゃをけいえいするひと： người tự kinh doanh, điều hành công ty\n  C. しごとをさがそうとしないひと： người không chịu đi tìm việc\n  D. かいしゃにぞくさずせんもんぎじゅつでしごとをうけおうひと： người làm tự do, nhận việc bằng chuyên môn"
+  },
+  {
+    "wordId": "3b773f41-a24f-4298-b300-083242f21452",
+    "type": "m3",
+    "stem": "講演会のチラシには、講師の簡単な<u>プロフィール</u>が載っている。",
+    "options": [
+      "写真",
+      "連絡先",
+      "感想",
+      "経歴"
+    ],
+    "answer": 4,
+    "explanation": "Trên tờ rơi của buổi diễn thuyết có in sơ lược tiểu sử của diễn giả.\nプロフィール ≒ 経歴（けいれき） = lý lịch, quá trình học tập và làm việc.\n  A. しゃしん： ảnh chụp\n  B. れんらくさき： địa chỉ liên lạc\n  C. かんそう： cảm tưởng\n  D. けいれき： lý lịch, quá trình học tập, làm việc ✅"
+  },
+  {
+    "wordId": "6b852445-c71f-4255-bf5b-790dc88b38fc",
+    "type": "m3",
+    "stem": "来週のゼミで発表する内容の<u>レジュメ</u>を作っておいてください。",
+    "options": [
+      "要約した資料",
+      "詳しい原稿",
+      "参考文献の一覧",
+      "発表の日程"
+    ],
+    "answer": 1,
+    "explanation": "Hãy làm sẵn bản tóm tắt nội dung em sẽ trình bày ở buổi seminar tuần sau.\nレジュメ ≒ 要約した資料（ようやくしたしりょう） = tài liệu tóm tắt nội dung chính.\n  A. ようやくしたしりょう： tài liệu tóm tắt ✅\n  B. くわしいげんこう： bản thảo chi tiết\n  C. さんこうぶんけんのいちらん： danh mục tài liệu tham khảo\n  D. はっぴょうのにってい： lịch trình buổi thuyết trình"
+  },
+  {
+    "wordId": "ec6982ab-7cff-44bb-93ad-60cf0e19050c",
+    "type": "m3",
+    "stem": "駅前の広場では、週末になるとさまざまな<u>イベント</u>が開かれる。",
+    "options": [
+      "催し物",
+      "会合",
+      "屋台",
+      "行列"
+    ],
+    "answer": 1,
+    "explanation": "Ở quảng trường trước ga, cứ cuối tuần là có đủ loại sự kiện được tổ chức.\nイベント ≒ 催し物（もよおしもの） = sự kiện, chương trình tổ chức cho mọi người tham gia.\n  A. もよおしもの： sự kiện, chương trình biểu diễn, hội chợ ✅\n  B. かいごう： cuộc họp mặt, buổi gặp gỡ bàn bạc\n  C. やたい： quầy hàng rong, xe bán đồ ăn\n  D. ぎょうれつ： hàng người xếp hàng"
+  },
+  {
+    "wordId": "583dcb07-2d0b-4030-a355-7aa66dabf850",
+    "type": "m4",
+    "stem": "リスト",
+    "options": [
+      "人気のラーメン屋の前には、開店前から長い<u>リスト</u>ができていた。",
+      "会議の<u>リスト</u>を短くまとめて、上司にメールで送った。",
+      "参加者の<u>リスト</u>を作り、名前の横に連絡先を書き込んだ。",
+      "料理の<u>リスト</u>どおりに作ったら、初めてでもおいしくできた。"
+    ],
+    "answer": 3,
+    "explanation": "リスト： danh sách, bảng liệt kê (tên người, mặt hàng, việc cần làm)\nC. Tôi lập danh sách người tham gia, ghi số liên lạc bên cạnh tên từng người.\n(1→行列 trước quán ramen nổi tiếng đã có hàng dài người xếp hàng từ trước giờ mở cửa; 2→議事録 tóm tắt biên bản cuộc họp rồi gửi mail cho cấp trên; 4→レシピ làm đúng theo công thức nên lần đầu cũng ngon)"
+  },
+  {
+    "wordId": "3f510c5e-93a4-4fa8-9ec5-4bc9682ea75f",
+    "type": "m4",
+    "stem": "ボリューム",
+    "options": [
+      "会議の<u>ボリューム</u>が長すぎて、途中で集中力が切れてしまった。",
+      "この店のランチは<u>ボリューム</u>があるうえに安いので、学生に人気だ。",
+      "新しい冷蔵庫は<u>ボリューム</u>が重くて、二人がかりでも運べなかった。",
+      "昨夜の地震は<u>ボリューム</u>が大きく、棚の物がたくさん落ちた。"
+    ],
+    "answer": 2,
+    "explanation": "ボリューム： âm lượng; (món ăn) lượng nhiều, đầy đặn; (tóc) độ phồng\nB. Bữa trưa quán này vừa nhiều vừa rẻ nên được sinh viên ưa chuộng.\n(1→時間 cuộc họp kéo dài quá nên giữa chừng hết tập trung; 3→重量 tủ lạnh mới nặng quá, hai người khiêng cũng không nổi; 4→揺れ trận động đất tối qua rung mạnh, đồ trên kệ rơi nhiều)"
+  },
+  {
+    "wordId": "355e4149-31c6-4d2e-9e7d-85871c3195f8",
+    "type": "m4",
+    "stem": "ブランド",
+    "options": [
+      "書類の右上に、会社の<u>ブランド</u>を押してから提出してください。",
+      "彼は営業成績が良く、社内でも<u>ブランド</u>社員として期待されている。",
+      "この地域の牛肉は、今では全国に知られる<u>ブランド</u>になった。",
+      "育児で長い<u>ブランド</u>があったので、仕事の勘を取り戻すのに苦労した。"
+    ],
+    "answer": 3,
+    "explanation": "ブランド： nhãn hiệu, thương hiệu có tiếng (hàng hiệu, nông sản, sản phẩm địa phương)\nC. Thịt bò của vùng này nay đã trở thành thương hiệu nổi tiếng khắp cả nước.\n(1→社印 đóng dấu công ty vào góc giấy tờ; 2→エリート nhân viên ưu tú được kỳ vọng; 4→ブランク khoảng thời gian nghỉ việc dài)"
+  },
+  {
+    "wordId": "060d6d2b-847a-419a-b150-d7f1ae6f75dc",
+    "type": "m4",
+    "stem": "ミステリー",
+    "options": [
+      "古代の文明がなぜ突然消えたのかは、今も大きな<u>ミステリー</u>だ。",
+      "試験に落ちたのは、勉強をさぼった自分の<u>ミステリー</u>だと思う。",
+      "彼は人前で話すのが<u>ミステリー</u>で、会議ではいつも黙っている。",
+      "長い間未解決だった事件が、警察の地道な<u>ミステリー</u>によって解決した。"
+    ],
+    "answer": 1,
+    "explanation": "ミステリー： điều bí ẩn, khó giải thích; truyện, phim trinh thám\nA. Vì sao nền văn minh cổ đại đột ngột biến mất đến nay vẫn là một bí ẩn lớn.\n(2→責任 trượt là lỗi của chính mình; 3→苦手 anh ấy ngại nói trước đám đông; 4→捜査 điều tra bền bỉ của cảnh sát)"
+  },
+  {
+    "wordId": "0d5cdb8a-fe18-49e9-9a76-a0918727ff68",
+    "type": "m4",
+    "stem": "パレード",
+    "options": [
+      "新しいビルの屋上からは、町の<u>パレード</u>が一望できる。",
+      "彼はいつも同じ自慢話を<u>パレード</u>するので、みんな聞き飽きている。",
+      "会議では、まず議題の<u>パレード</u>を決めてから話し合いを始めた。",
+      "五輪で活躍した選手たちが、銀座の通りを<u>パレード</u>した。"
+    ],
+    "answer": 4,
+    "explanation": "パレード： diễu hành (đoàn người, xe đi thành hàng qua phố trong lễ hội, mừng chiến thắng)\nD. Các vận động viên thi đấu xuất sắc ở Olympic đã diễu hành trên phố Ginza.\n(1→景色 ngắm toàn cảnh thị trấn từ sân thượng; 2→繰り返す lặp đi lặp lại chuyện khoe khoang; 3→順番 quyết định thứ tự các vấn đề)"
+  },
+  {
+    "wordId": "fdb33759-5f74-4795-8415-e298912ab38e",
+    "type": "m4",
+    "stem": "リストラ",
+    "options": [
+      "古い家を<u>リストラ</u>して、新しい台所と浴室をつけた。",
+      "試合に負けたチームは、作戦を<u>リストラ</u>して次の試合に臨む。",
+      "パソコンの調子が悪いので、一度電源を切って<u>リストラ</u>してみた。",
+      "業績悪化のため、会社は大規模な<u>リストラ</u>に踏み切った。"
+    ],
+    "answer": 4,
+    "explanation": "リストラ： tái cơ cấu doanh nghiệp, thực tế thường chỉ việc cắt giảm nhân sự\nD. Vì kết quả kinh doanh xấu đi, công ty đã quyết định cắt giảm nhân sự quy mô lớn.\n(1→リフォーム sửa sang lại nhà cũ, làm bếp và phòng tắm mới; 2→練り直して đội thua trận sẽ vạch lại chiến thuật cho trận sau; 3→再起動 máy tính trục trặc nên tắt nguồn rồi khởi động lại)"
+  },
+  {
+    "wordId": "35473ae0-acd2-47d4-a4d0-66c13afde670",
+    "type": "m4",
+    "stem": "フィクション",
+    "options": [
+      "彼は新しい職場に<u>フィクション</u>できず、半年で辞めてしまった。",
+      "機械の<u>フィクション</u>を調べたら、部品が一つ外れていた。",
+      "小説の事件は<u>フィクション</u>だが、舞台の町は実在する。",
+      "彼女はいつも<u>フィクション</u>な服装で、周りの目を引いている。"
+    ],
+    "answer": 3,
+    "explanation": "フィクション： hư cấu, chuyện tưởng tượng (tiểu thuyết, phim không dựa trên sự thật)\nC. Vụ án trong tiểu thuyết là hư cấu, nhưng thị trấn làm bối cảnh thì có thật.\n(1→なじむ không hòa nhập được nơi làm việc mới; 2→故障 kiểm tra chỗ hỏng của máy; 4→派手 cách ăn mặc lòe loẹt)"
+  },
+  {
+    "wordId": "82573061-3a3a-4320-93c1-8255d25c6466",
+    "type": "m4",
+    "stem": "ボイコット",
+    "options": [
+      "消費者団体は、有害物質を使った企業の製品の<u>ボイコット</u>を呼びかけた。",
+      "体調が悪かったので、今日の授業は<u>ボイコット</u>して家で休んだ。",
+      "台風の影響で、明日の飛行機はすべて<u>ボイコット</u>になった。",
+      "ゴールキーパーが相手の強いシュートを<u>ボイコット</u>して、ゴールを守った。"
+    ],
+    "answer": 1,
+    "explanation": "ボイコット： tẩy chay, tập thể không mua, không tham gia để phản đối (sản phẩm, sự kiện, giờ học)\nA. Hội người tiêu dùng kêu gọi tẩy chay sản phẩm của công ty dùng chất độc hại.\n(2→欠席 vì không khỏe nên nghỉ học hôm nay ở nhà; 3→欠航 do bão, toàn bộ chuyến bay ngày mai bị hủy; 4→防いで thủ môn cản cú sút mạnh của đối phương, giữ sạch lưới)"
+  },
+  {
+    "wordId": "64570b4f-6a0a-456f-bf52-983b3e064ea4",
+    "type": "m4",
+    "stem": "スパイス",
+    "options": [
+      "このカレーは十種類以上の<u>スパイス</u>を使って、香り高く仕上げている。",
+      "サラダに、油と酢を混ぜて作った<u>スパイス</u>をかけて食べた。",
+      "焼く前に、肉を甘辛い<u>スパイス</u>に一晩漬け込んでおいた。",
+      "このスープは<u>スパイス</u>が足りないので、塩をもう少し入れよう。"
+    ],
+    "answer": 1,
+    "explanation": "スパイス： gia vị dạng hạt, bột, vỏ cây tạo mùi thơm, vị cay (tiêu, quế, nghệ…)\nA. Món cà ri này dùng hơn mười loại gia vị nên thơm nức.\n(2→ドレッシング rưới nước sốt trộn dầu và giấm lên salad; 3→たれ ướp thịt trong nước sốt mặn ngọt qua đêm; 4→塩気 súp này nhạt muối nên cho thêm chút muối)"
+  },
+  {
+    "wordId": "8f9f8901-9174-470d-b6fd-8c5658d3a1d8",
+    "type": "m4",
+    "stem": "キャンペーン",
+    "options": [
+      "町では、交通事故を減らすための安全<u>キャンペーン</u>が行われている。",
+      "彼はこの夏、友人と山で一週間<u>キャンペーン</u>をして過ごした。",
+      "社長が交代して、会社の経営<u>キャンペーン</u>が大きく変わった。",
+      "選挙に勝った彼は、四月から市長の<u>キャンペーン</u>に就くことになった。"
+    ],
+    "answer": 1,
+    "explanation": "キャンペーン： chiến dịch (tuyên truyền, vận động, quảng bá bán hàng)\nA. Thị trấn đang triển khai chiến dịch an toàn nhằm giảm tai nạn giao thông.\n(2→キャンプ cắm trại trên núi một tuần; 3→方針 phương châm kinh doanh thay đổi; 4→座 ngồi vào ghế thị trưởng)"
+  },
+  {
+    "wordId": "313d815a-9e7c-4355-ac8f-15d13c89b57d",
+    "type": "m4",
+    "stem": "トライする",
+    "options": [
+      "新しい靴が足に合うかどうか、店で<u>トライして</u>から買った。",
+      "料理の味を<u>トライして</u>みたら、少し塩辛かった。",
+      "彼は会議中、ずっと眠気に<u>トライして</u>いた。",
+      "失敗を恐れずに、何度でも<u>トライする</u>ことが大切だ。"
+    ],
+    "answer": 4,
+    "explanation": "トライする： thử làm (việc mình chưa làm, việc khó), thử sức\nD. Điều quan trọng là không sợ thất bại, thử đi thử lại bao nhiêu lần cũng được.\n(1→試し履きして đi thử giày ở cửa hàng xem có vừa không rồi mới mua; 2→味見して nếm thử món ăn thì thấy hơi mặn; 3→耐えて suốt cuộc họp anh ấy cố chịu cơn buồn ngủ)"
+  },
+  {
+    "wordId": "0d9c1240-4601-41fb-824e-4f3680695648",
+    "type": "m4",
+    "stem": "シンポジウム",
+    "options": [
+      "祖父の<u>シンポジウム</u>には親戚が大勢集まり、皆で冥福を祈った。",
+      "環境問題をテーマに、各国の専門家を招いた<u>シンポジウム</u>が開かれた。",
+      "駅前の<u>シンポジウム</u>では、毎週日曜に野菜の朝市が開かれている。",
+      "優勝した選手は、試合後の<u>シンポジウム</u>で記者の質問に答えた。"
+    ],
+    "answer": 2,
+    "explanation": "シンポジウム： hội thảo chuyên đề, nhiều chuyên gia lần lượt phát biểu rồi thảo luận trước khán giả\nB. Một hội thảo chuyên đề về vấn đề môi trường đã được tổ chức, mời các chuyên gia nhiều nước đến dự.\n(1→葬儀 đám tang ông có đông họ hàng đến, mọi người cùng cầu nguyện cho ông; 3→広場 ở quảng trường trước ga chủ nhật nào cũng có chợ rau sáng; 4→記者会見 tuyển thủ vô địch trả lời phóng viên trong buổi họp báo sau trận)"
+  },
+  {
+    "wordId": "322fcda1-2eae-4af6-b528-ea002ce61fd6",
+    "type": "m4",
+    "stem": "チャレンジする",
+    "options": [
+      "前回は予選で負けたが、来年もう一度この大会に<u>チャレンジする</u>つもりだ。",
+      "部下の意見に<u>チャレンジして</u>、会議で強く反対した。",
+      "試験に合格するために、毎晩遅くまで<u>チャレンジして</u>いる。",
+      "隣の席の男が大声で<u>チャレンジして</u>きたが、相手にしなかった。"
+    ],
+    "answer": 1,
+    "explanation": "チャレンジする： thử sức, dấn thân vào việc khó (kỳ thi, giải đấu, kỷ lục, món ăn mới)\nA. Lần trước thua ở vòng loại, nhưng sang năm tôi định thử sức với giải này một lần nữa.\n(2→異議を唱えて phản bác ý kiến cấp dưới, phản đối gay gắt trong cuộc họp; 3→勉強して ngày nào cũng học tới khuya để đỗ kỳ thi; 4→絡んで gã ngồi bên to tiếng gây sự nhưng tôi mặc kệ)"
+  },
+  {
+    "wordId": "81b77b39-9624-4395-8104-9559431a8f66",
+    "type": "m4",
+    "stem": "ファン",
+    "options": [
+      "部屋が暑いので、<u>ファン</u>を大きく開けて空気を入れ替えた。",
+      "子どもの頃からこの球団の<u>ファン</u>で、毎年応援に行く。",
+      "彼は話に<u>ファン</u>があって、一緒にいると本当に楽しい。",
+      "新製品の発表会には、大勢の報道<u>ファン</u>が詰めかけた。"
+    ],
+    "answer": 2,
+    "explanation": "ファン： người hâm mộ (thể thao, nghệ sĩ, tác phẩm)\nB. Từ nhỏ tôi đã là fan của đội bóng chày này, năm nào cũng đi cổ vũ.\n(1→窓 mở toang cửa sổ cho thoáng khí; 3→ユーモア nói chuyện có duyên, hài hước; 4→陣 đông đảo phóng viên kéo đến (報道陣))"
+  },
+  {
+    "wordId": "4d87b49e-0b4a-4b2b-88af-5e81b3dc9e8f",
+    "type": "m4",
+    "stem": "スリル",
+    "options": [
+      "正座で長時間座っていたら、足が<u>スリル</u>して立てなくなった。",
+      "新しい商品は<u>スリル</u>な価格なので、学生にも人気がある。",
+      "この布は表面が<u>スリル</u>していて、肌触りがとてもいい。",
+      "綱渡りのような<u>スリル</u>を求めて、彼は岩登りを始めた。"
+    ],
+    "answer": 4,
+    "explanation": "スリル： cảm giác hồi hộp, thót tim, cảm giác mạnh (khi gặp nguy hiểm, tốc độ, mạo hiểm)\nD. Tìm kiếm cảm giác hồi hộp như đi trên dây, anh ấy bắt đầu leo núi đá.\n(1→しびれる chân bị tê; 2→手頃 giá cả phải chăng; 3→すべすべ bề mặt vải trơn mịn)"
+  },
+  {
+    "wordId": "12b43b29-571d-4835-8747-86c72a653dba",
+    "type": "m2",
+    "stem": "今では誰もが楽しむ（　　）なスポーツになったが、20年前は知る人の少ない競技だった。",
+    "options": [
+      "ポピュラー",
+      "ユニーク",
+      "レギュラー",
+      "ナチュラル"
+    ],
+    "answer": 1,
+    "explanation": "Giờ đây nó đã thành môn thể thao phổ biến ai cũng chơi, nhưng 20 năm trước đó là môn ít người biết đến.\n  A. ポピュラー： phổ biến, được nhiều người biết và yêu thích ✅\n  B. ユニーク： độc đáo, khác người\n  C. レギュラー： chính thức, thường lệ (thành viên chính thức, kích cỡ thường)\n  D. ナチュラル： tự nhiên, không gượng ép"
+  },
+  {
+    "wordId": "3f510c5e-93a4-4fa8-9ec5-4bc9682ea75f",
+    "type": "m2",
+    "stem": "隣の部屋で子どもが寝ているので、テレビの（　　）を少し下げてください。",
+    "options": [
+      "ボリューム",
+      "トーン",
+      "レベル",
+      "ペース"
+    ],
+    "answer": 1,
+    "explanation": "Phòng bên cạnh bọn trẻ đang ngủ nên anh vặn nhỏ âm lượng tivi xuống một chút nhé.\n  A. ボリューム： âm lượng; khối lượng, lượng nhiều ✅\n  B. トーン： tông (giọng nói, màu sắc)\n  C. レベル： mức độ, trình độ\n  D. ペース： nhịp độ, tốc độ (đi, làm việc)"
+  },
+  {
+    "wordId": "a687e9b2-6edd-4cf3-9e5f-b93fbf5ee288",
+    "type": "m2",
+    "stem": "日曜日に公園で開かれる（　　）で、着なくなった服や子どものおもちゃを売った。",
+    "options": [
+      "スーパーマーケット",
+      "ショッピングモール",
+      "フリーマーケット",
+      "ディスカウントショップ"
+    ],
+    "answer": 3,
+    "explanation": "Tôi đã bán quần áo không mặc nữa và đồ chơi của con ở phiên chợ đồ cũ tổ chức tại công viên vào chủ nhật.\n  A. スーパーマーケット： siêu thị\n  B. ショッピングモール： trung tâm mua sắm\n  C. フリーマーケット： chợ đồ cũ ngoài trời, ai cũng có thể bày bán ✅\n  D. ディスカウントショップ： cửa hàng giảm giá"
+  },
+  {
+    "wordId": "4d87b49e-0b4a-4b2b-88af-5e81b3dc9e8f",
+    "type": "m2",
+    "stem": "ジェットコースターは、急降下するときの（　　）がたまらない。",
+    "options": [
+      "スリル",
+      "ホラー",
+      "サスペンス",
+      "ミステリー"
+    ],
+    "answer": 1,
+    "explanation": "Tàu lượn siêu tốc thì cái cảm giác hồi hộp lúc lao dốc xuống là tuyệt nhất.\n  A. スリル： cảm giác hồi hộp, gay cấn, cảm giác mạnh ✅\n  B. ホラー： kinh dị (thể loại phim, truyện)\n  C. サスペンス： truyện, phim ly kỳ giật gân (thể loại)\n  D. ミステリー： bí ẩn; truyện trinh thám"
+  },
+  {
+    "wordId": "6b852445-c71f-4255-bf5b-790dc88b38fc",
+    "type": "m2",
+    "stem": "発表者は、話の要点をA4一枚の（　　）にまとめて参加者に配った。",
+    "options": [
+      "アンケート",
+      "レシート",
+      "レジュメ",
+      "カルテ"
+    ],
+    "answer": 3,
+    "explanation": "Người thuyết trình tóm tắt các ý chính vào một bản tóm tắt khổ A4 rồi phát cho người tham dự.\n  A. アンケート： phiếu khảo sát, phiếu thăm dò\n  B. レシート： hóa đơn, biên lai mua hàng\n  C. レジュメ： bản tóm tắt nội dung (bài phát biểu, buổi học) ✅\n  D. カルテ： bệnh án, hồ sơ khám bệnh"
+  },
+  {
+    "wordId": "364e2b85-fc6e-402f-beeb-cfa09d202b8d",
+    "type": "m2",
+    "stem": "夫婦で泊まるので、二人で寝られる大きなベッドが一つある（　　）ルームを予約した。",
+    "options": [
+      "シングル",
+      "ツイン",
+      "ペア",
+      "ダブル"
+    ],
+    "answer": 4,
+    "explanation": "Vì hai vợ chồng cùng ở nên tôi đã đặt phòng đôi có một chiếc giường lớn đủ cho hai người ngủ.\n  A. シングル： đơn, dành cho một người\n  B. ツイン： phòng hai giường đơn\n  C. ペア： cặp, đôi (người, đồ vật đi cặp)\n  D. ダブル： đôi, một giường lớn cho hai người (ダブルルーム) ✅"
+  },
+  {
+    "wordId": "82573061-3a3a-4320-93c1-8255d25c6466",
+    "type": "m2",
+    "stem": "その国の人権問題に抗議して、いくつかの国が五輪の開会式を（　　）した。",
+    "options": [
+      "リタイア",
+      "ストライキ",
+      "ブロック",
+      "ボイコット"
+    ],
+    "answer": 4,
+    "explanation": "Để phản đối vấn đề nhân quyền của nước đó, một số quốc gia đã tẩy chay lễ khai mạc Olympic.\n  A. リタイア： bỏ cuộc giữa chừng; nghỉ hưu\n  B. ストライキ： đình công (người lao động ngừng làm việc)\n  C. ブロック： chặn, ngăn (đường, đòn tấn công)\n  D. ボイコット： tẩy chay, tập thể từ chối tham gia hoặc mua để phản đối ✅"
+  },
+  {
+    "wordId": "29372a01-ec69-4ac6-8b78-4bfc9bd5d656",
+    "type": "m2",
+    "stem": "大学3年になったら、指導教授の（　　）に入って卒業論文の準備を始める。",
+    "options": [
+      "サークル",
+      "ゼミ",
+      "コース",
+      "クラブ"
+    ],
+    "answer": 2,
+    "explanation": "Lên năm ba đại học, tôi sẽ vào nhóm nghiên cứu của giáo sư hướng dẫn và bắt đầu chuẩn bị luận văn tốt nghiệp.\n  A. サークル： câu lạc bộ sinh viên (hoạt động sở thích)\n  B. ゼミ： lớp seminar, nhóm nghiên cứu nhỏ do một giáo sư phụ trách ✅\n  C. コース： khóa học, chương trình; lộ trình\n  D. クラブ： câu lạc bộ (thể thao, văn nghệ)"
+  },
+  {
+    "wordId": "355e4149-31c6-4d2e-9e7d-85871c3195f8",
+    "type": "m2",
+    "stem": "彼女は高級（　　）のバッグばかり持っているが、実はほとんどが中古品だそうだ。",
+    "options": [
+      "ブランド",
+      "ラベル",
+      "マーク",
+      "タイトル"
+    ],
+    "answer": 1,
+    "explanation": "Cô ấy toàn xách túi hàng hiệu cao cấp, nhưng nghe nói thật ra hầu hết là đồ cũ.\n  A. ブランド： nhãn hiệu, thương hiệu (高級ブランド: hàng hiệu cao cấp) ✅\n  B. ラベル： nhãn dán\n  C. マーク： dấu hiệu, ký hiệu, logo\n  D. タイトル： tiêu đề, danh hiệu"
+  },
+  {
+    "wordId": "0d5cdb8a-fe18-49e9-9a76-a0918727ff68",
+    "type": "m2",
+    "stem": "優勝したチームの選手たちは、沿道の声援に応えながらオープンカーで市内を（　　）した。",
+    "options": [
+      "ツアー",
+      "リレー",
+      "マラソン",
+      "パレード"
+    ],
+    "answer": 4,
+    "explanation": "Các cầu thủ của đội vô địch vừa đáp lại tiếng cổ vũ hai bên đường vừa ngồi xe mui trần diễu hành quanh thành phố.\n  A. ツアー： chuyến du lịch theo đoàn\n  B. リレー： chạy tiếp sức, chuyền tay nhau\n  C. マラソン： chạy marathon\n  D. パレード： diễu hành ✅"
+  },
+  {
+    "wordId": "76db86b5-e302-47dc-a03f-d62ddb7078a6",
+    "type": "m2",
+    "stem": "休日は家にこもるより、キャンプや釣りなどの（　　）を楽しむほうが好きだ。",
+    "options": [
+      "インドア",
+      "インテリア",
+      "アウトドア",
+      "オフィス"
+    ],
+    "answer": 3,
+    "explanation": "Ngày nghỉ, tôi thích đi chơi ngoài trời như cắm trại, câu cá hơn là ru rú trong nhà.\n  A. インドア： trong nhà, hoạt động trong nhà\n  B. インテリア： nội thất, trang trí nội thất\n  C. アウトドア： hoạt động ngoài trời ✅\n  D. オフィス： văn phòng"
+  },
+  {
+    "wordId": "8f9f8901-9174-470d-b6fd-8c5658d3a1d8",
+    "type": "m2",
+    "stem": "飲料メーカーが新商品の発売を記念して、抽選で海外旅行が当たる（　　）を実施している。",
+    "options": [
+      "コンテスト",
+      "オークション",
+      "セミナー",
+      "キャンペーン"
+    ],
+    "answer": 4,
+    "explanation": "Hãng đồ uống đang chạy chương trình khuyến mãi bốc thăm trúng chuyến du lịch nước ngoài để kỷ niệm sản phẩm mới ra mắt.\n  A. コンテスト： cuộc thi (có chấm điểm, xếp hạng)\n  B. オークション： buổi đấu giá\n  C. セミナー： hội thảo, buổi chuyên đề\n  D. キャンペーン： chiến dịch, chương trình khuyến mãi, tuyên truyền ✅"
+  },
+  {
+    "wordId": "13f1c0fe-ddc5-4dcf-97eb-d4a32cc2474d",
+    "type": "m2",
+    "stem": "彼とは大学時代からの友人で、今では仕事の（　　）として一緒に会社を経営している。",
+    "options": [
+      "ライバル",
+      "スポンサー",
+      "オーナー",
+      "パートナー"
+    ],
+    "answer": 4,
+    "explanation": "Anh ấy là bạn tôi từ thời đại học, giờ là cộng sự cùng tôi điều hành công ty.\n  A. ライバル： đối thủ cạnh tranh\n  B. スポンサー： nhà tài trợ\n  C. オーナー： chủ sở hữu (cửa hàng, công ty, đội bóng)\n  D. パートナー： cộng sự, đối tác, bạn đồng hành ✅"
+  },
+  {
+    "wordId": "b641c9db-8d0b-4c81-92fa-e7ecf67399c2",
+    "type": "m2",
+    "stem": "新しい冷蔵庫を買う前に、各メーカーの（　　）を取り寄せて、機能や価格を比べた。",
+    "options": [
+      "ラベル",
+      "カタログ",
+      "レシート",
+      "マニュアル"
+    ],
+    "answer": 2,
+    "explanation": "Trước khi mua tủ lạnh mới, tôi đã xin catalog của các hãng về để so sánh tính năng và giá cả.\n  A. ラベル： nhãn dán trên sản phẩm\n  B. カタログ： catalog, sách giới thiệu sản phẩm kèm giá ✅\n  C. レシート： hóa đơn, biên lai mua hàng\n  D. マニュアル： sách hướng dẫn sử dụng (kèm theo sau khi mua)"
+  },
+  {
+    "wordId": "6e034036-dec2-4373-81e1-0fd3fbaaf176",
+    "type": "m2",
+    "stem": "夏休みは南の島の高級（　　）ホテルで、何もせずにのんびり過ごす予定だ。",
+    "options": [
+      "カプセル",
+      "リゾート",
+      "ユース",
+      "ターミナル"
+    ],
+    "answer": 2,
+    "explanation": "Kỳ nghỉ hè, tôi định ở khách sạn nghỉ dưỡng cao cấp trên một hòn đảo phía nam, thảnh thơi chẳng làm gì cả.\n  A. カプセル： khoang con nhộng (カプセルホテル: khách sạn con nhộng giá rẻ)\n  B. リゾート： khu nghỉ dưỡng (リゾートホテル: khách sạn nghỉ dưỡng) ✅\n  C. ユース： thanh niên (ユースホステル: nhà trọ giá rẻ cho thanh niên)\n  D. ターミナル： nhà ga đầu mối (ターミナルホテル: khách sạn sát ga)"
+  },
+  {
+    "wordId": "517fd105-c4db-46ce-aed2-b278d85927e3",
+    "type": "m2",
+    "stem": "この照明は、人の動きを（　　）が感知して、自動的に点灯する仕組みになっている。",
+    "options": [
+      "モニター",
+      "スイッチ",
+      "アンテナ",
+      "センサー"
+    ],
+    "answer": 4,
+    "explanation": "Đèn này được thiết kế để cảm biến phát hiện chuyển động của người rồi tự bật sáng.\n  A. モニター： màn hình theo dõi; người dùng thử\n  B. スイッチ： công tắc (người hoặc máy bật tắt)\n  C. アンテナ： ăng ten thu sóng\n  D. センサー： cảm biến, bộ phận phát hiện (nhiệt, ánh sáng, chuyển động) ✅"
+  },
+  {
+    "wordId": "322fcda1-2eae-4af6-b528-ea002ce61fd6",
+    "type": "m2",
+    "stem": "彼は60歳を過ぎてから初めてフルマラソンに（　　）し、見事5時間で完走した。",
+    "options": [
+      "リタイア",
+      "チャレンジ",
+      "クリア",
+      "マスター"
+    ],
+    "answer": 2,
+    "explanation": "Ngoài 60 tuổi ông ấy mới lần đầu thử sức với marathon toàn phần và đã chạy hết đường đua trong 5 tiếng.\n  A. リタイア： bỏ cuộc giữa chừng; nghỉ hưu\n  B. チャレンジ： thử sức, thử thách (việc khó) ✅\n  C. クリア： vượt qua (chướng ngại, mục tiêu): をクリアする\n  D. マスター： thành thạo, nắm vững (kỹ năng)"
+  },
+  {
+    "wordId": "35473ae0-acd2-47d4-a4d0-66c13afde670",
+    "type": "m3",
+    "stem": "この物語は<u>フィクション</u>であり、登場する人物や団体は実在しない。",
+    "options": [
+      "実話",
+      "伝説",
+      "作り話",
+      "予言"
+    ],
+    "answer": 3,
+    "explanation": "Câu chuyện này là hư cấu, các nhân vật và tổ chức xuất hiện trong truyện đều không có thật.\nフィクション ≒ 作り話（つくりばなし） = chuyện bịa, chuyện hư cấu.\n  A. じつわ： chuyện có thật\n  B. でんせつ： truyền thuyết lưu truyền từ xưa\n  C. つくりばなし： chuyện bịa, chuyện hư cấu ✅\n  D. よげん： lời tiên tri"
+  },
+  {
+    "wordId": "fdb33759-5f74-4795-8415-e298912ab38e",
+    "type": "m3",
+    "stem": "不況の影響で、父の会社でも大規模な<u>リストラ</u>が行われた。",
+    "options": [
+      "給料の引き下げ",
+      "新入社員の採用",
+      "人員削減",
+      "工場の移転"
+    ],
+    "answer": 3,
+    "explanation": "Do ảnh hưởng của suy thoái, công ty bố tôi cũng đã cắt giảm nhân sự quy mô lớn.\nリストラ ≒ 人員削減（じんいんさくげん） = cắt giảm nhân sự, sa thải để tái cơ cấu.\n  A. きゅうりょうのひきさげ： giảm lương\n  B. しんにゅうしゃいんのさいよう： tuyển nhân viên mới\n  C. じんいんさくげん： cắt giảm nhân sự ✅\n  D. こうじょうのいてん： di dời nhà máy"
+  },
+  {
+    "wordId": "72f6d2fc-4544-4353-a669-21114e277063",
+    "type": "m3",
+    "stem": "この大会は、地元の企業が<u>スポンサー</u>になって開かれている。",
+    "options": [
+      "主催者",
+      "審査員",
+      "出資者",
+      "出場者"
+    ],
+    "answer": 3,
+    "explanation": "Giải đấu này được tổ chức nhờ các doanh nghiệp địa phương làm nhà tài trợ.\nスポンサー ≒ 出資者（しゅっししゃ） = người bỏ tiền ra tài trợ.\n  A. しゅさいしゃ： đơn vị đứng ra tổ chức\n  B. しんさいん： thành viên ban giám khảo\n  C. しゅっししゃ： người bỏ vốn, người bỏ tiền ra ✅\n  D. しゅつじょうしゃ： người tham gia thi đấu"
+  },
+  {
+    "wordId": "62e467c0-282e-408d-a909-be3fc19f11ae",
+    "type": "m3",
+    "stem": "この町では、毎年秋に音楽の<u>フェスティバル</u>が開催されている。",
+    "options": [
+      "講座",
+      "競技",
+      "試験",
+      "祭典"
+    ],
+    "answer": 4,
+    "explanation": "Ở thị trấn này, mùa thu hằng năm đều tổ chức lễ hội âm nhạc.\nフェスティバル ≒ 祭典（さいてん） = lễ hội, đại hội tưng bừng.\n  A. こうざ： khóa học, lớp giảng\n  B. きょうぎ： môn thi đấu, cuộc tranh tài\n  C. しけん： kỳ thi, cuộc kiểm tra\n  D. さいてん： lễ hội, đại hội long trọng ✅"
+  },
+  {
+    "wordId": "c22e0949-3143-4562-9597-c6c3dae5b772",
+    "type": "m3",
+    "stem": "決勝点を決めた彼は、一夜にして町の<u>ヒーロー</u>になった。",
+    "options": [
+      "英雄",
+      "指導者",
+      "代表",
+      "恩人"
+    ],
+    "answer": 1,
+    "explanation": "Ghi bàn quyết định, chỉ sau một đêm cậu ấy đã thành người hùng của thị trấn.\nヒーロー ≒ 英雄（えいゆう） = anh hùng, người hùng.\n  A. えいゆう： anh hùng, người hùng ✅\n  B. しどうしゃ： người lãnh đạo, người chỉ dẫn\n  C. だいひょう： người đại diện\n  D. おんじん： ân nhân"
+  },
+  {
+    "wordId": "313d815a-9e7c-4355-ac8f-15d13c89b57d",
+    "type": "m3",
+    "stem": "今年は、これまで経験のない分野の仕事に<u>トライして</u>みたい。",
+    "options": [
+      "参加して",
+      "協力して",
+      "挑戦して",
+      "慣れて"
+    ],
+    "answer": 3,
+    "explanation": "Năm nay tôi muốn thử sức với công việc ở lĩnh vực chưa từng làm.\nトライして ≒ 挑戦して（ちょうせんして） = thử làm điều mới, thử sức.\n  A. さんかして： tham gia\n  B. きょうりょくして： hợp tác, chung sức\n  C. ちょうせんして： thử sức, thử thách bản thân ✅\n  D. なれて： quen dần, làm quen"
+  },
+  {
+    "wordId": "9c01a04d-5e80-4078-aa1a-d00656319111",
+    "type": "m4",
+    "stem": "ランクする",
+    "options": [
+      "この店は、グルメ雑誌で県内のラーメン店第一位に<u>ランクされた</u>。",
+      "書類を日付の古い順に<u>ランクして</u>、ファイルに綴じた。",
+      "毎月の売り上げを<u>ランクして</u>、一年間の合計額を計算した。",
+      "図書館で借りた本を、元の棚に<u>ランクして</u>おいた。"
+    ],
+    "answer": 1,
+    "explanation": "ランクする： xếp hạng, xếp vào thứ bậc (thường dùng bị động ランクされる)\nA. Quán này được tạp chí ẩm thực xếp hạng nhất trong các quán ramen của tỉnh.\n(2→並べて xếp giấy tờ theo thứ tự ngày cũ trước rồi kẹp vào bìa; 3→集計して cộng dồn doanh thu từng tháng để tính tổng cả năm; 4→戻して trả sách mượn thư viện về chỗ cũ trên kệ)"
+  },
+  {
+    "wordId": "740775ce-ff1e-420f-8423-e65fe02d1e4f",
+    "type": "m4",
+    "stem": "アレルギー",
+    "options": [
+      "長時間パソコンを使ったので、目に<u>アレルギー</u>がたまっている。",
+      "大事な試験の前で、<u>アレルギー</u>のあまり一睡もできなかった。",
+      "冷たい風に当たりすぎて、<u>アレルギー</u>をひいてしまった。",
+      "花粉<u>アレルギー</u>のため、春になるとくしゃみが止まらなくなる。"
+    ],
+    "answer": 4,
+    "explanation": "アレルギー： dị ứng, phản ứng quá mức của cơ thể với một chất (phấn hoa, thức ăn, thuốc)\nD. Vì dị ứng phấn hoa nên cứ đến mùa xuân là tôi hắt hơi không ngừng.\n(1→疲れ dùng máy tính lâu nên mắt mỏi; 2→緊張 trước kỳ thi quan trọng căng thẳng quá, cả đêm không ngủ được; 3→風邪 hứng gió lạnh nhiều quá nên bị cảm)"
+  },
+  {
+    "wordId": "33743dd3-5aa8-414a-8833-30a15021d997",
+    "type": "m4",
+    "stem": "パネル",
+    "options": [
+      "会議で出た意見を<u>パネル</u>にまとめて、参加者全員に配った。",
+      "浴室の壁に防水用の<u>パネル</u>をはめ込んで、カビを防いだ。",
+      "新しく作った<u>パネル</u>に名前を書いて、会員証として持ち歩いている。",
+      "彼は話し合いの<u>パネル</u>役として、議論を上手にまとめた。"
+    ],
+    "answer": 2,
+    "explanation": "パネル： tấm, bảng phẳng dùng để lắp, ốp hoặc trưng bày (tấm pin mặt trời, tấm ốp tường, bảng ảnh triển lãm)\nB. Tôi lắp tấm ốp chống thấm vào tường phòng tắm để chống mốc.\n(1→レジュメ tóm tắt ý kiến cuộc họp phát cho mọi người; 3→カード thẻ ghi tên dùng làm thẻ hội viên; 4→司会 người dẫn dắt buổi thảo luận)"
+  },
+  {
+    "wordId": "9bf6f7b6-62df-4474-92ce-0224b983ffbc",
+    "type": "m4",
+    "stem": "ヘルシー",
+    "options": [
+      "祖父は90歳を過ぎた今も<u>ヘルシー</u>で、毎朝の散歩を欠かさない。",
+      "この会社は借金もなく、経営状態がとても<u>ヘルシー</u>だ。",
+      "揚げずにオーブンで焼くので、このコロッケは普通のものより<u>ヘルシー</u>だ。",
+      "雨上がりの朝は空気が<u>ヘルシー</u>で、とても気持ちがいい。"
+    ],
+    "answer": 3,
+    "explanation": "ヘルシー： tốt cho sức khỏe (dùng cho món ăn, thực đơn, lối sống; không dùng cho người)\nC. Vì nướng bằng lò chứ không chiên nên món croquette này tốt cho sức khỏe hơn loại thường.\n(1→元気 ông tôi ngoài 90 tuổi vẫn khỏe mạnh, sáng nào cũng đi dạo; 2→健全 công ty không nợ nần, tình hình kinh doanh rất lành mạnh; 4→澄んで buổi sáng sau mưa không khí trong lành, rất dễ chịu)"
+  },
+  {
+    "wordId": "a450fff5-03e8-415d-9435-bbc4e75ac512",
+    "type": "m4",
+    "stem": "デビュー",
+    "options": [
+      "新人作家の<u>デビュー</u>作が、有名な文学賞の候補に選ばれた。",
+      "来週の会議の<u>デビュー</u>を、部長に確認しておいてください。",
+      "彼は毎朝ジムで<u>デビュー</u>して、体を鍛えている。",
+      "長年勤めた会社を<u>デビュー</u>して、故郷に帰ることにした。"
+    ],
+    "answer": 1,
+    "explanation": "デビュー： ra mắt, lần đầu xuất hiện trước công chúng (ca sĩ, tác giả, sản phẩm)\nA. Tác phẩm đầu tay của nhà văn mới đã lọt vào đề cử một giải văn học danh tiếng.\n(2→日程 lịch họp tuần sau; 3→トレーニング tập luyện ở phòng gym; 4→退職 nghỉ việc ở công ty)"
+  },
+  {
+    "wordId": "45dc40df-fdd9-4188-b342-772865a521b4",
+    "type": "m4",
+    "stem": "パック",
+    "options": [
+      "スーパーで卵を1<u>パック</u>買ってきてほしいと母に頼まれた。",
+      "彼女は健康のために、毎朝<u>パック</u>して駅まで走っている。",
+      "この映画のラストシーンは、観客に大きな<u>パック</u>を与えた。",
+      "玄関の<u>パック</u>が壊れて、外から鍵がかからなくなった。"
+    ],
+    "answer": 1,
+    "explanation": "パック： gói, hộp đựng (trứng, sữa…); tour trọn gói; mặt nạ dưỡng da\nA. Mẹ nhờ tôi ra siêu thị mua giúp một hộp trứng.\n(2→ジョギング chạy bộ ra ga mỗi sáng; 3→インパクト cảnh cuối gây ấn tượng mạnh cho khán giả; 4→ロック khóa cửa ra vào bị hỏng)"
+  },
+  {
+    "wordId": "8cb2cad6-2419-4b37-92ae-a0323611a502",
+    "type": "m4",
+    "stem": "フェア",
+    "options": [
+      "今日は雲一つない<u>フェアな</u>天気で、洗濯物がよく乾きそうだ。",
+      "彼女は肌が<u>フェア</u>なので、日に焼けるとすぐ赤くなる。",
+      "審判は、どちらのチームに対しても<u>フェアな</u>判定をすべきだ。",
+      "彼の成績はとびぬけてはいないが、まあ<u>フェア</u>なほうだ。"
+    ],
+    "answer": 3,
+    "explanation": "フェア： công bằng, đúng luật, quang minh chính đại (cách làm, cạnh tranh, phán quyết)\nC. Trọng tài phải đưa ra phán quyết công bằng với cả hai đội.\n(1→晴れた hôm nay trời quang không gợn mây, đồ phơi chắc khô nhanh; 2→色白 cô ấy da trắng nên phơi nắng là đỏ ngay; 4→まあまあ thành tích anh ấy không nổi trội nhưng cũng tạm được)"
+  },
+  {
+    "wordId": "91e31a53-b08d-4628-b813-5eee5f6c86c7",
+    "type": "m4",
+    "stem": "シングル",
+    "options": [
+      "彼はチームで<u>シングル</u>の新人なので、雑用をたくさん任されている。",
+      "この問題は<u>シングル</u>すぎて、小学生でもすぐに解けてしまう。",
+      "人気グループの新曲が、<u>シングル</u>として来月発売される予定だ。",
+      "祖母は<u>シングル</u>な性格で、誰に対しても親切に接する。"
+    ],
+    "answer": 3,
+    "explanation": "シングル： đơn, dành cho một người (phòng, giường); đĩa đơn; độc thân; đánh đơn (thể thao)\nC. Ca khúc mới của nhóm nhạc nổi tiếng dự kiến phát hành dưới dạng đĩa đơn vào tháng sau.\n(1→唯一 anh ấy là người mới duy nhất trong đội; 2→シンプル bài này quá đơn giản; 4→素直 bà có tính cách hiền hậu, thật thà)"
+  },
+  {
+    "wordId": "d153f847-ae5f-403b-a741-6896cbabb5ec",
+    "type": "m4",
+    "stem": "プロジェクト",
+    "options": [
+      "来週の会議で使う<u>プロジェクト</u>を、スクリーンに映してください。",
+      "今日の<u>プロジェクト</u>は雨のため中止になり、遠足は来週に延期された。",
+      "新しい家の<u>プロジェクト</u>を、建築家に描いてもらった。",
+      "駅前の再開発<u>プロジェクト</u>は、十年がかりで進められている。"
+    ],
+    "answer": 4,
+    "explanation": "プロジェクト： dự án, kế hoạch quy mô lớn có mục tiêu và thời hạn\nD. Dự án tái phát triển khu trước ga đã được tiến hành ròng rã mười năm.\n(1→スライド chiếu slide dùng cho cuộc họp tuần sau lên màn hình; 2→予定 lịch hôm nay bị hủy vì mưa, buổi dã ngoại dời sang tuần sau; 3→設計図 nhờ kiến trúc sư vẽ bản thiết kế ngôi nhà mới)"
+  },
+  {
+    "wordId": "9d7105d1-1b1f-46b1-8266-3375613ae9eb",
+    "type": "m4",
+    "stem": "チームワーク",
+    "options": [
+      "来月から、社員全員が週に一度<u>チームワーク</u>で自宅から仕事をする。",
+      "週末は地域の<u>チームワーク</u>に参加して、公園の掃除をした。",
+      "新しい部署は<u>チームワーク</u>がよく、仕事の分担もスムーズだ。",
+      "このパソコンは、社内の<u>チームワーク</u>につながっている。"
+    ],
+    "answer": 3,
+    "explanation": "チームワーク： tinh thần đồng đội, sự phối hợp ăn ý trong nhóm\nC. Phòng ban mới phối hợp ăn ý, việc phân chia công việc cũng trôi chảy.\n(1→テレワーク từ tháng sau toàn bộ nhân viên mỗi tuần làm việc từ xa ở nhà một lần; 2→ボランティア活動 cuối tuần tham gia hoạt động tình nguyện của khu phố, dọn dẹp công viên; 4→ネットワーク máy tính này được nối vào mạng nội bộ công ty)"
+  },
+  {
+    "wordId": "a6587125-7019-4585-a6d8-163d04beedd5",
+    "type": "m4",
+    "stem": "マイペース",
+    "options": [
+      "休日は家族とも離れて、<u>マイペース</u>の部屋でゆっくり本を読みたい。",
+      "周りと比べず、<u>マイペース</u>で練習を続けたことが合格につながった。",
+      "社長はこの計画を<u>マイペース</u>に決定し、誰の意見も聞かなかった。",
+      "今日のマラソンで、彼は三年ぶりに<u>マイペース</u>を更新した。"
+    ],
+    "answer": 2,
+    "explanation": "マイペース： theo nhịp độ, cách làm của riêng mình, không chạy theo người khác\nB. Không so sánh với người khác, cứ kiên trì luyện tập theo nhịp riêng của mình, nhờ vậy mà tôi đã đỗ.\n(1→自分だけの ngày nghỉ muốn tránh xa cả gia đình, thong thả đọc sách trong phòng riêng; 3→独断で giám đốc tự ý quyết kế hoạch, không nghe ý ai; 4→自己ベスト ở giải marathon hôm nay anh ấy phá kỷ lục cá nhân sau ba năm)"
+  },
+  {
+    "wordId": "b9a5203b-1796-4987-a0b1-62845290c613",
+    "type": "m4",
+    "stem": "セクハラ",
+    "options": [
+      "上司が部下を大声でどなりつけ、無理な仕事を押しつけるのは<u>セクハラ</u>だ。",
+      "上司から性的な冗談を繰り返し言われるのは、明らかな<u>セクハラ</u>だ。",
+      "彼は<u>セクハラ</u>な性格で、初対面の人ともすぐ仲良くなる。",
+      "彼女はパーティーに、いつもより<u>セクハラ</u>なドレスを着てきた。"
+    ],
+    "answer": 2,
+    "explanation": "セクハラ： quấy rối tình dục (lời nói, hành động mang tính tình dục gây khó chịu, nhất là nơi làm việc)\nB. Bị cấp trên nói đùa tục tĩu hết lần này đến lần khác rõ ràng là quấy rối tình dục.\n(1→パワハラ cấp trên quát tháo, ép cấp dưới làm việc quá sức là lạm quyền; 3→社交的 anh ấy tính hòa đồng, gặp lần đầu cũng thân ngay; 4→セクシー cô ấy mặc chiếc váy gợi cảm hơn mọi khi đến bữa tiệc)"
+  },
+  {
+    "wordId": "dbbedab7-e8c9-4e11-9ec9-9ed95fbe06c7",
+    "type": "m4",
+    "stem": "ディスプレイ",
+    "options": [
+      "彼は自分の意見を会議で堂々と<u>ディスプレイ</u>した。",
+      "冷蔵庫の中を<u>ディスプレイ</u>して、使いやすいように片付けた。",
+      "選挙の結果は、明日の朝に正式に<u>ディスプレイ</u>される予定だ。",
+      "長時間<u>ディスプレイ</u>を見続けていると、目が疲れやすくなる。"
+    ],
+    "answer": 4,
+    "explanation": "ディスプレイ： màn hình (máy tính, điện thoại); sự trưng bày hàng hóa ở cửa hàng\nD. Nhìn màn hình liên tục trong thời gian dài thì mắt dễ mỏi.\n(1→主張 mạnh dạn nêu ý kiến của mình trong cuộc họp; 2→整理 sắp xếp lại bên trong tủ lạnh; 3→発表 kết quả bầu cử được công bố)"
+  },
+  {
+    "wordId": "ebe1e52b-a473-4129-8c84-9c4687e06f76",
+    "type": "m4",
+    "stem": "ライブ",
+    "options": [
+      "冷蔵庫の野菜はまだ<u>ライブ</u>なので、捨てずに使い切ろう。",
+      "サッカーの決勝戦の様子は、テレビで全国に<u>ライブ</u>中継された。",
+      "彼は都会での忙しい<u>ライブ</u>に疲れて、田舎へ引っ越した。",
+      "久しぶりに会った友人は、相変わらず<u>ライブ</u>でよく笑う人だった。"
+    ],
+    "answer": 2,
+    "explanation": "ライブ： trực tiếp, sống (biểu diễn nhạc sống, truyền hình trực tiếp)\nB. Trận chung kết bóng đá đã được truyền hình trực tiếp trên cả nước.\n(1→新鮮 rau trong tủ còn tươi; 3→生活 mệt mỏi với cuộc sống bận rộn ở thành phố; 4→陽気 người bạn vẫn vui tính như xưa)"
+  }
+]

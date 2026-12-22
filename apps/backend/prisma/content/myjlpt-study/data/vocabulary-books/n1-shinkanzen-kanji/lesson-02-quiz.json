@@ -1,0 +1,730 @@
+[
+  {
+    "wordId": "a554fc70-6084-412f-99c0-587becdb3301",
+    "type": "m1",
+    "stem": "大きな器にサラダをたっぷり<u>盛る</u>。",
+    "options": [
+      "よる",
+      "くる",
+      "もる",
+      "ゆる"
+    ],
+    "answer": 3,
+    "explanation": "Đơm, xới (cơm), bày (thức ăn); chất cao\nĐơm thật đầy salad vào chiếc bát lớn."
+  },
+  {
+    "wordId": "0f86838b-5f42-44b2-bc65-bd32bda3cf2c",
+    "type": "m1",
+    "stem": "大雨のあと、川の水が<u>濁る</u>ことがある。",
+    "options": [
+      "にごる",
+      "おごる",
+      "こごる",
+      "にぎる"
+    ],
+    "answer": 1,
+    "explanation": "Đục (nước)\nSau trận mưa lớn, nước sông đôi khi bị đục."
+  },
+  {
+    "wordId": "3694d513-f924-4bd7-a4e7-ff46efebb245",
+    "type": "m1",
+    "stem": "子どもを<u>褒める</u>ときは、具体的に伝えるのが効果的だ。",
+    "options": [
+      "ためる",
+      "やめる",
+      "ほめる",
+      "せめる"
+    ],
+    "answer": 3,
+    "explanation": "Khen ngợi, tán dương\nKhi khen trẻ, nói cụ thể ra sẽ có hiệu quả."
+  },
+  {
+    "wordId": "c277fcd8-cd51-4996-a5c9-cab7c0057723",
+    "type": "m1",
+    "stem": "職人は一本の木から仏像を<u>彫る</u>。",
+    "options": [
+      "はる",
+      "ほる",
+      "ひる",
+      "ふる"
+    ],
+    "answer": 2,
+    "explanation": "Khắc, chạm, tạc\nNgười thợ tạc tượng Phật từ một khúc gỗ."
+  },
+  {
+    "wordId": "231ca6d3-86a1-46d8-ade8-3c1e79fb5920",
+    "type": "m1",
+    "stem": "毎日同じ料理だと<u>飽きる</u>のも無理はない。",
+    "options": [
+      "つきる",
+      "あきる",
+      "おきる",
+      "できる"
+    ],
+    "answer": 2,
+    "explanation": "Chán, ngán, ngấy\nNgày nào cũng ăn một món thì chán cũng là điều dễ hiểu."
+  },
+  {
+    "wordId": "112669b8-9067-444b-a2b9-fd7f95d90d4c",
+    "type": "m1",
+    "stem": "税金を期日までに<u>納める</u>のは国民の義務だ。",
+    "options": [
+      "あつめる",
+      "さだめる",
+      "はじめる",
+      "おさめる"
+    ],
+    "answer": 4,
+    "explanation": "Nộp, thu, cất giữ, tiếp thu\nNộp thuế đúng hạn là nghĩa vụ của công dân."
+  },
+  {
+    "wordId": "917f07df-75be-4c77-9b7b-58fdca4c502e",
+    "type": "m1",
+    "stem": "騒音は住民の安眠を<u>妨げる</u>原因になっている。",
+    "options": [
+      "さまたげる",
+      "ふせげる",
+      "ひろげる",
+      "とげる"
+    ],
+    "answer": 1,
+    "explanation": "Gây trở ngại, cản trở\nTiếng ồn là nguyên nhân cản trở giấc ngủ yên của cư dân."
+  },
+  {
+    "wordId": "e331e092-e320-4a9d-9241-2f69b57ceab7",
+    "type": "m1",
+    "stem": "湖の水は底まで<u>透き通る</u>ほどきれいだった。",
+    "options": [
+      "ひきとる",
+      "すくいとる",
+      "すきとおる",
+      "すりとる"
+    ],
+    "answer": 3,
+    "explanation": "Trong suốt, trong vắt\nNước hồ trong đến mức nhìn thấu tận đáy."
+  },
+  {
+    "wordId": "481399ee-b989-4039-aa30-91c56ca15da1",
+    "type": "m1",
+    "stem": "池の外来魚が急速に<u>殖える</u>と、生態系に影響が出る。",
+    "options": [
+      "うえる",
+      "はえる",
+      "かえる",
+      "ふえる"
+    ],
+    "answer": 4,
+    "explanation": "Tăng, nhân lên\nNếu cá ngoại lai trong ao sinh sôi nhanh thì hệ sinh thái sẽ bị ảnh hưởng."
+  },
+  {
+    "wordId": "b5cddba7-908c-4af7-8221-70653724155c",
+    "type": "m1",
+    "stem": "凍った道は<u>滑る</u>ので、ゆっくり歩いてください。",
+    "options": [
+      "たべる",
+      "ならべる",
+      "くべる",
+      "すべる"
+    ],
+    "answer": 4,
+    "explanation": "Trượt, trơn trượt\nĐường đóng băng rất trơn nên hãy đi chậm."
+  },
+  {
+    "wordId": "5ac5ad69-ae11-4f7e-a3a8-4f74e049382b",
+    "type": "m1",
+    "stem": "長い交渉の末、合意に<u>至る</u>ことができた。",
+    "options": [
+      "ひたる",
+      "あたる",
+      "かたる",
+      "いたる"
+    ],
+    "answer": 4,
+    "explanation": "Đạt đến, đạt tới, tới nơi\nSau cuộc đàm phán dài, cuối cùng chúng tôi đã đạt được thỏa thuận."
+  },
+  {
+    "wordId": "9a7bbed8-e79d-4be4-a5e4-5db0a9833139",
+    "type": "m1",
+    "stem": "落ち込む友人を<u>慰める</u>言葉が見つからなかった。",
+    "options": [
+      "あたためる",
+      "さだめる",
+      "なぐさめる",
+      "あきらめる"
+    ],
+    "answer": 3,
+    "explanation": "An ủi, động viên\nTôi không tìm được lời nào để an ủi người bạn đang suy sụp."
+  },
+  {
+    "wordId": "82d4c296-0f21-44b8-bebb-3a4f288d4322",
+    "type": "m1",
+    "stem": "火が強すぎると、表面だけが<u>焦げる</u>恐れがある。",
+    "options": [
+      "なげる",
+      "まげる",
+      "にげる",
+      "こげる"
+    ],
+    "answer": 4,
+    "explanation": "Cháy, khê\nNếu lửa quá to thì có nguy cơ chỉ phần bề mặt bị cháy khét."
+  },
+  {
+    "wordId": "7073d8e2-4f10-43aa-b3e8-cca27393faf2",
+    "type": "m1",
+    "stem": "彼は都合が悪くなると<u>黙る</u>癖がある。",
+    "options": [
+      "たまる",
+      "だまる",
+      "つまる",
+      "こまる"
+    ],
+    "answer": 2,
+    "explanation": "Im lặng\nAnh ấy có thói quen im lặng mỗi khi gặp bất lợi."
+  },
+  {
+    "wordId": "5a957de7-a022-46ee-9dc6-7cb5a891e95b",
+    "type": "m1",
+    "stem": "天ぷらを<u>揚げる</u>ときは、油の温度に気をつけたい。",
+    "options": [
+      "さげる",
+      "なげる",
+      "あげる",
+      "にげる"
+    ],
+    "answer": 3,
+    "explanation": "Thả, kéo (cờ), rán (tempura)\nKhi rán tempura thì cần chú ý nhiệt độ của dầu."
+  },
+  {
+    "wordId": "d0520f3f-bb8b-46ba-84b7-ad6d1e10b5af",
+    "type": "m1",
+    "stem": "きゅうりを塩水に<u>漬ける</u>と、一晩で漬物ができる。",
+    "options": [
+      "つける",
+      "くける",
+      "ひける",
+      "ふける"
+    ],
+    "answer": 1,
+    "explanation": "Ngâm, tẩm, ướp, muối dưa\nNgâm dưa chuột vào nước muối thì qua một đêm là thành dưa muối."
+  },
+  {
+    "wordId": "189aaa73-18ee-49be-9723-b4eb33a90a76",
+    "type": "m1",
+    "stem": "世界遺産を<u>巡る</u>旅に出るのが私の夢だ。",
+    "options": [
+      "くぐる",
+      "めぐる",
+      "もぐる",
+      "さぐる"
+    ],
+    "answer": 2,
+    "explanation": "Dạo quanh, đi quanh\nƯớc mơ của tôi là đi một chuyến du lịch tham quan các di sản thế giới."
+  },
+  {
+    "wordId": "04ed6433-8a7b-4c15-becc-577142308393",
+    "type": "m1",
+    "stem": "工事で地面を<u>掘る</u>と、古い井戸が見つかった。",
+    "options": [
+      "ほる",
+      "ふる",
+      "ゆる",
+      "おる"
+    ],
+    "answer": 1,
+    "explanation": "Đào, bới\nKhi đào đất thi công thì phát hiện một cái giếng cổ."
+  },
+  {
+    "wordId": "bb03052f-1ae9-4f88-8ee1-e2122dee45d4",
+    "type": "m1",
+    "stem": "品質が<u>劣る</u>製品は市場から姿を消していく。",
+    "options": [
+      "おとる",
+      "おどる",
+      "ふとる",
+      "さとる"
+    ],
+    "answer": 1,
+    "explanation": "Kém, yếu thế, thấp kém\nNhững sản phẩm chất lượng kém dần biến mất khỏi thị trường."
+  },
+  {
+    "wordId": "b8aa55c8-317f-4742-8e55-1f1078359982",
+    "type": "m1",
+    "stem": "早朝の川で<u>釣る</u>魚は格別においしい。",
+    "options": [
+      "くる",
+      "つる",
+      "ひる",
+      "ける"
+    ],
+    "answer": 2,
+    "explanation": "Câu cá\nCá câu ở sông vào sáng sớm ngon đặc biệt."
+  },
+  {
+    "wordId": "cf2e9525-00e5-4c96-82d4-05a8e08dc775",
+    "type": "m1",
+    "stem": "庭の芝を<u>刈る</u>のは週末の日課だ。",
+    "options": [
+      "かる",
+      "ける",
+      "さる",
+      "ねる"
+    ],
+    "answer": 1,
+    "explanation": "Cắt (cỏ, lúa), tỉa, cắt ngắn (tóc)\nViệc cắt cỏ trong vườn là công việc thường lệ của cuối tuần."
+  },
+  {
+    "wordId": "93a4b4ac-5be1-40eb-ab7f-0c13ffbcefe9",
+    "type": "m1",
+    "stem": "自分の非を認めて、素直に<u>謝る</u>ことが大切だ。",
+    "options": [
+      "あやまる",
+      "あつまる",
+      "あまる",
+      "ひろまる"
+    ],
+    "answer": 1,
+    "explanation": "Xin lỗi, tạ lỗi\nĐiều quan trọng là nhận lỗi của mình và thành thật xin lỗi."
+  },
+  {
+    "wordId": "6338c356-ef58-4f57-be54-7efb2333ca30",
+    "type": "m1",
+    "stem": "海を<u>隔てる</u>二つの国は、古くから交流があった。",
+    "options": [
+      "そだてる",
+      "くわだてる",
+      "はてる",
+      "へだてる"
+    ],
+    "answer": 4,
+    "explanation": "Phân chia, ngăn cách, cách biệt\nHai nước cách nhau một vùng biển đã có giao lưu từ lâu."
+  },
+  {
+    "wordId": "e84df90b-05d2-4bcd-8b01-77fa45a73b7c",
+    "type": "m1",
+    "stem": "窓から海を<u>眺める</u>のが、彼の唯一の楽しみだ。",
+    "options": [
+      "はじめる",
+      "ながめる",
+      "ひろめる",
+      "さだめる"
+    ],
+    "answer": 2,
+    "explanation": "Nhìn, ngắm\nNgắm biển qua cửa sổ là niềm vui duy nhất của ông ấy."
+  },
+  {
+    "wordId": "b6279c22-1fba-4a0f-83ff-584a66e5976d",
+    "type": "m1",
+    "stem": "鉛筆をナイフで<u>削る</u>のに慣れていない子どもが多い。",
+    "options": [
+      "さぐる",
+      "たぐる",
+      "ゆずる",
+      "けずる"
+    ],
+    "answer": 4,
+    "explanation": "Gọt, bào\nCó nhiều trẻ không quen gọt bút chì bằng dao."
+  },
+  {
+    "wordId": "03aec886-f07f-4344-a41d-54fbcd65734f",
+    "type": "m1",
+    "stem": "冬に備えて食料を<u>蓄える</u>のは、動物も人間も同じだ。",
+    "options": [
+      "かまえる",
+      "たくわえる",
+      "ととのえる",
+      "たたえる"
+    ],
+    "answer": 2,
+    "explanation": "Tích trữ\nDự trữ lương thực để chuẩn bị cho mùa đông thì động vật hay con người đều như nhau."
+  },
+  {
+    "wordId": "4342182b-9703-439e-a95b-06d5e5045046",
+    "type": "m1",
+    "stem": "野菜をじっくり<u>煮る</u>と、自然な甘みが出る。",
+    "options": [
+      "しる",
+      "ひる",
+      "くる",
+      "にる"
+    ],
+    "answer": 4,
+    "explanation": "Ninh, nấu\nNấu rau thật kỹ thì sẽ ra vị ngọt tự nhiên."
+  },
+  {
+    "wordId": "e450a601-ca5f-4478-b3cf-067cbb468ee4",
+    "type": "m1",
+    "stem": "医師は患者に入院を<u>勧める</u>ことにした。",
+    "options": [
+      "すすめる",
+      "ためる",
+      "はじめる",
+      "さだめる"
+    ],
+    "answer": 1,
+    "explanation": "Gợi ý, giới thiệu, khuyên\nBác sĩ quyết định khuyên bệnh nhân nhập viện."
+  },
+  {
+    "wordId": "e9b04bd9-51a3-4d68-abaa-d5f3e1480b98",
+    "type": "m1",
+    "stem": "地震で建物が大きく<u>揺れる</u>のを初めて経験した。",
+    "options": [
+      "くれる",
+      "われる",
+      "ふれる",
+      "ゆれる"
+    ],
+    "answer": 4,
+    "explanation": "Rung, lắc, đung đưa\nLần đầu tiên tôi trải qua cảnh tòa nhà rung lắc mạnh vì động đất."
+  },
+  {
+    "wordId": "198f468d-8d45-47dd-9768-bca3640a040d",
+    "type": "m1",
+    "stem": "荷物が崩れないよう、ロープで固く<u>縛る</u>。",
+    "options": [
+      "しぼる",
+      "しばる",
+      "しまる",
+      "しかる"
+    ],
+    "answer": 2,
+    "explanation": "Trói, buộc; ràng buộc\nBuộc chặt hành lý bằng dây thừng để không bị đổ."
+  },
+  {
+    "wordId": "e37303d2-b858-43cf-ba15-5b3307325064",
+    "type": "m1",
+    "stem": "世界にはいまも<u>飢える</u>子どもたちが大勢いる。",
+    "options": [
+      "かえる",
+      "すえる",
+      "うえる",
+      "はえる"
+    ],
+    "answer": 3,
+    "explanation": "Đói, thiếu ăn; khao khát\nTrên thế giới hiện vẫn còn rất nhiều trẻ em bị đói."
+  },
+  {
+    "wordId": "b968b160-b1b1-4d7b-a8aa-2690336860e2",
+    "type": "m1",
+    "stem": "仕事を<u>怠ける</u>社員に、上司は厳しく注意した。",
+    "options": [
+      "おどける",
+      "なまける",
+      "しらける",
+      "ふざける"
+    ],
+    "answer": 2,
+    "explanation": "Lười biếng\nSếp đã nghiêm khắc nhắc nhở nhân viên lười biếng trong công việc."
+  },
+  {
+    "wordId": "56ef4435-5b45-4497-883a-98e8ef31977a",
+    "type": "m1",
+    "stem": "雑巾をきつく<u>絞る</u>のが拭き掃除のコツだ。",
+    "options": [
+      "しばる",
+      "しまる",
+      "しぼる",
+      "しめる"
+    ],
+    "answer": 3,
+    "explanation": "Vắt (chanh, giẻ lau), giới hạn (phạm vi, mục tiêu)\nVắt thật chặt giẻ lau là mẹo để lau nhà."
+  },
+  {
+    "wordId": "3dd19f0c-c826-4d73-b1cf-355c3b436882",
+    "type": "m1",
+    "stem": "締め切りが<u>迫る</u>につれて、現場の緊張は高まった。",
+    "options": [
+      "せまる",
+      "しまる",
+      "ひろまる",
+      "つまる"
+    ],
+    "answer": 1,
+    "explanation": "Đến gần, áp sát; thúc ép\nKhi hạn chót đến gần, sự căng thẳng ở hiện trường tăng lên."
+  },
+  {
+    "wordId": "d22360c5-a196-46e1-b337-110abb628c3c",
+    "type": "m1",
+    "stem": "社長が営業部長を<u>兼ねる</u>体制は見直されるべきだ。",
+    "options": [
+      "つねる",
+      "かねる",
+      "ひねる",
+      "たばねる"
+    ],
+    "answer": 2,
+    "explanation": "Kiêm nhiệm, kết hợp\nCơ chế giám đốc kiêm luôn trưởng phòng kinh doanh cần được xem xét lại."
+  },
+  {
+    "wordId": "e1032d09-937f-4c76-bc14-4b422698c38b",
+    "type": "m1",
+    "stem": "展望台から夜景を<u>撮る</u>観光客が増えた。",
+    "options": [
+      "ふる",
+      "おる",
+      "とる",
+      "ける"
+    ],
+    "answer": 3,
+    "explanation": "Chụp ảnh\nSố du khách chụp ảnh cảnh đêm từ đài quan sát đã tăng lên."
+  },
+  {
+    "wordId": "439c0b25-6e69-4399-b2f3-355662ac0e67",
+    "type": "m1",
+    "stem": "人を<u>殴る</u>という行為は、いかなる理由でも許されない。",
+    "options": [
+      "くぐる",
+      "めぐる",
+      "なぐる",
+      "さぐる"
+    ],
+    "answer": 3,
+    "explanation": "Đánh, đấm\nHành vi đánh người không thể được tha thứ vì bất cứ lý do gì."
+  },
+  {
+    "wordId": "40fb02e5-a995-4140-b9d8-29f054223df2",
+    "type": "m1",
+    "stem": "夏になると庭の雑草が一面に<u>茂る</u>。",
+    "options": [
+      "しげる",
+      "しぼる",
+      "すべる",
+      "しまる"
+    ],
+    "answer": 1,
+    "explanation": "Rậm rạp, um tùm, xanh tốt\nHễ đến mùa hè là cỏ dại trong vườn mọc um tùm khắp nơi."
+  },
+  {
+    "wordId": "ce5d07ec-e43a-491a-b567-bfb18460dabe",
+    "type": "m1",
+    "stem": "非常時こそ<u>慌てる</u>ことなく、冷静に行動したい。",
+    "options": [
+      "すてる",
+      "あてる",
+      "あわてる",
+      "たてる"
+    ],
+    "answer": 3,
+    "explanation": "Vội vàng, cuống quýt\nChính lúc khẩn cấp càng muốn hành động bình tĩnh, không cuống cuồng."
+  },
+  {
+    "wordId": "550e2679-d65f-45c9-972d-db3a43b683c7",
+    "type": "m1",
+    "stem": "壁に絵を<u>掛ける</u>ために、釘を打った。",
+    "options": [
+      "あける",
+      "つける",
+      "かける",
+      "さける"
+    ],
+    "answer": 3,
+    "explanation": "Treo\nTôi đóng đinh để treo tranh lên tường."
+  },
+  {
+    "wordId": "4cb0b557-e7f6-4f1b-b5ea-80e5dbe3b241",
+    "type": "m1",
+    "stem": "玄関に季節の花を<u>飾る</u>のが母の習慣だ。",
+    "options": [
+      "かたる",
+      "かざる",
+      "かぶる",
+      "かわる"
+    ],
+    "answer": 2,
+    "explanation": "Trang trí, tô điểm\nTrang trí hoa theo mùa ở lối vào là thói quen của mẹ tôi."
+  },
+  {
+    "wordId": "b12be7b4-ccbd-4932-87fd-36a29ed00e54",
+    "type": "m1",
+    "stem": "海に<u>潜る</u>ときは、必ず二人以上で行動しなさい。",
+    "options": [
+      "くぐる",
+      "さぐる",
+      "もぐる",
+      "めぐる"
+    ],
+    "answer": 3,
+    "explanation": "Lặn, chui vào, lẩn trốn\nKhi lặn xuống biển, nhất định phải hành động theo nhóm từ hai người trở lên."
+  },
+  {
+    "wordId": "fc326be5-b536-40b3-b23c-5e3432cd9bd3",
+    "type": "m1",
+    "stem": "道に迷ったときは、近くの人に<u>尋ねる</u>のが一番だ。",
+    "options": [
+      "たばねる",
+      "こねる",
+      "つらねる",
+      "たずねる"
+    ],
+    "answer": 4,
+    "explanation": "Hỏi\nKhi bị lạc đường thì hỏi người ở gần là tốt nhất."
+  },
+  {
+    "wordId": "088970be-dee5-47e8-8a60-1190a1e995b3",
+    "type": "m1",
+    "stem": "栄養が<u>偏る</u>食事を続けると、体調を崩しやすい。",
+    "options": [
+      "かたまる",
+      "かたよる",
+      "たよる",
+      "かたる"
+    ],
+    "answer": 2,
+    "explanation": "Thiên lệch, mất cân bằng\nNếu tiếp tục ăn uống mất cân bằng dinh dưỡng thì dễ suy giảm sức khỏe."
+  },
+  {
+    "wordId": "78e08408-312e-47eb-a54b-027688e94baa",
+    "type": "m1",
+    "stem": "ネクタイをきつく<u>締める</u>と、背筋が伸びる気がする。",
+    "options": [
+      "しめる",
+      "ためる",
+      "とめる",
+      "やめる"
+    ],
+    "answer": 1,
+    "explanation": "Thắt, vặn chặt\nThắt cà vạt thật chặt thì có cảm giác lưng thẳng ra."
+  },
+  {
+    "wordId": "4bc7da76-bed4-4d81-8e27-df5d23f8ffe5",
+    "type": "m1",
+    "stem": "彼は笑顔で手を<u>振る</u>と、改札の向こうへ消えた。",
+    "options": [
+      "ほる",
+      "ひる",
+      "ゆる",
+      "ふる"
+    ],
+    "answer": 4,
+    "explanation": "Vẫy, lắc, rắc\nAnh ấy mỉm cười vẫy tay rồi biến mất sau cổng soát vé."
+  },
+  {
+    "wordId": "fb05fbf9-b028-4d00-9258-4c94156799ed",
+    "type": "m1",
+    "stem": "電車でお年寄りに席を<u>譲る</u>のは当たり前のマナーだ。",
+    "options": [
+      "よじる",
+      "ゆだる",
+      "けずる",
+      "ゆずる"
+    ],
+    "answer": 4,
+    "explanation": "Nhường\nNhường chỗ cho người già trên tàu là phép lịch sự đương nhiên."
+  },
+  {
+    "wordId": "743fc8a2-1d09-4546-a376-18251db00f00",
+    "type": "m1",
+    "stem": "魚が水面で<u>跳ねる</u>音で、釣り人は目を覚ました。",
+    "options": [
+      "つねる",
+      "ひねる",
+      "はねる",
+      "こねる"
+    ],
+    "answer": 3,
+    "explanation": "Bắn lên, nhảy, kết thúc\nTiếng cá nhảy trên mặt nước đã đánh thức người câu cá."
+  },
+  {
+    "wordId": "355be59f-6435-413c-bfc6-03948812ab4a",
+    "type": "m1",
+    "stem": "子どもは母の手を<u>握る</u>と、安心して眠りについた。",
+    "options": [
+      "かぎる",
+      "ちぎる",
+      "さえぎる",
+      "にぎる"
+    ],
+    "answer": 4,
+    "explanation": "Nắm\nĐứa trẻ nắm tay mẹ rồi yên tâm chìm vào giấc ngủ."
+  },
+  {
+    "wordId": "c769d5b3-4d17-4ce4-8b4a-a461b5f49657",
+    "type": "m1",
+    "stem": "夏は食べ物が<u>腐る</u>のが早いので注意が必要だ。",
+    "options": [
+      "くばる",
+      "あさる",
+      "くさる",
+      "くだる"
+    ],
+    "answer": 3,
+    "explanation": "Thối, ôi thiu, hỏng; nản lòng\nMùa hè đồ ăn mau thiu nên cần chú ý."
+  },
+  {
+    "wordId": "464d55e4-ef60-48a8-8bc8-7265a6dd1978",
+    "type": "m1",
+    "stem": "守りに徹するより、思い切って<u>攻める</u>べきだ。",
+    "options": [
+      "しめる",
+      "せめる",
+      "ほめる",
+      "とめる"
+    ],
+    "answer": 2,
+    "explanation": "Tấn công\nThay vì chỉ phòng thủ, nên mạnh dạn tấn công."
+  },
+  {
+    "wordId": "22d8624c-6936-4083-8bb6-ac0edf3d06e8",
+    "type": "m1",
+    "stem": "トラックに荷物を<u>載せる</u>作業は午前中に終わった。",
+    "options": [
+      "あせる",
+      "のせる",
+      "ませる",
+      "ふせる"
+    ],
+    "answer": 2,
+    "explanation": "Chất lên, cho lên, chở\nCông việc chất hàng lên xe tải đã xong trong buổi sáng."
+  },
+  {
+    "wordId": "ddd8e2ae-0926-4858-ac45-9688aabc6179",
+    "type": "m1",
+    "stem": "混雑する時間帯を<u>避ける</u>ように、早めに家を出た。",
+    "options": [
+      "あける",
+      "ひける",
+      "かける",
+      "さける"
+    ],
+    "answer": 4,
+    "explanation": "Tránh, lảng tránh\nTôi ra khỏi nhà sớm để tránh khung giờ đông đúc."
+  },
+  {
+    "wordId": "87ce3f62-e986-4ecb-9744-91e461f6c7cd",
+    "type": "m1",
+    "stem": "会社の乗っ取りを<u>企てる</u>者が現れた。",
+    "options": [
+      "くわだてる",
+      "そだてる",
+      "へだてる",
+      "おだてる"
+    ],
+    "answer": 1,
+    "explanation": "Dự tính, lên kế hoạch\nĐã xuất hiện kẻ có âm mưu thâu tóm công ty."
+  },
+  {
+    "wordId": "4018848e-b78f-483a-96e0-8c69193624bf",
+    "type": "m1",
+    "stem": "医師が一人の患者を<u>診る</u>時間は限られている。",
+    "options": [
+      "みる",
+      "さる",
+      "ひる",
+      "いる"
+    ],
+    "answer": 1,
+    "explanation": "Khám\nThời gian bác sĩ khám cho mỗi bệnh nhân là có hạn."
+  },
+  {
+    "wordId": "d70db229-5780-4766-bc21-a28dac820ecf",
+    "type": "m1",
+    "stem": "被害者は裁判所に<u>訴える</u>ことを決意した。",
+    "options": [
+      "うったえる",
+      "たとえる",
+      "ささえる",
+      "そなえる"
+    ],
+    "answer": 1,
+    "explanation": "Kiện; kêu (đau), than phiền; kêu gọi\nNạn nhân đã quyết định khởi kiện lên tòa án."
+  }
+]

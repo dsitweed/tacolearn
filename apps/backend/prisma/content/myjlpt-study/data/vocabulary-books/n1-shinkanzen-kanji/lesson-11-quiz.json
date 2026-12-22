@@ -1,0 +1,769 @@
+[
+  {
+    "wordId": "d2722254-0c1a-400f-b366-c5ec62c0fc72",
+    "type": "m1",
+    "stem": "職人の<u>技</u>に思わず見とれてしまった。",
+    "options": [
+      "わざ",
+      "わた",
+      "わな",
+      "わら"
+    ],
+    "answer": 1,
+    "explanation": "Kỹ thuật, kỹ xảo, tài nghệ\nTôi bất giác ngắm nhìn đến say mê tay nghề của người thợ."
+  },
+  {
+    "wordId": "b26c9aca-c260-4031-a10d-ad3ab6683fc0",
+    "type": "m1",
+    "stem": "何事も<u>半端</u>にせず最後までやり遂げる。",
+    "options": [
+      "はんば",
+      "はんだ",
+      "はんが",
+      "はんぱ"
+    ],
+    "answer": 4,
+    "explanation": "Nửa vời\nViệc gì cũng không làm nửa vời mà hoàn thành đến cùng."
+  },
+  {
+    "wordId": "06816009-56ac-4108-bfc1-b4d8570f9da9",
+    "type": "m1",
+    "stem": "口座の<u>残高</u>が足りず、引き出せなかった。",
+    "options": [
+      "ざんだか",
+      "ざんきん",
+      "たかだか",
+      "ざんねん"
+    ],
+    "answer": 1,
+    "explanation": "Số dư\nSố dư trong tài khoản không đủ nên tôi không rút được tiền."
+  },
+  {
+    "wordId": "a160b2bd-c199-4a9c-9a0a-582b962208fb",
+    "type": "m1",
+    "stem": "銃から<u>弾</u>が発射された。",
+    "options": [
+      "だま",
+      "たみ",
+      "たま",
+      "たね"
+    ],
+    "answer": 3,
+    "explanation": "Viên đạn\nViên đạn được bắn ra từ khẩu súng."
+  },
+  {
+    "wordId": "ed316ba9-5612-41c2-815f-f722d9d28e83",
+    "type": "m1",
+    "stem": "彼は会社勤めの<u>傍ら</u>、小説を書いている。",
+    "options": [
+      "まだら",
+      "ひたすら",
+      "いたずら",
+      "かたわら"
+    ],
+    "answer": 4,
+    "explanation": "Bên cạnh; đồng thời\nBên cạnh công việc ở công ty, anh ấy còn viết tiểu thuyết."
+  },
+  {
+    "wordId": "0d0e509b-c8f8-462b-9969-07afc8624906",
+    "type": "m1",
+    "stem": "虫の<u>音</u>が秋の訪れを感じさせる。",
+    "options": [
+      "め",
+      "て",
+      "ね",
+      "ほ"
+    ],
+    "answer": 3,
+    "explanation": "Tiếng, âm thanh\nTiếng côn trùng kêu khiến ta cảm nhận mùa thu đang đến."
+  },
+  {
+    "wordId": "90385b0b-1998-4da7-9d85-24d4eb633ff6",
+    "type": "m1",
+    "stem": "母から毎月五千円の<u>小遣い</u>をもらう。",
+    "options": [
+      "きづかい",
+      "いきづかい",
+      "こづかい",
+      "かなづかい"
+    ],
+    "answer": 3,
+    "explanation": "Tiền tiêu vặt\nHằng tháng tôi nhận năm nghìn yên tiền tiêu vặt từ mẹ."
+  },
+  {
+    "wordId": "e83f2653-ff38-4ecd-94f9-796cb2bb7e50",
+    "type": "m1",
+    "stem": "鳥が大きな<u>翼</u>を広げて飛び立った。",
+    "options": [
+      "つばめ",
+      "つばき",
+      "つばさ",
+      "つかさ"
+    ],
+    "answer": 3,
+    "explanation": "Cánh\nCon chim dang đôi cánh lớn và bay đi."
+  },
+  {
+    "wordId": "423dd7a1-d6d0-4657-bba0-ff59ca8553b8",
+    "type": "m1",
+    "stem": "犬がうれしそうに<u>尾</u>を振っている。",
+    "options": [
+      "ほ",
+      "こ",
+      "き",
+      "お"
+    ],
+    "answer": 4,
+    "explanation": "Đuôi\nCon chó vẫy đuôi một cách vui vẻ."
+  },
+  {
+    "wordId": "184ce9bb-c04a-45fb-8751-d753c79b8ddb",
+    "type": "m1",
+    "stem": "この庭園は昔ながらの<u>趣</u>が残っている。",
+    "options": [
+      "かおつき",
+      "ひとつき",
+      "おもいつき",
+      "おもむき"
+    ],
+    "answer": 4,
+    "explanation": "Phong vị, nét tao nhã; vẻ, dáng vẻ; ý chính\nKhu vườn này vẫn còn giữ nét phong vị xưa cũ."
+  },
+  {
+    "wordId": "52e2c162-3596-40d5-9b78-44fd8cb59486",
+    "type": "m1",
+    "stem": "またお会いした<u>折</u>に詳しくご説明します。",
+    "options": [
+      "ふり",
+      "まり",
+      "えり",
+      "おり"
+    ],
+    "answer": 4,
+    "explanation": "Cơ hội, dịp\nKhi có dịp gặp lại, tôi sẽ giải thích chi tiết."
+  },
+  {
+    "wordId": "aaee138d-b571-4dea-a1d2-010be78fd87e",
+    "type": "m1",
+    "stem": "木の上にツバメが<u>巣</u>を作った。",
+    "options": [
+      "し",
+      "せ",
+      "そ",
+      "す"
+    ],
+    "answer": 4,
+    "explanation": "Tổ (chim)\nChim én đã làm tổ trên cây."
+  },
+  {
+    "wordId": "67a9bac6-8abc-45cc-8c48-a5d84334e828",
+    "type": "m1",
+    "stem": "ナイフの<u>刃</u>がこぼれてしまった。",
+    "options": [
+      "ば",
+      "ほ",
+      "わ",
+      "は"
+    ],
+    "answer": 4,
+    "explanation": "Lưỡi (dao)\nLưỡi dao đã bị mẻ."
+  },
+  {
+    "wordId": "c86b3f70-63d1-4e64-bd7a-14cbcf566093",
+    "type": "m1",
+    "stem": "彼の努力は称賛に<u>値</u>する。",
+    "options": [
+      "あたり",
+      "あたい",
+      "あたま",
+      "あまい"
+    ],
+    "answer": 2,
+    "explanation": "Giá trị, giá; trị số; đáng\nNỗ lực của anh ấy đáng được khen ngợi."
+  },
+  {
+    "wordId": "854dfa06-bbc6-4a7e-ba6a-e54e3c808c58",
+    "type": "m1",
+    "stem": "彼は事業で巨万の<u>富</u>を築いた。",
+    "options": [
+      "とも",
+      "とめ",
+      "とら",
+      "とみ"
+    ],
+    "answer": 4,
+    "explanation": "Của cải, sự giàu có\nÔng ấy đã xây dựng được khối tài sản khổng lồ nhờ kinh doanh."
+  },
+  {
+    "wordId": "1eb47099-bc6a-4798-adb1-41878564970b",
+    "type": "m1",
+    "stem": "橋の<u>端</u>で友人と待ち合わせをした。",
+    "options": [
+      "はら",
+      "はま",
+      "はな",
+      "はし"
+    ],
+    "answer": 4,
+    "explanation": "Đầu (cầu, phố), cạnh, bờ\nTôi hẹn gặp bạn ở đầu cầu."
+  },
+  {
+    "wordId": "88c82756-fb22-47df-bf9a-44565076ba36",
+    "type": "m1",
+    "stem": "<u>雄</u>のライオンにはたてがみがある。",
+    "options": [
+      "おす",
+      "おし",
+      "おか",
+      "おに"
+    ],
+    "answer": 1,
+    "explanation": "Đực\nSư tử đực có bờm."
+  },
+  {
+    "wordId": "08d8b678-f080-4594-9ad6-cd9ae1675cb4",
+    "type": "m1",
+    "stem": "木の<u>影</u>で少し休むことにした。",
+    "options": [
+      "かげ",
+      "かぜ",
+      "かご",
+      "かめ"
+    ],
+    "answer": 1,
+    "explanation": "Bóng\nTôi quyết định nghỉ một chút dưới bóng cây."
+  },
+  {
+    "wordId": "477d8343-afb1-47e4-b374-b6683b94b482",
+    "type": "m1",
+    "stem": "鹿の<u>角</u>は毎年生え変わる。",
+    "options": [
+      "つめ",
+      "つの",
+      "つぼ",
+      "つま"
+    ],
+    "answer": 2,
+    "explanation": "Sừng\nSừng của hươu mọc lại mỗi năm."
+  },
+  {
+    "wordId": "29f8fac0-9939-4fd4-b828-7d82b9400573",
+    "type": "m1",
+    "stem": "毎週日曜日に広場で<u>市</u>が開かれる。",
+    "options": [
+      "いし",
+      "いち",
+      "いす",
+      "いと"
+    ],
+    "answer": 2,
+    "explanation": "Chợ phiên\nMỗi Chủ nhật có chợ phiên họp ở quảng trường."
+  },
+  {
+    "wordId": "a8159871-df80-44e9-b711-7d4ce18bb3b9",
+    "type": "m1",
+    "stem": "<u>延べ</u>参加者は一万人を超えた。",
+    "options": [
+      "のべ",
+      "かべ",
+      "なべ",
+      "うべ"
+    ],
+    "answer": 1,
+    "explanation": "Tổng cộng\nTổng số người tham gia đã vượt quá mười nghìn."
+  },
+  {
+    "wordId": "735c801a-bc47-4c88-9398-44a51632069c",
+    "type": "m1",
+    "stem": "この<u>問屋</u>は野菜を安く卸している。",
+    "options": [
+      "さかや",
+      "やおや",
+      "はなや",
+      "とんや"
+    ],
+    "answer": 4,
+    "explanation": "Cửa hàng bán buôn\nCửa hàng bán buôn này bán sỉ rau với giá rẻ."
+  },
+  {
+    "wordId": "a8cd577a-d1b6-4f52-a6be-48f42b3344a0",
+    "type": "m1",
+    "stem": "祖母が亡くなり、一年間<u>喪</u>に服した。",
+    "options": [
+      "み",
+      "め",
+      "ま",
+      "も"
+    ],
+    "answer": 4,
+    "explanation": "Tang, để tang\nBà mất, và gia đình để tang suốt một năm."
+  },
+  {
+    "wordId": "465cecad-df09-4407-9b81-9352e52754a6",
+    "type": "m1",
+    "stem": "祖父の家には古い<u>蔵</u>がある。",
+    "options": [
+      "くり",
+      "くま",
+      "くら",
+      "くわ"
+    ],
+    "answer": 3,
+    "explanation": "Nhà kho, kho tàng\nNhà ông tôi có một cái kho cũ."
+  },
+  {
+    "wordId": "9eb39819-b58c-46ab-b36e-8229a45064a9",
+    "type": "m1",
+    "stem": "侍は腰に<u>刀</u>を差していた。",
+    "options": [
+      "かたち",
+      "かたな",
+      "かなた",
+      "かたり"
+    ],
+    "answer": 2,
+    "explanation": "Kiếm\nSamurai đeo kiếm bên hông."
+  },
+  {
+    "wordId": "32fa8955-a8cf-4558-9faf-d29fe5df62f6",
+    "type": "m1",
+    "stem": "そんな話は<u>初耳</u>だ。",
+    "options": [
+      "はなみ",
+      "はつみみ",
+      "ひとみ",
+      "つきみ"
+    ],
+    "answer": 2,
+    "explanation": "Nghe lần đầu\nChuyện đó thì tôi mới nghe lần đầu."
+  },
+  {
+    "wordId": "ad5c5e7b-3c20-42d0-acfd-90c9dac51377",
+    "type": "m1",
+    "stem": "店の入口に「準備中」の<u>札</u>が掛かっていた。",
+    "options": [
+      "ふだ",
+      "ふた",
+      "ふで",
+      "ふな"
+    ],
+    "answer": 1,
+    "explanation": "Thẻ, nhãn, bảng; bùa\nTrước cửa tiệm treo tấm bảng \"Đang chuẩn bị\"."
+  },
+  {
+    "wordId": "656dba64-c5bc-4578-80c1-ddbbe1c95396",
+    "type": "m1",
+    "stem": "卵の<u>殻</u>を丁寧に取り除いてください。",
+    "options": [
+      "から",
+      "がら",
+      "かわ",
+      "さら"
+    ],
+    "answer": 1,
+    "explanation": "Vỏ, lớp áo ngoài, trấu (gạo)\nHãy cẩn thận bóc bỏ vỏ trứng."
+  },
+  {
+    "wordId": "f2d0a1b3-171e-42b1-ab60-473bd6d9baff",
+    "type": "m1",
+    "stem": "不正が<u>公</u>になり、社長が辞任した。",
+    "options": [
+      "ひやけ",
+      "あさやけ",
+      "おおやけ",
+      "ゆうやけ"
+    ],
+    "answer": 3,
+    "explanation": "Công, nhà nước, công cộng; công khai\nGian lận bị công khai và giám đốc đã từ chức."
+  },
+  {
+    "wordId": "3fa24ed7-6750-451f-8dd7-c905e7e4a020",
+    "type": "m1",
+    "stem": "彼は<u>陰</u>で人の悪口ばかり言っている。",
+    "options": [
+      "かけ",
+      "かげ",
+      "かぎ",
+      "かさ"
+    ],
+    "answer": 2,
+    "explanation": "Bóng râm, chỗ khuất; sau lưng, ngấm ngầm\nAnh ta toàn nói xấu người khác sau lưng."
+  },
+  {
+    "wordId": "ae8318ce-c940-4c74-a31a-457f98be1af0",
+    "type": "m1",
+    "stem": "夏の夜は<u>蚊</u>に刺されて眠れなかった。",
+    "options": [
+      "か",
+      "が",
+      "こ",
+      "き"
+    ],
+    "answer": 1,
+    "explanation": "Con muỗi\nĐêm hè bị muỗi đốt nên tôi không ngủ được."
+  },
+  {
+    "wordId": "6aa6596b-46ee-47b8-bb31-0c105d0642fc",
+    "type": "m1",
+    "stem": "猟師は<u>獲物</u>を追って山に入った。",
+    "options": [
+      "えもの",
+      "はきもの",
+      "くだもの",
+      "にもの"
+    ],
+    "answer": 1,
+    "explanation": "Con mồi\nNgười thợ săn đuổi theo con mồi vào núi."
+  },
+  {
+    "wordId": "486410cc-cf3f-42c7-acb5-1f30a7658ce1",
+    "type": "m1",
+    "stem": "的に向かって<u>矢</u>を放った。",
+    "options": [
+      "や",
+      "ま",
+      "め",
+      "よ"
+    ],
+    "answer": 1,
+    "explanation": "Mũi tên\nAnh ta bắn mũi tên về phía mục tiêu."
+  },
+  {
+    "wordId": "f15365bb-55d8-432e-aff2-dad11f9ebb21",
+    "type": "m1",
+    "stem": "酒の席で、彼はやっと<u>本音</u>を漏らした。",
+    "options": [
+      "ほんね",
+      "ほんの",
+      "ほんや",
+      "ほんま"
+    ],
+    "answer": 1,
+    "explanation": "Điều thật lòng\nTrong bữa rượu, cuối cùng anh ấy cũng nói ra điều thật lòng."
+  },
+  {
+    "wordId": "00fa3eb5-d90a-4b79-9016-534e1da06f82",
+    "type": "m1",
+    "stem": "この部屋は<u>見晴らし</u>がよくて気持ちいい。",
+    "options": [
+      "みおろし",
+      "みわたし",
+      "みはらし",
+      "みのがし"
+    ],
+    "answer": 3,
+    "explanation": "Tầm nhìn, phong cảnh\nCăn phòng này tầm nhìn đẹp nên rất dễ chịu."
+  },
+  {
+    "wordId": "5eec8094-bef2-41e4-933c-bed32c17b73d",
+    "type": "m1",
+    "stem": "川の<u>源</u>をたどって山奥まで歩いた。",
+    "options": [
+      "みなと",
+      "みなもと",
+      "ふもと",
+      "たもと"
+    ],
+    "answer": 2,
+    "explanation": "Nguồn\nTôi lần theo nguồn của dòng sông và đi sâu vào trong núi."
+  },
+  {
+    "wordId": "badefda1-d946-4c7e-8cac-ed64ab569469",
+    "type": "m1",
+    "stem": "農家は昔から<u>暦</u>を見て種をまいた。",
+    "options": [
+      "こより",
+      "こよみ",
+      "こよい",
+      "こかげ"
+    ],
+    "answer": 2,
+    "explanation": "Lịch\nTừ xưa nông dân đã xem lịch để gieo hạt."
+  },
+  {
+    "wordId": "3f920d1f-f35f-4e61-ab5d-3e1691c40d36",
+    "type": "m1",
+    "stem": "騎士は<u>盾</u>で敵の攻撃を防いだ。",
+    "options": [
+      "だて",
+      "たて",
+      "たで",
+      "たけ"
+    ],
+    "answer": 2,
+    "explanation": "Khiên, mộc, tấm chắn\nHiệp sĩ dùng khiên để chặn đòn tấn công của kẻ địch."
+  },
+  {
+    "wordId": "496365b9-2678-4a9b-af45-f42d7c5abba0",
+    "type": "m1",
+    "stem": "桜は今が<u>盛り</u>で、多くの人が訪れる。",
+    "options": [
+      "さとり",
+      "さかり",
+      "さより",
+      "さわり"
+    ],
+    "answer": 2,
+    "explanation": "Đỉnh, thời kỳ hoàng kim\nHoa anh đào hiện đang nở rộ nhất nên có rất nhiều người đến thăm."
+  },
+  {
+    "wordId": "00d3744b-1557-40aa-8738-35f47a5ed177",
+    "type": "m1",
+    "stem": "父は休日に<u>狩り</u>を楽しんでいる。",
+    "options": [
+      "まり",
+      "がり",
+      "ぬり",
+      "かり"
+    ],
+    "answer": 4,
+    "explanation": "Săn bắt; ngắm, hái\nBố tôi tận hưởng việc đi săn vào ngày nghỉ."
+  },
+  {
+    "wordId": "1052a87b-62f9-4808-9860-0b9d7345c4f9",
+    "type": "m1",
+    "stem": "彼の涙は<u>芝居</u>だったのかもしれない。",
+    "options": [
+      "しあい",
+      "しはい",
+      "しがい",
+      "しばい"
+    ],
+    "answer": 4,
+    "explanation": "Kịch, vở kịch; màn kịch, sự giả vờ\nCó lẽ nước mắt của anh ta chỉ là diễn kịch."
+  },
+  {
+    "wordId": "5f34b104-9b44-4b25-834b-0ef33064a579",
+    "type": "m1",
+    "stem": "この鳥は<u>雌</u>のほうが体が大きい。",
+    "options": [
+      "めし",
+      "めす",
+      "めい",
+      "めど"
+    ],
+    "answer": 2,
+    "explanation": "Cái\nỞ loài chim này, con cái có thân hình lớn hơn."
+  },
+  {
+    "wordId": "1ba25316-28c1-4051-b5fe-fdc36f29538d",
+    "type": "m1",
+    "stem": "<u>下</u>の句は「風にそよぐ」と続く。",
+    "options": [
+      "しま",
+      "しみ",
+      "しも",
+      "しめ"
+    ],
+    "answer": 3,
+    "explanation": "Dưới\nCâu cuối của bài thơ tiếp nối bằng \"đung đưa trong gió\"."
+  },
+  {
+    "wordId": "8c5e2392-b782-4496-811c-54b1f0a4423e",
+    "type": "m1",
+    "stem": "<u>お釣り</u>は結構ですと言って店を出た。",
+    "options": [
+      "おくり",
+      "おつり",
+      "おとり",
+      "おもり"
+    ],
+    "answer": 2,
+    "explanation": "Tiền thừa, tiền thối lại\nAnh ta nói không cần thối lại rồi rời khỏi cửa hàng."
+  },
+  {
+    "wordId": "6e75d2cc-89ab-4833-b1c7-c746296458ca",
+    "type": "m1",
+    "stem": "草むらから<u>蛇</u>が出てきて驚いた。",
+    "options": [
+      "へら",
+      "ひび",
+      "へび",
+      "へそ"
+    ],
+    "answer": 3,
+    "explanation": "Con rắn\nCon rắn từ bụi cỏ bò ra làm tôi giật mình."
+  },
+  {
+    "wordId": "0b9761af-04d2-402f-8d5f-ce23ad32de7e",
+    "type": "m1",
+    "stem": "自動販売機のために<u>小銭</u>を用意した。",
+    "options": [
+      "こがね",
+      "こばん",
+      "こぜに",
+      "こぞう"
+    ],
+    "answer": 3,
+    "explanation": "Tiền lẻ\nTôi đã chuẩn bị tiền lẻ để dùng cho máy bán hàng tự động."
+  },
+  {
+    "wordId": "b4b07a2c-46bd-425c-932d-206b7a839c79",
+    "type": "m1",
+    "stem": "<u>上</u>の句と下の句を続けて詠んだ。",
+    "options": [
+      "かび",
+      "かみ",
+      "かぜ",
+      "かめ"
+    ],
+    "answer": 2,
+    "explanation": "Trên\nTôi ngâm liền câu đầu và câu cuối của bài thơ."
+  },
+  {
+    "wordId": "c68f303f-3440-4b2a-abac-d64547d96cd6",
+    "type": "m1",
+    "stem": "試験前に<u>夜更かし</u>をして寝不足だ。",
+    "options": [
+      "よあかし",
+      "ひやかし",
+      "よふかし",
+      "ごまかし"
+    ],
+    "answer": 3,
+    "explanation": "Sự thức khuya\nTôi thức khuya trước kỳ thi nên bị thiếu ngủ."
+  },
+  {
+    "wordId": "30202bb3-2a75-45e6-9d9b-b6261149b509",
+    "type": "m1",
+    "stem": "彼は<u>弓</u>の名人として知られている。",
+    "options": [
+      "ゆみ",
+      "ゆめ",
+      "ゆび",
+      "ゆず"
+    ],
+    "answer": 1,
+    "explanation": "Cung\nÔng ấy nổi tiếng là bậc thầy về cung."
+  },
+  {
+    "wordId": "9cdb88af-736e-4c7e-a8a8-d9cde076aa78",
+    "type": "m1",
+    "stem": "古い水道管に<u>鉛</u>が使われていた。",
+    "options": [
+      "なまず",
+      "なまえ",
+      "なまり",
+      "なまこ"
+    ],
+    "answer": 3,
+    "explanation": "Chì\nỐng nước cũ có sử dụng chì."
+  },
+  {
+    "wordId": "950369d9-3c2a-4648-b0f9-d185437fc4af",
+    "type": "m1",
+    "stem": "山道で野生の<u>猿</u>の群れに出会った。",
+    "options": [
+      "ざる",
+      "さる",
+      "かる",
+      "ふる"
+    ],
+    "answer": 2,
+    "explanation": "Con khỉ\nTrên đường núi, tôi gặp một đàn khỉ hoang dã."
+  },
+  {
+    "wordId": "32b227e6-653d-43ef-a91a-5c081c5102cf",
+    "type": "m1",
+    "stem": "<u>隣</u>の部屋から話し声が聞こえる。",
+    "options": [
+      "となり",
+      "とまり",
+      "とおり",
+      "ほとり"
+    ],
+    "answer": 1,
+    "explanation": "Bên cạnh; hàng xóm\nTôi nghe thấy tiếng nói chuyện từ phòng bên cạnh."
+  },
+  {
+    "wordId": "f67a2e05-14c3-4ad8-b278-71b34e452290",
+    "type": "m1",
+    "stem": "高級ブランドの<u>偽物</u>が出回っている。",
+    "options": [
+      "ほんもの",
+      "にせもの",
+      "はきもの",
+      "くだもの"
+    ],
+    "answer": 2,
+    "explanation": "Đồ giả\nHàng giả của các thương hiệu cao cấp đang được lưu hành."
+  },
+  {
+    "wordId": "599cb092-434a-41fd-bf62-c3d3298b65cc",
+    "type": "m1",
+    "stem": "矢は見事に<u>的</u>の中心に当たった。",
+    "options": [
+      "まど",
+      "まち",
+      "まり",
+      "まと"
+    ],
+    "answer": 4,
+    "explanation": "Đích, mục tiêu\nMũi tên trúng ngay giữa đích một cách ngoạn mục."
+  },
+  {
+    "wordId": "3234ac5b-6c16-4836-8efb-6e7910978203",
+    "type": "m1",
+    "stem": "森には<u>獣</u>の足跡が残っていた。",
+    "options": [
+      "くだもの",
+      "ばけもの",
+      "けもの",
+      "はもの"
+    ],
+    "answer": 3,
+    "explanation": "Loài thú, thú\nTrong rừng còn lưu lại dấu chân của loài thú."
+  },
+  {
+    "wordId": "aebe8839-06ec-44ff-ba2a-829287e51c09",
+    "type": "m1",
+    "stem": "彼女は<u>手際</u>よく夕食を作った。",
+    "options": [
+      "てぎわ",
+      "まぎわ",
+      "みぎわ",
+      "いまわ"
+    ],
+    "answer": 1,
+    "explanation": "Sự khéo léo, cách xử lý (công việc)\nCô ấy nấu bữa tối một cách khéo léo."
+  },
+  {
+    "wordId": "3810326c-5788-4081-bea4-06b2278e1f5c",
+    "type": "m1",
+    "stem": "最近は忙しくて趣味を楽しむ<u>暇</u>がない。",
+    "options": [
+      "ひま",
+      "ひな",
+      "ひも",
+      "ひじ"
+    ],
+    "answer": 1,
+    "explanation": "Thời gian rảnh, sự rảnh rỗi\nDạo này bận quá nên tôi không có thời gian rảnh để tận hưởng sở thích."
+  },
+  {
+    "wordId": "182c9133-fa1a-41a2-90cd-636f57c27b56",
+    "type": "m1",
+    "stem": "世界の<u>果て</u>まで旅をしてみたい。",
+    "options": [
+      "あて",
+      "かて",
+      "はて",
+      "して"
+    ],
+    "answer": 3,
+    "explanation": "Sau cùng, cuối cùng, tận cùng\nTôi muốn thử du lịch đến tận cùng thế giới."
+  },
+  {
+    "wordId": "581af5df-a767-43df-9ea1-711ec9a6d55d",
+    "type": "m1",
+    "stem": "景気回復の<u>兆し</u>が見えてきた。",
+    "options": [
+      "かざし",
+      "ひざし",
+      "きざし",
+      "くらし"
+    ],
+    "answer": 3,
+    "explanation": "Dấu hiệu\nĐã xuất hiện dấu hiệu phục hồi của nền kinh tế."
+  }
+]

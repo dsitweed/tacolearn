@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-# Isolate a task in its own git worktree. Each worktree needs its own
-# `pnpm install` (in backend/ and frontend/) and its own ports.
+# Isolate a task in its own git worktree. Each worktree needs its own root
+# `pnpm install` and its own ports.
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
 BASE="$ROOT/.worktrees"
 BASE_BRANCH="${HARNESS_WORKTREE_BASE:-HEAD}"
@@ -42,9 +42,8 @@ Created $dir on $branch.
 
 Next:
   cd $dir
-  (cd backend && pnpm install --frozen-lockfile)
-  (cd frontend && pnpm install --frozen-lockfile)
-  cp <git-ignored .env files the parent uses> (backend/.env, frontend/.env)
+  pnpm install --frozen-lockfile
+  cp <git-ignored .env files the parent uses> (apps/backend/.env, apps/frontend/.env)
   tools/harness/init.sh --with-db
 
 Suggested ports for this worktree:

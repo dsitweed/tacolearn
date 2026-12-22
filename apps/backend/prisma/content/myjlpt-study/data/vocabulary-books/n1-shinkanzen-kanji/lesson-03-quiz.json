@@ -1,0 +1,522 @@
+[
+  {
+    "wordId": "39a17359-c71c-4f08-a0a1-45eb7f8ebfaa",
+    "type": "m1",
+    "stem": "社長は会議が終わる時間を<u>見計らう</u>と、静かに席を立った。",
+    "options": [
+      "とりはからう",
+      "みならう",
+      "はからう",
+      "みはからう"
+    ],
+    "answer": 4,
+    "explanation": "Ước lượng; cân nhắc\nGiám đốc ước lượng thời điểm cuộc họp kết thúc rồi lặng lẽ rời chỗ."
+  },
+  {
+    "wordId": "10f38348-ae90-4364-956b-5078b18b01e8",
+    "type": "m1",
+    "stem": "優れた指導者は、チームを成功へと<u>導く</u>ものだ。",
+    "options": [
+      "ひびく",
+      "まねく",
+      "つらぬく",
+      "みちびく"
+    ],
+    "answer": 4,
+    "explanation": "Dẫn dắt\nNgười lãnh đạo giỏi sẽ dẫn dắt đội nhóm đến thành công."
+  },
+  {
+    "wordId": "8561d74b-de34-4dd7-bede-5d0836aa1e71",
+    "type": "m1",
+    "stem": "両社の代表は契約書を<u>交わす</u>ことで合意した。",
+    "options": [
+      "まわす",
+      "かえす",
+      "かわす",
+      "とおす"
+    ],
+    "answer": 3,
+    "explanation": "Trao nhau\nĐại diện hai công ty đã đồng ý trao đổi ký kết hợp đồng."
+  },
+  {
+    "wordId": "6010f3fc-ceee-4e29-a4f8-9e8676940b07",
+    "type": "m1",
+    "stem": "犯人は最後まで自分の正体を<u>明かす</u>ことはなかった。",
+    "options": [
+      "あます",
+      "あかす",
+      "あらす",
+      "あやす"
+    ],
+    "answer": 2,
+    "explanation": "Tiết lộ\nCho đến cùng hung thủ cũng không tiết lộ danh tính của mình."
+  },
+  {
+    "wordId": "300ebd0b-3c2c-4746-b736-5d06a15b739a",
+    "type": "m1",
+    "stem": "彼は幼いころから医者を<u>志す</u>ようになった。",
+    "options": [
+      "こころざす",
+      "めざす",
+      "さしだす",
+      "ひきおこす"
+    ],
+    "answer": 1,
+    "explanation": "Lập chí, có chí hướng\nTừ nhỏ cậu ấy đã lập chí trở thành bác sĩ."
+  },
+  {
+    "wordId": "bb208598-6db4-4904-9ad7-ea9072a316d9",
+    "type": "m1",
+    "stem": "不用意な発言が会社の評判を<u>損なう</u>結果を招いた。",
+    "options": [
+      "おぎなう",
+      "そこなう",
+      "ともなう",
+      "あらそう"
+    ],
+    "answer": 2,
+    "explanation": "Làm tổn hại, làm hỏng; lỡ, không làm được\nPhát ngôn thiếu cẩn trọng đã dẫn đến kết quả làm tổn hại danh tiếng của công ty."
+  },
+  {
+    "wordId": "13631929-640f-49f4-abe6-ce19d40b9cad",
+    "type": "m1",
+    "stem": "医者に言われて、お酒を<u>断つ</u>ことを決意した。",
+    "options": [
+      "たつ",
+      "うつ",
+      "もつ",
+      "まつ"
+    ],
+    "answer": 1,
+    "explanation": "Cắt, chấm dứt\nTheo lời bác sĩ, tôi đã quyết tâm cai rượu."
+  },
+  {
+    "wordId": "70b01c69-27e8-4ff1-af24-b940040c0ec5",
+    "type": "m1",
+    "stem": "彼は最近、あごひげを<u>生やす</u>ようになって印象が変わった。",
+    "options": [
+      "はやす",
+      "ふやす",
+      "ひやす",
+      "もやす"
+    ],
+    "answer": 1,
+    "explanation": "Để mọc (râu, tóc, cỏ…)\nDạo này anh ấy để râu cằm nên ấn tượng đã thay đổi."
+  },
+  {
+    "wordId": "46209564-6b92-4e51-bca4-305b5f4f26ec",
+    "type": "m1",
+    "stem": "この池では、毎年カモが卵を<u>産む</u>様子が観察できる。",
+    "options": [
+      "あむ",
+      "かむ",
+      "こむ",
+      "うむ"
+    ],
+    "answer": 4,
+    "explanation": "Sinh, đẻ\nỞ cái ao này, hằng năm có thể quan sát cảnh vịt trời đẻ trứng."
+  },
+  {
+    "wordId": "72b4d56d-8a45-419a-8749-c3c4f448c5c3",
+    "type": "m1",
+    "stem": "新しい社長は会社の再建という重い責任を<u>負う</u>ことになった。",
+    "options": [
+      "おう",
+      "かう",
+      "すう",
+      "おおう"
+    ],
+    "answer": 1,
+    "explanation": "Mang, gánh vác\nTân giám đốc phải gánh vác trách nhiệm nặng nề là tái thiết công ty."
+  },
+  {
+    "wordId": "e74b12be-46db-4111-a91c-35499d81c46b",
+    "type": "m1",
+    "stem": "祖父は一人で五人の子供を<u>養う</u>ために必死に働いた。",
+    "options": [
+      "やしなう",
+      "あらそう",
+      "うしなう",
+      "ならう"
+    ],
+    "answer": 1,
+    "explanation": "Nuôi\nÔng tôi làm việc quần quật để một mình nuôi năm đứa con."
+  },
+  {
+    "wordId": "139c7582-4f66-4c99-a67a-6737db15e800",
+    "type": "m1",
+    "stem": "祭りでは、若者たちが神輿を<u>担ぐ</u>のが伝統になっている。",
+    "options": [
+      "さわぐ",
+      "かつぐ",
+      "あおぐ",
+      "もぐ"
+    ],
+    "answer": 2,
+    "explanation": "Vác\nỞ lễ hội, việc thanh niên vác kiệu thần là truyền thống."
+  },
+  {
+    "wordId": "738f099d-ad0d-485b-9f57-15043f41e2f6",
+    "type": "m1",
+    "stem": "専門家は、景気の先行きを<u>危ぶむ</u>声が高まっていると指摘した。",
+    "options": [
+      "はばむ",
+      "あやしむ",
+      "うらやむ",
+      "あやぶむ"
+    ],
+    "answer": 4,
+    "explanation": "Lo ngại\nCác chuyên gia chỉ ra rằng tiếng nói lo ngại về triển vọng kinh tế đang tăng lên."
+  },
+  {
+    "wordId": "71b05651-75f6-4ff5-a8bf-97c4e21cfc6d",
+    "type": "m1",
+    "stem": "春の庭では、桜の花びらが風に<u>舞う</u>様子が見られた。",
+    "options": [
+      "まよう",
+      "まう",
+      "ならう",
+      "むかう"
+    ],
+    "answer": 2,
+    "explanation": "Múa; bay lượn\nTrong khu vườn mùa xuân có thể thấy cánh hoa anh đào bay lượn trong gió."
+  },
+  {
+    "wordId": "8911e601-4572-4a16-b970-29761b426c23",
+    "type": "m1",
+    "stem": "この国では、昔から年長者を<u>尊ぶ</u>習慣が根付いている。",
+    "options": [
+      "まなぶ",
+      "むすぶ",
+      "とうとぶ",
+      "よろこぶ"
+    ],
+    "answer": 3,
+    "explanation": "Quý trọng, đánh giá cao\nỞ đất nước này, từ xưa đã ăn sâu thói quen tôn kính người lớn tuổi."
+  },
+  {
+    "wordId": "6a4f4e73-f7ed-44ad-b9e9-d82d82e0ef7d",
+    "type": "m1",
+    "stem": "折れた枝に別の枝を<u>接ぐ</u>と、また実がなるようになった。",
+    "options": [
+      "つぐ",
+      "ぬぐ",
+      "こぐ",
+      "かぐ"
+    ],
+    "answer": 1,
+    "explanation": "Ghép, nối\nGhép một cành khác vào cành bị gãy thì cây lại ra quả."
+  },
+  {
+    "wordId": "3e79ff37-d4a2-485b-a066-28eb959205d5",
+    "type": "m1",
+    "stem": "彼は一代で巨万の富を<u>築く</u>ことに成功した。",
+    "options": [
+      "うなずく",
+      "きずく",
+      "つまずく",
+      "きずつく"
+    ],
+    "answer": 2,
+    "explanation": "Xây dựng\nÔng ấy đã thành công trong việc gây dựng khối tài sản khổng lồ chỉ trong một đời."
+  },
+  {
+    "wordId": "f36f3801-11a4-454f-8e2d-c719c44e2265",
+    "type": "m1",
+    "stem": "急いでいたので、説明書の大事な部分を<u>抜かす</u>ことがあった。",
+    "options": [
+      "ぬがす",
+      "おどかす",
+      "すかす",
+      "ぬかす"
+    ],
+    "answer": 4,
+    "explanation": "Bỏ sót\nVì vội nên có lúc tôi đã bỏ sót một phần quan trọng của bản hướng dẫn."
+  },
+  {
+    "wordId": "12999496-7676-4bc3-93b0-6ebdae4e0d51",
+    "type": "m1",
+    "stem": "友達に恋人のことを<u>冷やかす</u>のは、やめてほしい。",
+    "options": [
+      "おどかす",
+      "ひやす",
+      "ふやかす",
+      "ひやかす"
+    ],
+    "answer": 4,
+    "explanation": "Chọc ghẹo, chế giễu\nTôi mong bạn bè đừng chọc ghẹo chuyện người yêu của tôi."
+  },
+  {
+    "wordId": "1e2b4152-8222-4c3c-bd28-4c04ca24c759",
+    "type": "m1",
+    "stem": "困っている人に食べ物を<u>恵む</u>ことは、尊い行いだと教えられた。",
+    "options": [
+      "つぐむ",
+      "めぐむ",
+      "ふくむ",
+      "くむ"
+    ],
+    "answer": 2,
+    "explanation": "Ban ơn, bố thí; được ưu đãi, có được may mắn\nTôi được dạy rằng bố thí thức ăn cho người khó khăn là việc làm cao quý."
+  },
+  {
+    "wordId": "b338cc4b-32e1-4072-96fa-e570e017b8fb",
+    "type": "m1",
+    "stem": "両チームは優勝をかけて互いに<u>競う</u>ことになった。",
+    "options": [
+      "あらそう",
+      "ならう",
+      "きそう",
+      "きおう"
+    ],
+    "answer": 3,
+    "explanation": "Cạnh tranh, thi đua\nHai đội thi đua với nhau để giành chức vô địch."
+  },
+  {
+    "wordId": "a8144f15-2a51-4c6c-86a5-5fc5d3988147",
+    "type": "m1",
+    "stem": "夏の夕方、縁側で<u>涼む</u>のが祖母の習慣だ。",
+    "options": [
+      "すずむ",
+      "すすむ",
+      "しずむ",
+      "すむ"
+    ],
+    "answer": 1,
+    "explanation": "Hóng mát, nghỉ mát\nBuổi chiều mùa hè, ngồi hóng mát ngoài hiên là thói quen của bà tôi."
+  },
+  {
+    "wordId": "1037f9fa-3eaa-439b-bfe3-957086401fca",
+    "type": "m1",
+    "stem": "祖父は長年、小さな店を<u>営む</u>ことで家族を支えてきた。",
+    "options": [
+      "いたむ",
+      "いどむ",
+      "いとなむ",
+      "いつくしむ"
+    ],
+    "answer": 3,
+    "explanation": "Kinh doanh, điều hành; tiến hành, sinh hoạt (cuộc sống)\nÔng tôi bao năm điều hành một cửa hàng nhỏ để nuôi sống gia đình."
+  },
+  {
+    "wordId": "e4e4916d-2d0c-41f4-be05-f2c7bf11760d",
+    "type": "m1",
+    "stem": "この問題には、複雑な利害関係が<u>絡む</u>ため、解決が難しい。",
+    "options": [
+      "かこむ",
+      "かすむ",
+      "くらむ",
+      "からむ"
+    ],
+    "answer": 4,
+    "explanation": "Quấn, vướng vào; dính líu, liên quan; gây sự\nVấn đề này có các quan hệ lợi ích phức tạp liên quan nên khó giải quyết."
+  },
+  {
+    "wordId": "63c91446-6828-4ab8-a3f1-4d7e1c6a8b5a",
+    "type": "m1",
+    "stem": "彼は自分で決めた道を、迷わずに<u>歩む</u>つもりだ。",
+    "options": [
+      "すすむ",
+      "あむ",
+      "あゆむ",
+      "かなしむ"
+    ],
+    "answer": 3,
+    "explanation": "Bước đi\nAnh ấy định sẽ bước đi trên con đường mình đã chọn mà không do dự."
+  },
+  {
+    "wordId": "0d9d1d28-0e11-4685-a17d-2d17f8ee35bf",
+    "type": "m1",
+    "stem": "料理人は毎朝、包丁を丁寧に<u>研ぐ</u>ことを欠かさない。",
+    "options": [
+      "かぐ",
+      "およぐ",
+      "とぐ",
+      "ふせぐ"
+    ],
+    "answer": 3,
+    "explanation": "Mài\nNgười đầu bếp mỗi sáng không bao giờ quên mài dao cẩn thận."
+  },
+  {
+    "wordId": "08068e43-75a7-469f-9c3b-96d67c8d64df",
+    "type": "m1",
+    "stem": "大事なチャンスを<u>逃す</u>ことのないよう、早めに準備した。",
+    "options": [
+      "はなす",
+      "のがす",
+      "もらす",
+      "のこす"
+    ],
+    "answer": 2,
+    "explanation": "Bỏ lỡ, để vuột mất\nTôi chuẩn bị sớm để không bỏ lỡ cơ hội quan trọng."
+  },
+  {
+    "wordId": "e14705f6-d31f-427b-86c9-602c914f515b",
+    "type": "m1",
+    "stem": "王は家来を宮殿に<u>召す</u>と、重大な命令を伝えた。",
+    "options": [
+      "かす",
+      "おす",
+      "けす",
+      "めす"
+    ],
+    "answer": 4,
+    "explanation": "Bị, ăn uống, mời, triệu, gọi\nNhà vua triệu bề tôi vào cung điện rồi truyền một mệnh lệnh quan trọng."
+  },
+  {
+    "wordId": "1d206a05-d5d3-4aad-b89c-8820d8826b35",
+    "type": "m1",
+    "stem": "先生は生徒たちに、約束を守ることの大切さを<u>説く</u>ことにした。",
+    "options": [
+      "とく",
+      "かく",
+      "ひく",
+      "はく"
+    ],
+    "answer": 1,
+    "explanation": "Giảng giải, thuyết phục\nThầy giáo quyết định giảng giải cho học sinh về tầm quan trọng của việc giữ lời hứa."
+  },
+  {
+    "wordId": "bc098d6a-9424-46b8-9a64-bf55ce0fe8c6",
+    "type": "m1",
+    "stem": "この倉庫は、食品を新鮮な状態に<u>保つ</u>ための設備が整っている。",
+    "options": [
+      "かつ",
+      "たもつ",
+      "もつ",
+      "まつ"
+    ],
+    "answer": 2,
+    "explanation": "Giữ gìn\nNhà kho này có đầy đủ thiết bị để giữ thực phẩm ở trạng thái tươi."
+  },
+  {
+    "wordId": "a5a763e2-c641-4440-bdfc-7a54eb93ed4a",
+    "type": "m1",
+    "stem": "新人の持つ豊かな経験を<u>生かす</u>ことが、チームの課題だ。",
+    "options": [
+      "おかす",
+      "とかす",
+      "いかす",
+      "ぼかす"
+    ],
+    "answer": 3,
+    "explanation": "Phát huy\nPhát huy kinh nghiệm phong phú của người mới là nhiệm vụ của đội."
+  },
+  {
+    "wordId": "3cc63642-8d2b-4a02-b725-083938884a4e",
+    "type": "m1",
+    "stem": "次の世代を<u>担う</u>若者たちの育成が急務だ。",
+    "options": [
+      "ともなう",
+      "かなう",
+      "あつかう",
+      "になう"
+    ],
+    "answer": 4,
+    "explanation": "Đảm nhiệm\nViệc đào tạo những người trẻ đảm nhiệm thế hệ tiếp theo là việc cấp bách."
+  },
+  {
+    "wordId": "971297ce-4511-43a9-be69-a72cfbec47eb",
+    "type": "m1",
+    "stem": "親の期待に<u>背く</u>ことは、彼にとって大きな苦痛だった。",
+    "options": [
+      "ふりむく",
+      "うつむく",
+      "そむく",
+      "ひらく"
+    ],
+    "answer": 3,
+    "explanation": "Phản bội, lìa bỏ, quay lưng\nPhản lại kỳ vọng của cha mẹ là nỗi đau lớn đối với anh ấy."
+  },
+  {
+    "wordId": "ee241876-9fcd-4785-be7e-4f2ff7382764",
+    "type": "m1",
+    "stem": "この計画の準備には、多くの時間と費用を<u>費やす</u>ことになった。",
+    "options": [
+      "たやす",
+      "ついやす",
+      "ふやす",
+      "ひやす"
+    ],
+    "answer": 2,
+    "explanation": "Dùng, tiêu phí\nViệc chuẩn bị cho kế hoạch này đã tiêu tốn nhiều thời gian và chi phí."
+  },
+  {
+    "wordId": "7e9937c2-4b15-4d97-b83a-4da0887745aa",
+    "type": "m1",
+    "stem": "その学者は生涯をかけて、日本文化に関する本を<u>著す</u>ことに専念した。",
+    "options": [
+      "かわす",
+      "たたかわす",
+      "あわす",
+      "あらわす"
+    ],
+    "answer": 4,
+    "explanation": "Viết, xuất bản\nNhà học giả đó dành cả đời chuyên tâm viết sách về văn hóa Nhật Bản."
+  },
+  {
+    "wordId": "99546e51-a82b-4151-8cbe-fd11261ecd75",
+    "type": "m1",
+    "stem": "この地方は、自然の恵みに<u>富む</u>土地として知られている。",
+    "options": [
+      "とむ",
+      "ふむ",
+      "くむ",
+      "つむ"
+    ],
+    "answer": 1,
+    "explanation": "Phong phú, giàu có\nVùng này nổi tiếng là vùng đất giàu có về ân huệ của thiên nhiên."
+  },
+  {
+    "wordId": "e156591a-f85e-4eee-a8f3-04f08e047460",
+    "type": "m1",
+    "stem": "彼女は人前で褒められて、<u>恥じらう</u>ように顔を赤くした。",
+    "options": [
+      "ためらう",
+      "わずらう",
+      "はじらう",
+      "はらう"
+    ],
+    "answer": 3,
+    "explanation": "Cảm thấy xấu hổ, ngượng ngùng\nĐược khen trước mặt mọi người, cô ấy đỏ mặt như thể ngượng ngùng."
+  },
+  {
+    "wordId": "0114a3d0-409d-4708-bef5-83ab380fd5fe",
+    "type": "m1",
+    "stem": "祖父は毎年、山のふもとの畑を<u>耕す</u>のを楽しみにしている。",
+    "options": [
+      "もやす",
+      "ふやす",
+      "たがやす",
+      "ひやす"
+    ],
+    "answer": 3,
+    "explanation": "Cày, xới (đất), canh tác\nÔng tôi năm nào cũng mong được cày xới thửa ruộng dưới chân núi."
+  },
+  {
+    "wordId": "5ba43dad-b7b9-4865-8d74-bc8925952fbf",
+    "type": "m1",
+    "stem": "彼は長い間心を<u>病む</u>ことがあり、仕事を休んでいた。",
+    "options": [
+      "かむ",
+      "やむ",
+      "よむ",
+      "はむ"
+    ],
+    "answer": 2,
+    "explanation": "Yếu, bị bệnh\nAnh ấy đã lâu bị tổn thương tinh thần nên nghỉ làm."
+  },
+  {
+    "wordId": "7bda2f7a-c2c9-4178-af8a-5379b9ef1005",
+    "type": "m1",
+    "stem": "会議の内容は、忘れないうちにノートに<u>記す</u>ようにしている。",
+    "options": [
+      "しるす",
+      "しめす",
+      "わたす",
+      "かくす"
+    ],
+    "answer": 1,
+    "explanation": "Ghi chép\nTôi cố gắng ghi nội dung cuộc họp vào vở trước khi quên."
+  }
+]

@@ -1,0 +1,652 @@
+[
+  {
+    "wordId": "769cc4cd-0f51-4dab-85b8-2316131338b5",
+    "type": "m1",
+    "stem": "人を外見で判断するのは<u>偏見</u>にすぎない。",
+    "options": [
+      "へんけん",
+      "へんかん",
+      "へんけい",
+      "へんこう"
+    ],
+    "answer": 1,
+    "explanation": "Định kiến\nĐánh giá người qua vẻ bề ngoài chỉ là định kiến mà thôi."
+  },
+  {
+    "wordId": "f094807a-7534-4a60-bdeb-16dc9c29eb67",
+    "type": "m1",
+    "stem": "取引先の社長の<u>お嬢さん</u>が、この春に入社された。",
+    "options": [
+      "おじさん",
+      "おじょうさん",
+      "おばさん",
+      "おじいさん"
+    ],
+    "answer": 2,
+    "explanation": "Con gái (người khác, lịch sự); tiểu thư\nCô con gái của giám đốc đối tác đã vào công ty chúng tôi mùa xuân này."
+  },
+  {
+    "wordId": "89e2cbde-ef88-498e-a110-ba527a8534e3",
+    "type": "m1",
+    "stem": "<u>未熟</u>な技術のため、まだ製品化には至っていない。",
+    "options": [
+      "みじかい",
+      "みじゅく",
+      "みじん",
+      "みっしゅう"
+    ],
+    "answer": 2,
+    "explanation": "Non nớt, chưa thạo; chưa chín\nVì kỹ thuật còn non nớt nên vẫn chưa đến mức thành sản phẩm."
+  },
+  {
+    "wordId": "8d0ad155-24ad-46e3-b4a1-00e8e51ee9f5",
+    "type": "m1",
+    "stem": "上司の<u>愚痴</u>を聞かされて、一晩つぶれてしまった。",
+    "options": [
+      "くち",
+      "くじ",
+      "ぐち",
+      "ぐあい"
+    ],
+    "answer": 3,
+    "explanation": "Lời phàn nàn\nTôi phải nghe sếp phàn nàn và mất trọn một buổi tối."
+  },
+  {
+    "wordId": "f5c6fd3e-dfc2-4455-bb1b-85d0d049b465",
+    "type": "m1",
+    "stem": "昔気質の彼は、人前で自分の<u>女房</u>のことを「うちの」と呼ぶ。",
+    "options": [
+      "しょうぼう",
+      "ようぼう",
+      "じょうほう",
+      "にょうぼう"
+    ],
+    "answer": 4,
+    "explanation": "Vợ\nLà người kiểu xưa, anh ấy gọi vợ mình là \"nhà tôi\" trước mặt người khác."
+  },
+  {
+    "wordId": "369347dd-a612-44bd-a05a-a93594f78717",
+    "type": "m1",
+    "stem": "このワインと料理は<u>相性</u>がいい。",
+    "options": [
+      "あいじょう",
+      "あいしゅう",
+      "あいしょう",
+      "あいそう"
+    ],
+    "answer": 3,
+    "explanation": "Sự tương hợp, ăn ý\nRượu vang này rất hợp với món ăn."
+  },
+  {
+    "wordId": "5113ecb8-5c68-45cf-8714-60cccbee0029",
+    "type": "m1",
+    "stem": "<u>余暇</u>を利用して、ボランティア活動に参加している。",
+    "options": [
+      "よが",
+      "よか",
+      "よかん",
+      "よっか"
+    ],
+    "answer": 2,
+    "explanation": "Lúc rảnh rỗi\nTôi tận dụng thời gian rảnh để tham gia hoạt động tình nguyện."
+  },
+  {
+    "wordId": "83c78207-3230-4f65-b012-b2f1b07980d1",
+    "type": "m1",
+    "stem": "面接では、まず簡単に<u>自己</u>紹介をしてください。",
+    "options": [
+      "じき",
+      "じこ",
+      "じこく",
+      "じっこう"
+    ],
+    "answer": 2,
+    "explanation": "Bản thân\nTrong buổi phỏng vấn, trước hết hãy tự giới thiệu ngắn gọn."
+  },
+  {
+    "wordId": "94abf299-b762-466a-8626-018b9b6ec53e",
+    "type": "m1",
+    "stem": "祖父の<u>墓地</u>は、山のふもとの静かな場所にある。",
+    "options": [
+      "ぼし",
+      "ぼち",
+      "ぼしゅう",
+      "ぼきん"
+    ],
+    "answer": 2,
+    "explanation": "Nghĩa trang\nNghĩa trang của ông tôi nằm ở nơi yên tĩnh dưới chân núi."
+  },
+  {
+    "wordId": "43f657fd-1879-4702-837c-8ba874d1fa4d",
+    "type": "m1",
+    "stem": "彼は定年後、<u>郷里</u>に戻って農業を始めた。",
+    "options": [
+      "きょうりょく",
+      "きょうり",
+      "きょうれつ",
+      "きょうりゅう"
+    ],
+    "answer": 2,
+    "explanation": "Quê hương\nSau khi nghỉ hưu, ông ấy trở về quê và bắt đầu làm nông."
+  },
+  {
+    "wordId": "a0d0e432-2d69-4c60-a338-ad2e1a599174",
+    "type": "m1",
+    "stem": "彼女は科学者として最高の<u>名誉</u>を手にした。",
+    "options": [
+      "めいし",
+      "めいよ",
+      "めいぼ",
+      "めいそう"
+    ],
+    "answer": 2,
+    "explanation": "Danh dự, vinh dự\nCô ấy đã nhận được vinh dự cao nhất với tư cách một nhà khoa học."
+  },
+  {
+    "wordId": "720f5e3e-b472-452a-8bdd-2c534b94b91d",
+    "type": "m1",
+    "stem": "この<u>熟語</u>の意味を辞書で調べた。",
+    "options": [
+      "じゅくすい",
+      "じゅくれん",
+      "じゅぎょう",
+      "じゅくご"
+    ],
+    "answer": 4,
+    "explanation": "Từ ghép Hán tự, thành ngữ\nTôi đã tra nghĩa của từ ghép này trong từ điển."
+  },
+  {
+    "wordId": "10ff885f-6fca-47e6-b39b-595d20c4a820",
+    "type": "m1",
+    "stem": "経済が<u>成熟</u>すると、成長率は鈍る傾向がある。",
+    "options": [
+      "せいじゅく",
+      "せいしゅく",
+      "せいじゃく",
+      "せいじゅん"
+    ],
+    "answer": 1,
+    "explanation": "Trưởng thành\nKhi nền kinh tế trưởng thành, tốc độ tăng trưởng có xu hướng chậm lại."
+  },
+  {
+    "wordId": "62bc433a-4e12-4c3d-9138-5b34bb171eb5",
+    "type": "m1",
+    "stem": "年末に部署の<u>宴会</u>が開かれ、全員が参加した。",
+    "options": [
+      "えんかく",
+      "えんかい",
+      "えんがい",
+      "えんだい"
+    ],
+    "answer": 2,
+    "explanation": "Yến tiệc, tiệc tùng\nCuối năm phòng ban tổ chức tiệc và mọi người đều tham dự."
+  },
+  {
+    "wordId": "a23c7d5c-be8a-4f7a-a713-c2b3b79b3163",
+    "type": "m1",
+    "stem": "先生の<u>忠告</u>を聞かなかったことを、今になって後悔している。",
+    "options": [
+      "ちゅうこ",
+      "ちゅうもく",
+      "ちゅうこう",
+      "ちゅうこく"
+    ],
+    "answer": 4,
+    "explanation": "Lời khuyên, khuyên bảo\nBây giờ tôi hối hận vì đã không nghe lời khuyên của thầy."
+  },
+  {
+    "wordId": "8d49a5f3-2e77-4422-b68f-11f6e3f2e8be",
+    "type": "m1",
+    "stem": "古い写真を見ていると、<u>郷愁</u>にかられる。",
+    "options": [
+      "きょうしゅう",
+      "きょうじゅ",
+      "きょうしゅく",
+      "きょうそう"
+    ],
+    "answer": 1,
+    "explanation": "Nỗi nhớ quê, nỗi hoài niệm\nXem những tấm ảnh cũ, tôi chợt dâng lên nỗi nhớ quê."
+  },
+  {
+    "wordId": "4484018d-8c61-4c43-a981-6b976f635ccf",
+    "type": "m1",
+    "stem": "急な<u>葬式</u>のため、出張を取りやめて帰郷した。",
+    "options": [
+      "そうじ",
+      "そうしき",
+      "そうしん",
+      "そうしょく"
+    ],
+    "answer": 2,
+    "explanation": "Đám tang, tang lễ, đám ma\nVì có đám tang đột xuất, tôi hủy chuyến công tác và về quê."
+  },
+  {
+    "wordId": "faff61f4-20cf-43b7-89cc-07383b422594",
+    "type": "m1",
+    "stem": "税金の申告では、<u>扶養</u>家族の人数を記入する。",
+    "options": [
+      "ふおん",
+      "ふゆう",
+      "ふよ",
+      "ふよう"
+    ],
+    "answer": 4,
+    "explanation": "Nuôi dưỡng\nKhi khai thuế, người ta điền số người phụ thuộc."
+  },
+  {
+    "wordId": "4aefebcd-a48a-4a60-9db2-97daa57dafa2",
+    "type": "m1",
+    "stem": "祖母が突然、私に<u>縁談</u>を持ってきた。",
+    "options": [
+      "えんだい",
+      "えんかん",
+      "いだん",
+      "えんだん"
+    ],
+    "answer": 4,
+    "explanation": "Chuyện mai mối, dạm hỏi\nBà bất ngờ mang đến cho tôi một mối mai mối."
+  },
+  {
+    "wordId": "496dbb83-f320-40bd-9841-5ba7bc7c82e0",
+    "type": "m1",
+    "stem": "来週は友人の<u>誕生日</u>なので、プレゼントを選んでいる。",
+    "options": [
+      "きねんび",
+      "じゅんび",
+      "たんじょうび",
+      "たんじゅんか"
+    ],
+    "answer": 3,
+    "explanation": "Sinh nhật\nTuần sau là sinh nhật bạn tôi nên tôi đang chọn quà."
+  },
+  {
+    "wordId": "54b74cef-61e4-4224-8536-f1ff6724611e",
+    "type": "m1",
+    "stem": "この翻訳は、原文に<u>忠実</u>であることを重視している。",
+    "options": [
+      "ちゅうじつ",
+      "ちゅうじゅん",
+      "ちゅうしゃ",
+      "ちゅうせい"
+    ],
+    "answer": 1,
+    "explanation": "Trung thành\nBản dịch này coi trọng việc trung thành với nguyên văn."
+  },
+  {
+    "wordId": "7313f91f-ad20-4e66-aa1f-943b5d98bc25",
+    "type": "m1",
+    "stem": "彼は真顔で<u>冗談</u>を言うので、本気かどうか分からない。",
+    "options": [
+      "じょうだん",
+      "じょうたい",
+      "じょうたつ",
+      "じょうとう"
+    ],
+    "answer": 1,
+    "explanation": "Trò đùa, nói đùa\nAnh ấy nói đùa với vẻ mặt nghiêm túc nên không biết có thật không."
+  },
+  {
+    "wordId": "36907852-a4e0-4334-8bac-ea128a226516",
+    "type": "m1",
+    "stem": "新しい社長には、トップとしての<u>貫録</u>が備わっている。",
+    "options": [
+      "かんこく",
+      "かんりょう",
+      "かんろ",
+      "かんろく"
+    ],
+    "answer": 4,
+    "explanation": "Phong thái uy nghiêm, đường bệ\nVị giám đốc mới có phong thái uy nghiêm của một người đứng đầu."
+  },
+  {
+    "wordId": "c44bd9dc-4d01-45da-b202-87bf0bbb28f4",
+    "type": "m1",
+    "stem": "この会社は社員の<u>待遇</u>改善に力を入れている。",
+    "options": [
+      "たいぐう",
+      "たいくう",
+      "たいおう",
+      "たいぐん"
+    ],
+    "answer": 1,
+    "explanation": "Đãi ngộ\nCông ty này chú trọng cải thiện chế độ đãi ngộ nhân viên."
+  },
+  {
+    "wordId": "e3d7a34d-ef30-4e66-80d6-6cca167b5923",
+    "type": "m1",
+    "stem": "彼は深々と<u>お辞儀</u>をして部屋を出ていった。",
+    "options": [
+      "おじさん",
+      "おじゃま",
+      "おじいさん",
+      "おじぎ"
+    ],
+    "answer": 4,
+    "explanation": "Sự cúi chào\nAnh ấy cúi chào thật sâu rồi rời khỏi phòng."
+  },
+  {
+    "wordId": "8a5c5bf3-9885-4d38-a3a9-37d466067dcc",
+    "type": "m1",
+    "stem": "新しいキャラクターの<u>誕生</u>に、会場は沸いた。",
+    "options": [
+      "たんじゅん",
+      "たんじょう",
+      "たんしょ",
+      "たんてい"
+    ],
+    "answer": 2,
+    "explanation": "Sự ra đời\nHội trường sôi động trước sự ra đời của nhân vật mới."
+  },
+  {
+    "wordId": "d7de4a97-8a27-4a7a-8bdb-9ca5443fe91a",
+    "type": "m1",
+    "stem": "年末年始に<u>故郷</u>へ帰るのが毎年の楽しみだ。",
+    "options": [
+      "こっきょう",
+      "こうきょう",
+      "こきょう",
+      "こきゃく"
+    ],
+    "answer": 3,
+    "explanation": "Cố hương\nVề quê vào dịp cuối năm đầu năm là niềm vui mỗi năm của tôi."
+  },
+  {
+    "wordId": "29e72705-af6d-45d3-a5c6-be4411d213b4",
+    "type": "m1",
+    "stem": "彼は<u>青春</u>のすべてを野球にささげた。",
+    "options": [
+      "せいしゅく",
+      "せいじゅん",
+      "せいしゅん",
+      "せいしゅう"
+    ],
+    "answer": 3,
+    "explanation": "Tuổi trẻ\nAnh ấy dành trọn tuổi trẻ cho bóng chày."
+  },
+  {
+    "wordId": "7d931add-2c23-4136-b95b-2882fef8eeea",
+    "type": "m1",
+    "stem": "この素材は<u>耐久</u>性に優れ、長年使用できる。",
+    "options": [
+      "たいこう",
+      "たいきん",
+      "たいきょく",
+      "たいきゅう"
+    ],
+    "answer": 4,
+    "explanation": "Độ bền; lâu dài\nChất liệu này có độ bền cao và dùng được nhiều năm."
+  },
+  {
+    "wordId": "99958f7a-d9db-45d2-b8e7-e328855c3367",
+    "type": "m1",
+    "stem": "夏に一週間の<u>休暇</u>を取って旅行に出かけた。",
+    "options": [
+      "きゅうか",
+      "きゅうかい",
+      "きゅうかん",
+      "きゅうこう"
+    ],
+    "answer": 1,
+    "explanation": "Kỳ nghỉ, nghỉ phép\nMùa hè tôi nghỉ phép một tuần và đi du lịch."
+  },
+  {
+    "wordId": "88f270d3-2705-4a5e-aa8a-03f75d48a282",
+    "type": "m1",
+    "stem": "彼は<u>根性</u>があるので、きっと最後までやり遂げるだろう。",
+    "options": [
+      "こんしゅう",
+      "こんきょ",
+      "こんじゃく",
+      "こんじょう"
+    ],
+    "answer": 4,
+    "explanation": "Nghị lực, ý chí, gan lì\nAnh ấy gan lì nên chắc chắn sẽ làm đến cùng."
+  },
+  {
+    "wordId": "693c6d5e-db42-4792-bca4-6884c4d21d9e",
+    "type": "m1",
+    "stem": "あなたとは不思議な<u>縁</u>を感じます。",
+    "options": [
+      "えい",
+      "えき",
+      "えん",
+      "おん"
+    ],
+    "answer": 3,
+    "explanation": "Duyên, mối liên hệ, quan hệ\nTôi cảm thấy có một mối duyên kỳ lạ với bạn."
+  },
+  {
+    "wordId": "fa251b68-07bc-4013-a497-7efdd03182d1",
+    "type": "m1",
+    "stem": "食事中の<u>行儀</u>が悪いと、母によく叱られた。",
+    "options": [
+      "ぎょうぎ",
+      "きょうぎ",
+      "ぎょうじ",
+      "ぎょうざ"
+    ],
+    "answer": 1,
+    "explanation": "Cách cư xử\nHồi nhỏ tôi hay bị mẹ mắng vì cư xử không đúng phép khi ăn."
+  },
+  {
+    "wordId": "0c606dfe-94f3-409d-9ccf-192fef9019e5",
+    "type": "m1",
+    "stem": "<u>後輩</u>の面倒をよく見る彼は、皆から慕われている。",
+    "options": [
+      "こうはん",
+      "こうはい",
+      "こうばい",
+      "こうひょう"
+    ],
+    "answer": 2,
+    "explanation": "Hậu bối\nAnh ấy chăm sóc đàn em chu đáo nên được mọi người quý mến."
+  },
+  {
+    "wordId": "aa8df9bb-23c4-4e44-8e3b-02be6aa9f492",
+    "type": "m1",
+    "stem": "このキャンペーンは<u>既婚</u>の女性を対象にしている。",
+    "options": [
+      "きこう",
+      "きこん",
+      "きこく",
+      "きごう"
+    ],
+    "answer": 2,
+    "explanation": "Đã kết hôn\nChương trình khuyến mãi này nhắm đến phụ nữ đã kết hôn."
+  },
+  {
+    "wordId": "341fe18b-1dc9-4b6d-8093-74cbb4e8eff5",
+    "type": "m1",
+    "stem": "彼はその研究に<u>生涯</u>をささげた。",
+    "options": [
+      "しょうかい",
+      "しょうがく",
+      "しょうがい",
+      "しょうげき"
+    ],
+    "answer": 3,
+    "explanation": "Cả đời\nÔng ấy đã cống hiến cả đời cho nghiên cứu đó."
+  },
+  {
+    "wordId": "54797407-281f-4508-b79a-82f833e0e208",
+    "type": "m1",
+    "stem": "ミスを重ねてしまい、上司に合わせる<u>面目</u>がない。",
+    "options": [
+      "めんぼく",
+      "めんせつ",
+      "めんぜい",
+      "めんぼう"
+    ],
+    "answer": 1,
+    "explanation": "Thể diện, danh dự\nVì mắc lỗi liên tiếp nên tôi không còn mặt mũi nào gặp sếp."
+  },
+  {
+    "wordId": "587390be-115f-4ee0-8ce3-3c8e9e7de63a",
+    "type": "m1",
+    "stem": "彼女は恵まれない<u>境遇</u>にもめげず、努力を続けた。",
+    "options": [
+      "きょうこう",
+      "きょうゆう",
+      "きょうそう",
+      "きょうぐう"
+    ],
+    "answer": 4,
+    "explanation": "Cảnh ngộ\nCô ấy không nản lòng trước hoàn cảnh khó khăn và tiếp tục nỗ lực."
+  },
+  {
+    "wordId": "be58114e-587b-4e19-a1cf-cc27064f4bfa",
+    "type": "m1",
+    "stem": "卒業を祝う<u>儀式</u>が体育館で厳かに行われた。",
+    "options": [
+      "ぎじゅつ",
+      "ぎしん",
+      "ぎしき",
+      "ぎしょう"
+    ],
+    "answer": 3,
+    "explanation": "Nghi thức, nghi lễ\nBuổi lễ được tổ chức trang nghiêm trong nhà thi đấu để chúc mừng tốt nghiệp."
+  },
+  {
+    "wordId": "915ae5b8-bfc0-4b26-bf6c-0698e60d6a7b",
+    "type": "m1",
+    "stem": "優勝した選手には、<u>褒美</u>として金一封が贈られた。",
+    "options": [
+      "ほうふ",
+      "ほうこう",
+      "ほうび",
+      "ほうそう"
+    ],
+    "answer": 3,
+    "explanation": "Phần thưởng\nTuyển thủ vô địch được tặng một phong bì tiền thưởng."
+  },
+  {
+    "wordId": "ceb4080c-63aa-4a4d-83a4-3e38040ef5ca",
+    "type": "m1",
+    "stem": "この仕事には、何よりも<u>忍耐</u>が求められる。",
+    "options": [
+      "にんたい",
+      "にんしん",
+      "にんむ",
+      "にんてい"
+    ],
+    "answer": 1,
+    "explanation": "Nhẫn nại\nCông việc này đòi hỏi trên hết là sự nhẫn nại."
+  },
+  {
+    "wordId": "a6a65c2e-e1d3-4eb2-b7d2-afe0aa437259",
+    "type": "m1",
+    "stem": "この会社は創業以来、品質重視の方針を<u>一貫</u>している。",
+    "options": [
+      "いっかん",
+      "いっかい",
+      "いっかつ",
+      "いっかく"
+    ],
+    "answer": 1,
+    "explanation": "Nhất quán\nCông ty này nhất quán theo phương châm coi trọng chất lượng từ khi thành lập."
+  },
+  {
+    "wordId": "1f8faacf-4b8f-4a80-8eae-709421454482",
+    "type": "m1",
+    "stem": "資料は<u>体裁</u>を整えてから提出してください。",
+    "options": [
+      "ていあん",
+      "ていさつ",
+      "ていさい",
+      "ていせい"
+    ],
+    "answer": 3,
+    "explanation": "Hình thức bề ngoài, thể diện; bố cục, hình thức\nHãy chỉnh sửa bố cục tài liệu cho gọn rồi hãy nộp."
+  },
+  {
+    "wordId": "96dabbeb-8c34-4306-8812-df32cabf9e36",
+    "type": "m1",
+    "stem": "この地域では、<u>郷土</u>料理を観光の目玉にしている。",
+    "options": [
+      "きょうと",
+      "きょうどう",
+      "きょうよう",
+      "きょうど"
+    ],
+    "answer": 4,
+    "explanation": "Quê hương, địa phương\nVùng này lấy món ăn địa phương làm điểm thu hút du lịch."
+  },
+  {
+    "wordId": "2558cc1f-e1c3-413a-97b4-0b6927ea0bbf",
+    "type": "m1",
+    "stem": "<u>先輩</u>に誘われて、サークルに入ることにした。",
+    "options": [
+      "せんぱく",
+      "せんばい",
+      "せんぱい",
+      "せんぱつ"
+    ],
+    "answer": 3,
+    "explanation": "Tiền bối\nĐược tiền bối rủ, tôi quyết định tham gia câu lạc bộ."
+  },
+  {
+    "wordId": "894024ca-eb68-4785-a221-23607f7957b2",
+    "type": "m1",
+    "stem": "小さい頃、<u>僕</u>は毎日のように川で遊んでいた。",
+    "options": [
+      "ぼう",
+      "ぼん",
+      "ぼち",
+      "ぼく"
+    ],
+    "answer": 4,
+    "explanation": "Tôi, tớ (nam giới xưng)\nHồi nhỏ, tớ chơi ở sông gần như mỗi ngày."
+  },
+  {
+    "wordId": "c779983d-88cd-41f4-95a6-40058fba1b98",
+    "type": "m1",
+    "stem": "あの人は誰にでも親切な<u>紳士</u>として知られている。",
+    "options": [
+      "しんし",
+      "しんじ",
+      "しんしゅ",
+      "しんぎ"
+    ],
+    "answer": 1,
+    "explanation": "Quý ông, người lịch thiệp\nNgười đó nổi tiếng là quý ông tử tế với tất cả mọi người."
+  },
+  {
+    "wordId": "57eac1de-c8a4-4862-8912-9fbf512ee250",
+    "type": "m1",
+    "stem": "初対面の人には<u>礼儀</u>正しく接するべきだ。",
+    "options": [
+      "れいがい",
+      "れいぎ",
+      "れいぞう",
+      "れいせい"
+    ],
+    "answer": 2,
+    "explanation": "Lễ nghĩa, phép lịch sự\nNên cư xử lịch sự với người mới gặp lần đầu."
+  },
+  {
+    "wordId": "7cbf3785-3dd1-4f66-810a-fe3d2f93a345",
+    "type": "m1",
+    "stem": "彼は技術面で他社より<u>優越</u>していると自負している。",
+    "options": [
+      "ゆうえつ",
+      "ゆうえい",
+      "ゆうえき",
+      "ゆうえん"
+    ],
+    "answer": 1,
+    "explanation": "Sự vượt trội, hơn hẳn người khác\nAnh ấy tự hào rằng mình vượt trội hơn các công ty khác về mặt kỹ thuật."
+  },
+  {
+    "wordId": "6de1c9df-6566-43a6-bcfc-c738c7a0dc5d",
+    "type": "m1",
+    "stem": "退職金で両親に<u>孝行</u>をしようと思っている。",
+    "options": [
+      "こうぎょう",
+      "こうごう",
+      "こうこう",
+      "こうどう"
+    ],
+    "answer": 3,
+    "explanation": "Hiếu hạnh, có hiếu\nTôi định dùng tiền thôi việc để báo hiếu cha mẹ."
+  }
+]

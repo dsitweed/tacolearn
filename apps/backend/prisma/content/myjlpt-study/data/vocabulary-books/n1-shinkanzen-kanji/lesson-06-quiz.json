@@ -1,0 +1,548 @@
+[
+  {
+    "wordId": "c6aea61c-2787-4122-980b-0baf06d1cc50",
+    "type": "m1",
+    "stem": "人ごみに<u>紛れる</u>犯人を見失った。",
+    "options": [
+      "まぎれる",
+      "まじわる",
+      "まとめる",
+      "まかれる"
+    ],
+    "answer": 1,
+    "explanation": "Lẫn vào, trà trộn; khuây khỏa\nTôi đã mất dấu tên tội phạm trà trộn vào đám đông."
+  },
+  {
+    "wordId": "49396978-7682-4a9c-831b-ecf3a76250fa",
+    "type": "m1",
+    "stem": "警察は違法駐車を<u>取り締まる</u>方針だ。",
+    "options": [
+      "とりきめる",
+      "とりしらべる",
+      "とりまとめる",
+      "とりしまる"
+    ],
+    "answer": 4,
+    "explanation": "Kiểm soát, quản lý, trấn áp (vi phạm)\nCảnh sát có chủ trương trấn áp việc đỗ xe trái phép."
+  },
+  {
+    "wordId": "41b8095c-819c-4a58-8dbf-e2f394bbae00",
+    "type": "m1",
+    "stem": "身分を<u>偽る</u>と罪に問われることがある。",
+    "options": [
+      "いたわる",
+      "つたわる",
+      "いつわる",
+      "おそわる"
+    ],
+    "answer": 3,
+    "explanation": "Lừa dối, đóng giả\nGiả mạo thân phận có thể bị truy cứu tội."
+  },
+  {
+    "wordId": "fe6a0b6d-fca9-4afe-ab42-e553ac5e899f",
+    "type": "m1",
+    "stem": "会社は経営危機に<u>陥る</u>寸前だった。",
+    "options": [
+      "おちいる",
+      "おとずれる",
+      "おぼれる",
+      "おとろえる"
+    ],
+    "answer": 1,
+    "explanation": "Rơi vào\nCông ty đã sắp rơi vào khủng hoảng kinh doanh."
+  },
+  {
+    "wordId": "84dd4b61-de2d-4ce8-b9f2-75ef9038ce2a",
+    "type": "m1",
+    "stem": "会社は環境重視の理念を<u>掲げる</u>。",
+    "options": [
+      "かかえる",
+      "かなえる",
+      "かかげる",
+      "かざる"
+    ],
+    "answer": 3,
+    "explanation": "Treo, giương lên; nêu ra (mục tiêu)\nCông ty nêu cao triết lý coi trọng môi trường."
+  },
+  {
+    "wordId": "68d063df-85ea-4c94-8dde-bd5740dff4a2",
+    "type": "m1",
+    "stem": "手紙に写真を<u>添える</u>ことにした。",
+    "options": [
+      "そろえる",
+      "そなえる",
+      "そめる",
+      "そえる"
+    ],
+    "answer": 4,
+    "explanation": "Đính vào, thêm vào\nTôi quyết định kèm ảnh vào lá thư."
+  },
+  {
+    "wordId": "c981b4bd-ff2d-4af6-ae9d-a8d30a8f8fe2",
+    "type": "m1",
+    "stem": "自分の過去を<u>顧みる</u>時間を持つ。",
+    "options": [
+      "かえりみる",
+      "かんがえる",
+      "かけめぐる",
+      "かたよる"
+    ],
+    "answer": 1,
+    "explanation": "Nhìn lại, hồi tưởng; đoái hoài, quan tâm\nDành thời gian nhìn lại quá khứ của mình."
+  },
+  {
+    "wordId": "d2ed3eaf-2375-4374-9e7e-8bc8ab1df016",
+    "type": "m1",
+    "stem": "前回の反省を<u>踏まえる</u>計画を立てた。",
+    "options": [
+      "ふるえる",
+      "ふやける",
+      "ふかめる",
+      "ふまえる"
+    ],
+    "answer": 4,
+    "explanation": "Dựa trên\nĐã lập kế hoạch dựa trên sự kiểm điểm của lần trước."
+  },
+  {
+    "wordId": "14facc0b-0788-44bb-a151-093fb35be6c6",
+    "type": "m1",
+    "stem": "毎日走って足腰を<u>鍛える</u>。",
+    "options": [
+      "かなえる",
+      "たとえる",
+      "きこえる",
+      "きたえる"
+    ],
+    "answer": 4,
+    "explanation": "Rèn luyện\nMỗi ngày chạy bộ để rèn luyện chân và thắt lưng."
+  },
+  {
+    "wordId": "06993640-4cee-436f-90a4-98c73c9fd260",
+    "type": "m1",
+    "stem": "雨のしずくが軒先から<u>垂れる</u>。",
+    "options": [
+      "たべる",
+      "たまる",
+      "たれる",
+      "たてる"
+    ],
+    "answer": 3,
+    "explanation": "Chảy nhỏ giọt, rủ xuống, trao cho\nGiọt mưa nhỏ xuống từ mép mái hiên."
+  },
+  {
+    "wordId": "86dd1b4f-648f-40a4-a4cf-0d7b904a222d",
+    "type": "m1",
+    "stem": "試験が近づくと、つい<u>焦る</u>気持ちになってしまう。",
+    "options": [
+      "あせる",
+      "かじる",
+      "まじる",
+      "あまる"
+    ],
+    "answer": 1,
+    "explanation": "Sốt ruột, vội vàng, hấp tấp\nKhi kỳ thi đến gần, tôi lại vô thức thấy sốt ruột."
+  },
+  {
+    "wordId": "33866c73-eb94-4fcb-9656-74260005d2a7",
+    "type": "m1",
+    "stem": "彼は自分の失敗の原因を<u>悟る</u>ことができた。",
+    "options": [
+      "かたる",
+      "さとる",
+      "さがる",
+      "ささる"
+    ],
+    "answer": 2,
+    "explanation": "Hiểu ra, nhận ra, giác ngộ\nAnh ấy đã nhận ra nguyên nhân thất bại của mình."
+  },
+  {
+    "wordId": "31f9e003-0f09-480b-a8e1-a53e06779a53",
+    "type": "m1",
+    "stem": "無理な運動は膝を<u>傷める</u>原因になる。",
+    "options": [
+      "いためる",
+      "いじめる",
+      "とめる",
+      "かためる"
+    ],
+    "answer": 1,
+    "explanation": "Gây thương tích, làm tổn thương, làm hỏng\nVận động quá sức là nguyên nhân làm tổn thương đầu gối."
+  },
+  {
+    "wordId": "6ce32a40-4242-4b0d-89da-e0f754de7644",
+    "type": "m1",
+    "stem": "雪のため物流が<u>滞る</u>事態になった。",
+    "options": [
+      "とどける",
+      "とどこおる",
+      "とどまる",
+      "とりもどる"
+    ],
+    "answer": 2,
+    "explanation": "Đọng, ứ, đình trệ\nVì tuyết, đã xảy ra tình trạng logistics bị đình trệ."
+  },
+  {
+    "wordId": "88bcd796-726a-4477-8017-1af92006f546",
+    "type": "m1",
+    "stem": "髪を茶色に<u>染める</u>人が増えた。",
+    "options": [
+      "せめる",
+      "ためる",
+      "とめる",
+      "そめる"
+    ],
+    "answer": 4,
+    "explanation": "Nhuộm\nSố người nhuộm tóc màu nâu đã tăng lên."
+  },
+  {
+    "wordId": "8dfa00c7-82f8-4b87-9d5b-7c08384a2206",
+    "type": "m1",
+    "stem": "彼は責任を<u>免れる</u>ことはできない。",
+    "options": [
+      "まぎれる",
+      "まぬかれる",
+      "まみれる",
+      "まくれる"
+    ],
+    "answer": 2,
+    "explanation": "Thoát được, tránh được, được miễn\nAnh ta không thể thoát khỏi trách nhiệm."
+  },
+  {
+    "wordId": "de8eb51d-31fc-4e64-9d5e-6bf291f546e1",
+    "type": "m1",
+    "stem": "自国の文化を<u>誇る</u>人が多い。",
+    "options": [
+      "ほめる",
+      "ほこる",
+      "こもる",
+      "もどる"
+    ],
+    "answer": 2,
+    "explanation": "Tự hào\nCó nhiều người tự hào về văn hóa nước mình."
+  },
+  {
+    "wordId": "4ee9673b-07d7-4f2d-af19-6f9fa2dc1b1b",
+    "type": "m1",
+    "stem": "伝統工芸が<u>廃れる</u>のを防ぎたい。",
+    "options": [
+      "すぐれる",
+      "すすめる",
+      "すれる",
+      "すたれる"
+    ],
+    "answer": 4,
+    "explanation": "Lỗi thời, mai một, suy tàn\nTôi muốn ngăn nghề thủ công truyền thống bị mai một."
+  },
+  {
+    "wordId": "70a8c9ef-b68b-478b-b3a1-5e79188a8aac",
+    "type": "m1",
+    "stem": "年を取ると体力が<u>衰える</u>。",
+    "options": [
+      "おとずれる",
+      "おとしいれる",
+      "おとろえる",
+      "おちぶれる"
+    ],
+    "answer": 3,
+    "explanation": "Sa sút, suy yếu, suy nhược\nCó tuổi thì thể lực suy giảm."
+  },
+  {
+    "wordId": "5caec6cf-647d-4989-bdfa-d13ef1bb9a0f",
+    "type": "m1",
+    "stem": "交渉で最後まで<u>粘る</u>ことが大切だ。",
+    "options": [
+      "のぼる",
+      "ねむる",
+      "ねじる",
+      "ねばる"
+    ],
+    "answer": 4,
+    "explanation": "Dính, kiên trì\nĐiều quan trọng là kiên trì đến cùng trong đàm phán."
+  },
+  {
+    "wordId": "3187bf25-e650-45a1-8bf4-eb4c58ca4a91",
+    "type": "m1",
+    "stem": "彼女の演奏は鑑賞に<u>堪える</u>レベルだ。",
+    "options": [
+      "たえる",
+      "たてる",
+      "たれる",
+      "ためる"
+    ],
+    "answer": 1,
+    "explanation": "Chịu đựng được, vượt qua được\nPhần trình diễn của cô ấy đạt mức đáng để thưởng thức."
+  },
+  {
+    "wordId": "183958e5-16e3-47e7-90fb-1a980f86eb6d",
+    "type": "m1",
+    "stem": "ブレーキを<u>緩める</u>と車が動き出した。",
+    "options": [
+      "ゆがめる",
+      "ゆるめる",
+      "ゆずる",
+      "ゆだねる"
+    ],
+    "answer": 2,
+    "explanation": "Nới lỏng, làm chậm lại\nNới phanh ra thì chiếc xe bắt đầu chuyển động."
+  },
+  {
+    "wordId": "8f46b193-52d5-4fa5-8d14-e7f557eaf131",
+    "type": "m1",
+    "stem": "亡くなった祖父を墓地に<u>葬る</u>。",
+    "options": [
+      "ほうる",
+      "ほえる",
+      "ほころびる",
+      "ほうむる"
+    ],
+    "answer": 4,
+    "explanation": "Mai táng\nChôn cất ông nội đã mất ở nghĩa trang."
+  },
+  {
+    "wordId": "766c65bf-6acf-4cb5-b4cd-e86bf1bea77f",
+    "type": "m1",
+    "stem": "夜更かしは体に<u>障る</u>ので控えたほうがいい。",
+    "options": [
+      "まわる",
+      "かわる",
+      "さわる",
+      "すわる"
+    ],
+    "answer": 3,
+    "explanation": "Trở ngại, có hại, bất lợi\nThức khuya có hại cho sức khỏe nên tốt hơn là nên hạn chế."
+  },
+  {
+    "wordId": "3f15705e-eb76-4095-8bd9-aca09b05e858",
+    "type": "m1",
+    "stem": "話を<u>遮る</u>のは失礼だ。",
+    "options": [
+      "さえずる",
+      "さえぎる",
+      "さかのぼる",
+      "さばける"
+    ],
+    "answer": 2,
+    "explanation": "Cắt ngang, ngắt (lời); che chắn, chặn\nNgắt lời người khác là bất lịch sự."
+  },
+  {
+    "wordId": "1bdb0fe4-660d-449f-a494-2f3cec51497e",
+    "type": "m1",
+    "stem": "物価の上昇を<u>抑える</u>政策が発表された。",
+    "options": [
+      "おぼえる",
+      "おさめる",
+      "おさえる",
+      "おそれる"
+    ],
+    "answer": 3,
+    "explanation": "Hạn chế; kìm nén\nChính sách kiềm chế đà tăng của vật giá đã được công bố."
+  },
+  {
+    "wordId": "9e1fb125-3ad3-4c31-a005-5d4ea8f3ffab",
+    "type": "m1",
+    "stem": "医者から塩分を<u>控える</u>ように言われた。",
+    "options": [
+      "ひらける",
+      "ひかえる",
+      "ひえる",
+      "ひろげる"
+    ],
+    "answer": 2,
+    "explanation": "Hạn chế, kiềm chế; ghi chép lại; sắp tới; chờ sẵn\nBác sĩ bảo tôi hạn chế lượng muối."
+  },
+  {
+    "wordId": "0f1a7a76-eabf-4b10-bb83-c2e5b5309897",
+    "type": "m1",
+    "stem": "新しい経済理論を<u>唱える</u>学者が現れた。",
+    "options": [
+      "となえる",
+      "とらえる",
+      "ととのえる",
+      "とどける"
+    ],
+    "answer": 1,
+    "explanation": "Tụng, đọc to; đề xướng\nĐã xuất hiện học giả đề xướng lý thuyết kinh tế mới."
+  },
+  {
+    "wordId": "018214f6-821a-4d06-863e-50f83e54ac12",
+    "type": "m1",
+    "stem": "注意を<u>怠る</u>と大きな事故につながる。",
+    "options": [
+      "おくれる",
+      "おぼれる",
+      "おどける",
+      "おこたる"
+    ],
+    "answer": 4,
+    "explanation": "Sao nhãng\nNếu sao nhãng sự chú ý sẽ dẫn đến tai nạn lớn."
+  },
+  {
+    "wordId": "cc8a047a-8bf7-4852-8971-686afd496b4d",
+    "type": "m1",
+    "stem": "重要な案件は委員会に<u>諮る</u>必要がある。",
+    "options": [
+      "はかる",
+      "はまる",
+      "はしる",
+      "はげる"
+    ],
+    "answer": 1,
+    "explanation": "Hỏi ý kiến, tham vấn (hội đồng, cấp trên)\nCác vụ việc quan trọng cần phải xin ý kiến ủy ban."
+  },
+  {
+    "wordId": "33367344-863b-459b-a629-b02b5443d454",
+    "type": "m1",
+    "stem": "失敗に<u>懲りる</u>ことなく挑戦を続けた。",
+    "options": [
+      "こらえる",
+      "こりる",
+      "こもる",
+      "こじれる"
+    ],
+    "answer": 2,
+    "explanation": "Chừa, rút ra bài học (sau thất bại)\nAnh ấy tiếp tục thử thách mà không chùn bước sau thất bại."
+  },
+  {
+    "wordId": "16600d5f-77ef-42e1-91c4-484e7c606e34",
+    "type": "m1",
+    "stem": "食料が<u>尽きる</u>前に救助が来た。",
+    "options": [
+      "つきる",
+      "つける",
+      "つかる",
+      "つとめる"
+    ],
+    "answer": 1,
+    "explanation": "Hết\nCứu hộ đã đến trước khi lương thực cạn kiệt."
+  },
+  {
+    "wordId": "3a39cd6c-1734-407d-a20b-812a1ae4b30f",
+    "type": "m1",
+    "stem": "文明が<u>滅びる</u>原因を研究している。",
+    "options": [
+      "ほぐれる",
+      "ほころびる",
+      "ほろびる",
+      "ほどける"
+    ],
+    "answer": 3,
+    "explanation": "Diệt vong, bị tiêu diệt, tàn lụi\nTôi đang nghiên cứu nguyên nhân khiến nền văn minh diệt vong."
+  },
+  {
+    "wordId": "15af377f-f7e9-490a-81c8-69ad4e8ae903",
+    "type": "m1",
+    "stem": "目標を<u>遂げる</u>まで諦めない。",
+    "options": [
+      "とける",
+      "とげる",
+      "とめる",
+      "とどける"
+    ],
+    "answer": 2,
+    "explanation": "Đạt được\nTôi không bỏ cuộc cho đến khi đạt được mục tiêu."
+  },
+  {
+    "wordId": "8cbc9ae0-9a98-4fa7-abb0-b1e080e5d6ea",
+    "type": "m1",
+    "stem": "先生からお言葉を<u>賜る</u>機会に恵まれた。",
+    "options": [
+      "たずさわる",
+      "さずかる",
+      "たまわる",
+      "たまる"
+    ],
+    "answer": 3,
+    "explanation": "Nhận, được ban phát\nTôi may mắn có dịp được nhận lời dạy của thầy."
+  },
+  {
+    "wordId": "97deae68-f460-47b0-8b7b-8b759d189db0",
+    "type": "m1",
+    "stem": "部屋の中央に大きな机を<u>据える</u>。",
+    "options": [
+      "すてる",
+      "すべる",
+      "すえる",
+      "すねる"
+    ],
+    "answer": 3,
+    "explanation": "Đặt, đặt cố định; bổ nhiệm (vào vị trí)\nĐặt chiếc bàn lớn ở giữa phòng."
+  },
+  {
+    "wordId": "c15fc0b7-b02b-445e-be6c-0f29e539536f",
+    "type": "m1",
+    "stem": "この建物は大きな地震にも<u>耐える</u>設計になっている。",
+    "options": [
+      "たおれる",
+      "たえる",
+      "たばねる",
+      "たれる"
+    ],
+    "answer": 2,
+    "explanation": "Chịu đựng\nTòa nhà này được thiết kế để chịu được cả động đất lớn."
+  },
+  {
+    "wordId": "3879486b-fdf1-442d-a92d-2e8199cd6c07",
+    "type": "m1",
+    "stem": "長年教育に<u>携わる</u>仕事をしてきた。",
+    "options": [
+      "たずねる",
+      "かかわる",
+      "たずさわる",
+      "たずさえる"
+    ],
+    "answer": 3,
+    "explanation": "Tham gia vào\nTôi đã làm công việc liên quan đến giáo dục nhiều năm."
+  },
+  {
+    "wordId": "d10f1caa-6e6b-4e16-b2c3-ac35469f4630",
+    "type": "m1",
+    "stem": "子どもたちが校庭を<u>駆ける</u>姿が見えた。",
+    "options": [
+      "かける",
+      "かげる",
+      "かためる",
+      "かわる"
+    ],
+    "answer": 1,
+    "explanation": "Chạy nhanh, phi nước đại, tiến triển nhanh\nTôi thấy hình ảnh bọn trẻ chạy trong sân trường."
+  },
+  {
+    "wordId": "ac4ca0e0-6ef6-4205-a276-a28ca48d697c",
+    "type": "m1",
+    "stem": "古い小屋は雨風で<u>朽ちる</u>ままになっている。",
+    "options": [
+      "くだる",
+      "くちる",
+      "くさる",
+      "くじける"
+    ],
+    "answer": 2,
+    "explanation": "Mục nát, thối rữa\nCăn lều cũ cứ để mặc cho mục nát vì mưa gió."
+  },
+  {
+    "wordId": "d74b2584-0ae4-45b6-83c2-e63bc12ce7e6",
+    "type": "m1",
+    "stem": "煙が目に<u>染みる</u>。",
+    "options": [
+      "しめる",
+      "しばる",
+      "しまる",
+      "しみる"
+    ],
+    "answer": 4,
+    "explanation": "Thấm; làm cay, buốt (mắt, vết thương); thấm thía\nKhói làm cay mắt."
+  },
+  {
+    "wordId": "0f4a0ee2-a1ec-499c-864c-ec008dbf2cf5",
+    "type": "m1",
+    "stem": "神前に供え物を<u>奉る</u>。",
+    "options": [
+      "たてまつる",
+      "たてこもる",
+      "たちまわる",
+      "たちなおる"
+    ],
+    "answer": 1,
+    "explanation": "Dâng, dâng lên\nDâng lễ vật trước bàn thờ thần."
+  }
+]

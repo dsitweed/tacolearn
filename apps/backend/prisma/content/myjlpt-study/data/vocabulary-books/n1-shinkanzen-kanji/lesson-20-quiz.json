@@ -1,0 +1,496 @@
+[
+  {
+    "wordId": "abb394c3-a50d-468f-a418-49247e518cf5",
+    "type": "m1",
+    "stem": "劇団員たちは舞台用の<u>衣装</u>に着替えて出番を待った。",
+    "options": [
+      "いしょ",
+      "いしょく",
+      "いしょう",
+      "いじょう"
+    ],
+    "answer": 3,
+    "explanation": "Trang phục\nCác diễn viên thay trang phục sân khấu rồi chờ đến lượt diễn."
+  },
+  {
+    "wordId": "ba1ad82a-fcb2-4ef5-bdff-c804f2a0c021",
+    "type": "m1",
+    "stem": "祖父は毎朝、<u>書斎</u>にこもって原稿を書いている。",
+    "options": [
+      "しょせい",
+      "じょさい",
+      "しょさい",
+      "しょうさい"
+    ],
+    "answer": 3,
+    "explanation": "Thư phòng\nÔng tôi sáng nào cũng ở lì trong thư phòng viết bản thảo."
+  },
+  {
+    "wordId": "a522d8cb-41a0-4c10-820d-9667ba72054e",
+    "type": "m1",
+    "stem": "<u>廊下</u>は走らないで、静かに歩いてください。",
+    "options": [
+      "ろか",
+      "ろうが",
+      "りょうか",
+      "ろうか"
+    ],
+    "answer": 4,
+    "explanation": "Hành lang\nXin đừng chạy ngoài hành lang, hãy đi nhẹ nhàng."
+  },
+  {
+    "wordId": "aa94359b-e9e7-4e66-ab3f-0d6793023278",
+    "type": "m1",
+    "stem": "宅配業者は<u>玄関</u>の前に荷物を置いて帰っていった。",
+    "options": [
+      "げんかく",
+      "げんかん",
+      "げんかい",
+      "げんあん"
+    ],
+    "answer": 2,
+    "explanation": "Lối vào nhà\nNhân viên giao hàng để kiện hàng trước cửa nhà rồi ra về."
+  },
+  {
+    "wordId": "0ea0e088-1d33-4ae2-ad5f-1c31de3ec18f",
+    "type": "m1",
+    "stem": "磨き上げられた床は、美しい<u>光沢</u>を放っていた。",
+    "options": [
+      "こうだく",
+      "こうたい",
+      "こうどう",
+      "こうたく"
+    ],
+    "answer": 4,
+    "explanation": "Bóng, sáng (bề mặt)\nSàn nhà được đánh bóng tỏa ra độ sáng bóng rất đẹp."
+  },
+  {
+    "wordId": "84bde5be-3b74-4fe7-9514-e22daf59dbb7",
+    "type": "m1",
+    "stem": "彼女は浴衣姿で<u>扇子</u>をあおぎながら花火を見ていた。",
+    "options": [
+      "せんし",
+      "せんす",
+      "せんしゅ",
+      "せんせい"
+    ],
+    "answer": 2,
+    "explanation": "Quạt giấy\nCô ấy mặc yukata, vừa phe phẩy quạt giấy vừa xem pháo hoa."
+  },
+  {
+    "wordId": "4bfedc14-7e38-471b-8bc2-b7f0a2500b49",
+    "type": "m1",
+    "stem": "この町は古くから<u>陶器</u>の産地として知られている。",
+    "options": [
+      "とうき",
+      "どうき",
+      "とき",
+      "とうぎ"
+    ],
+    "answer": 1,
+    "explanation": "Đồ gốm, đồ sành\nThị trấn này từ xưa đã nổi tiếng là nơi sản xuất đồ gốm."
+  },
+  {
+    "wordId": "a2a1c7df-e659-4d69-b07a-0920b8603e3c",
+    "type": "m1",
+    "stem": "夏になると、一家で軽井沢にある<u>別荘</u>で過ごす。",
+    "options": [
+      "べっそう",
+      "べつそう",
+      "べっぞう",
+      "べっしょう"
+    ],
+    "answer": 1,
+    "explanation": "Biệt thự\nCứ đến mùa hè, cả nhà lại nghỉ ở biệt thự tại Karuizawa."
+  },
+  {
+    "wordId": "82496426-145a-4a52-a779-bd113787a665",
+    "type": "m1",
+    "stem": "この菓子は<u>砂糖</u>を控えめにして作られている。",
+    "options": [
+      "さどう",
+      "さとう",
+      "さっとう",
+      "しょとう"
+    ],
+    "answer": 2,
+    "explanation": "Đường\nLoại bánh này được làm với lượng đường ít."
+  },
+  {
+    "wordId": "06caa992-8d13-4d2f-b4f7-263ad37b4b21",
+    "type": "m1",
+    "stem": "飲み終わった<u>缶</u>は、分別して資源ごみに出してください。",
+    "options": [
+      "がん",
+      "こん",
+      "かん",
+      "かい"
+    ],
+    "answer": 3,
+    "explanation": "Lon\nLon uống xong hãy phân loại và bỏ vào rác tái chế."
+  },
+  {
+    "wordId": "00355788-d368-4e2b-b5d3-29b0dc6497b9",
+    "type": "m1",
+    "stem": "市民ボランティアが駅前の<u>花壇</u>に季節の花を植えた。",
+    "options": [
+      "かだん",
+      "かたん",
+      "かだい",
+      "かいだん"
+    ],
+    "answer": 1,
+    "explanation": "Bồn hoa, luống hoa\nCác tình nguyện viên dân phố đã trồng hoa theo mùa vào bồn hoa trước ga."
+  },
+  {
+    "wordId": "523f3ee9-4ba6-4a33-aed0-39dd97ca3401",
+    "type": "m1",
+    "stem": "彼女は外出前に鏡の前で丁寧に<u>化粧</u>をする。",
+    "options": [
+      "けっしょう",
+      "けしょう",
+      "げしょう",
+      "けいしょう"
+    ],
+    "answer": 2,
+    "explanation": "Trang điểm\nTrước khi ra ngoài, cô ấy cẩn thận trang điểm trước gương."
+  },
+  {
+    "wordId": "58ffe607-e554-496b-8acb-58fc27b17386",
+    "type": "m1",
+    "stem": "台風で壊れた屋根の<u>修繕</u>に一か月かかった。",
+    "options": [
+      "しゅぜん",
+      "しゅうせん",
+      "じゅうぜん",
+      "しゅうぜん"
+    ],
+    "answer": 4,
+    "explanation": "Sửa chữa, tu sửa\nViệc sửa chữa mái nhà bị bão làm hỏng mất một tháng."
+  },
+  {
+    "wordId": "f1b38deb-0820-441f-a8be-c2d2e7aa4656",
+    "type": "m1",
+    "stem": "事務所の<u>蛍光灯</u>がチカチカして、目が疲れる。",
+    "options": [
+      "けいこうとう",
+      "けいこうどう",
+      "けいごうとう",
+      "けいこくとう"
+    ],
+    "answer": 1,
+    "explanation": "Bóng đèn tuýp\nĐèn tuýp trong văn phòng cứ nhấp nháy khiến mắt mỏi."
+  },
+  {
+    "wordId": "3ef780b3-11ed-4e8b-b4ec-f189d8f65819",
+    "type": "m1",
+    "stem": "共働きなので、<u>炊事</u>や洗濯は夫婦で分担している。",
+    "options": [
+      "すいし",
+      "ずいじ",
+      "すうじ",
+      "すいじ"
+    ],
+    "answer": 4,
+    "explanation": "Việc bếp núc, nấu nướng\nVì hai vợ chồng cùng đi làm nên việc bếp núc và giặt giũ đều chia nhau làm."
+  },
+  {
+    "wordId": "4d8f0688-d534-4576-ad0f-31c8aeb80dd8",
+    "type": "m1",
+    "stem": "空になった牛乳<u>瓶</u>を洗って、店に返却した。",
+    "options": [
+      "ひん",
+      "ぴん",
+      "びん",
+      "べん"
+    ],
+    "answer": 3,
+    "explanation": "Chai, lọ, bình\nTôi rửa chai sữa đã hết rồi trả lại cho cửa hàng."
+  },
+  {
+    "wordId": "c688753e-4e15-4a31-b0d9-1a1069a707f7",
+    "type": "m1",
+    "stem": "丘の上には、明治時代に建てられた大きな<u>邸宅</u>が残っている。",
+    "options": [
+      "ていたい",
+      "ていこく",
+      "ていだく",
+      "ていたく"
+    ],
+    "answer": 4,
+    "explanation": "Dinh thự, nhà lớn\nTrên đồi vẫn còn một dinh thự lớn được xây từ thời Minh Trị."
+  },
+  {
+    "wordId": "9dfac345-aed9-461d-8186-1b571ce7f863",
+    "type": "m1",
+    "stem": "新学期に備えて、<u>文房具</u>をまとめて買っておいた。",
+    "options": [
+      "ぶんぼうぐ",
+      "ぶんぽうぐ",
+      "ぶんぼぐ",
+      "ぶんほうぐ"
+    ],
+    "answer": 1,
+    "explanation": "Văn phòng phẩm\nĐể chuẩn bị cho học kỳ mới, tôi đã mua gộp văn phòng phẩm."
+  },
+  {
+    "wordId": "3afb6c53-ba8e-449f-b958-825a147d6454",
+    "type": "m1",
+    "stem": "結婚記念日に、夫から<u>真珠</u>のネックレスを贈られた。",
+    "options": [
+      "しんじゅ",
+      "しんしゅ",
+      "しんじゅう",
+      "しんしゅう"
+    ],
+    "answer": 1,
+    "explanation": "Ngọc trai\nVào ngày kỷ niệm kết hôn, tôi được chồng tặng chiếc vòng cổ ngọc trai."
+  },
+  {
+    "wordId": "fbd97335-c718-4b26-893c-0bc7cb974880",
+    "type": "m1",
+    "stem": "この店では、手作りのジャムを<u>瓶詰</u>にして販売している。",
+    "options": [
+      "びんつめ",
+      "ひんづめ",
+      "びんずめ",
+      "びんづめ"
+    ],
+    "answer": 4,
+    "explanation": "Đồ đóng chai, đóng lọ; việc đóng chai\nCửa hàng này đóng mứt tự làm vào lọ để bán."
+  },
+  {
+    "wordId": "4c8a595d-c3ab-4f84-88e2-5ec7633dbfca",
+    "type": "m1",
+    "stem": "春は<u>花粉</u>の飛散量が多く、マスクが手放せない。",
+    "options": [
+      "かぶん",
+      "かふう",
+      "かふん",
+      "がふん"
+    ],
+    "answer": 3,
+    "explanation": "Phấn hoa\nMùa xuân lượng phấn hoa bay nhiều nên tôi không thể thiếu khẩu trang."
+  },
+  {
+    "wordId": "8b13afdd-3f0e-40ec-9a87-d6ed600040bf",
+    "type": "m1",
+    "stem": "ベランダには、ハーブを植えた<u>鉢</u>がいくつも並んでいる。",
+    "options": [
+      "はっち",
+      "はち",
+      "ばち",
+      "はし"
+    ],
+    "answer": 2,
+    "explanation": "Bát, chậu\nNgoài ban công xếp nhiều chậu trồng rau thơm."
+  },
+  {
+    "wordId": "3e0af970-b98f-46dd-b9c2-bc3bbe91032c",
+    "type": "m1",
+    "stem": "会議室は<u>冷房</u>が効きすぎて、寒いくらいだった。",
+    "options": [
+      "れいほう",
+      "れいぼう",
+      "りょうほう",
+      "れいぞう"
+    ],
+    "answer": 2,
+    "explanation": "Làm mát, điều hoà (chế độ lạnh)\nPhòng họp bật điều hòa mạnh quá, lạnh đến mức rét."
+  },
+  {
+    "wordId": "fbfb62ad-9a07-433a-8334-e3621c9c4bc0",
+    "type": "m1",
+    "stem": "節電のため、エアコンをやめて<u>扇風機</u>を使っている。",
+    "options": [
+      "せんぷき",
+      "せんふうき",
+      "せんぷうき",
+      "せんじょうき"
+    ],
+    "answer": 3,
+    "explanation": "Quạt điện\nĐể tiết kiệm điện, tôi ngừng dùng điều hòa và dùng quạt điện."
+  },
+  {
+    "wordId": "e3ce7351-0495-40c4-9484-39d7fb50b0d3",
+    "type": "m1",
+    "stem": "隣の家との境には、高い<u>塀</u>が築かれている。",
+    "options": [
+      "ひょう",
+      "へい",
+      "べい",
+      "へえ"
+    ],
+    "answer": 2,
+    "explanation": "Tường rào, bờ tường\nỞ ranh giới với nhà bên cạnh có một bức tường rào cao."
+  },
+  {
+    "wordId": "926a523e-90bc-4c8f-b6d5-93cb24eee377",
+    "type": "m1",
+    "stem": "環境に配慮した<u>洗剤</u>を選ぶ家庭が増えている。",
+    "options": [
+      "せんさい",
+      "ぜんざい",
+      "せんざい",
+      "せいざい"
+    ],
+    "answer": 3,
+    "explanation": "Chất tẩy rửa (bột giặt, nước rửa bát…)\nNgày càng nhiều gia đình chọn chất tẩy rửa thân thiện với môi trường."
+  },
+  {
+    "wordId": "ffad3bc9-12bb-4754-8a46-2563009ec5b1",
+    "type": "m1",
+    "stem": "家族みんなで<u>食卓</u>を囲むことが減ってきた。",
+    "options": [
+      "しょくどう",
+      "しょくたく",
+      "しょくだく",
+      "しょくぎょう"
+    ],
+    "answer": 2,
+    "explanation": "Bàn ăn\nViệc cả nhà cùng quây quần bên bàn ăn ngày càng ít đi."
+  },
+  {
+    "wordId": "24057df5-49f5-49e3-a739-7797b7f153b5",
+    "type": "m1",
+    "stem": "試験には<u>鉛筆</u>と消しゴムを持参してください。",
+    "options": [
+      "えんぴつ",
+      "えんびつ",
+      "えんひつ",
+      "えんしゅつ"
+    ],
+    "answer": 1,
+    "explanation": "Bút chì\nHãy mang theo bút chì và cục tẩy khi đi thi."
+  },
+  {
+    "wordId": "5d1b27d3-72db-458e-9193-4617ceaa5786",
+    "type": "m1",
+    "stem": "薬は<u>粉末</u>状になっているので、水に溶かして飲む。",
+    "options": [
+      "ふんぱつ",
+      "ふんまつ",
+      "ぶんまつ",
+      "ふんしつ"
+    ],
+    "answer": 2,
+    "explanation": "Bột tán nhỏ\nThuốc ở dạng bột nên hòa với nước rồi uống."
+  },
+  {
+    "wordId": "ad08f1c7-fe04-4b69-b0f4-dec47bfdeeb4",
+    "type": "m1",
+    "stem": "ワインの<u>栓</u>を抜こうとしたが、固くて開かなかった。",
+    "options": [
+      "ぜん",
+      "せん",
+      "せい",
+      "てん"
+    ],
+    "answer": 2,
+    "explanation": "Nút, then\nTôi định mở nút chai rượu vang nhưng nó chặt quá nên không mở được."
+  },
+  {
+    "wordId": "c6c1a2e3-9e16-4666-b221-f3227f861e9e",
+    "type": "m1",
+    "stem": "非常用に<u>缶詰</u>と飲料水を備蓄しておく。",
+    "options": [
+      "かんつめ",
+      "かんずめ",
+      "がんづめ",
+      "かんづめ"
+    ],
+    "answer": 4,
+    "explanation": "Đồ hộp\nTôi dự trữ đồ hộp và nước uống phòng khi khẩn cấp."
+  },
+  {
+    "wordId": "9e9098d5-bc2d-41fe-a5f0-17a547b2bb4f",
+    "type": "m1",
+    "stem": "<u>蛇口</u>から水が漏れているので、業者に修理を頼んだ。",
+    "options": [
+      "しゃぐち",
+      "じゃくち",
+      "でぐち",
+      "じゃぐち"
+    ],
+    "answer": 4,
+    "explanation": "Vòi nước\nVòi nước bị rỉ nên tôi đã nhờ thợ sửa."
+  },
+  {
+    "wordId": "72d23597-a1de-400f-aee1-0413795d2275",
+    "type": "m1",
+    "stem": "敷地には、新しく建てた倉庫が三<u>棟</u>並んでいる。",
+    "options": [
+      "とう",
+      "どう",
+      "とお",
+      "ごう"
+    ],
+    "answer": 1,
+    "explanation": "Toà nhà, dãy nhà; (đếm) toà nhà\nTrong khu đất có ba dãy kho mới xây nằm san sát."
+  },
+  {
+    "wordId": "09a2759b-15b6-4974-b412-d48245d8f311",
+    "type": "m1",
+    "stem": "経理の担当者は<u>電卓</u>を片手に請求書を確認していた。",
+    "options": [
+      "てんたく",
+      "でんたつ",
+      "でんたく",
+      "でんだく"
+    ],
+    "answer": 3,
+    "explanation": "Máy tính bỏ túi\nNhân viên kế toán một tay cầm máy tính bỏ túi, kiểm tra các hóa đơn."
+  },
+  {
+    "wordId": "973448d1-8128-4aca-8deb-08773efac5d7",
+    "type": "m1",
+    "stem": "玄関に飾った<u>花瓶</u>に、庭で摘んだ花を生けた。",
+    "options": [
+      "かびん",
+      "かひん",
+      "がびん",
+      "かべん"
+    ],
+    "answer": 1,
+    "explanation": "Bình hoa, lọ hoa\nTôi cắm những bông hoa hái trong vườn vào bình hoa đặt ở cửa."
+  },
+  {
+    "wordId": "09a8629a-6201-4102-956f-bfa7296e4507",
+    "type": "m1",
+    "stem": "寒い地域では、<u>暖房</u>の費用が家計を圧迫する。",
+    "options": [
+      "たんぼう",
+      "だんぽう",
+      "だんしょう",
+      "だんぼう"
+    ],
+    "answer": 4,
+    "explanation": "Sưởi ấm, hệ thống sưởi\nỞ các vùng lạnh, chi phí sưởi ấm gây áp lực lên ngân sách gia đình."
+  },
+  {
+    "wordId": "a6185079-8ee8-498b-acec-80a2e30b8936",
+    "type": "m1",
+    "stem": "新入社員は会社の<u>寮</u>に入ることになっている。",
+    "options": [
+      "りょ",
+      "りゅう",
+      "りょう",
+      "ろう"
+    ],
+    "answer": 3,
+    "explanation": "Kí túc xá\nNhân viên mới sẽ vào ở ký túc xá của công ty."
+  },
+  {
+    "wordId": "ca1f2174-699e-4f46-be5e-ce59671b04a2",
+    "type": "m1",
+    "stem": "古い家なので、<u>天井</u>が低くて圧迫感がある。",
+    "options": [
+      "てんじょう",
+      "てんしょう",
+      "でんしょう",
+      "てんしょく"
+    ],
+    "answer": 1,
+    "explanation": "Trần nhà\nVì là nhà cũ nên trần thấp, tạo cảm giác ngột ngạt."
+  }
+]

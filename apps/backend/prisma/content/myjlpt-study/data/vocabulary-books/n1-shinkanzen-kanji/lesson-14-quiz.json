@@ -1,0 +1,873 @@
+[
+  {
+    "wordId": "8c3d9b69-84e1-4a65-8a04-f7ac3c1ed902",
+    "type": "m1",
+    "stem": "費用と時間を<u>考慮</u>して、計画を見直すことにした。",
+    "options": [
+      "こうりょう",
+      "こうろ",
+      "こうりょ",
+      "こうりょく"
+    ],
+    "answer": 3,
+    "explanation": "Xem xét, suy tính\nCân nhắc chi phí và thời gian, chúng tôi quyết định xem lại kế hoạch."
+  },
+  {
+    "wordId": "d446eab7-ae31-4393-8b53-8829c068d7a7",
+    "type": "m1",
+    "stem": "この問題の<u>根底</u>には、貧困という深刻な事情がある。",
+    "options": [
+      "こんじょう",
+      "こんてい",
+      "こんきょ",
+      "こんでい"
+    ],
+    "answer": 2,
+    "explanation": "Nền tảng, gốc rễ, nguồn gốc\nNền tảng của vấn đề này là tình trạng nghèo đói nghiêm trọng."
+  },
+  {
+    "wordId": "f62928ed-f858-4458-b686-8589053d98d6",
+    "type": "m1",
+    "stem": "住民たちは工事計画に<u>抗議</u>の声を上げた。",
+    "options": [
+      "こうき",
+      "こうぎ",
+      "こうじ",
+      "こうしき"
+    ],
+    "answer": 2,
+    "explanation": "Kháng nghị\nNgười dân đã lên tiếng kháng nghị kế hoạch thi công."
+  },
+  {
+    "wordId": "45e3754f-118c-4d51-942b-eab0eab14c89",
+    "type": "m1",
+    "stem": "戦争によって町は<u>荒廃</u>し、人影もなかった。",
+    "options": [
+      "こうはん",
+      "こうばい",
+      "こうはい",
+      "こうさい"
+    ],
+    "answer": 3,
+    "explanation": "Hoang tàn, bị tàn phá\nThị trấn bị tàn phá vì chiến tranh và không còn bóng người."
+  },
+  {
+    "wordId": "32c25b1c-22a7-4778-9a6f-cfcbef6d43e1",
+    "type": "m1",
+    "stem": "自治体は企業の誘致を<u>促進</u>する政策を打ち出した。",
+    "options": [
+      "そっせん",
+      "そくしん",
+      "ぞくしゅつ",
+      "そくりょう"
+    ],
+    "answer": 2,
+    "explanation": "Xúc tiến\nChính quyền địa phương đưa ra chính sách xúc tiến thu hút doanh nghiệp."
+  },
+  {
+    "wordId": "a9a4f656-1bd9-43c4-98e9-89ffcf3637f9",
+    "type": "m1",
+    "stem": "地震で建物が大きく<u>振動</u>した。",
+    "options": [
+      "しんぞう",
+      "しんろう",
+      "じんどう",
+      "しんどう"
+    ],
+    "answer": 4,
+    "explanation": "Rung động, dao động\nTòa nhà rung động mạnh vì động đất."
+  },
+  {
+    "wordId": "443cde32-3287-4da7-9a42-94ede03ee1b1",
+    "type": "m1",
+    "stem": "両国の首脳が会談の最後に固く<u>握手</u>を交わした。",
+    "options": [
+      "あくしゅ",
+      "あくしゅう",
+      "あっしゅく",
+      "あくりょく"
+    ],
+    "answer": 1,
+    "explanation": "Bắt tay\nLãnh đạo hai nước đã bắt tay chặt ở cuối cuộc hội đàm."
+  },
+  {
+    "wordId": "0885b108-07b4-4c79-a384-9157a3fda3ed",
+    "type": "m1",
+    "stem": "A社は新製品でライバル社に<u>対抗</u>しようとしている。",
+    "options": [
+      "だいこう",
+      "たいぐう",
+      "たいこく",
+      "たいこう"
+    ],
+    "answer": 4,
+    "explanation": "Đối chọi\nCông ty A đang định đối chọi với công ty đối thủ bằng sản phẩm mới."
+  },
+  {
+    "wordId": "8712fbfd-d26e-41f4-aec5-12fa576f3322",
+    "type": "m1",
+    "stem": "連休の初日は高速道路で大<u>渋滞</u>が発生した。",
+    "options": [
+      "じゅうたく",
+      "しゅうだん",
+      "じゅうたい",
+      "じゅうだい"
+    ],
+    "answer": 3,
+    "explanation": "Tắc đường\nVào ngày đầu kỳ nghỉ dài, đường cao tốc xảy ra tắc đường lớn."
+  },
+  {
+    "wordId": "3023645d-899e-4b29-9866-ebca6b7d3bd0",
+    "type": "m1",
+    "stem": "会社は経費を<u>削減</u>するため、出張を控えることにした。",
+    "options": [
+      "さくせい",
+      "さくじょ",
+      "さくいん",
+      "さくげん"
+    ],
+    "answer": 4,
+    "explanation": "Cắt giảm\nĐể cắt giảm chi phí, công ty quyết định hạn chế đi công tác."
+  },
+  {
+    "wordId": "e2c90d1e-7f93-4266-bc8f-6810a9459e76",
+    "type": "m1",
+    "stem": "大臣は政治資金をめぐる<u>疑惑</u>を否定した。",
+    "options": [
+      "ぎわく",
+      "ぎもん",
+      "ぎむ",
+      "ぎいん"
+    ],
+    "answer": 1,
+    "explanation": "Nghi hoặc, hoài nghi\nBộ trưởng đã phủ nhận nghi vấn liên quan đến quỹ chính trị."
+  },
+  {
+    "wordId": "b82493bd-8ed0-40a4-a5d2-19c403b890a0",
+    "type": "m1",
+    "stem": "政府は税制の<u>改革</u>に着手すると発表した。",
+    "options": [
+      "かいがく",
+      "かいかく",
+      "かいかい",
+      "かいこく"
+    ],
+    "answer": 2,
+    "explanation": "Cải cách\nChính phủ công bố sẽ bắt tay vào cải cách thuế chế."
+  },
+  {
+    "wordId": "f4060bbd-74f3-45aa-8760-49e83747a5d5",
+    "type": "m1",
+    "stem": "<u>案の定</u>、彼は約束の時間に遅れてやって来た。",
+    "options": [
+      "あんない",
+      "あんてい",
+      "あんのじょ",
+      "あんのじょう"
+    ],
+    "answer": 4,
+    "explanation": "Đúng như dự đoán\nĐúng như dự đoán, anh ta đến trễ so với giờ hẹn."
+  },
+  {
+    "wordId": "72ae2bae-24d6-44d4-91a0-2a8e3bde0d17",
+    "type": "m1",
+    "stem": "雨の影響で道路の状況が急速に<u>悪化</u>した。",
+    "options": [
+      "あんか",
+      "あっかん",
+      "あくせい",
+      "あっか"
+    ],
+    "answer": 4,
+    "explanation": "Xấu đi\nDo ảnh hưởng của mưa, tình trạng đường xá xấu đi nhanh chóng."
+  },
+  {
+    "wordId": "ac1e98de-a2f5-41c4-8c19-ed11e87d8971",
+    "type": "m1",
+    "stem": "暑さを<u>我慢</u>しながら、行列に並び続けた。",
+    "options": [
+      "かんまん",
+      "かまん",
+      "がまん",
+      "まんが"
+    ],
+    "answer": 3,
+    "explanation": "Chịu đựng, nhẫn nhịn\nTôi vừa chịu đựng cái nóng vừa tiếp tục xếp hàng."
+  },
+  {
+    "wordId": "5dcd2587-0892-434f-8412-e9ca21274e06",
+    "type": "m1",
+    "stem": "親が子どもの進路に過度に<u>干渉</u>するのは望ましくない。",
+    "options": [
+      "かんじょう",
+      "かんしょう",
+      "かんせい",
+      "かんそう"
+    ],
+    "answer": 2,
+    "explanation": "Giao thoa, nhiễu, can thiệp\nViệc cha mẹ can thiệp quá mức vào con đường tương lai của con cái là không đáng mong muốn."
+  },
+  {
+    "wordId": "7b697a4d-df1a-45eb-83d7-3ab30139c51c",
+    "type": "m1",
+    "stem": "ダイエット中なのに、甘いものの<u>誘惑</u>に負けてしまった。",
+    "options": [
+      "ゆうかい",
+      "ゆうかん",
+      "ゆうわく",
+      "ゆうべん"
+    ],
+    "answer": 3,
+    "explanation": "Cám dỗ\nĐang ăn kiêng mà tôi vẫn thua trước sự cám dỗ của đồ ngọt."
+  },
+  {
+    "wordId": "a796a315-2874-474d-819e-703799cd9baa",
+    "type": "m1",
+    "stem": "景気の<u>停滞</u>が長引き、失業率が上昇している。",
+    "options": [
+      "ていたく",
+      "ていたい",
+      "ていねい",
+      "ていだい"
+    ],
+    "answer": 2,
+    "explanation": "Đình trệ\nKinh tế đình trệ kéo dài khiến tỷ lệ thất nghiệp tăng."
+  },
+  {
+    "wordId": "6e3922b8-3a62-4d8a-b00f-85eed22c0408",
+    "type": "m1",
+    "stem": "この展覧会は新聞社が<u>主催</u>している。",
+    "options": [
+      "しゅざい",
+      "しゅうさい",
+      "しゅさい",
+      "しゅだい"
+    ],
+    "answer": 3,
+    "explanation": "Đăng cai\nTriển lãm này do tòa soạn báo đăng cai tổ chức."
+  },
+  {
+    "wordId": "b3cc8521-df06-4443-ae5f-fdd57cc86b82",
+    "type": "m1",
+    "stem": "彼は裏方の役割に<u>徹する</u>ことを決めた。",
+    "options": [
+      "ほっする",
+      "てっする",
+      "ばっする",
+      "せっする"
+    ],
+    "answer": 2,
+    "explanation": "Dốc toàn tâm vào, giữ trọn (vai trò); thức suốt\nAnh ấy quyết định dốc toàn tâm vào vai trò hậu trường."
+  },
+  {
+    "wordId": "74d355b4-92bf-44a8-8611-28baeaa24710",
+    "type": "m1",
+    "stem": "試験前日は<u>徹夜</u>で勉強したため、とても眠い。",
+    "options": [
+      "てつがく",
+      "てつどう",
+      "てっぺき",
+      "てつや"
+    ],
+    "answer": 4,
+    "explanation": "Trắng đêm\nHôm trước kỳ thi tôi học thâu đêm nên rất buồn ngủ."
+  },
+  {
+    "wordId": "d99a385d-bf97-4962-adc4-c402055c40c6",
+    "type": "m1",
+    "stem": "応募作品は専門家によって厳正に<u>審査</u>される。",
+    "options": [
+      "しんさつ",
+      "しんさい",
+      "しんさ",
+      "しんせい"
+    ],
+    "answer": 3,
+    "explanation": "Xét duyệt\nCác tác phẩm dự thi được các chuyên gia xét duyệt nghiêm ngặt."
+  },
+  {
+    "wordId": "76877048-7b88-4382-9058-6f6e90083ede",
+    "type": "m1",
+    "stem": "現状を正確に<u>把握</u>することが改善の第一歩だ。",
+    "options": [
+      "ばあい",
+      "はあく",
+      "はいく",
+      "ばあく"
+    ],
+    "answer": 2,
+    "explanation": "Nắm bắt\nNắm bắt chính xác hiện trạng là bước đầu tiên của cải thiện."
+  },
+  {
+    "wordId": "811ba52e-b765-4426-bc30-bb35b9049cca",
+    "type": "m1",
+    "stem": "家賃を三か月<u>滞納</u>して、大家に注意された。",
+    "options": [
+      "たいのう",
+      "たいどう",
+      "だいのう",
+      "たいおう"
+    ],
+    "answer": 1,
+    "explanation": "Chậm nộp, nợ đọng (không nộp đúng hạn)\nTôi chậm nộp tiền nhà ba tháng nên bị chủ nhà nhắc nhở."
+  },
+  {
+    "wordId": "765a6adf-a99e-4614-b967-519a6259e22b",
+    "type": "m1",
+    "stem": "彼は<u>悪</u>を憎み、正義を貫く人だった。",
+    "options": [
+      "あい",
+      "あん",
+      "あく",
+      "おく"
+    ],
+    "answer": 3,
+    "explanation": "Cái ác, điều xấu\nAnh ấy là người ghét cái ác và kiên định với công lý."
+  },
+  {
+    "wordId": "d3f2ff3b-051a-4a53-a517-3dbad3b47abf",
+    "type": "m1",
+    "stem": "彼は新しい車を友人たちに<u>自慢</u>した。",
+    "options": [
+      "じかん",
+      "じまく",
+      "しまん",
+      "じまん"
+    ],
+    "answer": 4,
+    "explanation": "Khoe khoang, tự hào (về điều gì)\nAnh ấy khoe chiếc xe mới với bạn bè."
+  },
+  {
+    "wordId": "e2fdea44-573c-4aa1-9b0b-a13b41e7ea6d",
+    "type": "m1",
+    "stem": "あの時挑戦しなかったことを今でも<u>後悔</u>している。",
+    "options": [
+      "こうがい",
+      "ごうかい",
+      "こうかい",
+      "こうかく"
+    ],
+    "answer": 3,
+    "explanation": "Hối hận, ăn năn\nĐến giờ tôi vẫn hối hận vì lúc đó đã không thử thách."
+  },
+  {
+    "wordId": "9104457f-5816-4ddf-aada-058ce15ad047",
+    "type": "m1",
+    "stem": "間違って送ったメッセージを<u>削除</u>した。",
+    "options": [
+      "さくげん",
+      "さくせい",
+      "さくじょ",
+      "さくじょう"
+    ],
+    "answer": 3,
+    "explanation": "Gạch bỏ, xoá bỏ\nTôi đã xóa bỏ tin nhắn gửi nhầm."
+  },
+  {
+    "wordId": "e81a5ac5-e33e-4b7b-8808-7dec260b3447",
+    "type": "m1",
+    "stem": "賞味期限が切れた食品は<u>廃棄</u>するしかない。",
+    "options": [
+      "はいき",
+      "はいく",
+      "はいけい",
+      "はっき"
+    ],
+    "answer": 1,
+    "explanation": "Vứt bỏ, tiêu hủy\nThực phẩm quá hạn sử dụng thì chỉ còn cách vứt bỏ."
+  },
+  {
+    "wordId": "6b840f4a-374f-4db5-af3f-69e3dce67978",
+    "type": "m1",
+    "stem": "先輩の前だったので、意見を言うのを<u>遠慮</u>した。",
+    "options": [
+      "えんぎ",
+      "えんりょ",
+      "えんじょ",
+      "おんりょう"
+    ],
+    "answer": 2,
+    "explanation": "Khách khí, ngại ngần\nVì đang ở trước tiền bối nên tôi ngại không nói ý kiến."
+  },
+  {
+    "wordId": "35384dd2-086f-49b2-bf01-d4bf1d28e18f",
+    "type": "m1",
+    "stem": "少年は未知の島を<u>冒険</u>する夢を抱いていた。",
+    "options": [
+      "ぼうげん",
+      "ほうけん",
+      "ぼうぎょ",
+      "ぼうけん"
+    ],
+    "answer": 4,
+    "explanation": "Mạo hiểm\nCậu bé ấp ủ ước mơ mạo hiểm trên hòn đảo chưa ai biết."
+  },
+  {
+    "wordId": "7ed6c506-3827-4974-8a95-318af1e3ecc5",
+    "type": "m1",
+    "stem": "体調不良のため、選手は決勝戦を<u>棄権</u>した。",
+    "options": [
+      "きげん",
+      "きけい",
+      "きけん",
+      "けいけん"
+    ],
+    "answer": 3,
+    "explanation": "Bỏ quyền (bỏ phiếu); bỏ cuộc (thi đấu)\nVì sức khỏe không tốt, vận động viên đã bỏ cuộc ở trận chung kết."
+  },
+  {
+    "wordId": "87e23a36-d29b-4a98-99c3-4810ec8ae64a",
+    "type": "m1",
+    "stem": "食事のあと、レジで<u>勘定</u>を済ませて店を出た。",
+    "options": [
+      "かんじょう",
+      "かんてい",
+      "かんしょう",
+      "かんせん"
+    ],
+    "answer": 1,
+    "explanation": "Tính toán, thanh toán\nSau bữa ăn, tôi thanh toán ở quầy rồi rời quán."
+  },
+  {
+    "wordId": "fc47c533-0c28-4257-96b9-209be4eeda44",
+    "type": "m1",
+    "stem": "来月、市内で国際会議が<u>開催</u>される予定だ。",
+    "options": [
+      "かいざい",
+      "かいさい",
+      "かいさん",
+      "かいせい"
+    ],
+    "answer": 2,
+    "explanation": "Tổ chức\nTháng sau, hội nghị quốc tế dự kiến được tổ chức trong thành phố."
+  },
+  {
+    "wordId": "dadbafae-dccf-4ae0-bd43-0e02791d0349",
+    "type": "m1",
+    "stem": "双方の合意により、契約は<u>破棄</u>された。",
+    "options": [
+      "はぎ",
+      "はっき",
+      "はいき",
+      "はき"
+    ],
+    "answer": 4,
+    "explanation": "Hủy bỏ, bác bỏ\nHợp đồng đã bị hủy bỏ theo sự đồng thuận của hai bên."
+  },
+  {
+    "wordId": "e1f48edf-90e2-4214-a728-eb60e6a53779",
+    "type": "m1",
+    "stem": "首相は演説の<u>冒頭</u>で被災者へのお見舞いを述べた。",
+    "options": [
+      "ぼうとう",
+      "ぼうどう",
+      "ほうどう",
+      "もうとう"
+    ],
+    "answer": 1,
+    "explanation": "Phần mở đầu, đoạn đầu\nThủ tướng nói lời thăm hỏi người bị thiên tai ở phần mở đầu bài phát biểu."
+  },
+  {
+    "wordId": "f7eef077-697b-4883-bdab-86a8db63dbc7",
+    "type": "m1",
+    "stem": "産業<u>革命</u>は人々の暮らしを大きく変えた。",
+    "options": [
+      "かくめい",
+      "がくめい",
+      "かくしん",
+      "かくじつ"
+    ],
+    "answer": 1,
+    "explanation": "Cách mạng\nCách mạng công nghiệp đã thay đổi lớn cuộc sống của con người."
+  },
+  {
+    "wordId": "38bf7261-a9fc-4150-8d8c-a7aa5278e2f5",
+    "type": "m1",
+    "stem": "売上の<u>不振</u>が続き、店は閉店することになった。",
+    "options": [
+      "ふしん",
+      "ふじん",
+      "ふしぎ",
+      "ふせん"
+    ],
+    "answer": 1,
+    "explanation": "Sa sút, trì trệ, ế ẩm\nDoanh thu sa sút kéo dài nên cửa hàng đã phải đóng cửa."
+  },
+  {
+    "wordId": "6a07af09-6db3-4209-8ac4-4e6b99d62c38",
+    "type": "m1",
+    "stem": "思春期の子どもが親に<u>反抗</u>するのは珍しくない。",
+    "options": [
+      "はんこう",
+      "はんごう",
+      "ばんこう",
+      "はんこ"
+    ],
+    "answer": 1,
+    "explanation": "Chống lại\nViệc trẻ tuổi dậy thì chống lại cha mẹ không phải hiếm."
+  },
+  {
+    "wordId": "1458984d-7d86-4553-b77b-428104af1107",
+    "type": "m1",
+    "stem": "この会社は<u>革新</u>的な技術で市場をリードしている。",
+    "options": [
+      "かくしゅう",
+      "かくせい",
+      "かくしき",
+      "かくしん"
+    ],
+    "answer": 4,
+    "explanation": "Cách tân, đổi mới (kỹ thuật, chính trị, tổ chức)\nCông ty này dẫn đầu thị trường bằng công nghệ mang tính đổi mới."
+  },
+  {
+    "wordId": "80bba7b9-5cbb-4435-b755-b4ad4e2d8f3d",
+    "type": "m1",
+    "stem": "時代の<u>変革</u>期には柔軟な対応が求められる。",
+    "options": [
+      "へんかん",
+      "へんこう",
+      "へんかく",
+      "へんさい"
+    ],
+    "answer": 3,
+    "explanation": "Biến đổi, cải cách (thay đổi căn bản)\nVào thời kỳ biến đổi căn bản của thời đại, cần có sự ứng phó linh hoạt."
+  },
+  {
+    "wordId": "13395912-1299-4680-9324-22e202009bc8",
+    "type": "m1",
+    "stem": "今回の調査では、未成年者は<u>除外</u>されている。",
+    "options": [
+      "じょがい",
+      "そがい",
+      "じょげん",
+      "じょせい"
+    ],
+    "answer": 1,
+    "explanation": "Ngoại trừ, không cho vào, không cho hưởng quyền lợi gì đó\nTrong cuộc khảo sát lần này, người chưa thành niên bị loại trừ."
+  },
+  {
+    "wordId": "c6c12675-0a93-46a2-90a0-6e8bfc1f13a5",
+    "type": "m1",
+    "stem": "労働組合は賃上げをめぐって会社と<u>交渉</u>している。",
+    "options": [
+      "こうしょう",
+      "こうじょう",
+      "こしょう",
+      "こうせい"
+    ],
+    "answer": 1,
+    "explanation": "Thương lượng\nCông đoàn đang thương lượng với công ty về việc tăng lương."
+  },
+  {
+    "wordId": "2781f908-747f-4f50-bfa2-0baf6656c5e6",
+    "type": "m1",
+    "stem": "台風が去り、ようやく警報が<u>解除</u>された。",
+    "options": [
+      "かいじょう",
+      "かいじょ",
+      "かいぜん",
+      "かいしょ"
+    ],
+    "answer": 2,
+    "explanation": "Bãi bỏ, chấm dứt\nBão đi qua, cuối cùng cảnh báo đã được bãi bỏ."
+  },
+  {
+    "wordId": "85640b4a-4220-4385-9410-2576f39cba2c",
+    "type": "m1",
+    "stem": "出張で一週間ほどパリに<u>滞在</u>する予定だ。",
+    "options": [
+      "たいさく",
+      "たいせい",
+      "だいざい",
+      "たいざい"
+    ],
+    "answer": 4,
+    "explanation": "Tạm trú\nTôi dự định lưu trú ở Paris khoảng một tuần vì đi công tác."
+  },
+  {
+    "wordId": "b6c162cc-335e-4c68-9b55-3bac9dc81116",
+    "type": "m1",
+    "stem": "高齢者に<u>配慮</u>した設計の住宅が増えている。",
+    "options": [
+      "はいゆう",
+      "はいきょ",
+      "はいりょう",
+      "はいりょ"
+    ],
+    "answer": 4,
+    "explanation": "Lưu tâm\nNhà ở được thiết kế có lưu tâm đến người cao tuổi đang tăng lên."
+  },
+  {
+    "wordId": "39218b15-272b-46ee-a806-83b748f8cc0b",
+    "type": "m1",
+    "stem": "成績優秀な学生は授業料が<u>免除</u>される。",
+    "options": [
+      "めんぜい",
+      "めんせき",
+      "べんじょ",
+      "めんじょ"
+    ],
+    "answer": 4,
+    "explanation": "Miễn trừ\nSinh viên có thành tích xuất sắc được miễn học phí."
+  },
+  {
+    "wordId": "058d0a49-af81-4fc4-bf90-43a78f9c0254",
+    "type": "m1",
+    "stem": "試合中、<u>審判</u>の判定に選手が異議を唱えた。",
+    "options": [
+      "しんぱい",
+      "しんぼう",
+      "しんばん",
+      "しんぱん"
+    ],
+    "answer": 4,
+    "explanation": "Phán xét, xét xử; trọng tài\nTrong trận đấu, cầu thủ phản đối phán quyết của trọng tài."
+  },
+  {
+    "wordId": "a8a39021-3697-46ae-8d55-1df741d6a47e",
+    "type": "m1",
+    "stem": "父は<u>慢性</u>の腰痛に悩まされている。",
+    "options": [
+      "まんぞく",
+      "まんせい",
+      "まんいん",
+      "まんざい"
+    ],
+    "answer": 2,
+    "explanation": "Mãn tính\nBố tôi đang khổ sở vì chứng đau lưng mãn tính."
+  },
+  {
+    "wordId": "09e610cf-553b-4bb5-a936-bcf29c4b3d56",
+    "type": "m1",
+    "stem": "二つの派閥の<u>抗争</u>は長年にわたって続いている。",
+    "options": [
+      "こうぞう",
+      "こうしょう",
+      "こうそう",
+      "こうそく"
+    ],
+    "answer": 3,
+    "explanation": "Xung đột, tranh chấp (giữa các phe)\nCuộc xung đột giữa hai phe phái kéo dài suốt nhiều năm."
+  },
+  {
+    "wordId": "c5584bbc-489d-4c5b-9fd5-5ee7262aa923",
+    "type": "m1",
+    "stem": "今回だけは<u>勘弁</u>してください。二度と遅刻しません。",
+    "options": [
+      "かんびょう",
+      "かんべん",
+      "かんぺき",
+      "かんぱい"
+    ],
+    "answer": 2,
+    "explanation": "Tha thứ, buông tha\nXin hãy tha cho lần này thôi. Tôi sẽ không bao giờ đến muộn nữa."
+  },
+  {
+    "wordId": "8cb48c5b-818c-45a3-90a0-28076030979a",
+    "type": "m1",
+    "stem": "係員の<u>誘導</u>に従って、落ち着いて避難してください。",
+    "options": [
+      "ゆうどう",
+      "ゆうとう",
+      "ゆうしょう",
+      "ゆうだい"
+    ],
+    "answer": 1,
+    "explanation": "Dẫn đường, dẫn dắt, điều hướng\nHãy làm theo sự dẫn dắt của nhân viên và bình tĩnh sơ tán."
+  },
+  {
+    "wordId": "7ae710a3-9b0c-4860-9a03-e305afa7a3ab",
+    "type": "m1",
+    "stem": "彼は相続の権利を<u>放棄</u>すると決めた。",
+    "options": [
+      "ほうき",
+      "ほっき",
+      "ほうぎ",
+      "ほうこく"
+    ],
+    "answer": 1,
+    "explanation": "Từ bỏ\nAnh ấy quyết định từ bỏ quyền thừa kế."
+  },
+  {
+    "wordId": "51b0765f-b4f4-42ac-928f-df3e56784858",
+    "type": "m1",
+    "stem": "この量を一日で終わらせるなんて、<u>到底</u>無理だ。",
+    "options": [
+      "とうとう",
+      "どうてい",
+      "とうてい",
+      "とうじょう"
+    ],
+    "answer": 3,
+    "explanation": "Không thể nào\nHoàn thành khối lượng này trong một ngày thì hoàn toàn không thể nào."
+  },
+  {
+    "wordId": "63c53dab-1f82-43cf-8815-908e50d18a69",
+    "type": "m1",
+    "stem": "犯人は警察官に激しく<u>抵抗</u>したが、取り押さえられた。",
+    "options": [
+      "てっこう",
+      "ていきょう",
+      "ていこく",
+      "ていこう"
+    ],
+    "answer": 4,
+    "explanation": "Chống đối, kháng cự\nHung thủ đã kháng cự dữ dội với cảnh sát nhưng bị khống chế."
+  },
+  {
+    "wordId": "ea34e178-854e-4a3a-920b-58c8f9696fa9",
+    "type": "m1",
+    "stem": "幼児期には<u>自我</u>が芽生え、反抗することが増える。",
+    "options": [
+      "じか",
+      "じが",
+      "しが",
+      "じがい"
+    ],
+    "answer": 2,
+    "explanation": "Cái tôi, bản ngã\nVào thời thơ ấu, cái tôi nảy mầm và trẻ bắt đầu chống đối nhiều hơn."
+  },
+  {
+    "wordId": "444a1b63-315b-467a-9e8b-fd5e1e7ae4be",
+    "type": "m1",
+    "stem": "長年の経験で、危険を察知する<u>勘</u>が働いた。",
+    "options": [
+      "がん",
+      "こん",
+      "きん",
+      "かん"
+    ],
+    "answer": 4,
+    "explanation": "Trực giác, linh cảm\nNhờ kinh nghiệm lâu năm, trực giác nhận biết nguy hiểm đã hoạt động."
+  },
+  {
+    "wordId": "f5f21bfa-4f98-4039-a1ff-db571862045b",
+    "type": "m1",
+    "stem": "日程を<u>勘違い</u>して、会議に遅れてしまった。",
+    "options": [
+      "かんちがい",
+      "かんがい",
+      "かんたい",
+      "かんせい"
+    ],
+    "answer": 1,
+    "explanation": "Hiểu nhầm, nhầm tưởng\nTôi nhầm lịch trình nên đã đến muộn buổi họp."
+  },
+  {
+    "wordId": "dd179cc4-c429-4bd5-889c-00f1c3074662",
+    "type": "m1",
+    "stem": "政府は地方の観光<u>振興</u>に力を入れている。",
+    "options": [
+      "しんごう",
+      "しんこく",
+      "しんこう",
+      "しんろ"
+    ],
+    "answer": 3,
+    "explanation": "Khuyến khích, xúc tiến\nChính phủ đang chú trọng xúc tiến du lịch địa phương."
+  },
+  {
+    "wordId": "71b2fdfb-c732-4f99-9e92-65b18a65cd2b",
+    "type": "m1",
+    "stem": "赤字が続いたため、その路線は来年<u>廃止</u>される。",
+    "options": [
+      "はいしゃ",
+      "はいし",
+      "はいじょ",
+      "はいしん"
+    ],
+    "answer": 2,
+    "explanation": "Bãi bỏ\nVì thua lỗ kéo dài nên tuyến đó sẽ bị bãi bỏ vào năm sau."
+  },
+  {
+    "wordId": "6e73c146-b504-4104-90c9-dfb6f233b48e",
+    "type": "m1",
+    "stem": "夜中に大声で騒いで、近所に<u>迷惑</u>をかけてしまった。",
+    "options": [
+      "めいかく",
+      "めいわく",
+      "めいふく",
+      "めいさく"
+    ],
+    "answer": 2,
+    "explanation": "Làm phiền, làm ảnh hưởng\nTôi la hét ầm ĩ lúc nửa đêm nên đã làm phiền hàng xóm."
+  },
+  {
+    "wordId": "3f5320f6-41bd-481e-8449-8d210243f085",
+    "type": "m1",
+    "stem": "休日は<u>大抵</u>家で本を読んで過ごしている。",
+    "options": [
+      "たいてい",
+      "たいがい",
+      "たいへん",
+      "だいたい"
+    ],
+    "answer": 1,
+    "explanation": "Thường thì, phần lớn, đại khái\nNgày nghỉ tôi thường ở nhà đọc sách."
+  },
+  {
+    "wordId": "33b8f19d-35ff-4c29-8c6d-75f519bf715c",
+    "type": "m1",
+    "stem": "国会では新しい法案が慎重に<u>審議</u>されている。",
+    "options": [
+      "しんき",
+      "しんぎ",
+      "じんぎ",
+      "しんせき"
+    ],
+    "answer": 2,
+    "explanation": "Thẩm định, xem xét bàn bạc (dự luật, đề án)\nDự luật mới đang được Quốc hội xem xét bàn bạc thận trọng."
+  },
+  {
+    "wordId": "45d612f8-aca5-4d14-8786-704adc402943",
+    "type": "m1",
+    "stem": "貸した本を返してほしくて、友人に<u>催促</u>した。",
+    "options": [
+      "さいせい",
+      "さいせん",
+      "さいそく",
+      "さいてき"
+    ],
+    "answer": 3,
+    "explanation": "Thúc giục, giục giã\nTôi muốn lấy lại cuốn sách đã cho mượn nên đã giục người bạn."
+  },
+  {
+    "wordId": "f460b409-20ff-49da-8f31-a5d3fa0cea4d",
+    "type": "m1",
+    "stem": "その法改正は<u>改悪</u>だと批判する声が多い。",
+    "options": [
+      "かいあく",
+      "かいやく",
+      "かいがく",
+      "かいらく"
+    ],
+    "answer": 1,
+    "explanation": "Sửa đổi theo hướng xấu đi\nCó nhiều ý kiến chỉ trích rằng đợt sửa luật đó là thay đổi theo hướng xấu đi."
+  },
+  {
+    "wordId": "93103823-e766-4151-988e-382071611ee0",
+    "type": "m1",
+    "stem": "駅で<u>不審</u>な人物を見かけたので、警察に通報した。",
+    "options": [
+      "ふしん",
+      "ふじん",
+      "ふしぎ",
+      "ふせい"
+    ],
+    "answer": 1,
+    "explanation": "Đáng ngờ, đáng nghi\nTôi thấy một người khả nghi ở nhà ga nên đã báo cảnh sát."
+  },
+  {
+    "wordId": "c2705363-adbf-4443-b550-24772c27ee74",
+    "type": "m1",
+    "stem": "衛生管理を<u>徹底</u>するよう、店長が従業員に指示した。",
+    "options": [
+      "てっきょ",
+      "てっかい",
+      "てってい",
+      "てつだい"
+    ],
+    "answer": 3,
+    "explanation": "Triệt để\nCửa hàng trưởng chỉ thị nhân viên thực hiện triệt để việc quản lý vệ sinh."
+  }
+]

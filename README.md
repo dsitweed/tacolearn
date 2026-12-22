@@ -152,8 +152,8 @@ TacoLearn là nền tảng học tiếng Nhật thích ứng được xây dựn
   "database": "PostgreSQL 14+ (main database)",
   "cache": "Redis (optional, cho caching/queue)",
   "containerization": "Docker & Docker Compose",
-  "package_manager": "pnpm 8+",
-  "node_version": "18+",
+  "package_manager": "pnpm 10.30.3",
+  "node_version": "22+",
   "monitoring": "Prisma Studio (development)"
 }
 ```
@@ -164,8 +164,8 @@ TacoLearn là nền tảng học tiếng Nhật thích ứng được xây dựn
   "formatting": "ESLint + Prettier",
   "git": "Lefthook (pre-commit hooks)",
   "testing": "Jest (unit) + Playwright (e2e)",
-  "workspace": "pnpm workspaces",
-  "api_generation": "Orval (từ OpenAPI spec)"
+  "workspace": "pnpm workspace (một lockfile ở root)",
+  "api_contract": "zod schemas trong packages/contracts"
 }
 ```
 
@@ -173,6 +173,8 @@ TacoLearn là nền tảng học tiếng Nhật thích ứng được xây dựn
 
 ```
 tacolearn/
+├── packages/
+│   └── contracts/            # zod schema + type dùng chung cho FE/BE
 ├── frontend/                 # Next.js App
 │   ├── src/
 │   │   ├── app/             # App Router pages + i18n [locale]
@@ -216,16 +218,18 @@ tacolearn/
 │   ├── 8.typeDesignDocument.md
 │   └── 9.deployment-guide.md
 ├── docker-compose.yml       # Local development services
+├── package.json             # root scripts
 ├── pnpm-workspace.yaml      # pnpm workspace config
+├── pnpm-lock.yaml           # lockfile duy nhất
 └── README.md
 ```
 
 ## 5. Cài Đặt & Phát Triển
 
 ### 5.1. Prerequisites
-- Node.js 18+
+- Node.js 22+
 - PostgreSQL 14+
-- pnpm 8+
+- pnpm 10+
 - Docker & Docker Compose (optional, cho local development)
 
 ### 5.2. Quick Start
@@ -238,29 +242,27 @@ cd tacolearn
 pnpm install
 
 # Setup environment variables
-cp backend/.env.example backend/.env.local
-cp frontend/.env.example frontend/.env.local
+cp backend/.env.example backend/.env
+cp frontend/.env.example frontend/.env
 
-# Cập nhật backend/.env.local với DATABASE_URL
+# Cập nhật backend/.env với DATABASE_URL
 # DATABASE_URL=postgresql://user:password@localhost:5432/tacolearn
 
 # Start PostgreSQL (with Docker)
-docker-compose up -d postgres
+docker compose up -d database
 
 # Setup database
-cd backend
-pnpm prisma generate
-pnpm prisma migrate dev
-pnpm prisma db seed
+pnpm db:generate
+pnpm db:migrate
+pnpm db:seed
 
 # Start development servers (từ root)
-cd ..
 pnpm dev
 ```
 
 Frontend sẽ chạy ở `http://localhost:3000`  
 Backend sẽ chạy ở `http://localhost:3005`  
-Swagger API docs: `http://localhost:3005/docs`
+Swagger API docs: `http://localhost:3005/api/docs`
 
 ### 5.3. Available Scripts
 ```bash
@@ -269,14 +271,14 @@ pnpm dev              # Start both frontend & backend in development
 pnpm dev:frontend     # Frontend only
 pnpm dev:backend      # Backend only
 
-# Build & Production
-pnpm build            # Build all packages
-pnpm start            # Start both applications in production
+# Build
+pnpm build            # contracts + cả hai app
 
 # Code Quality
 pnpm lint             # Lint both applications
-pnpm test             # Run tests for both applications
-pnpm format           # Format code with Prettier
+pnpm test             # Unit tests của cả hai app
+pnpm format           # Format code với Prettier
+pnpm verify           # Harness gate (checks/typecheck/lint/unit/e2e)
 
 # Database
 pnpm db:generate      # Generate Prisma client
@@ -285,8 +287,8 @@ pnpm db:seed          # Seed database with initial data
 pnpm db:studio        # Open Prisma Studio
 
 # Contracts (API types + zod schemas)
-cd packages/contracts && pnpm run build
-cd backend && pnpm run openapi:generate   # regenerate tracked swagger.json
+pnpm build:contracts                     # build packages/contracts
+pnpm openapi:generate                    # regenerate tracked backend/swagger.json
 ```
 
 ## 6. Database Schema

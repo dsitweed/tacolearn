@@ -19,14 +19,13 @@ case "$DB_URL" in
   *) echo "Refusing non-local DATABASE_URL: $DB_URL" >&2; exit 1 ;;
 esac
 
-# Both apps consume @tacolearn/contracts through its built dist/ (do not add a
-# workspace: each app keeps its own lockfile). Build before typecheck so a
-# contract edit is visible instead of being masked by a stale dist/.
+# Both apps consume @tacolearn/contracts through its built dist/. Build before
+# typecheck so a contract edit is visible instead of masked by a stale dist/.
 ensure_contracts() {
   if [[ "${HARNESS_CONTRACTS_READY:-}" == "1" ]]; then
     return
   fi
-  (cd packages/contracts && pnpm install --frozen-lockfile && pnpm run build)
+  (cd "$ROOT" && pnpm install --frozen-lockfile && pnpm --filter ./packages/contracts run build)
   export HARNESS_CONTRACTS_READY=1
 }
 
@@ -53,8 +52,8 @@ prepare_backend_db() {
   export CLOUDFLARE_R2_PUBLIC_DOMAIN=https://cdn.harness.invalid
   export AUTH_EXPOSE_DEV_TOKENS=false
   # Each run owns a fresh database, so isolated/write suites start from seed.
-  (cd backend && pnpm exec prisma migrate deploy)
-  (cd backend && pnpm exec prisma db seed)
+  (cd "$ROOT" && pnpm --filter ./apps/backend exec prisma migrate deploy)
+  (cd "$ROOT" && pnpm --filter ./apps/backend exec prisma db seed)
 }
 
 if [[ "$MODE" != "checks" ]]; then
@@ -66,21 +65,21 @@ case "$MODE" in
     "$ROOT/tools/harness/checks.sh"
     ;;
   unit)
-    (cd backend && pnpm run typecheck)
-    (cd backend && pnpm exec jest --ci --runInBand)
-    (cd frontend && pnpm exec jest --ci --runInBand)
+    (cd "$ROOT" && pnpm --filter ./apps/backend run typecheck)
+    (cd "$ROOT" && pnpm --filter ./apps/backend exec jest --ci --runInBand)
+    (cd "$ROOT" && pnpm --filter ./apps/frontend exec jest --ci --runInBand)
     ;;
   typecheck)
-    (cd backend && pnpm run typecheck)
-    (cd frontend && pnpm run typecheck)
+    (cd "$ROOT" && pnpm --filter ./apps/backend run typecheck)
+    (cd "$ROOT" && pnpm --filter ./apps/frontend run typecheck)
     ;;
   lint)
-    (cd backend && pnpm run lint:check)
-    (cd frontend && pnpm run lint:check)
+    (cd "$ROOT" && pnpm --filter ./apps/backend run lint:check)
+    (cd "$ROOT" && pnpm --filter ./apps/frontend run lint:check)
     ;;
   backend)
     prepare_backend_db
-    (cd backend && pnpm run test:e2e)
+    (cd "$ROOT" && pnpm --filter ./apps/backend run test:e2e)
     ;;
   frontend)
     prepare_backend_db
@@ -88,7 +87,7 @@ case "$MODE" in
     # off any stale process from an earlier run.
     export PLAYWRIGHT_FRONTEND_PORT="${PLAYWRIGHT_FRONTEND_PORT:-3100}"
     export PLAYWRIGHT_BACKEND_PORT="${PLAYWRIGHT_BACKEND_PORT:-3105}"
-    (cd frontend && pnpm run test:e2e)
+    (cd "$ROOT" && pnpm --filter ./apps/frontend run test:e2e)
     ;;
   full)
     "$0" checks
@@ -97,7 +96,7 @@ case "$MODE" in
     "$0" unit
     "$0" backend
     "$0" frontend
-    (cd backend && pnpm run build)
+    (cd "$ROOT" && pnpm --filter ./apps/backend run build)
     ;;
   *)
     echo "Usage: $0 [checks|unit|typecheck|lint|backend|frontend|full]" >&2

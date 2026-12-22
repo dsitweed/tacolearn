@@ -1,0 +1,522 @@
+[
+  {
+    "wordId": "2d8ed781-bf10-4c1e-823b-30e342172cda",
+    "type": "m1",
+    "stem": "子供に魚の<u>図鑑</u>を買ってあげた。",
+    "options": [
+      "ずがい",
+      "ずあん",
+      "ずが",
+      "ずかん"
+    ],
+    "answer": 4,
+    "explanation": "Sách tra cứu có tranh ảnh minh họa\nTôi đã mua cho con một cuốn sách tranh về các loài cá."
+  },
+  {
+    "wordId": "293cf4b1-acac-4462-b6a8-50d370e30be3",
+    "type": "m1",
+    "stem": "彼女は人を引きつける<u>魅力</u>を持っている。",
+    "options": [
+      "びりょく",
+      "みりょう",
+      "みりん",
+      "みりょく"
+    ],
+    "answer": 4,
+    "explanation": "Mị lực, sức hấp dẫn\nCô ấy có sức hấp dẫn thu hút mọi người."
+  },
+  {
+    "wordId": "0b1bba0a-d682-4c64-b17b-b6e0352dfbff",
+    "type": "m1",
+    "stem": "その作家の<u>戯曲</u>が来月、劇場で上演される。",
+    "options": [
+      "ぎきょう",
+      "きぎょう",
+      "ぎきょく",
+      "しきょく"
+    ],
+    "answer": 3,
+    "explanation": "Kịch, tuồng\nVở kịch của nhà văn đó sẽ được trình diễn ở nhà hát vào tháng sau."
+  },
+  {
+    "wordId": "2b795ba0-206f-402c-9e68-d18ebce2b463",
+    "type": "m1",
+    "stem": "開演のベルが鳴り、舞台の<u>幕</u>が上がった。",
+    "options": [
+      "まめ",
+      "まく",
+      "まき",
+      "まくら"
+    ],
+    "answer": 2,
+    "explanation": "Màn, rèm\nChuông báo mở màn vang lên và màn sân khấu được kéo lên."
+  },
+  {
+    "wordId": "b20cb50c-d240-4cf7-b028-991327568fc6",
+    "type": "m1",
+    "stem": "この店は落ち着いた<u>雰囲気</u>で人気がある。",
+    "options": [
+      "ふんいき",
+      "ふいんき",
+      "ぶんいき",
+      "ふんいぎ"
+    ],
+    "answer": 1,
+    "explanation": "Bầu không khí\nQuán này được ưa chuộng nhờ bầu không khí yên tĩnh."
+  },
+  {
+    "wordId": "37fe4d54-8c22-4cd7-afa5-448f672d0c79",
+    "type": "m1",
+    "stem": "秋祭りでは大きな<u>太鼓</u>の音が響き渡る。",
+    "options": [
+      "だいこ",
+      "たいこう",
+      "たいこ",
+      "たいご"
+    ],
+    "answer": 3,
+    "explanation": "Trống Nhật\nTại lễ hội mùa thu, tiếng trống lớn vang vọng khắp nơi."
+  },
+  {
+    "wordId": "3eaa6678-5e22-4db1-8e6a-f5b920d80fb5",
+    "type": "m1",
+    "stem": "報告書に新しい図を<u>挿入</u>する。",
+    "options": [
+      "そうにゅう",
+      "そうじゅう",
+      "そうりょう",
+      "そうしゅう"
+    ],
+    "answer": 1,
+    "explanation": "Ghép, chèn, lồng ghép\nChèn thêm hình mới vào bản báo cáo."
+  },
+  {
+    "wordId": "90b83c41-0757-40a2-bdbc-ed9016b3d0c2",
+    "type": "m1",
+    "stem": "取引先に<u>年賀</u>の挨拶を送った。",
+    "options": [
+      "ねんが",
+      "ねんか",
+      "ねんがく",
+      "ねんかん"
+    ],
+    "answer": 1,
+    "explanation": "Mừng năm mới\nTôi đã gửi lời chúc mừng năm mới tới đối tác."
+  },
+  {
+    "wordId": "dfa17fd0-0880-4d5c-a9f3-83afdde780a5",
+    "type": "m1",
+    "stem": "石を削って動物の<u>彫刻</u>を作る。",
+    "options": [
+      "ちょうこう",
+      "ちょうこく",
+      "ちょっこう",
+      "ちょうごく"
+    ],
+    "answer": 2,
+    "explanation": "Điêu khắc, tạc tượng\nĐẽo đá để tạo ra tác phẩm điêu khắc hình con vật."
+  },
+  {
+    "wordId": "cdf5e6d4-f802-447a-97dc-0bf1162aabd2",
+    "type": "m1",
+    "stem": "新聞やテレビなどの広告<u>媒体</u>を比較する。",
+    "options": [
+      "ばいだい",
+      "ばいたい",
+      "はいたい",
+      "ばいてん"
+    ],
+    "answer": 2,
+    "explanation": "Phương tiện (truyền thông), môi trường trung gian; cầu nối\nSo sánh các phương tiện quảng cáo như báo và truyền hình."
+  },
+  {
+    "wordId": "11e20765-47fb-4f1a-911e-c5accb624860",
+    "type": "m1",
+    "stem": "祖父は昭和の<u>歌謡</u>曲が大好きだ。",
+    "options": [
+      "かよう",
+      "がよう",
+      "かいよう",
+      "かんよう"
+    ],
+    "answer": 1,
+    "explanation": "Bài hát\nÔng tôi rất thích ca khúc đại chúng thời Showa."
+  },
+  {
+    "wordId": "2f902ab7-1fb8-42d3-9da9-ff047f7621ed",
+    "type": "m1",
+    "stem": "彼はまだ<u>楽譜</u>を読むことができない。",
+    "options": [
+      "がくぶ",
+      "がくひ",
+      "がくふう",
+      "がくふ"
+    ],
+    "answer": 4,
+    "explanation": "Bản nhạc, bản tổng phổ\nCậu ấy vẫn chưa biết đọc bản nhạc."
+  },
+  {
+    "wordId": "965b0325-a51d-45b7-a640-aa29c28d6337",
+    "type": "m1",
+    "stem": "弟は中学で<u>吹奏</u>楽部に入った。",
+    "options": [
+      "ふくそう",
+      "すいぞう",
+      "すいしょう",
+      "すいそう"
+    ],
+    "answer": 4,
+    "explanation": "Chơi nhạc cụ thổi\nEm trai tôi vào câu lạc bộ nhạc kèn ở trường cấp hai."
+  },
+  {
+    "wordId": "d385a671-25d1-4312-b9df-f6a15bd0f216",
+    "type": "m1",
+    "stem": "人気小説を舞台向けに<u>脚色</u>する。",
+    "options": [
+      "きゃくせき",
+      "きゃくしつ",
+      "きゃくちゅう",
+      "きゃくしょく"
+    ],
+    "answer": 4,
+    "explanation": "Chuyển thể (thành kịch, phim)\nChuyển thể tiểu thuyết nổi tiếng cho sân khấu."
+  },
+  {
+    "wordId": "853a7410-f611-4510-a9cf-c9150b622584",
+    "type": "m1",
+    "stem": "この町には<u>娯楽</u>施設がほとんどない。",
+    "options": [
+      "ごがく",
+      "ごらん",
+      "こうらく",
+      "ごらく"
+    ],
+    "answer": 4,
+    "explanation": "Giải trí, tiêu khiển\nThị trấn này hầu như không có cơ sở giải trí."
+  },
+  {
+    "wordId": "67930e3b-43dc-47d0-8c0b-4a6fec0bfec5",
+    "type": "m1",
+    "stem": "彼は<u>喜劇</u>俳優として広く知られている。",
+    "options": [
+      "きげん",
+      "きげき",
+      "ぎげき",
+      "ひげき"
+    ],
+    "answer": 2,
+    "explanation": "Hài kịch\nÔng ấy được biết đến rộng rãi với tư cách diễn viên hài kịch."
+  },
+  {
+    "wordId": "e9780779-7177-456d-8e29-0a46cc2877c1",
+    "type": "m1",
+    "stem": "この絵は<u>色彩</u>が豊かで見る人を引きつける。",
+    "options": [
+      "しょくさい",
+      "しきさい",
+      "しさい",
+      "しきち"
+    ],
+    "answer": 2,
+    "explanation": "Sắc màu\nBức tranh này có màu sắc phong phú, thu hút người xem."
+  },
+  {
+    "wordId": "980417de-b6f5-415d-9111-92167821070b",
+    "type": "m1",
+    "stem": "映画の<u>脚本</u>を書く仕事に就きたい。",
+    "options": [
+      "きゃくほん",
+      "きゃくぼん",
+      "きゃっかん",
+      "きゃくせん"
+    ],
+    "answer": 1,
+    "explanation": "Kịch bản\nTôi muốn làm công việc viết kịch bản phim."
+  },
+  {
+    "wordId": "090de303-6cc0-4e78-b140-160ec041dce2",
+    "type": "m1",
+    "stem": "入学式には<u>紺</u>のスーツを着ていくつもりだ。",
+    "options": [
+      "こん",
+      "こう",
+      "かん",
+      "ごん"
+    ],
+    "answer": 1,
+    "explanation": "Màu xanh tím than\nTôi định mặc bộ vest xanh tím than đến lễ nhập học."
+  },
+  {
+    "wordId": "6ae7cf70-cb04-4b33-992c-b32727626c96",
+    "type": "m1",
+    "stem": "この地方には古くから伝わる<u>民謡</u>がある。",
+    "options": [
+      "みんゆう",
+      "みんしゅう",
+      "みんよう",
+      "みんぞく"
+    ],
+    "answer": 3,
+    "explanation": "Dân ca\nVùng này có những điệu dân ca truyền lại từ xưa."
+  },
+  {
+    "wordId": "9fdd5576-d1be-4295-935e-e59828a47662",
+    "type": "m1",
+    "stem": "休日は美術館で絵画を<u>鑑賞</u>して過ごす。",
+    "options": [
+      "かんしょく",
+      "かんしょう",
+      "かんしゅう",
+      "かんしょ"
+    ],
+    "answer": 2,
+    "explanation": "Thưởng thức, cảm thụ (nghệ thuật)\nNgày nghỉ tôi dành thời gian thưởng thức tranh ở bảo tàng mỹ thuật."
+  },
+  {
+    "wordId": "a777d625-5a8b-4fb5-b6da-fee878b791d3",
+    "type": "m1",
+    "stem": "演奏が終わると会場から大きな<u>拍手</u>が起こった。",
+    "options": [
+      "はくしゅう",
+      "ばくしゅう",
+      "はくしゅ",
+      "はくしょ"
+    ],
+    "answer": 3,
+    "explanation": "Vỗ tay\nKhi buổi biểu diễn kết thúc, khán phòng vang lên tràng vỗ tay lớn."
+  },
+  {
+    "wordId": "e393c766-5c2d-4d0f-8dfa-7d1c0b1d61d6",
+    "type": "m1",
+    "stem": "学校の<u>合唱</u>コンクールで優勝した。",
+    "options": [
+      "がっしょう",
+      "がっそう",
+      "ごうしょう",
+      "がしょう"
+    ],
+    "answer": 1,
+    "explanation": "Hợp xướng\nChúng tôi đã giành chiến thắng ở cuộc thi hợp xướng của trường."
+  },
+  {
+    "wordId": "74244db8-5656-4407-836f-170d39ace21d",
+    "type": "m1",
+    "stem": "京都には今も<u>情緒</u>ある町並みが残っている。",
+    "options": [
+      "じょうちょう",
+      "じょちょう",
+      "じょうほ",
+      "じょうちょ"
+    ],
+    "answer": 4,
+    "explanation": "Cảm xúc, tình cảm; không khí, nét đặc trưng\nỞ Kyoto vẫn còn những dãy phố mang nét đặc trưng thơ mộng."
+  },
+  {
+    "wordId": "dbbc3d53-3d11-4de7-8439-58cd7326425f",
+    "type": "m1",
+    "stem": "私の<u>趣味</u>は古い映画を集めることだ。",
+    "options": [
+      "しゅび",
+      "すみ",
+      "しゅみ",
+      "しゅこう"
+    ],
+    "answer": 3,
+    "explanation": "Sở thích\nSở thích của tôi là sưu tầm phim cũ."
+  },
+  {
+    "wordId": "bd82ab92-a53e-4ab2-8975-1b7eb2715985",
+    "type": "m1",
+    "stem": "彼は工事現場の<u>監督</u>を任された。",
+    "options": [
+      "かんとく",
+      "かんどく",
+      "かんこく",
+      "かんそく"
+    ],
+    "answer": 1,
+    "explanation": "Đạo diễn, huấn luyện viên; giám sát\nAnh ấy được giao làm giám sát công trường."
+  },
+  {
+    "wordId": "cdd65b7f-292b-47e3-be81-69b849a1358b",
+    "type": "m1",
+    "stem": "兄は<u>漫画</u>家を目指して絵の練習をしている。",
+    "options": [
+      "まんかい",
+      "ばんか",
+      "まんが",
+      "まんか"
+    ],
+    "answer": 3,
+    "explanation": "Truyện tranh\nAnh trai tôi đang luyện vẽ với mục tiêu trở thành họa sĩ truyện tranh."
+  },
+  {
+    "wordId": "cee40063-1413-4053-b111-3381bf66d53f",
+    "type": "m1",
+    "stem": "統計<u>年鑑</u>で過去の数字を調べた。",
+    "options": [
+      "ねんかん",
+      "ねんがん",
+      "ねんげん",
+      "ねんかい"
+    ],
+    "answer": 1,
+    "explanation": "Niên giám\nTôi đã tra các số liệu trong quá khứ trong niên giám thống kê."
+  },
+  {
+    "wordId": "1e1a33f3-a9d8-453e-8f89-8d872396e92b",
+    "type": "m1",
+    "stem": "蚊が病気を<u>媒介</u>することがある。",
+    "options": [
+      "ばいかい",
+      "はいかい",
+      "ばいしゅう",
+      "ばいがい"
+    ],
+    "answer": 1,
+    "explanation": "Trung gian, môi giới (truyền dẫn)\nMuỗi có thể là trung gian truyền bệnh."
+  },
+  {
+    "wordId": "ae75a50e-9952-4b56-b28c-f5bbd63789cd",
+    "type": "m1",
+    "stem": "会長は会の設立の<u>趣旨</u>を丁寧に説明した。",
+    "options": [
+      "しゅうし",
+      "しゅし",
+      "しゅじ",
+      "しゅうじ"
+    ],
+    "answer": 2,
+    "explanation": "Mục đích, ý chính\nChủ tịch đã giải thích cặn kẽ mục đích thành lập hội."
+  },
+  {
+    "wordId": "b7ea5b79-1705-46c9-81b7-ae48dee23182",
+    "type": "m1",
+    "stem": "優勝を祝う<u>祝賀</u>パーティーが開かれた。",
+    "options": [
+      "しゅくじ",
+      "しゅくが",
+      "しゅくか",
+      "しゅくふく"
+    ],
+    "answer": 2,
+    "explanation": "Chúc mừng\nBữa tiệc chúc mừng chức vô địch đã được tổ chức."
+  },
+  {
+    "wordId": "ffe70416-3f21-4d47-931b-3ef93910d0da",
+    "type": "m1",
+    "stem": "メールに資料のファイルを<u>添付</u>して送る。",
+    "options": [
+      "てんぶ",
+      "てんぽ",
+      "てんぼう",
+      "てんぷ"
+    ],
+    "answer": 4,
+    "explanation": "Đính kèm\nĐính kèm tệp tài liệu vào email rồi gửi."
+  },
+  {
+    "wordId": "cdcf13aa-6ffa-41dd-85b0-704b80334b30",
+    "type": "m1",
+    "stem": "防犯カメラで出入り口を<u>監視</u>する。",
+    "options": [
+      "かんじ",
+      "かんしゃ",
+      "かんせい",
+      "かんし"
+    ],
+    "answer": 4,
+    "explanation": "Giám sát, theo dõi\nGiám sát lối ra vào bằng camera an ninh."
+  },
+  {
+    "wordId": "fb0ae62d-cc91-48b4-adde-c137381fef30",
+    "type": "m1",
+    "stem": "この食品には保存料が<u>添加</u>されている。",
+    "options": [
+      "てんが",
+      "てんき",
+      "てんか",
+      "てんじ"
+    ],
+    "answer": 3,
+    "explanation": "Thêm vào (phụ gia)\nThực phẩm này có thêm chất bảo quản."
+  },
+  {
+    "wordId": "a4d46646-a5bc-464d-96a3-a1ca0074fcfa",
+    "type": "m1",
+    "stem": "子供たちの間で<u>怪獣</u>映画が人気を集めている。",
+    "options": [
+      "かいじょう",
+      "かいしゅう",
+      "かいじゅう",
+      "けいじゅう"
+    ],
+    "answer": 3,
+    "explanation": "Quái vật\nPhim quái vật đang được trẻ em yêu thích."
+  },
+  {
+    "wordId": "86ae8c5f-86c0-40da-9bae-8647cc44aa33",
+    "type": "m1",
+    "stem": "汚職事件が発覚し、大臣は<u>失脚</u>した。",
+    "options": [
+      "しっかく",
+      "しっきゃく",
+      "しきゃく",
+      "しっきん"
+    ],
+    "answer": 2,
+    "explanation": "Mất chức, thất thế, bị hạ bệ\nVụ tham nhũng bị phát hiện và bộ trưởng đã bị hạ bệ."
+  },
+  {
+    "wordId": "6b1bb6c6-c51b-49e3-943d-34def5c07a97",
+    "type": "m1",
+    "stem": "彼女は有名なホールでピアノを<u>演奏</u>した。",
+    "options": [
+      "えんしょう",
+      "えんそく",
+      "えんそう",
+      "えんじょう"
+    ],
+    "answer": 3,
+    "explanation": "Biểu diễn (nhạc), chơi nhạc\nCô ấy đã biểu diễn piano tại một hội trường nổi tiếng."
+  },
+  {
+    "wordId": "67e8c515-2696-4a21-980c-89564012a793",
+    "type": "m1",
+    "stem": "保育園で<u>童謡</u>をみんなで歌った。",
+    "options": [
+      "とうよう",
+      "どうよう",
+      "どうりょう",
+      "どうこう"
+    ],
+    "answer": 2,
+    "explanation": "Đồng dao\nỞ nhà trẻ, cả lớp cùng hát đồng dao."
+  },
+  {
+    "wordId": "5a460ddd-a120-4d1c-beed-70bfee86a257",
+    "type": "m1",
+    "stem": "書類に<u>印鑑</u>を押して提出してください。",
+    "options": [
+      "いんがい",
+      "いんが",
+      "いんかん",
+      "いんけん"
+    ],
+    "answer": 3,
+    "explanation": "Con dấu\nHãy đóng dấu vào hồ sơ rồi nộp."
+  },
+  {
+    "wordId": "a2b11376-fd12-43f6-80e8-ac4cc466b9a6",
+    "type": "m1",
+    "stem": "土俵の上で<u>力士</u>が激しくぶつかり合った。",
+    "options": [
+      "りゅうし",
+      "りっし",
+      "りくし",
+      "りきし"
+    ],
+    "answer": 4,
+    "explanation": "Đô vật sumo\nCác đô vật sumo đã lao vào nhau quyết liệt trên võ đài."
+  }
+]

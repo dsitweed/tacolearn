@@ -1,0 +1,2251 @@
+[
+  {
+    "wordId": "6ea14949-a9e5-4e39-91e5-e95e982122d7",
+    "type": "m1",
+    "stem": "祖父の<u>達筆</u>な手紙は、読むのに少し時間がかかる。",
+    "options": [
+      "たつひつ",
+      "たっひつ",
+      "たっぴつ",
+      "だっぴつ"
+    ],
+    "answer": 3,
+    "explanation": "Viết chữ đẹp, nét chữ bay bướm điêu luyện\nLá thư chữ đẹp bay bướm của ông tôi đọc phải mất một chút thời gian."
+  },
+  {
+    "wordId": "febc468c-b386-4dcb-9ccd-4143ddd74c89",
+    "type": "m1",
+    "stem": "この犬は飼い主の指示に<u>従順</u>で、むやみにほえることもない。",
+    "options": [
+      "じゅうじゅん",
+      "じゅじゅん",
+      "じゅうしゅん",
+      "しゅうじゅん"
+    ],
+    "answer": 1,
+    "explanation": "Ngoan ngoãn, phục tùng, vâng lời\nCon chó này rất nghe lời chủ, cũng không sủa bừa bãi."
+  },
+  {
+    "wordId": "1e2ad0dd-df9e-411c-bd19-32cbb4d8f4d9",
+    "type": "m1",
+    "stem": "大の大人が小さなことで本気で言い争う様子は、はたから見ると<u>滑稽</u>だった。",
+    "options": [
+      "こうけい",
+      "こけい",
+      "こつけい",
+      "こっけい"
+    ],
+    "answer": 4,
+    "explanation": "Buồn cười, khôi hài, lố bịch\nCảnh những người lớn tướng cãi nhau thật sự vì chuyện cỏn con, nhìn từ bên ngoài thật buồn cười."
+  },
+  {
+    "wordId": "00801520-4690-43f0-bd59-330dd9e343d1",
+    "type": "m1",
+    "stem": "彼女は<u>華奢</u>な体つきだが、重い荷物も軽々と運んでしまう。",
+    "options": [
+      "きしゃ",
+      "かしゃ",
+      "きゃしゃ",
+      "きゃしょ"
+    ],
+    "answer": 3,
+    "explanation": "Mảnh mai, thanh mảnh; mỏng manh, không chắc chắn\nCô ấy dáng người mảnh mai nhưng hành lý nặng cũng vác nhẹ tênh."
+  },
+  {
+    "wordId": "d6c6617f-99b3-4f06-a115-dd3c528dcbd8",
+    "type": "m2",
+    "stem": "若い社員からは、うちの会社の規則は（　　）と不評だ。",
+    "options": [
+      "古臭い",
+      "照れ臭い",
+      "水臭い",
+      "焦げ臭い"
+    ],
+    "answer": 1,
+    "explanation": "Nội quy công ty tôi bị nhân viên trẻ chê là cổ hủ, lỗi thời.\n  A. ふるくさい： cũ kỹ, cổ hủ, lỗi thời ✅\n  B. てれくさい： ngượng ngùng, mắc cỡ\n  C. みずくさい： khách sáo, xa cách (giữa người thân quen)\n  D. こげくさい： có mùi khét"
+  },
+  {
+    "wordId": "4d718a3f-1214-41c9-80c8-e18eaeb3889f",
+    "type": "m2",
+    "stem": "各国の若者が率直に意見を交わすことができ、非常に（　　）会議だった。",
+    "options": [
+      "有力な",
+      "有利な",
+      "有望な",
+      "有意義な"
+    ],
+    "answer": 4,
+    "explanation": "Thanh niên các nước đã có thể thẳng thắn trao đổi ý kiến, đó là một hội nghị rất có ý nghĩa.\n  A. ゆうりょくな： có thế lực, có sức nặng (ứng viên, giả thuyết)\n  B. ゆうりな： có lợi, chiếm ưu thế (điều kiện, vị trí)\n  C. ゆうぼうな： có triển vọng, đầy hứa hẹn (người trẻ, thị trường)\n  D. ゆういぎな： có ý nghĩa, bổ ích ✅"
+  },
+  {
+    "wordId": "71d43cc7-28c7-41eb-abdb-a5828100bf8a",
+    "type": "m2",
+    "stem": "彼女はがんとの（　　）な闘病の末、職場に復帰した。",
+    "options": [
+      "壮絶",
+      "雄大",
+      "盛大",
+      "厳格"
+    ],
+    "answer": 1,
+    "explanation": "Sau cuộc chiến đấu với bệnh ung thư đầy khốc liệt, cô ấy đã trở lại làm việc.\n  A. そうぜつ： khốc liệt, dữ dội đến bi tráng (cuộc chiến, trận đấu) ✅\n  B. ゆうだい： hùng vĩ (núi non, phong cảnh)\n  C. せいだい： long trọng, rầm rộ (buổi lễ, tiệc)\n  D. げんかく： nghiêm khắc, nghiêm ngặt (người, quy tắc)"
+  },
+  {
+    "wordId": "bea958ae-4933-4b88-93dd-21aea7cea885",
+    "type": "m2",
+    "stem": "この新薬は、これまで治療法がなかった病気に効く（　　）な発明だ。",
+    "options": [
+      "画期的",
+      "典型的",
+      "断続的",
+      "相対的"
+    ],
+    "answer": 1,
+    "explanation": "Loại thuốc mới này là một phát minh mang tính bước ngoặt, có tác dụng với căn bệnh trước nay chưa có cách chữa.\n  A. かっきてき： mang tính bước ngoặt, mở ra thời kỳ mới ✅\n  B. てんけいてき： điển hình\n  C. だんぞくてき： ngắt quãng, lúc có lúc không\n  D. そうたいてき： tương đối (khi so với cái khác)"
+  },
+  {
+    "wordId": "371829a5-7f05-41ee-9d8e-7900b7e236ef",
+    "type": "m2",
+    "stem": "この地域の貧困問題は（　　）、行政の支援だけでは簡単に解決できない。",
+    "options": [
+      "手厚く",
+      "根深く",
+      "心強く",
+      "名高く"
+    ],
+    "answer": 2,
+    "explanation": "Vấn đề nghèo đói ở vùng này có gốc rễ sâu xa, chỉ dựa vào hỗ trợ của chính quyền thì không dễ giải quyết.\n  A. てあつく： chu đáo, tận tình\n  B. ねぶかく： (vấn đề, mâu thuẫn) có gốc rễ sâu xa, khó dứt ✅\n  C. こころづよく： vững dạ, yên tâm\n  D. なだかく： nổi tiếng, lừng danh"
+  },
+  {
+    "wordId": "8f430c95-9053-437b-9e16-ce205abadf3d",
+    "type": "m2",
+    "stem": "自分の文章の欠点は、時間を置いて（　　）に読み直すと見えてくる。",
+    "options": [
+      "一般的",
+      "慢性的",
+      "客観的",
+      "形式的"
+    ],
+    "answer": 3,
+    "explanation": "Khuyết điểm trong bài viết của chính mình sẽ lộ ra nếu để một thời gian rồi đọc lại bằng con mắt khách quan.\n  A. いっぱんてき： thông thường, phổ biến\n  B. まんせいてき： mãn tính, kéo dài mãi (bệnh, tình trạng thiếu)\n  C. きゃっかんてき： khách quan, nhìn như người ngoài ✅\n  D. けいしきてき： hình thức, chiếu lệ"
+  },
+  {
+    "wordId": "5725e577-611c-404f-8994-9ff4adc55720",
+    "type": "m2",
+    "stem": "彼は「その日は少し忙しくて」と、（　　）言い方で食事の誘いを断った。",
+    "options": [
+      "間接的な",
+      "直接的な",
+      "規則的な",
+      "開放的な"
+    ],
+    "answer": 1,
+    "explanation": "Anh ấy từ chối lời mời đi ăn một cách gián tiếp, bảo rằng \"hôm đó tôi hơi bận\".\n  A. かんせつてきな： gián tiếp, vòng vo ✅\n  B. ちょくせつてきな： trực tiếp, thẳng thắn\n  C. きそくてきな： đều đặn, theo quy tắc\n  D. かいほうてきな： cởi mở, phóng khoáng"
+  },
+  {
+    "wordId": "de90f5a4-891f-4183-9346-0a4343186eda",
+    "type": "m2",
+    "stem": "年末は休暇を取る社員が多く、窓口の人員が（　　）になりがちだ。",
+    "options": [
+      "手狭",
+      "手荒",
+      "手薄",
+      "希少"
+    ],
+    "answer": 3,
+    "explanation": "Cuối năm nhiều nhân viên nghỉ phép, nên nhân lực ở quầy tiếp nhận thường bị thiếu.\n  A. てぜま： chật chội (nhà, văn phòng)\n  B. てあら： thô bạo, mạnh tay (cách đối xử)\n  C. てうす： thiếu người, mỏng (nhân lực, phòng bị) ✅\n  D. きしょう： hiếm có (tài nguyên, loài vật)"
+  },
+  {
+    "wordId": "667199ba-f900-4e55-818b-a960bbdefc6e",
+    "type": "m2",
+    "stem": "城は（　　）な石垣に囲まれ、敵の侵入を許さなかった。",
+    "options": [
+      "堅固",
+      "頑固",
+      "堅実",
+      "健全"
+    ],
+    "answer": 1,
+    "explanation": "Tường đá kiên cố bao quanh tòa thành, không cho quân địch lọt vào.\n  A. けんご： kiên cố, vững chắc (thành lũy, công trình); ý chí vững vàng ✅\n  B. がんこ： cố chấp, bướng bỉnh (tính cách)\n  C. けんじつ： chắc chắn, an toàn, không mạo hiểm (cách làm, kinh doanh)\n  D. けんぜん： lành mạnh (thân thể, tinh thần, tài chính)"
+  },
+  {
+    "wordId": "223e5a65-409c-488e-a487-edb9f2d2607e",
+    "type": "m2",
+    "stem": "決勝の相手は、過去に三度優勝している（　　）チームだ。",
+    "options": [
+      "手厚い",
+      "心強い",
+      "手強い",
+      "手早い"
+    ],
+    "answer": 3,
+    "explanation": "Đối thủ ở trận chung kết là một đội khó nhằn từng ba lần vô địch.\n  A. てあつい： chu đáo, tận tình\n  B. こころづよい： vững dạ, yên tâm vì có chỗ dựa\n  C. てごわい： khó đối phó, khó nhằn (đối thủ) ✅\n  D. てばやい： nhanh tay"
+  },
+  {
+    "wordId": "9fba6dfe-d8ed-4a96-ab86-a27ff95fd06d",
+    "type": "m2",
+    "stem": "このレストランはランチが（　　）な値段なので、平日も混んでいる。",
+    "options": [
+      "手近",
+      "手薄",
+      "手頃",
+      "法外"
+    ],
+    "answer": 3,
+    "explanation": "Nhà hàng này bữa trưa giá phải chăng nên ngày thường cũng đông khách.\n  A. てぢか： ngay gần tay, trong tầm với\n  B. てうす： thiếu người, mỏng (nhân lực, phòng bị)\n  C. てごろ： vừa phải, phải chăng (giá cả, kích cỡ) ✅\n  D. ほうがい： quá mức, cắt cổ (giá cả, yêu cầu)"
+  },
+  {
+    "wordId": "a6847649-6ee5-4f9e-8873-14e99861a29a",
+    "type": "m2",
+    "stem": "高齢者をねらった（　　）な詐欺が後を絶たない。",
+    "options": [
+      "劣悪",
+      "険悪",
+      "凶暴",
+      "悪質"
+    ],
+    "answer": 4,
+    "explanation": "Những vụ lừa đảo ác ý nhắm vào người cao tuổi vẫn không ngừng xảy ra.\n  A. れつあく： tồi tệ, kém cỏi; đi với 環境, 条件, 待遇\n  B. けんあく： căng thẳng, gay gắt; đi với 空気, 雰囲気, 関係\n  C. きょうぼう： hung bạo, hung hãn; dùng cho người, thú dữ, tính khí\n  D. あくしつ： ác ý, xấu xa, tinh vi; đi với 詐欺, 犯罪, いたずら ✅"
+  },
+  {
+    "wordId": "3b047038-8748-4dc5-b7be-4f98553db99f",
+    "type": "m2",
+    "stem": "状況の変化に応じて、計画を（　　）に見直すことが大切だ。",
+    "options": [
+      "柔和",
+      "柔軟",
+      "軟弱",
+      "温厚"
+    ],
+    "answer": 2,
+    "explanation": "Điều quan trọng là linh hoạt xem lại kế hoạch tùy theo sự thay đổi của tình hình.\n  A. にゅうわ： hiền hòa, dịu dàng (nét mặt, tính tình)\n  B. じゅうなん： mềm dẻo, linh hoạt (cách nghĩ, cách xử lý, cơ thể) ✅\n  C. なんじゃく： mềm yếu, nhu nhược; (nền đất) lún, yếu\n  D. おんこう： ôn hòa, hiền hậu (tính người)"
+  },
+  {
+    "wordId": "0e5c54f0-46bb-4645-9cc7-087c95d8b971",
+    "type": "m2",
+    "stem": "昨夜は遅くまで試験勉強をしていたので、（　　）で頭がぼんやりする。",
+    "options": [
+      "力不足",
+      "人手不足",
+      "練習不足",
+      "寝不足"
+    ],
+    "answer": 4,
+    "explanation": "Tối qua tôi học thi đến khuya nên giờ thiếu ngủ, đầu óc lơ mơ.\n  A. ちからぶそく： không đủ năng lực, sức không kham nổi\n  B. ひとでぶそく： thiếu người, thiếu nhân lực\n  C. れんしゅうぶそく： thiếu luyện tập\n  D. ねぶそく： thiếu ngủ ✅"
+  },
+  {
+    "wordId": "5a75e748-3a64-4cd0-8189-e7fa8cac4adf",
+    "type": "m2",
+    "stem": "新制度をめぐって、会議では若手社員を中心に（　　）な議論が交わされた。",
+    "options": [
+      "快活",
+      "活発",
+      "盛大",
+      "機敏"
+    ],
+    "answer": 2,
+    "explanation": "Xoay quanh chế độ mới, cuộc họp đã diễn ra những cuộc tranh luận sôi nổi, chủ yếu từ phía nhân viên trẻ.\n  A. かいかつ： vui vẻ, hoạt bát; dùng cho tính cách, dáng điệu con người\n  B. かっぱつ： sôi nổi, năng động; đi với 議論, 活動, 動き ✅\n  C. せいだい： hoành tráng, long trọng; đi với 式典, 拍手, 歓迎\n  D. きびん： nhanh nhẹn, lanh lẹ; dùng cho động tác, phản ứng"
+  },
+  {
+    "wordId": "399f5f5b-b538-45ed-a661-c73fa26a80df",
+    "type": "m2",
+    "stem": "子どもの成長は人それぞれなので、焦らず（　　）に見守りましょう。",
+    "options": [
+      "気長",
+      "気短",
+      "気丈",
+      "気まま"
+    ],
+    "answer": 1,
+    "explanation": "Mỗi đứa trẻ lớn lên một khác, nên hãy kiên nhẫn dõi theo, đừng nóng vội.\n  A. きなが： kiên nhẫn, thong thả chờ đợi ✅\n  B. きみじか： nóng vội, thiếu kiên nhẫn\n  C. きじょう： cứng cỏi, vững vàng trong hoàn cảnh khó\n  D. きまま： tự do tùy thích, không bị ràng buộc"
+  },
+  {
+    "wordId": "62c6438e-90a0-445e-8f58-d62514b976eb",
+    "type": "m3",
+    "stem": "昔話の中で、キツネはしばしば<u>狡猾な</u>動物として描かれる。",
+    "options": [
+      "気の短い",
+      "ずる賢い",
+      "口の悪い",
+      "図々しい"
+    ],
+    "answer": 2,
+    "explanation": "Trong truyện cổ, con cáo thường được miêu tả là loài vật xảo quyệt.\n狡猾な（こうかつな） ≒ ずる賢い（ずるがしこい） = xảo quyệt, gian xảo.\n  A. きのみじかい： nóng tính\n  B. ずるがしこい： ranh ma, láu cá ✅\n  C. くちのわるい： ăn nói độc địa\n  D. ずうずうしい： trơ trẽn, mặt dày"
+  },
+  {
+    "wordId": "9dce389d-fba0-4ba9-8b16-c3d5db9eb1b9",
+    "type": "m3",
+    "stem": "職人気質の祖父は<u>寡黙な</u>人だったが、孫にはいつも優しかった。",
+    "options": [
+      "口の悪い",
+      "口数の少ない",
+      "口の軽い",
+      "口のうまい"
+    ],
+    "answer": 2,
+    "explanation": "Ông tôi mang tính cách của người thợ thủ công, ít nói nhưng lúc nào cũng hiền với các cháu.\n寡黙な（かもくな） ≒ 口数の少ない（くちかずのすくない） = trầm lặng, ít nói, trái nghĩa với 雄弁（ゆうべん）.\n  A. くちのわるい： ăn nói độc địa\n  B. くちかずのすくない： ít nói, kiệm lời ✅\n  C. くちのかるい： không giữ được bí mật, hay tiết lộ chuyện\n  D. くちのうまい： khéo miệng, dẻo mỏ"
+  },
+  {
+    "wordId": "9a586afa-fad7-4b11-ab44-5962e2ad30b2",
+    "type": "m3",
+    "stem": "その事件では、犯人の<u>残虐な</u>手口が明らかになり、社会に大きな衝撃を与えた。",
+    "options": [
+      "はしたない",
+      "ずうずうしい",
+      "そっけない",
+      "むごたらしい"
+    ],
+    "answer": 4,
+    "explanation": "Trong vụ án đó, thủ đoạn tàn bạo của hung thủ bị phơi bày, gây chấn động lớn cho xã hội.\n残虐な（ざんぎゃくな） ≒ むごたらしい = tàn bạo, dã man.\n  A. はしたない： thiếu đứng đắn, khiếm nhã\n  B. ずうずうしい： trơ tráo, mặt dày\n  C. そっけない： cộc lốc, lạnh nhạt\n  D. むごたらしい： tàn nhẫn, thảm khốc đến mức không nỡ nhìn ✅"
+  },
+  {
+    "wordId": "a18c8188-89e6-402c-914f-c63ad1bacb41",
+    "type": "m3",
+    "stem": "<u>半端な</u>気持ちで引き受けるなら、最初から断った方がいい。",
+    "options": [
+      "素直な",
+      "前向きな",
+      "いい加減な",
+      "複雑な"
+    ],
+    "answer": 3,
+    "explanation": "Nếu nhận lời với thái độ nửa vời thì ngay từ đầu từ chối còn hơn.\n半端な（はんぱな） ≒ いい加減な（いいかげんな） = nửa vời, thiếu nghiêm túc.\n  A. すなおな： ngoan ngoãn, thẳng thắn\n  B. まえむきな： tích cực, hướng về phía trước\n  C. いいかげんな： hời hợt, thiếu nghiêm túc ✅\n  D. ふくざつな： phức tạp, rối bời"
+  },
+  {
+    "wordId": "5449ca3c-ee91-4ec4-bacc-6f12d1fd7712",
+    "type": "m3",
+    "stem": "上司の<u>理不尽な</u>要求に、社員たちは不満を募らせている。",
+    "options": [
+      "筋の通らない",
+      "急な",
+      "細かい",
+      "度重なる"
+    ],
+    "answer": 1,
+    "explanation": "Nhân viên ngày càng bất mãn trước những yêu cầu vô lý của cấp trên.\n理不尽な（りふじんな） ≒ 筋の通らない（すじのとおらない） = vô lý, không hợp lẽ phải.\n  A. すじのとおらない： không hợp lý, trái lẽ ✅\n  B. きゅうな： đột ngột, gấp\n  C. こまかい： chi li, vụn vặt\n  D. たびかさなる： lặp đi lặp lại nhiều lần"
+  },
+  {
+    "wordId": "2db6e053-0e73-422b-9d7b-70a3f8dc93a4",
+    "type": "m3",
+    "stem": "会議中に二人の意見が対立し、部屋には<u>険悪な</u>空気が流れた。",
+    "options": [
+      "しめっぽい",
+      "ものものしい",
+      "とげとげしい",
+      "すがすがしい"
+    ],
+    "answer": 3,
+    "explanation": "Trong cuộc họp, ý kiến hai người đối lập nhau và căn phòng tràn ngập bầu không khí căng thẳng.\n険悪な（けんあくな） ≒ とげとげしい = căng thẳng, gay gắt, như sắp xảy ra xung đột.\n  A. しめっぽい： ẩm ướt; buồn bã, nặng nề (không khí)\n  B. ものものしい： nghiêm ngặt, phô trương (canh gác, trang bị)\n  C. とげとげしい： gay gắt, hằn học, đầy gai góc ✅\n  D. すがすがしい： trong lành, sảng khoái"
+  },
+  {
+    "wordId": "fd03bc8c-85ab-442f-b6cc-b71b5aa47b18",
+    "type": "m3",
+    "stem": "村の人々は<u>情け深く</u>、見知らぬ旅人を温かくもてなした。",
+    "options": [
+      "思いやりがあり",
+      "好奇心が強く",
+      "礼儀正しく",
+      "口数が少なく"
+    ],
+    "answer": 1,
+    "explanation": "Người dân trong làng giàu lòng nhân ái, đã tiếp đón người lữ khách xa lạ thật nồng hậu.\n情け深く（なさけぶかく） ≒ 思いやりがあり（おもいやりがあり） = giàu lòng thương người, biết cảm thông.\n  A. おもいやりがあり： biết quan tâm, cảm thông với người khác ✅\n  B. こうきしんがつよく： tò mò, ham hiểu biết\n  C. れいぎただしく： lễ phép, đúng phép tắc\n  D. くちかずがすくなく： ít nói, kiệm lời"
+  },
+  {
+    "wordId": "1725df1b-8a50-4908-9fae-fec32a0f7985",
+    "type": "m3",
+    "stem": "彼は新しい知識を<u>貪欲に</u>吸収しようとしている。",
+    "options": [
+      "嫌々ながら",
+      "恐る恐る",
+      "気まぐれに",
+      "飽くことなく"
+    ],
+    "answer": 4,
+    "explanation": "Anh ấy đang ra sức tiếp thu kiến thức mới mà không biết chán.\n貪欲に（どんよくに） ≒ 飽くことなく（あくことなく） = ham muốn không biết đủ, lúc nào cũng muốn thêm.\n  A. いやいやながら： miễn cưỡng, không muốn mà vẫn làm\n  B. おそるおそる： rụt rè, sợ sệt\n  C. きまぐれに： tùy hứng, lúc thích lúc không\n  D. あくことなく： không biết chán, không biết đủ ✅"
+  },
+  {
+    "wordId": "78f759cc-8806-4f95-88a6-de56e2a865ae",
+    "type": "m3",
+    "stem": "兄は<u>口下手</u>だが、誠実な人柄で客から信頼されている。",
+    "options": [
+      "字を書くのが苦手",
+      "人の話を聞かない",
+      "話すのが苦手",
+      "好き嫌いが激しい"
+    ],
+    "answer": 3,
+    "explanation": "Anh trai tôi ăn nói vụng về nhưng được khách hàng tin tưởng nhờ tính cách thật thà.\n口下手（くちべた） ≒ 話すのが苦手（はなすのがにがて） = ăn nói kém, không khéo diễn đạt bằng lời.\n  A. じをかくのがにがて： viết chữ kém\n  B. ひとのはなしをきかない： không chịu nghe người khác nói\n  C. はなすのがにがて： không giỏi nói chuyện ✅\n  D. すききらいがはげしい： kén chọn, thích ghét rạch ròi"
+  },
+  {
+    "wordId": "0b9143bc-13a6-4ccf-8126-e136cd268fad",
+    "type": "m3",
+    "stem": "社長の突然の辞任発表に、社員たちは<u>一様に</u>驚いた表情を見せた。",
+    "options": [
+      "かすかに",
+      "次々に",
+      "みな同じように",
+      "心の底から"
+    ],
+    "answer": 3,
+    "explanation": "Trước thông báo từ chức đột ngột của giám đốc, nhân viên ai nấy đều lộ vẻ ngạc nhiên.\n一様に（いちように） ≒ みな同じように（みなおなじように） = ai nấy đều giống nhau, đồng đều.\n  A. かすかに： thoáng, mờ nhạt\n  B. つぎつぎに： lần lượt, nối tiếp nhau\n  C. みなおなじように： ai cũng như nhau ✅\n  D. こころのそこから： từ tận đáy lòng"
+  },
+  {
+    "wordId": "925a0344-9e82-4d25-837b-9dd18b31aa50",
+    "type": "m3",
+    "stem": "大勢の前で取引先の名前を言い間違えてしまい、<u>決まり悪かった</u>。",
+    "options": [
+      "悔しかった",
+      "恥ずかしかった",
+      "腹立たしかった",
+      "心細かった"
+    ],
+    "answer": 2,
+    "explanation": "Lỡ gọi sai tên đối tác trước đông người, tôi thấy ngượng chín mặt.\n決まり悪かった（きまりわるかった） ≒ 恥ずかしかった（はずかしかった） = ngượng ngùng, xấu hổ vì lỡ làm điều không hay trước mặt người khác.\n  A. くやしかった： cay cú, tiếc nuối\n  B. はずかしかった： xấu hổ, ngượng ✅\n  C. はらだたしかった： bực mình, tức giận\n  D. こころぼそかった： lo lắng, bơ vơ"
+  },
+  {
+    "wordId": "b95992f5-6b6a-44e5-ba3b-20482f416954",
+    "type": "m4",
+    "stem": "陰険",
+    "options": [
+      "日当たりの悪いこの部屋は<u>陰険</u>で、カビが生えやすい。",
+      "雲が厚くなり、空が<u>陰険</u>になってきた。",
+      "人前では愛想がいいのに、裏で嫌がらせをする<u>陰険</u>な人だ。",
+      "この山道は<u>陰険</u>で、慣れた登山者でも足を取られる。"
+    ],
+    "answer": 3,
+    "explanation": "いんけん： nham hiểm, thâm hiểm, bề ngoài không lộ ra mà ngấm ngầm hại người\nC. Trước mặt mọi người thì niềm nở, vậy mà sau lưng lại giở trò quấy rối, đúng là kẻ nham hiểm.\n(1→湿っぽく căn phòng ít nắng này ẩm thấp, dễ lên mốc; 2→どんよりして mây dày lên, trời trở nên âm u; 4→険しく đường núi này dốc hiểm trở, người leo quen cũng dễ trượt chân)"
+  },
+  {
+    "wordId": "bb8e915b-2e30-4a4f-8d87-1bf591775780",
+    "type": "m4",
+    "stem": "格別",
+    "options": [
+      "登山の後に山頂で飲むコーヒーの味は<u>格別</u>だ。",
+      "二つの案には大きな<u>格別</u>があるので、慎重に比べたほうがいい。",
+      "会員の皆さまには、<u>格別</u>料金でご案内いたします。",
+      "この書類は大切なので、ほかの書類とは<u>格別</u>に保管してください。"
+    ],
+    "answer": 1,
+    "explanation": "かくべつ： đặc biệt, hơn hẳn bình thường (thường dùng với ý tốt: hương vị, cảm xúc)\nA. Vị cà phê uống trên đỉnh núi sau khi leo thật đặc biệt.\n(2→違い hai phương án khác nhau nhiều nên cần so sánh kỹ; 3→特別 quý hội viên sẽ được hưởng mức giá ưu đãi riêng; 4→別 giấy tờ này quan trọng, hãy cất riêng khỏi các giấy tờ khác)"
+  },
+  {
+    "wordId": "045739ad-6964-45a1-9e8b-22226e89647e",
+    "type": "m4",
+    "stem": "生ぬるい",
+    "options": [
+      "冷蔵庫に入れ忘れたビールは<u>生ぬるく</u>て、おいしくなかった。",
+      "彼は<u>生ぬるい</u>性格で、誰に対しても親切だ。",
+      "十年に及ぶ<u>生ぬるい</u>努力が実って、ついに念願の店を開いた。",
+      "赤ちゃんの肌は<u>生ぬるく</u>て、すべすべしている。"
+    ],
+    "answer": 1,
+    "explanation": "なまぬるい： âm ấm, nguội dở (đồ uống, nước, gió); (cách xử lý) nhẹ tay, nửa vời\nA. Bia quên cho vào tủ lạnh bị âm ấm, uống chẳng ngon.\n(2→温厚な anh ấy tính ôn hòa, với ai cũng tử tế; 3→地道な nhờ mười năm nỗ lực bền bỉ, cuối cùng đã mở được cửa hàng mơ ước; 4→柔らかく da em bé mềm mại, mịn màng)"
+  },
+  {
+    "wordId": "5bea07c0-491d-4ad3-bc64-3b6e9f6a0169",
+    "type": "m4",
+    "stem": "社交的",
+    "options": [
+      "この部屋は<u>社交的</u>で、大勢の客が一度に入れる。",
+      "彼女は<u>社交的</u>で、初対面の人ともすぐに打ち解ける。",
+      "この薬は<u>社交的</u>に効くので、少量で十分だ。",
+      "会議の内容を<u>社交的</u>にまとめ、全員にメールで送った。"
+    ],
+    "answer": 2,
+    "explanation": "しゃこうてき： hòa đồng, giỏi giao tiếp, thích kết giao (tính cách)\nB. Cô ấy hòa đồng, gặp người lần đầu cũng thân ngay được.\n(1→広く phòng này rộng, cùng lúc chứa được nhiều khách; 3→効果的 thuốc này hiệu quả nên dùng ít là đủ; 4→簡潔 tóm tắt ngắn gọn nội dung cuộc họp rồi gửi email cho mọi người)"
+  },
+  {
+    "wordId": "e436d1e2-5b80-452a-8eb3-ad0a2746e214",
+    "type": "m4",
+    "stem": "両極端",
+    "options": [
+      "この問題については、意見が<u>両極端</u>に分かれている。",
+      "駅の<u>両極端</u>に出口があり、どちらからでも外に出られる。",
+      "彼は<u>両極端</u>な努力の末、ついに司法試験に合格した。",
+      "この店は野菜も肉も<u>両極端</u>にそろっていて便利だ。"
+    ],
+    "answer": 1,
+    "explanation": "りょうきょくたん： hai thái cực, hai đầu trái ngược hẳn nhau (ý kiến, tính cách, đánh giá)\nA. Về vấn đề này, ý kiến chia thành hai thái cực trái ngược.\n(2→両端 nhà ga có lối ra ở cả hai đầu, đi đường nào cũng ra ngoài được; 3→並々ならぬ sau những nỗ lực phi thường, cuối cùng anh ấy đã đỗ kỳ thi tư pháp; 4→豊富 cửa hàng này có đủ cả rau lẫn thịt, rất tiện)"
+  },
+  {
+    "wordId": "9df4ed88-bb2b-4740-a6b6-2d447da1c180",
+    "type": "m4",
+    "stem": "奥深い",
+    "options": [
+      "疲れていたのか、彼はすぐに<u>奥深い</u>眠りに落ちた。",
+      "茶道は知れば知るほど<u>奥深い</u>世界だ。",
+      "彼女は<u>奥深い</u>お辞儀をして、静かに部屋を出て行った。",
+      "ベテラン記者の彼は、自動車業界の事情に<u>奥深い</u>。"
+    ],
+    "answer": 2,
+    "explanation": "おくぶかい： sâu thẳm (bên trong); sâu sắc, càng tìm hiểu càng thấy sâu (nghệ thuật, học vấn)\nB. Trà đạo là một thế giới càng tìm hiểu càng thấy sâu sắc.\n(1→深い có lẽ vì mệt nên anh ấy chìm ngay vào giấc ngủ say; 3→深々とした cô ấy cúi chào thật sâu rồi lặng lẽ rời phòng; 4→詳しい là phóng viên kỳ cựu, anh ấy am hiểu tình hình ngành ô tô)"
+  },
+  {
+    "wordId": "c86b311d-a5fa-4ce2-8398-a417a2ca60ea",
+    "type": "m4",
+    "stem": "野蛮",
+    "options": [
+      "彼の<u>野蛮</u>な計画は現実離れしていて、誰にも相手にされなかった。",
+      "その若手選手は<u>野蛮</u>な成長を遂げ、日本代表に選ばれた。",
+      "意見が合わないからといって暴力に訴えるのは、<u>野蛮</u>な行為だ。",
+      "祖母の家は駅から<u>野蛮</u>に遠く、車がないと不便だ。"
+    ],
+    "answer": 3,
+    "explanation": "やばん： dã man, man rợ, thô bạo, thiếu văn minh (hành vi, cách làm)\nC. Chỉ vì bất đồng ý kiến mà dùng đến bạo lực là hành vi man rợ.\n(1→無謀な kế hoạch liều lĩnh, xa rời thực tế của anh ấy chẳng ai đoái hoài; 2→目覚ましい cầu thủ trẻ tiến bộ vượt bậc và được chọn vào đội tuyển Nhật; 4→やけに nhà bà cách ga xa quá, không có xe thì bất tiện)"
+  },
+  {
+    "wordId": "d71d52d0-bbe8-457d-ab2a-ea92638f2239",
+    "type": "m4",
+    "stem": "薄情",
+    "options": [
+      "世話になった恩師の葬儀にも来ないとは、<u>薄情</u>な人だ。",
+      "このスープは味が<u>薄情</u>で、塩を足したくなる。",
+      "最近は記憶が<u>薄情</u>になって、人の名前がすぐに出てこない。",
+      "彼は<u>薄情</u>な給料で、家族五人を養っている。"
+    ],
+    "answer": 1,
+    "explanation": "はくじょう： bạc tình, bạc bẽo, vô tâm (với người có quan hệ, ơn nghĩa với mình)\nA. Đến cả đám tang người thầy từng giúp đỡ mình cũng không đến, đúng là người bạc bẽo.\n(2→薄く món súp này nhạt, muốn cho thêm muối; 3→あいまい dạo này trí nhớ lơ mơ, không nhớ ra tên người; 4→わずかな anh ấy nuôi gia đình năm người bằng đồng lương ít ỏi)"
+  },
+  {
+    "wordId": "dbc2569a-c100-4d1f-b486-02cf6491fc5c",
+    "type": "m4",
+    "stem": "健全",
+    "options": [
+      "台風が去り、電車も<u>健全</u>に運行を再開した。",
+      "母は手術を受けた後、半年かけてすっかり<u>健全</u>を取り戻した。",
+      "子どもの<u>健全</u>な成長のためには、十分な睡眠が欠かせない。",
+      "このパンは保存料を使っておらず、体に<u>健全</u>だ。"
+    ],
+    "answer": 3,
+    "explanation": "けんぜん： lành mạnh, khỏe mạnh (thân thể, tinh thần); ổn định, vững vàng (tài chính, hoạt động)\nC. Để trẻ phát triển lành mạnh, không thể thiếu giấc ngủ đầy đủ.\n(1→正常 bão đã qua, tàu điện hoạt động bình thường trở lại; 2→健康 sau phẫu thuật, mất nửa năm mẹ mới hoàn toàn lấy lại sức khỏe; 4→いい bánh không dùng chất bảo quản nên tốt cho cơ thể)"
+  },
+  {
+    "wordId": "d53da52c-dd57-4fdb-8eef-47a658e065ea",
+    "type": "m4",
+    "stem": "端正",
+    "options": [
+      "新しい制度は、誰に対しても<u>端正</u>に運用されるべきだ。",
+      "この部屋は日当たりが<u>端正</u>で、冬でも暖かい。",
+      "決勝は両チームが<u>端正</u>に戦い、引き分けに終わった。",
+      "彼は<u>端正</u>な顔立ちで、よく俳優に間違えられる。"
+    ],
+    "answer": 4,
+    "explanation": "たんせい： đoan chính, ngay ngắn, thanh tú (dung mạo, dáng điệu, chữ viết)\nD. Anh ấy có gương mặt thanh tú, hay bị nhầm là diễn viên.\n(1→公正 chế độ mới phải được áp dụng công bằng với mọi người; 2→良好 phòng này đón nắng tốt, mùa đông cũng ấm; 3→互角 trận chung kết hai đội đấu ngang ngửa, kết thúc với tỉ số hòa)"
+  },
+  {
+    "wordId": "78488416-3a9f-43ae-9f53-c3565c13d66e",
+    "type": "m4",
+    "stem": "弱気",
+    "options": [
+      "風邪をひいて体が<u>弱気</u>になり、三日間仕事を休んだ。",
+      "このコーヒーは味が<u>弱気</u>で、少し物足りない。",
+      "この薬は効き目が<u>弱気</u>なので、子どもにも安心して飲ませられる。",
+      "一度の失敗で<u>弱気</u>になっていては、大きな仕事は任せられない。"
+    ],
+    "answer": 4,
+    "explanation": "よわき： nhụt chí, thiếu tự tin, dễ chùn bước (tâm lý; trong chứng khoán: dự đoán giá xuống)\nD. Mới thất bại một lần đã nhụt chí thì không thể giao việc lớn được.\n(1→弱って bị cảm, người yếu đi nên nghỉ làm ba ngày; 2→薄く cà phê này vị nhạt, uống hơi thiếu thiếu; 3→穏やか thuốc này tác dụng nhẹ nên có thể yên tâm cho trẻ uống)"
+  },
+  {
+    "wordId": "f4454dfc-04c0-4b2c-ae3c-b9527d646e04",
+    "type": "m4",
+    "stem": "名誉",
+    "options": [
+      "この契約を結ぶには、両社の代表者の<u>名誉</u>が必要だ。",
+      "部長は社内での<u>名誉</u>が厚く、若手からの相談が絶えない。",
+      "ノーベル賞の受賞は、母校にとっても大きな<u>名誉</u>だ。",
+      "優勝を祝して、選手たちに<u>名誉</u>な拍手が送られた。"
+    ],
+    "answer": 3,
+    "explanation": "めいよ： danh dự, vinh dự (được xã hội công nhận, đáng tự hào)\nC. Việc đoạt giải Nobel cũng là một vinh dự lớn đối với ngôi trường cũ.\n(1→署名 để ký hợp đồng này cần chữ ký của đại diện hai công ty; 2→人望 trưởng phòng được mọi người trong công ty tin mến, nhân viên trẻ tìm đến hỏi ý kiến không ngớt; 4→盛大な để chúc mừng chức vô địch, các tuyển thủ nhận được tràng pháo tay nồng nhiệt)"
+  },
+  {
+    "wordId": "a221bfe2-a815-4db0-94b0-0183a07736fa",
+    "type": "m4",
+    "stem": "割安",
+    "options": [
+      "この部屋は<u>割安</u>なので、家具を置くとすぐいっぱいになる。",
+      "回数券を使えば、一回ずつ切符を買うより<u>割安</u>になる。",
+      "台風の影響で、野菜の値段が<u>割安</u>に上がった。",
+      "彼は<u>割安</u>な性格で、細かいことは気にしない。"
+    ],
+    "answer": 2,
+    "explanation": "わりやす： rẻ hơn một cách tương đối (so với chất lượng, số lượng hay cách mua khác)\nB. Dùng vé nhiều lượt thì rẻ hơn mua vé lẻ từng lần.\n(1→手狭 phòng này chật nên kê đồ đạc vào là đầy ngay; 3→大幅 do ảnh hưởng của bão, giá rau tăng mạnh; 4→大らか anh ấy tính phóng khoáng, không để ý chuyện vặt)"
+  },
+  {
+    "wordId": "0cff7d2e-130e-41ee-ae8c-7b5ac977f4c2",
+    "type": "m1",
+    "stem": "彼は<u>几帳面</u>な性格で、領収書を日付順にきちんと整理している。",
+    "options": [
+      "きちょめん",
+      "きっちょうめん",
+      "きちょうめん",
+      "ぎちょうめん"
+    ],
+    "answer": 3,
+    "explanation": "Ngăn nắp, cẩn thận, chỉn chu\nAnh ấy tính ngăn nắp, luôn sắp xếp biên lai gọn gàng theo thứ tự ngày tháng."
+  },
+  {
+    "wordId": "86bbc379-26ab-45db-8002-9173cc8ef3aa",
+    "type": "m1",
+    "stem": "彼は一度受けた恨みを決して忘れない、<u>執念深い</u>男だ。",
+    "options": [
+      "しゅねんぶかい",
+      "じゅうねんぶかい",
+      "しゅうねんふかい",
+      "しゅうねんぶかい"
+    ],
+    "answer": 4,
+    "explanation": "Thù dai, cố chấp, không chịu buông bỏ\nAnh ta là kẻ thù dai, đã mang oán hận ai thì không bao giờ quên."
+  },
+  {
+    "wordId": "4a2f8d3c-7d3e-441b-b488-09266918e04c",
+    "type": "m1",
+    "stem": "祖父は<u>辺鄙</u>な山村で、一人で暮らしている。",
+    "options": [
+      "へんぺい",
+      "へんぴ",
+      "へんひ",
+      "へんび"
+    ],
+    "answer": 2,
+    "explanation": "Hẻo lánh, xa xôi, xa trung tâm\nÔng tôi sống một mình ở một ngôi làng miền núi hẻo lánh."
+  },
+  {
+    "wordId": "6ed246a1-7c61-457f-8bcb-348ad05b797f",
+    "type": "m2",
+    "stem": "市は来年度から、駅周辺の（　　）再開発に乗り出す。",
+    "options": [
+      "大柄な",
+      "大規模な",
+      "大げさな",
+      "大まかな"
+    ],
+    "answer": 2,
+    "explanation": "Từ năm tài chính tới, thành phố sẽ bắt tay vào dự án tái phát triển quy mô lớn quanh nhà ga.\n  A. おおがらな： to con, vóc người lớn; (hoa văn) to\n  B. だいきぼな： quy mô lớn ✅\n  C. おおげさな： phóng đại, làm quá lên\n  D. おおまかな： đại khái, sơ lược"
+  },
+  {
+    "wordId": "5c59c22d-74a9-468d-824c-36bd15bda420",
+    "type": "m2",
+    "stem": "新システムの導入で、作業時間が（　　）に短縮された。",
+    "options": [
+      "大量",
+      "広大",
+      "大型",
+      "大幅"
+    ],
+    "answer": 4,
+    "explanation": "Nhờ đưa hệ thống mới vào, thời gian làm việc đã được rút ngắn đáng kể.\n  A. たいりょう： số lượng lớn (sản xuất, mua)\n  B. こうだい： rộng lớn (đất đai, vũ trụ)\n  C. おおがた： cỡ lớn (xe, bão, máy móc)\n  D. おおはば： (thay đổi) lớn, đáng kể (tăng, giảm, chậm trễ) ✅"
+  },
+  {
+    "wordId": "94ee2c69-6067-4aa1-86ff-49455c70ce79",
+    "type": "m2",
+    "stem": "月曜の朝は、満員電車のことを考えるだけで（　　）になる。",
+    "options": [
+      "退屈",
+      "陰湿",
+      "深刻",
+      "憂鬱"
+    ],
+    "answer": 4,
+    "explanation": "Sáng thứ Hai, chỉ nghĩ đến chuyến tàu chật cứng người thôi là đã thấy nặng nề trong lòng.\n  A. たいくつ： buồn chán vì không có gì làm\n  B. いんしつ： âm hiểm (bắt nạt); ẩm thấp\n  C. しんこく： nghiêm trọng (vấn đề, tình hình)\n  D. ゆううつ： u uất, nặng nề, chán nản trong lòng ✅"
+  },
+  {
+    "wordId": "4698bff9-ed16-4fe2-87ea-8064cf7970b4",
+    "type": "m2",
+    "stem": "研究チームは十年にわたる（　　）努力の末、新薬の開発に成功した。",
+    "options": [
+      "根強い",
+      "欲深い",
+      "粘り強い",
+      "手痛い"
+    ],
+    "answer": 3,
+    "explanation": "Sau mười năm nỗ lực bền bỉ, nhóm nghiên cứu đã phát triển thành công loại thuốc mới.\n  A. ねづよい： ăn sâu, bền vững (niềm tin, sự ủng hộ, tập quán)\n  B. よくぶかい： tham lam\n  C. ねばりづよい： bền bỉ, kiên trì, không bỏ cuộc ✅\n  D. ていたい： nặng nề, đau đớn (tổn thất)"
+  },
+  {
+    "wordId": "515b3d30-e48b-445c-ae67-125f85941305",
+    "type": "m2",
+    "stem": "時計の振り子が（　　）揺れる音だけが、静まり返った部屋に響いていた。",
+    "options": [
+      "一時的に",
+      "部分的に",
+      "対照的に",
+      "規則的に"
+    ],
+    "answer": 4,
+    "explanation": "Chỉ có tiếng quả lắc đồng hồ đung đưa đều đặn vang lên trong căn phòng im phăng phắc.\n  A. いちじてきに： tạm thời, trong chốc lát\n  B. ぶぶんてきに： một phần, cục bộ\n  C. たいしょうてきに： tương phản, đối lập rõ rệt\n  D. きそくてきに： đều đặn, theo nhịp nhất định ✅"
+  },
+  {
+    "wordId": "ee1d1ce9-22a1-4695-baa1-5d4065e804c2",
+    "type": "m2",
+    "stem": "工場の労働者たちは、（　　）な環境での長時間労働を強いられていた。",
+    "options": [
+      "劣悪",
+      "悪質",
+      "邪悪",
+      "凶悪"
+    ],
+    "answer": 1,
+    "explanation": "Công nhân nhà máy đã bị buộc phải làm việc nhiều giờ liền trong môi trường tồi tệ.\n  A. れつあく： tồi tệ, kém cỏi; đi với 環境, 条件, 待遇 ✅\n  B. あくしつ： ác ý, xấu xa; đi với 詐欺, 犯罪, 業者\n  C. じゃあく： tà ác, độc ác trong tâm địa\n  D. きょうあく： hung ác, tàn bạo; đi với 犯罪, 犯人, 事件"
+  },
+  {
+    "wordId": "2bdfc42e-5015-49a6-8137-2ec59a1d5b7c",
+    "type": "m2",
+    "stem": "試合直前の選手にとって、家族の励ましは何よりの（　　）支えになる。",
+    "options": [
+      "物質的な",
+      "経済的な",
+      "精神的な",
+      "肉体的な"
+    ],
+    "answer": 3,
+    "explanation": "Với vận động viên ngay trước trận đấu, lời động viên của gia đình là chỗ dựa tinh thần quý hơn bất cứ thứ gì.\n  A. ぶっしつてきな： thuộc về vật chất (đồ dùng, của cải)\n  B. けいざいてきな： về mặt kinh tế, tiền bạc (hỗ trợ tài chính)\n  C. せいしんてきな： thuộc về tinh thần, tâm lý ✅\n  D. にくたいてきな： thuộc về thể xác, cơ thể (sức lực, mệt mỏi)"
+  },
+  {
+    "wordId": "bbea6846-fc40-4202-b956-ac52eb25b949",
+    "type": "m2",
+    "stem": "山頂付近は空気が（　　）で、少し歩くだけで息が切れる。",
+    "options": [
+      "淡泊",
+      "微弱",
+      "軽微",
+      "希薄"
+    ],
+    "answer": 4,
+    "explanation": "Gần đỉnh núi không khí loãng, chỉ đi một chút là đã hụt hơi.\n  A. たんぱく： thanh đạm (vị); không cố chấp (tính cách)\n  B. びじゃく： yếu ớt (tín hiệu, dòng điện, chấn động)\n  C. けいび： nhẹ, không đáng kể (thiệt hại, thương tích)\n  D. きはく： loãng (không khí); mờ nhạt (ý thức, quan hệ) ✅"
+  },
+  {
+    "wordId": "d4048caa-a9ec-413a-8ed6-d59cc00c3d4e",
+    "type": "m2",
+    "stem": "相手の気持ちを傷つけないよう、誘いを（　　）に断った。",
+    "options": [
+      "露骨",
+      "冷淡",
+      "婉曲",
+      "強硬"
+    ],
+    "answer": 3,
+    "explanation": "Để không làm tổn thương đối phương, tôi đã khéo léo từ chối lời mời.\n  A. ろこつ： lộ liễu, trắng trợn\n  B. れいたん： lạnh nhạt, thờ ơ\n  C. えんきょく： khéo léo, nói tránh, không nói thẳng ✅\n  D. きょうこう： cứng rắn, kiên quyết không nhượng bộ"
+  },
+  {
+    "wordId": "532df9e3-a816-443c-b63a-425e5c7a140d",
+    "type": "m2",
+    "stem": "チームの方針を無視した彼の（　　）行動に、仲間は皆あきれている。",
+    "options": [
+      "身勝手な",
+      "気軽な",
+      "身軽な",
+      "手軽な"
+    ],
+    "answer": 1,
+    "explanation": "Hành động ích kỷ, phớt lờ đường lối chung của anh ta khiến đồng đội ai cũng ngán ngẩm.\n  A. みがってな： ích kỷ, chỉ biết nghĩ cho bản thân ✅\n  B. きがるな： thoải mái, không câu nệ\n  C. みがるな： nhẹ nhõm, gọn nhẹ (thân thể, hành lý)\n  D. てがるな： đơn giản, tiện lợi, dễ làm"
+  },
+  {
+    "wordId": "3394b331-4383-4424-9304-0a69a1689f7c",
+    "type": "m2",
+    "stem": "この美術館は（　　）なデザインが評価され、建築賞を受賞した。",
+    "options": [
+      "新米",
+      "斬新",
+      "刷新",
+      "新参"
+    ],
+    "answer": 2,
+    "explanation": "Bảo tàng mỹ thuật này được đánh giá cao nhờ thiết kế mới lạ, độc đáo và đã giành giải thưởng kiến trúc.\n  A. しんまい： người mới vào nghề, lính mới; gạo mới\n  B. ざんしん： mới lạ, độc đáo, chưa từng có; đi với デザイン, 発想 ✅\n  C. さっしん： đổi mới, cải tổ (danh từ, đi với する)\n  D. しんざん： người mới gia nhập, ma mới"
+  },
+  {
+    "wordId": "f4c5a6a6-f5b2-4148-ac76-d6d6e18de4e3",
+    "type": "m2",
+    "stem": "お金がいくらあっても満足できない、（　　）人間にはなりたくない。",
+    "options": [
+      "欲深い",
+      "遠慮深い",
+      "慎み深い",
+      "用心深い"
+    ],
+    "answer": 1,
+    "explanation": "Tôi không muốn trở thành kẻ tham lam, có bao nhiêu tiền cũng không thấy đủ.\n  A. よくぶかい： tham lam, lòng tham không đáy ✅\n  B. えんりょぶかい： dè dặt, hay khách sáo\n  C. つつしみぶかい： khiêm nhường, biết giữ chừng mực\n  D. ようじんぶかい： rất cẩn thận, đề phòng kỹ"
+  },
+  {
+    "wordId": "fedfe615-80c8-4ae1-81b7-c8728dd41b86",
+    "type": "m2",
+    "stem": "雨の日が何日も続くと、気分まで（　　）になってくる。",
+    "options": [
+      "陰険",
+      "内気",
+      "陰気",
+      "陰湿"
+    ],
+    "answer": 3,
+    "explanation": "Khi trời mưa liền mấy ngày, đến cả tâm trạng cũng trở nên u ám.\n  A. いんけん： nham hiểm, thâm hiểm (tính cách, cách làm)\n  B. うちき： rụt rè, nhút nhát (tính cách)\n  C. いんき： u ám, ảm đạm, buồn bã (không khí, tâm trạng) ✅\n  D. いんしつ： thâm hiểm, ngấm ngầm (bắt nạt, quấy rối)"
+  },
+  {
+    "wordId": "68aaa431-402b-4a6b-953e-72f90348ec1a",
+    "type": "m2",
+    "stem": "彼は幼いころから、音楽に（　　）な才能を示していた。",
+    "options": [
+      "異例",
+      "非凡",
+      "法外",
+      "非情"
+    ],
+    "answer": 2,
+    "explanation": "Từ nhỏ cậu ấy đã cho thấy tài năng âm nhạc phi phàm.\n  A. いれい： chưa có tiền lệ, khác lệ thường; đi với 異例の出世, 異例の措置\n  B. ひぼん： phi phàm, xuất chúng; đi với 才能, 腕前 ✅\n  C. ほうがい： quá mức, cắt cổ; đi với 値段, 要求\n  D. ひじょう： vô tình, nhẫn tâm"
+  },
+  {
+    "wordId": "ec8018b0-9446-4f6d-b902-3fa607264e82",
+    "type": "m2",
+    "stem": "調査の結果、今回の火災は放火ではなく、配線の劣化による（　　）事故だったと判明した。",
+    "options": [
+      "計画的な",
+      "偶発的な",
+      "恒常的な",
+      "意図的な"
+    ],
+    "answer": 2,
+    "explanation": "Kết quả điều tra cho thấy vụ hỏa hoạn lần này không phải do phóng hỏa mà là sự cố ngẫu nhiên do dây điện xuống cấp.\n  A. けいかくてきな： có kế hoạch, tính toán trước\n  B. ぐうはつてきな： xảy ra ngẫu nhiên, không lường trước ✅\n  C. こうじょうてきな： thường xuyên, kéo dài liên tục (tình trạng, thiếu hụt)\n  D. いとてきな： cố ý, có chủ đích"
+  },
+  {
+    "wordId": "5122d687-3443-4d4f-8290-6efe450eac25",
+    "type": "m3",
+    "stem": "事業に成功してから、彼の態度はすっかり<u>傲慢に</u>なった。",
+    "options": [
+      "投げやりに",
+      "よそよそしく",
+      "偉そうに",
+      "弱気に"
+    ],
+    "answer": 3,
+    "explanation": "Từ khi thành công trong kinh doanh, thái độ của anh ta trở nên ngạo mạn hẳn.\n傲慢に（ごうまんに） ≒ 偉そうに（えらそうに） = kiêu ngạo, coi thường người khác.\n  A. なげやりに： buông xuôi, bất cần\n  B. よそよそしく： xa cách, khách sáo\n  C. えらそうに： ra vẻ ta đây, kẻ cả ✅\n  D. よわきに： nhụt chí, thiếu tự tin"
+  },
+  {
+    "wordId": "006e6bc9-69e2-48ff-9a8e-ab79065ed109",
+    "type": "m3",
+    "stem": "彼女は<u>開放的な</u>性格で、初対面の人ともすぐに打ち解ける。",
+    "options": [
+      "オープンな",
+      "控えめな",
+      "几帳面な",
+      "頑固な"
+    ],
+    "answer": 1,
+    "explanation": "Cô ấy tính cởi mở, dù mới gặp lần đầu cũng nhanh chóng thân thiết với người ta.\n開放的な（かいほうてきな） ≒ オープンな = cởi mở, thoải mái, không giấu giếm.\n  A. オープンな： cởi mở ✅\n  B. ひかえめな： khiêm tốn, kín đáo, dè dặt\n  C. きちょうめんな： ngăn nắp, chỉn chu\n  D. がんこな： bướng bỉnh, cố chấp"
+  },
+  {
+    "wordId": "387c1663-d88f-48df-94dc-b317b6c96b14",
+    "type": "m3",
+    "stem": "私が入院している間、隣の家の人が犬の<u>面倒を見て</u>くれた。",
+    "options": [
+      "見張りをして",
+      "世話をして",
+      "しつけをして",
+      "話題にして"
+    ],
+    "answer": 2,
+    "explanation": "Trong thời gian tôi nằm viện, hàng xóm nhà bên đã trông nom con chó giúp tôi.\n面倒を見て（めんどうをみて） ≒ 世話をして（せわをして） = chăm sóc, trông nom.\n  A. みはりをして： canh gác, canh chừng\n  B. せわをして： chăm sóc, lo cho ✅\n  C. しつけをして： dạy dỗ, huấn luyện nề nếp\n  D. わだいにして： lấy làm chuyện để nói"
+  },
+  {
+    "wordId": "6003f17f-3792-4e72-8b75-cd6f2d475678",
+    "type": "m3",
+    "stem": "この町は良質な温泉で<u>名高い</u>。",
+    "options": [
+      "にぎわっている",
+      "潤っている",
+      "栄えている",
+      "よく知られている"
+    ],
+    "answer": 4,
+    "explanation": "Thị trấn này nổi tiếng với suối nước nóng chất lượng tốt.\n名高い（なだかい） ≒ よく知られている（よくしられている） = nổi tiếng, được nhiều người biết đến.\n  A. にぎわっている： đông vui, nhộn nhịp\n  B. うるおっている： làm ăn khấm khá, dư dả\n  C. さかえている： thịnh vượng, phát đạt\n  D. よくしられている： được nhiều người biết đến ✅"
+  },
+  {
+    "wordId": "36998eef-237d-4360-b688-0416e705907a",
+    "type": "m3",
+    "stem": "評論家はその新作映画を<u>辛辣に</u>批評した。",
+    "options": [
+      "遠回しに",
+      "大まかに",
+      "手厳しく",
+      "熱心に"
+    ],
+    "answer": 3,
+    "explanation": "Nhà phê bình đã chê bộ phim mới đó rất gay gắt.\n辛辣に（しんらつに） ≒ 手厳しく（てきびしく） = phê phán gay gắt, không nương tay.\n  A. とおまわしに： vòng vo, nói tránh\n  B. おおまかに： đại khái, sơ lược\n  C. てきびしく： gay gắt, không chút nương tay ✅\n  D. ねっしんに： nhiệt tình, chăm chú"
+  },
+  {
+    "wordId": "abdf2ffb-7df2-495b-a9f8-153175a308fc",
+    "type": "m3",
+    "stem": "彼は何事も<u>悲観的に</u>考えがちで、なかなか行動に移せない。",
+    "options": [
+      "大げさに",
+      "悪い方に",
+      "都合よく",
+      "軽く"
+    ],
+    "answer": 2,
+    "explanation": "Anh ấy chuyện gì cũng hay nghĩ theo hướng bi quan nên mãi không bắt tay vào làm được.\n悲観的に（ひかんてきに） ≒ 悪い方に（わるいほうに） = nghĩ theo hướng xấu, bi quan.\n  A. おおげさに： phóng đại, làm quá\n  B. わるいほうに： theo chiều hướng xấu ✅\n  C. つごうよく： theo hướng có lợi cho mình\n  D. かるく： xem nhẹ, đơn giản"
+  },
+  {
+    "wordId": "06c615fd-8aad-428f-8e3f-925b76ec1fac",
+    "type": "m3",
+    "stem": "講義をただ聞くだけの<u>受動的な</u>学習では、知識が定着しにくい。",
+    "options": [
+      "自主的な",
+      "短期間の",
+      "受け身の",
+      "集団での"
+    ],
+    "answer": 3,
+    "explanation": "Kiểu học thụ động chỉ ngồi nghe giảng thì kiến thức khó đọng lại.\n受動的な（じゅどうてきな） ≒ 受け身の（うけみの） = thụ động, chỉ tiếp nhận.\n  A. じしゅてきな： tự giác, tự chủ\n  B. たんきかんの： ngắn hạn\n  C. うけみの： bị động, chỉ đón nhận ✅\n  D. しゅうだんでの： theo nhóm, tập thể"
+  },
+  {
+    "wordId": "bc440252-8f68-4aaa-939b-7e96bc0d14b7",
+    "type": "m3",
+    "stem": "困っているなら相談してくれればいいのに、<u>水臭い</u>じゃないか。",
+    "options": [
+      "情けない",
+      "よそよそしい",
+      "図々しい",
+      "頼もしい"
+    ],
+    "answer": 2,
+    "explanation": "Gặp khó khăn thì cứ bàn với tớ chứ, sao khách sáo thế.\n水臭い（みずくさい） ≒ よそよそしい = khách sáo, xa cách giữa những người thân quen.\n  A. なさけない： đáng xấu hổ, thảm hại\n  B. よそよそしい： lạnh nhạt, xa cách như người dưng ✅\n  C. ずうずうしい： trơ trẽn, mặt dày\n  D. たのもしい： đáng tin cậy, vững vàng"
+  },
+  {
+    "wordId": "1b6f17b2-f94b-49e1-8607-5cae2a1105a2",
+    "type": "m3",
+    "stem": "決勝戦は、昨年の王者が<u>圧倒的な</u>強さで勝利した。",
+    "options": [
+      "予想外の",
+      "群を抜いた",
+      "粘り強い",
+      "相変わらずの"
+    ],
+    "answer": 2,
+    "explanation": "Ở trận chung kết, nhà vô địch năm ngoái đã giành chiến thắng với sức mạnh áp đảo.\n圧倒的な（あっとうてきな） ≒ 群を抜いた（ぐんをぬいた） = vượt trội hẳn, áp đảo đối thủ.\n  A. よそうがいの： ngoài dự đoán\n  B. ぐんをぬいた： vượt trội hơn hẳn ✅\n  C. ねばりづよい： bền bỉ, lì lợm\n  D. あいかわらずの： vẫn như mọi khi"
+  },
+  {
+    "wordId": "218d10a3-b51e-42b1-b365-3380ca5a765f",
+    "type": "m3",
+    "stem": "<u>小柄な</u>彼女が、重い荷物を軽々と運んでいた。",
+    "options": [
+      "体の小さい",
+      "気の小さい",
+      "声の小さい",
+      "年の若い"
+    ],
+    "answer": 1,
+    "explanation": "Cô ấy dáng người nhỏ nhắn mà vác những kiện hàng nặng nhẹ tênh.\n小柄な（こがらな） ≒ 体の小さい（からだのちいさい） = dáng người nhỏ nhắn.\n  A. からだのちいさい： người nhỏ bé ✅\n  B. きのちいさい： nhát gan, hay lo\n  C. こえのちいさい： nói nhỏ\n  D. としのわかい： trẻ tuổi"
+  },
+  {
+    "wordId": "2b4a4d2f-2cb5-4aa4-9b2c-0b9e86cfac6e",
+    "type": "m3",
+    "stem": "このような賞をいただき、大変<u>光栄</u>です。",
+    "options": [
+      "意外なこと",
+      "当然のこと",
+      "名誉なこと",
+      "心外なこと"
+    ],
+    "answer": 3,
+    "explanation": "Được nhận giải thưởng như thế này, tôi vô cùng vinh dự.\n光栄（こうえい） ≒ 名誉なこと（めいよなこと） = vinh dự, vinh hạnh.\n  A. いがいなこと： điều bất ngờ\n  B. とうぜんのこと： điều đương nhiên\n  C. めいよなこと： điều vinh dự ✅\n  D. しんがいなこと： điều không ngờ tới và phật ý"
+  },
+  {
+    "wordId": "952a791f-2e0d-4343-aac5-b76da21dc587",
+    "type": "m4",
+    "stem": "残酷",
+    "options": [
+      "試合終了間際に逆転され、<u>残酷</u>な気持ちで会場を後にした。",
+      "長年の修業の末、彼は<u>残酷</u>な腕を持つ職人になった。",
+      "その写真には、戦争の<u>残酷</u>な現実が写っていた。",
+      "彼は<u>残酷</u>な読書家で、年に三百冊以上の本を読む。"
+    ],
+    "answer": 3,
+    "explanation": "ざんこく： tàn nhẫn, tàn khốc, độc ác (hành vi, cảnh tượng, số phận)\nC. Bức ảnh ấy ghi lại hiện thực tàn khốc của chiến tranh.\n(1→無念な bị lội ngược dòng phút cuối, rời sân với tâm trạng tiếc nuối; 2→確かな sau nhiều năm khổ luyện, anh ấy thành người thợ tay nghề vững vàng; 4→大の anh ấy là người cực kỳ mê đọc sách, mỗi năm đọc hơn ba trăm cuốn)"
+  },
+  {
+    "wordId": "4ba1fb33-a831-455b-8410-0c95d35f4a11",
+    "type": "m4",
+    "stem": "穏健",
+    "options": [
+      "春の<u>穏健</u>な日差しを浴びながら、近所の公園をゆっくり散歩した。",
+      "協会は、急激な改革ではなく<u>穏健</u>な方針をとることを決めた。",
+      "祖母は<u>穏健</u>な体で、九十歳を過ぎても毎日畑に出ている。",
+      "手術後の経過は<u>穏健</u>で、来週には退院できる見込みだ。"
+    ],
+    "answer": 2,
+    "explanation": "おんけん： ôn hòa, chừng mực, không cực đoan (chủ trương, tư tưởng, đường lối)\nB. Hiệp hội đã quyết định theo phương châm ôn hòa thay vì cải cách đột ngột.\n(1→穏やか thong thả dạo bộ trong công viên dưới nắng xuân dịu nhẹ; 3→丈夫 bà tôi khỏe mạnh, ngoài chín mươi vẫn ra đồng mỗi ngày; 4→順調 sau phẫu thuật tiến triển thuận lợi, tuần sau có thể ra viện)"
+  },
+  {
+    "wordId": "f74067c3-1c0e-4c6d-af67-0db6d9b534c8",
+    "type": "m4",
+    "stem": "露骨",
+    "options": [
+      "彼は頼みを断られると、<u>露骨</u>に不機嫌な顔をした。",
+      "台風の被害の大きさが<u>露骨</u>になったのは、翌朝になってからだった。",
+      "この服は生地が<u>露骨</u>で、肌が透けて見える。",
+      "彼女は誰にでも<u>露骨</u>に話しかけるので、友人が多い。"
+    ],
+    "answer": 1,
+    "explanation": "ろこつ： lộ liễu, ra mặt, không che giấu (thái độ, cảm xúc tiêu cực)\nA. Bị từ chối lời nhờ vả, anh ta tỏ vẻ khó chịu ra mặt.\n(2→明らか phải đến sáng hôm sau mới thấy rõ thiệt hại do bão lớn đến mức nào; 3→薄く áo này vải mỏng, nhìn xuyên thấy cả da; 4→気さく cô ấy xởi lởi bắt chuyện với bất kỳ ai nên có nhiều bạn)"
+  },
+  {
+    "wordId": "a43fb755-d038-4b60-adcc-9204e127d5d0",
+    "type": "m4",
+    "stem": "罪深い",
+    "options": [
+      "警察は<u>罪深い</u>捜査の末、ついに犯人を逮捕した。",
+      "彼は転んで足に<u>罪深い</u>傷を負い、病院に運ばれた。",
+      "動物を遊び半分で傷つけるなんて、<u>罪深い</u>ことだ。",
+      "その事件の真相は<u>罪深く</u>、いまだに解明されていない。"
+    ],
+    "answer": 3,
+    "explanation": "つみぶかい： tội lỗi nặng nề, đáng bị lên án về mặt đạo đức\nC. Làm hại động vật cho vui thì thật là tội lỗi.\n(1→粘り強い sau quá trình điều tra bền bỉ, cảnh sát cuối cùng đã bắt được hung thủ; 2→深い anh ấy ngã, bị thương sâu ở chân và được đưa vào viện; 4→複雑で sự thật của vụ án phức tạp, đến nay vẫn chưa được làm sáng tỏ)"
+  },
+  {
+    "wordId": "012343ea-1530-49c9-9d12-ab43d3b0a0de",
+    "type": "m4",
+    "stem": "好調",
+    "options": [
+      "先生の<u>好調</u>なご指導に、心から感謝いたします。",
+      "彼は<u>好調</u>な人柄で、誰からも好かれている。",
+      "新商品の売れ行きが<u>好調</u>で、追加生産が決まった。",
+      "今日は<u>好調</u>な天気で、洗濯物がよく乾いた。"
+    ],
+    "answer": 3,
+    "explanation": "こうちょう： thuận lợi, suôn sẻ, phong độ tốt (doanh số, công việc, thể trạng)\nC. Sản phẩm mới bán chạy nên công ty đã quyết định sản xuất thêm.\n(1→懇切 xin chân thành cảm ơn sự chỉ dạy tận tình của thầy; 2→気さくな anh ấy tính tình cởi mở nên ai cũng quý; 4→いい hôm nay trời đẹp, quần áo phơi khô nhanh)"
+  },
+  {
+    "wordId": "805dc8f4-eac6-45bc-a568-56297067f911",
+    "type": "m4",
+    "stem": "手近",
+    "options": [
+      "<u>手近</u>にあったタオルで、こぼれた水をふき取った。",
+      "彼の説明は<u>手近</u>で、とてもわかりやすかった。",
+      "試験の日が<u>手近</u>に迫り、緊張してきた。",
+      "彼は<u>手近</u>な性格で、誰からも話しかけられやすい。"
+    ],
+    "answer": 1,
+    "explanation": "てぢか： ngay gần tay, trong tầm với (đồ vật); gần gũi, quen thuộc (ví dụ, đề tài)\nA. Tôi lấy chiếc khăn ở ngay gần tay lau chỗ nước bị đổ.\n(2→手短 lời giải thích của anh ấy ngắn gọn, rất dễ hiểu; 3→間近 ngày thi đã cận kề, tôi bắt đầu thấy căng thẳng; 4→親しみやすい anh ấy tính dễ gần nên ai cũng dễ bắt chuyện)"
+  },
+  {
+    "wordId": "12e9ca7c-7de6-41bc-a37c-cc6c5c5d252c",
+    "type": "m4",
+    "stem": "照れ臭い",
+    "options": [
+      "この部屋は<u>照れ臭い</u>においがして、換気が必要だ。",
+      "彼は<u>照れ臭い</u>うそをついて、皆をだまそうとした。",
+      "改まって両親に感謝の言葉を伝えるのは、少し<u>照れ臭い</u>。",
+      "父は<u>照れ臭い</u>性格で、細かいことにすぐ文句を言う。"
+    ],
+    "answer": 3,
+    "explanation": "てれくさい： ngượng ngùng, mắc cỡ (khi được khen, khi bày tỏ tình cảm)\nC. Nói lời cảm ơn với bố mẹ một cách trịnh trọng thì thấy hơi ngượng.\n(1→かび臭い căn phòng này có mùi ẩm mốc, cần phải thông gió; 2→見え透いた anh ta bịa ra lời nói dối lộ liễu hòng lừa mọi người; 4→口うるさい bố tôi tính hay cằn nhằn, chuyện nhỏ cũng phàn nàn)"
+  },
+  {
+    "wordId": "a245078f-41f9-4af1-90d0-2ae3faf9b95f",
+    "type": "m4",
+    "stem": "親不孝",
+    "options": [
+      "若い頃は心配ばかりかけて、両親にはずいぶん<u>親不孝</u>をした。",
+      "彼は<u>親不孝</u>な性格で、部下の小さな失敗も決して許さない。",
+      "子どもの宿題を親が代わりにやってしまうのは<u>親不孝</u>だ。",
+      "世話になった恩師に年賀状一枚出さないとは、とんだ<u>親不孝</u>だ。"
+    ],
+    "answer": 1,
+    "explanation": "おやふこう： bất hiếu, làm bố mẹ buồn lòng, phiền lòng\nA. Hồi trẻ tôi toàn làm bố mẹ lo lắng, thật là bất hiếu.\n(2→冷酷 anh ta lạnh lùng, không bao giờ tha thứ cả lỗi nhỏ của cấp dưới; 3→過保護 bố mẹ làm hộ bài tập cho con là bao bọc quá mức; 4→不義理 đến một tấm thiệp năm mới cũng không gửi cho thầy cũ từng giúp đỡ mình, thật là vô ơn)"
+  },
+  {
+    "wordId": "02c9833b-2053-4203-b250-c48582631f50",
+    "type": "m4",
+    "stem": "清純",
+    "options": [
+      "デビュー当時の彼女は、<u>清純</u>なイメージで人気を集めた。",
+      "手術室は常に<u>清純</u>な状態に保たれている。",
+      "彼の説明は<u>清純</u>で、子どもにもよく分かった。",
+      "この店の商品はどれも値段が<u>清純</u>で、学生でも手に取りやすい。"
+    ],
+    "answer": 1,
+    "explanation": "せいじゅん： trong sáng, thuần khiết, ngây thơ (thường nói về con người, nhất là thiếu nữ)\nA. Thời mới ra mắt, cô ấy được yêu thích nhờ hình ảnh trong sáng.\n(2→清潔 phòng mổ luôn được giữ sạch sẽ; 3→明快 lời giải thích của anh ấy rõ ràng, trẻ con cũng hiểu; 4→手ごろ hàng ở tiệm này giá phải chăng, sinh viên cũng dễ mua)"
+  },
+  {
+    "wordId": "9de3f3a9-3a28-4271-ac95-6ee83e8f56bf",
+    "type": "m4",
+    "stem": "正当",
+    "options": [
+      "<u>正当</u>な理由なく、顧客の個人情報を閲覧してはならない。",
+      "この時計は電波で時刻を合わせるので、いつも<u>正当</u>な時間を示す。",
+      "検査の結果、血圧は<u>正当</u>な範囲に収まっていた。",
+      "彼女は姿勢が<u>正当</u>で、立っているだけで美しく見える。"
+    ],
+    "answer": 1,
+    "explanation": "せいとう： chính đáng, hợp lẽ, có căn cứ (lý do, quyền lợi, hành vi)\nA. Không được xem thông tin cá nhân của khách hàng nếu không có lý do chính đáng.\n(2→正確 đồng hồ này chỉnh giờ bằng sóng vô tuyến nên luôn chỉ đúng giờ; 3→正常 kết quả kiểm tra cho thấy huyết áp nằm trong mức bình thường; 4→正しく cô ấy dáng đứng chuẩn, chỉ đứng thôi cũng đã đẹp)"
+  },
+  {
+    "wordId": "24a3058c-968a-4bfa-a8fe-611053e3d8cd",
+    "type": "m4",
+    "stem": "地味",
+    "options": [
+      "この地域は<u>地味</u>な気候で、一年中過ごしやすい。",
+      "この薬は苦みが<u>地味</u>で、小さな子どもでも飲みやすい。",
+      "この部屋は窓が小さく、昼間でも<u>地味</u>だ。",
+      "彼は<u>地味</u>だが、確実に成果を上げる研究者だ。"
+    ],
+    "answer": 4,
+    "explanation": "じみ： giản dị, mộc mạc, không nổi bật (màu sắc, trang phục, công việc, con người)\nD. Anh ấy không nổi bật nhưng là nhà nghiên cứu luôn đạt được kết quả chắc chắn.\n(1→穏やか vùng này khí hậu ôn hòa, quanh năm dễ chịu; 2→少なく thuốc này ít đắng nên trẻ nhỏ cũng dễ uống; 3→薄暗い phòng này cửa sổ nhỏ, ban ngày cũng tối tối)"
+  },
+  {
+    "wordId": "400577cd-f6f0-4944-b279-87f780c929d0",
+    "type": "m4",
+    "stem": "根強い",
+    "options": [
+      "彼は<u>根強い</u>体格で、重い荷物も軽々と運ぶ。",
+      "地方では、今も古い慣習が<u>根強く</u>残っている。",
+      "その店の料理は<u>根強い</u>味付けで、私には濃すぎた。",
+      "今年の風邪は<u>根強く</u>、一週間たってもなかなか治らない。"
+    ],
+    "answer": 2,
+    "explanation": "ねづよい： ăn sâu, bám rễ chắc, khó lay chuyển (quan niệm, tập quán, sự ủng hộ)\nB. Ở các địa phương, những tập tục cũ đến nay vẫn còn ăn sâu bám rễ.\n(1→がっしりした anh ấy thân hình vạm vỡ, vác đồ nặng nhẹ tênh; 3→濃い món ở quán đó nêm đậm, với tôi thì mặn quá; 4→しつこく cảm cúm năm nay dai dẳng, một tuần rồi vẫn chưa khỏi)"
+  },
+  {
+    "wordId": "5f616df9-5d8c-42c3-a497-b05622286589",
+    "type": "m4",
+    "stem": "温厚",
+    "options": [
+      "父は<u>温厚</u>な性格で、声を荒らげたことは一度もない。",
+      "今年の冬は<u>温厚</u>で、雪がほとんど降らなかった。",
+      "鶏がらでとったこのスープは味が<u>温厚</u>で、体の芯まで温まる。",
+      "彼女は入院した友人を<u>温厚</u>に看病し続けた。"
+    ],
+    "answer": 1,
+    "explanation": "おんこう： hiền hậu, ôn hòa, điềm đạm (chỉ tính cách, con người)\nA. Bố tôi tính tình hiền hậu, chưa từng to tiếng lần nào.\n(2→温暖 mùa đông năm nay ấm áp, hầu như không có tuyết; 3→濃厚 món súp nấu từ xương gà có vị đậm đà, ấm người; 4→手厚く cô ấy tận tình chăm sóc người bạn nằm viện)"
+  },
+  {
+    "wordId": "7509c77f-e9b9-4767-aa15-48984bf09aed",
+    "type": "m4",
+    "stem": "窮屈",
+    "options": [
+      "この問題は計算が<u>窮屈</u>で、答えを出すのに一時間もかかった。",
+      "太ったせいか、去年買ったズボンが<u>窮屈</u>になった。",
+      "この地方は冬の寒さが<u>窮屈</u>で、雪も多い。",
+      "犯人は警察に<u>窮屈</u>され、ついに犯行を認めた。"
+    ],
+    "answer": 2,
+    "explanation": "きゅうくつ： chật chội, bó sát; gò bó, tù túng (quy tắc, không khí)\nB. Chắc tại tăng cân mà chiếc quần mua năm ngoái giờ đã chật.\n(1→面倒 bài này tính toán rắc rối, mất cả tiếng mới ra đáp án; 3→厳しく vùng này mùa đông rét khắc nghiệt, tuyết cũng nhiều; 4→追い詰め bị cảnh sát dồn vào đường cùng, hung thủ đã nhận tội)"
+  },
+  {
+    "wordId": "1d9d57d0-74fd-48d4-8809-2af21682cdc7",
+    "type": "m1",
+    "stem": "<u>周到</u>な準備のおかげで、記念式典は滞りなく終わった。",
+    "options": [
+      "しゅうどう",
+      "しゅうとう",
+      "しゅとう",
+      "しゅうと"
+    ],
+    "answer": 2,
+    "explanation": "Chu đáo, kỹ lưỡng, không bỏ sót\nNhờ chuẩn bị chu đáo, lễ kỷ niệm đã kết thúc suôn sẻ."
+  },
+  {
+    "wordId": "9f0eaf58-cd12-4759-bcc0-c2a26974049d",
+    "type": "m1",
+    "stem": "どこかで聞いたような<u>陳腐</u>な表現ばかりで、まったく印象に残らない。",
+    "options": [
+      "ちんぷ",
+      "ちんぶ",
+      "じんぷ",
+      "ちんふ"
+    ],
+    "answer": 1,
+    "explanation": "Cũ rích, sáo mòn, nhàm chán (cách diễn đạt, ý tưởng)\nToàn những cách diễn đạt sáo mòn như đã nghe ở đâu đó, chẳng để lại chút ấn tượng nào."
+  },
+  {
+    "wordId": "d9e344de-ec0a-48dd-8ff3-6b85c4011b4f",
+    "type": "m1",
+    "stem": "急いで現金が必要なら、使わない物を売るのがいちばん<u>手っ取り早い</u>。",
+    "options": [
+      "てっとりばやい",
+      "てとりばやい",
+      "てっとりはやい",
+      "てっどりばやい"
+    ],
+    "answer": 1,
+    "explanation": "Nhanh gọn, đơn giản, đỡ tốn công\nNếu cần tiền mặt gấp thì bán những đồ không dùng đến là cách nhanh gọn nhất."
+  },
+  {
+    "wordId": "e9ccf3b8-4d3f-4288-9428-ade6cd70d847",
+    "type": "m1",
+    "stem": "学生時代は<u>貧乏</u>で、毎日インスタントラーメンばかり食べていた。",
+    "options": [
+      "ひんぼう",
+      "びんぼう",
+      "びんぽう",
+      "ひんぽう"
+    ],
+    "answer": 2,
+    "explanation": "Nghèo, túng thiếu\nThời sinh viên tôi nghèo, ngày nào cũng chỉ ăn mì ăn liền."
+  },
+  {
+    "wordId": "da24505a-9ae5-4013-bcdf-fa7e4261805f",
+    "type": "m2",
+    "stem": "彼女は五か国語を（　　）に操り、国際会議の通訳として活躍している。",
+    "options": [
+      "自主",
+      "自発",
+      "自在",
+      "自立"
+    ],
+    "answer": 3,
+    "explanation": "Cô ấy sử dụng thuần thục năm thứ tiếng như ý muốn và đang làm phiên dịch cho các hội nghị quốc tế.\n  A. じしゅ： tự chủ, tự giác làm (đi với 的に, 性)\n  B. じはつ： tự phát, tự nguyện (đi với 的に, 性)\n  C. じざい： tùy ý, thành thạo như ý muốn; đi với 操る, 使いこなす ✅\n  D. じりつ： tự lập, độc lập (danh từ, đi với する)"
+  },
+  {
+    "wordId": "c47d16a5-822f-4967-b2b2-688fcbe84260",
+    "type": "m2",
+    "stem": "離れて暮らす両親に毎週電話をかけて声を聞かせるのも、立派な（　　）だ。",
+    "options": [
+      "仕送り",
+      "親孝行",
+      "里帰り",
+      "親離れ"
+    ],
+    "answer": 2,
+    "explanation": "Gọi điện mỗi tuần cho bố mẹ ở xa để họ được nghe giọng mình cũng là một cách báo hiếu đáng quý.\n  A. しおくり： gửi tiền chu cấp định kỳ cho người thân\n  B. おやこうこう： hiếu thảo, làm bố mẹ vui lòng ✅\n  C. さとがえり： về quê, về thăm nhà bố mẹ\n  D. おやばなれ： (con cái) tự lập, rời vòng tay bố mẹ"
+  },
+  {
+    "wordId": "b500b722-0e47-47ee-9203-e68b651abe73",
+    "type": "m2",
+    "stem": "歴史ある洋館の（　　）な造りに、訪れた人は皆圧倒された。",
+    "options": [
+      "濃厚",
+      "重厚",
+      "厳重",
+      "慎重"
+    ],
+    "answer": 2,
+    "explanation": "Ai đến thăm cũng choáng ngợp trước lối kiến trúc bề thế của tòa biệt thự kiểu Tây lâu đời.\n  A. のうこう： đậm đặc (vị, màu); (khả năng) rất cao\n  B. じゅうこう： bề thế, trang nghiêm, có chiều sâu (kiến trúc, tác phẩm, con người) ✅\n  C. げんじゅう： nghiêm ngặt (canh gác, quản lý)\n  D. しんちょう： thận trọng (người, cách làm)"
+  },
+  {
+    "wordId": "e4811cbe-bd3f-4721-ad5f-9382af477218",
+    "type": "m2",
+    "stem": "主力選手のけがは、優勝を目指すチームにとって（　　）損失だ。",
+    "options": [
+      "手痛い",
+      "手厚い",
+      "手堅い",
+      "手早い"
+    ],
+    "answer": 1,
+    "explanation": "Chấn thương của cầu thủ chủ lực là tổn thất nặng nề với một đội đang nhắm tới chức vô địch.\n  A. ていたい： nặng nề, đau đớn (tổn thất, thất bại) ✅\n  B. てあつい： chu đáo, tận tình\n  C. てがたい： chắc chắn, an toàn (cách làm ăn)\n  D. てばやい： nhanh tay"
+  },
+  {
+    "wordId": "b1059909-da16-4109-88ec-8ef553d24f45",
+    "type": "m2",
+    "stem": "SNS上での（　　）ないじめが、深刻な社会問題になっている。",
+    "options": [
+      "内気",
+      "陰気",
+      "湿潤",
+      "陰湿"
+    ],
+    "answer": 4,
+    "explanation": "Nạn bắt nạt ngấm ngầm, thâm độc trên mạng xã hội đang trở thành vấn đề xã hội nghiêm trọng.\n  A. うちき： rụt rè, nhút nhát (tính cách)\n  B. いんき： u ám, ảm đạm (không khí, tâm trạng)\n  C. しつじゅん： ẩm ướt (khí hậu, đất đai)\n  D. いんしつ： thâm hiểm, ngấm ngầm, dai dẳng; đi với いじめ, 嫌がらせ ✅"
+  },
+  {
+    "wordId": "53eeacaf-1b7a-4802-86f9-f012aebfe6d4",
+    "type": "m2",
+    "stem": "このセーターは縮みやすいので、洗濯機は使わずに（　　）してください。",
+    "options": [
+      "手直し",
+      "手洗い",
+      "手当て",
+      "手配"
+    ],
+    "answer": 2,
+    "explanation": "Chiếc áo len này dễ bị co nên đừng dùng máy giặt mà hãy giặt tay.\n  A. てなおし： sửa lại, chỉnh sửa\n  B. てあらい： giặt tay; rửa tay ✅\n  C. てあて： sơ cứu, chữa trị; phụ cấp\n  D. てはい： sắp xếp, thu xếp, chuẩn bị"
+  },
+  {
+    "wordId": "c746538f-ac4e-4035-9b4b-b42b6843b5a4",
+    "type": "m2",
+    "stem": "コンビニは便利だが、スーパーに比べると商品が（　　）だ。",
+    "options": [
+      "割高",
+      "割増",
+      "高騰",
+      "有料"
+    ],
+    "answer": 1,
+    "explanation": "Cửa hàng tiện lợi thì tiện thật, nhưng so với siêu thị thì hàng hóa đắt hơn.\n  A. わりだか： đắt hơn so với giá trị hay so với nơi khác ✅\n  B. わりまし： phụ thu, cộng thêm (dùng 割増料金)\n  C. こうとう： (giá) tăng vọt (dùng 高騰する)\n  D. ゆうりょう： mất phí, có thu tiền (dịch vụ)"
+  },
+  {
+    "wordId": "5857e8a5-2c6b-446d-a7d7-daaecf8ff547",
+    "type": "m2",
+    "stem": "台所から（　　）においがすると思ったら、魚を焼きすぎていた。",
+    "options": [
+      "古臭い",
+      "照れ臭い",
+      "焦げ臭い",
+      "水臭い"
+    ],
+    "answer": 3,
+    "explanation": "Đang thấy trong bếp có mùi khét thì hóa ra cá nướng bị quá lửa.\n  A. ふるくさい： cũ kỹ, lỗi thời\n  B. てれくさい： ngượng ngùng, mắc cỡ\n  C. こげくさい： có mùi khét ✅\n  D. みずくさい： khách sáo, xa cách (giữa người thân quen)"
+  },
+  {
+    "wordId": "4441571f-42d4-4b94-8b66-3fac9a695b47",
+    "type": "m2",
+    "stem": "新社長は就任以来、全国の支店を（　　）に回っている。",
+    "options": [
+      "一方的",
+      "感情的",
+      "精力的",
+      "閉鎖的"
+    ],
+    "answer": 3,
+    "explanation": "Từ khi nhậm chức, tân giám đốc hăng hái đi khắp các chi nhánh trên cả nước.\n  A. いっぽうてき： một chiều, đơn phương\n  B. かんじょうてき： theo cảm xúc, nóng nảy\n  C. せいりょくてき： hăng hái, tràn đầy năng lượng (hoạt động) ✅\n  D. へいさてき： khép kín, không cởi mở"
+  },
+  {
+    "wordId": "2aa5df2f-31e3-463c-9895-c9a03b2e9c3a",
+    "type": "m2",
+    "stem": "子どもが失敗しないよう、何でも先回りして手を貸すのは（　　）だ。",
+    "options": [
+      "放任",
+      "自立",
+      "反抗",
+      "過保護"
+    ],
+    "answer": 4,
+    "explanation": "Việc gì cũng làm trước, giúp trước để con không bị thất bại là bao bọc quá mức.\n  A. ほうにん： thả lỏng, để mặc, không can thiệp\n  B. じりつ： tự lập\n  C. はんこう： chống đối, phản kháng\n  D. かほご： bao bọc, chở che quá mức ✅"
+  },
+  {
+    "wordId": "bb0718fb-8140-4565-8ec6-4063f8bc9c04",
+    "type": "m2",
+    "stem": "この部品は（　　）な素材でできており、一般の工具では加工できない。",
+    "options": [
+      "格別",
+      "異例",
+      "特殊",
+      "特有"
+    ],
+    "answer": 3,
+    "explanation": "Linh kiện này làm bằng vật liệu đặc thù, không gia công được bằng dụng cụ thông thường.\n  A. かくべつ： đặc biệt, hơn hẳn (hương vị, cảm xúc)\n  B. いれい： chưa có tiền lệ, khác thường lệ (quyết định, đề bạt)\n  C. とくしゅ： đặc thù, khác hẳn loại thông thường (vật liệu, kỹ thuật, trường hợp) ✅\n  D. とくゆう： vốn có riêng (thường dùng dạng 〜特有の)"
+  },
+  {
+    "wordId": "e8704eb8-71e7-4ef0-a275-ddc16739c9c1",
+    "type": "m2",
+    "stem": "被災した高齢者には、行政による（　　）支援が欠かせない。",
+    "options": [
+      "手ぬるい",
+      "手痛い",
+      "手強い",
+      "手厚い"
+    ],
+    "answer": 4,
+    "explanation": "Người cao tuổi bị thiên tai rất cần sự hỗ trợ chu đáo từ chính quyền.\n  A. てぬるい： lỏng tay, dễ dãi, không đủ nghiêm (biện pháp, xử lý)\n  B. ていたい： nặng nề, đau đớn (tổn thất, thất bại)\n  C. てごわい： khó đối phó, khó nhằn (đối thủ)\n  D. てあつい： chu đáo, tận tình (hỗ trợ, chăm sóc, tiếp đãi) ✅"
+  },
+  {
+    "wordId": "c2553f36-8f55-459c-bc2a-7ffbbd8a7743",
+    "type": "m2",
+    "stem": "会場が駅の目の前にあるのは、遠方から来る参加者にとって（　　）だ。",
+    "options": [
+      "上出来",
+      "好調",
+      "好都合",
+      "有意義"
+    ],
+    "answer": 3,
+    "explanation": "Hội trường nằm ngay trước ga là điều thuận tiện cho những người tham dự đến từ xa.\n  A. じょうでき： kết quả tốt, làm khá (bài làm, sản phẩm)\n  B. こうちょう： đang tiến triển tốt, phong độ tốt (kinh doanh, sức khỏe)\n  C. こうつごう： thuận tiện, đúng lúc, hợp hoàn cảnh ✅\n  D. ゆういぎ： có ý nghĩa, bổ ích"
+  },
+  {
+    "wordId": "3617861a-a493-4684-a6fd-d023178782b4",
+    "type": "m2",
+    "stem": "警察は（　　）犯罪の取り締まりを強化するため、捜査員を増やした。",
+    "options": [
+      "醜悪",
+      "凶悪",
+      "険悪",
+      "劣悪"
+    ],
+    "answer": 2,
+    "explanation": "Để tăng cường truy quét tội phạm hung ác, cảnh sát đã tăng thêm điều tra viên.\n  A. しゅうあく： xấu xa, đáng ghê tởm (bề ngoài, hành vi)\n  B. きょうあく： hung ác, tàn bạo; đi với 犯罪, 犯人, 事件 ✅\n  C. けんあく： căng thẳng, gay gắt (không khí, quan hệ)\n  D. れつあく： tồi tệ, kém cỏi (môi trường, điều kiện)"
+  },
+  {
+    "wordId": "b6c43233-cf7f-467b-b086-61d1ded3d659",
+    "type": "m2",
+    "stem": "点検の結果、ブレーキは（　　）に作動していることが確認された。",
+    "options": [
+      "正規",
+      "正式",
+      "正統",
+      "正常"
+    ],
+    "answer": 4,
+    "explanation": "Kết quả kiểm tra xác nhận phanh đang hoạt động bình thường.\n  A. せいき： chính quy, đúng quy định (nhân viên, thủ tục)\n  B. せいしき： chính thức (văn bản, quyết định)\n  C. せいとう： chính thống (dòng dõi, học phái)\n  D. せいじょう： bình thường, không trục trặc (máy móc, cơ thể) ✅"
+  },
+  {
+    "wordId": "89141601-c8c3-4a06-9943-402dcd332330",
+    "type": "m2",
+    "stem": "大学卒業後、地元を離れたこともあって、同級生とはすっかり（　　）になってしまった。",
+    "options": [
+      "散漫",
+      "疎遠",
+      "孤独",
+      "閑散"
+    ],
+    "answer": 2,
+    "explanation": "Sau khi tốt nghiệp đại học, một phần cũng vì rời quê, tôi đã hoàn toàn xa cách với các bạn cùng lớp.\n  A. さんまん： tản mạn, thiếu tập trung (sự chú ý, bài viết)\n  B. そえん： xa cách, thưa liên lạc (quan hệ với ai) ✅\n  C. こどく： cô độc, lẻ loi (một mình)\n  D. かんさん： vắng vẻ, thưa thớt (đường phố, cửa hàng)"
+  },
+  {
+    "wordId": "ab0f9902-ed66-42c2-abbb-ec7a9b017305",
+    "type": "m3",
+    "stem": "荷物はホテルに預けて、<u>身軽</u>になって観光に出かけた。",
+    "options": [
+      "一人",
+      "手ぶら",
+      "裸足",
+      "身ぎれい"
+    ],
+    "answer": 2,
+    "explanation": "Tôi gửi hành lý ở khách sạn rồi nhẹ nhõm đi tham quan.\n身軽（みがる） ≒ 手ぶら（てぶら） = không mang theo đồ đạc, người nhẹ nhõm.\n  A. ひとり： một mình\n  B. てぶら： tay không, không xách gì ✅\n  C. はだし： chân trần\n  D. みぎれい： gọn gàng, sạch sẽ (ăn mặc)"
+  },
+  {
+    "wordId": "6a4ab8ff-932b-4a62-b9b7-031947dc0b21",
+    "type": "m3",
+    "stem": "相手の弱みにつけこんで脅すような<u>卑劣な</u>やり方は、決して許されない。",
+    "options": [
+      "古臭い",
+      "回りくどい",
+      "手ぬるい",
+      "汚い"
+    ],
+    "answer": 4,
+    "explanation": "Cách làm hèn hạ như lợi dụng điểm yếu của người khác để đe dọa thì tuyệt đối không thể tha thứ.\n卑劣な（ひれつな） ≒ 汚い（きたない） = hèn hạ, đê tiện, không đường hoàng.\n  A. ふるくさい： cũ kỹ, lỗi thời\n  B. まわりくどい： vòng vo, rườm rà\n  C. てぬるい： lỏng lẻo, nương tay\n  D. きたない： bẩn thỉu, hèn hạ, không quang minh ✅"
+  },
+  {
+    "wordId": "5e5205b6-b343-4ef0-9b74-9ad4cb92a191",
+    "type": "m3",
+    "stem": "この子は<u>我慢強く</u>、注射をされても泣かなかった。",
+    "options": [
+      "飽きっぽく",
+      "明るく",
+      "辛抱強く",
+      "人なつこく"
+    ],
+    "answer": 3,
+    "explanation": "Đứa bé này chịu đựng giỏi, bị tiêm cũng không khóc.\n我慢強く（がまんづよく） ≒ 辛抱強く（しんぼうづよく） = chịu đựng giỏi, nhẫn nại.\n  A. あきっぽく： chóng chán, cả thèm chóng chán\n  B. あかるく： vui vẻ, tươi tắn\n  C. しんぼうづよく： kiên nhẫn, chịu đựng bền bỉ ✅\n  D. ひとなつこく： dạn người, dễ gần"
+  },
+  {
+    "wordId": "3f4f24b3-2e66-46d5-8c18-2a11e578832f",
+    "type": "m3",
+    "stem": "彼の議論は<u>観念的</u>で、現場の実情からかけ離れている。",
+    "options": [
+      "感情的",
+      "抽象的",
+      "具体的",
+      "保守的"
+    ],
+    "answer": 2,
+    "explanation": "Lập luận của anh ấy nặng tính lý thuyết suông, xa rời thực tế ở hiện trường.\n観念的（かんねんてき） ≒ 抽象的（ちゅうしょうてき） = chỉ dựa trên suy nghĩ trong đầu, trừu tượng, không gắn với thực tế.\n  A. かんじょうてき： cảm tính, theo cảm xúc\n  B. ちゅうしょうてき： trừu tượng ✅\n  C. ぐたいてき： cụ thể, gắn với sự việc thực tế\n  D. ほしゅてき： bảo thủ"
+  },
+  {
+    "wordId": "4cd67d8c-d8cc-4e47-8380-941ee52e5fed",
+    "type": "m3",
+    "stem": "弟は<u>内気な</u>性格で、初対面の人とはなかなか話せない。",
+    "options": [
+      "頑固な",
+      "怒りっぽい",
+      "引っ込み思案な",
+      "几帳面な"
+    ],
+    "answer": 3,
+    "explanation": "Em trai tôi tính rụt rè, khó mà bắt chuyện được với người mới gặp lần đầu.\n内気な（うちきな） ≒ 引っ込み思案な（ひっこみじあんな） = rụt rè, ngại tiếp xúc với người khác.\n  A. がんこな： cứng đầu, bảo thủ\n  B. おこりっぽい： hay nổi nóng\n  C. ひっこみじあんな： nhút nhát, ngại thể hiện mình trước người khác ✅\n  D. きちょうめんな： ngăn nắp, cẩn thận tỉ mỉ"
+  },
+  {
+    "wordId": "dc522fbd-9930-4c53-aa67-f03c9f1817c1",
+    "type": "m3",
+    "stem": "この辞書は、言葉の<u>規範的な</u>使い方を示すことを目的としている。",
+    "options": [
+      "最新の",
+      "珍しい",
+      "日常的な",
+      "手本となる"
+    ],
+    "answer": 4,
+    "explanation": "Cuốn từ điển này nhằm chỉ ra cách dùng từ chuẩn mực.\n規範的な（きはんてきな） ≒ 手本となる（てほんとなる） = mang tính chuẩn mực, đáng làm theo.\n  A. さいしんの： mới nhất\n  B. めずらしい： hiếm gặp\n  C. にちじょうてきな： thường ngày\n  D. てほんとなる： làm mẫu, làm chuẩn để noi theo ✅"
+  },
+  {
+    "wordId": "6b68af91-589a-4413-abe5-6a2125624ea8",
+    "type": "m3",
+    "stem": "部長は、部下の小さなミスには<u>寛容だ</u>。",
+    "options": [
+      "大目に見る",
+      "厳しく叱る",
+      "根に持つ",
+      "目を光らせる"
+    ],
+    "answer": 1,
+    "explanation": "Trưởng phòng rộng lượng với những lỗi nhỏ của cấp dưới.\n寛容だ（かんようだ） ≒ 大目に見る（おおめにみる） = rộng lượng, bỏ qua lỗi lầm nhỏ của người khác.\n  A. おおめにみる： bỏ qua, châm chước, không bắt bẻ ✅\n  B. きびしくしかる： mắng gay gắt\n  C. ねにもつ： để bụng, thù dai\n  D. めをひからせる： để mắt canh chừng kỹ"
+  },
+  {
+    "wordId": "5dfe7e75-c758-485c-abbb-dcc629e6e97b",
+    "type": "m3",
+    "stem": "彼女は今どき珍しく、<u>古風な</u>考え方の持ち主だ。",
+    "options": [
+      "独特の",
+      "柔軟な",
+      "先進的な",
+      "昔ながらの"
+    ],
+    "answer": 4,
+    "explanation": "Cô ấy có lối suy nghĩ theo kiểu xưa, hiếm thấy ở thời buổi này.\n古風な（こふうな） ≒ 昔ながらの（むかしながらの） = mang phong cách ngày xưa, kiểu cũ.\n  A. どくとくの： riêng biệt, đặc trưng\n  B. じゅうなんな： linh hoạt, mềm dẻo\n  C. せんしんてきな： tiên tiến, đi trước thời đại\n  D. むかしながらの： theo lối xưa, như ngày trước ✅"
+  },
+  {
+    "wordId": "5e0a8d65-bd6c-487b-baa5-b7c1b7686e4e",
+    "type": "m3",
+    "stem": "新しく来た店長は<u>勤勉な</u>人だと評判だ。",
+    "options": [
+      "頭の切れる",
+      "仕事熱心な",
+      "人付き合いのいい",
+      "要領のいい"
+    ],
+    "answer": 2,
+    "explanation": "Cửa hàng trưởng mới đến nổi tiếng là người cần mẫn.\n勤勉な（きんべんな） ≒ 仕事熱心な（しごとねっしんな） = chăm chỉ, cần mẫn trong công việc, học tập.\n  A. あたまのきれる： sắc sảo, nhanh trí\n  B. しごとねっしんな： chăm chỉ, tận tụy với công việc ✅\n  C. ひとづきあいのいい： hòa đồng, dễ giao du\n  D. ようりょうのいい： khéo xoay xở, biết cách làm cho nhẹ việc"
+  },
+  {
+    "wordId": "e4e0ec97-93a5-4ad7-a47a-90c2a35afc19",
+    "type": "m3",
+    "stem": "この病気は進行が<u>緩慢な</u>ため、気づくのが遅れやすい。",
+    "options": [
+      "ゆるやかな",
+      "急激な",
+      "不規則な",
+      "深刻な"
+    ],
+    "answer": 1,
+    "explanation": "Bệnh này tiến triển chậm nên dễ phát hiện muộn.\n緩慢な（かんまんな） ≒ ゆるやかな = chậm chạp, diễn ra từ từ.\n  A. ゆるやかな： chậm rãi, từ từ ✅\n  B. きゅうげきな： đột ngột, dữ dội\n  C. ふきそくな： thất thường, không đều\n  D. しんこくな： nghiêm trọng"
+  },
+  {
+    "wordId": "82ff31f2-ea26-4f7a-b556-8f05c8ed7616",
+    "type": "m4",
+    "stem": "心細い",
+    "options": [
+      "彼女は<u>心細い</u>指で、器用に針に糸を通した。",
+      "先生の<u>心細い</u>説明のおかげで、すぐに理解できた。",
+      "日が暮れても道が分からず、だんだん<u>心細く</u>なってきた。",
+      "この料理は味付けが<u>心細く</u>、少し物足りない。"
+    ],
+    "answer": 3,
+    "explanation": "こころぼそい： lo lắng, bất an, bơ vơ (vì không có chỗ dựa)\nC. Trời đã tối mà vẫn không tìm ra đường, tôi bắt đầu thấy lo lắng, bơ vơ.\n(1→細い cô ấy khéo léo xâu chỉ vào kim bằng những ngón tay thon; 2→丁寧な nhờ thầy giảng giải tận tình nên tôi hiểu ngay; 4→薄く món này nêm nhạt, ăn hơi thiếu vị)"
+  },
+  {
+    "wordId": "904f3086-feed-4580-a852-51eb497c5ea4",
+    "type": "m4",
+    "stem": "手軽",
+    "options": [
+      "彼は誰とでも<u>手軽</u>に打ち解ける性格だ。",
+      "先生は難しい理論を<u>手軽</u>な言葉で説明してくれた。",
+      "その知らせを聞いて、彼は<u>手軽</u>な足取りで帰っていった。",
+      "レンジで温めるだけで、<u>手軽</u>に本格的な味が楽しめる。"
+    ],
+    "answer": 4,
+    "explanation": "てがる： dễ dàng, đơn giản, không tốn công sức hay tiền bạc (món ăn, cách làm, dịch vụ)\nD. Chỉ cần hâm bằng lò vi sóng là đã dễ dàng thưởng thức được hương vị chuẩn như nhà hàng.\n(1→すぐに anh ấy là người mau chóng thân với bất kỳ ai; 2→平易な thầy giải thích lý thuyết khó bằng lời lẽ dễ hiểu; 3→軽やかな nghe tin đó, anh ấy ra về với bước chân nhẹ nhàng)"
+  },
+  {
+    "wordId": "63dce67e-0644-4a93-a22e-7cdbfc37f400",
+    "type": "m4",
+    "stem": "神聖",
+    "options": [
+      "彼は約束を必ず守る<u>神聖</u>な人柄で、周囲から信頼されている。",
+      "この料理は素材の味を生かした<u>神聖</u>な味わいが特徴だ。",
+      "この山は<u>神聖</u>な場所とされ、立ち入りが制限されている。",
+      "彼の部屋はいつも<u>神聖</u>に片付いていて、ほこり一つない。"
+    ],
+    "answer": 3,
+    "explanation": "しんせい： thiêng liêng, linh thiêng, không được xâm phạm (nơi chốn, nghi lễ, tín ngưỡng)\nC. Ngọn núi này được coi là nơi linh thiêng, việc ra vào bị hạn chế.\n(1→誠実 anh ấy là người thành thật, luôn giữ lời hứa nên được mọi người tin cậy; 2→上品 món này đặc trưng bởi vị thanh tao, tôn vị nguyên liệu; 4→きれい phòng anh ấy lúc nào cũng gọn gàng, không một hạt bụi)"
+  },
+  {
+    "wordId": "ff89783e-5b06-4eea-b7b9-0d56004f73d8",
+    "type": "m4",
+    "stem": "冷酷",
+    "options": [
+      "今朝は<u>冷酷</u>な冷え込みで、池に氷が張った。",
+      "彼女は<u>冷酷</u>な判断力で、トラブルを素早く解決した。",
+      "この冷蔵庫は<u>冷酷</u>機能が優れていて、電気代も安い。",
+      "彼は役に立たない部下を<u>冷酷</u>に切り捨ててきた。"
+    ],
+    "answer": 4,
+    "explanation": "れいこく： lạnh lùng tàn nhẫn, máu lạnh, không chút tình người\nD. Anh ta đã lạnh lùng gạt bỏ những cấp dưới không được việc.\n(1→厳しい sáng nay rét đậm, mặt ao đóng băng; 2→冷静な cô ấy phán đoán bình tĩnh, giải quyết nhanh sự cố; 3→冷却 tủ lạnh này làm lạnh tốt mà tiền điện lại rẻ)"
+  },
+  {
+    "wordId": "ecb84267-1c09-4a17-8393-b8c31f46b2f0",
+    "type": "m4",
+    "stem": "醜悪",
+    "options": [
+      "遺産をめぐって親族同士が争う<u>醜悪</u>な姿に、周囲はあきれた。",
+      "彼は試験で<u>醜悪</u>な点数を取り、親に叱られた。",
+      "台風の影響で、海は朝から<u>醜悪</u>に荒れている。",
+      "医師から<u>醜悪</u>な病状を告げられ、家族はしばらく言葉を失った。"
+    ],
+    "answer": 1,
+    "explanation": "しゅうあく： xấu xa, đáng ghê tởm (hành vi, bộ mặt, cả vẻ ngoài)\nA. Cảnh họ hàng tranh giành gia tài thật xấu xa khiến người xung quanh ngán ngẩm.\n(2→ひどい anh ấy bị điểm tệ hại nên bị bố mẹ mắng; 3→激しく do bão, biển động dữ dội từ sáng; 4→深刻な nghe bác sĩ báo bệnh tình nghiêm trọng, gia đình lặng người hồi lâu)"
+  },
+  {
+    "wordId": "cba120dc-5c18-4287-9c4f-0da90b040e9a",
+    "type": "m4",
+    "stem": "楽観的",
+    "options": [
+      "このコンサートは<u>楽観的</u>な曲ばかりで、気分が明るくなる。",
+      "専門家は、景気の回復について<u>楽観的</u>な見方を示した。",
+      "休日は家で<u>楽観的</u>に過ごすのが好きだ。",
+      "この問題は<u>楽観的</u>なので、子どもでもすぐに解ける。"
+    ],
+    "answer": 2,
+    "explanation": "らっかんてき： lạc quan, cho rằng mọi chuyện sẽ ổn (cách nhìn, dự báo, tính cách)\nB. Các chuyên gia đưa ra cách nhìn lạc quan về sự phục hồi của nền kinh tế.\n(1→陽気な buổi hòa nhạc toàn những bài vui tươi, nghe thấy phấn chấn; 3→のんびり ngày nghỉ tôi thích thong thả ở nhà; 4→簡単 bài này đơn giản, trẻ con cũng giải ngay được)"
+  },
+  {
+    "wordId": "7d61b6cf-1342-49af-911e-d143b63d5d00",
+    "type": "m4",
+    "stem": "悲惨",
+    "options": [
+      "卒業式で友人と別れるのが<u>悲惨</u>で、涙が止まらなかった。",
+      "地震で倒壊した町の<u>悲惨</u>な光景が、連日報道された。",
+      "彼は<u>悲惨</u>な性格で、人の失敗を見ては笑っている。",
+      "試験に落ちた彼は、<u>悲惨</u>に肩を落として帰っていった。"
+    ],
+    "answer": 2,
+    "explanation": "ひさん： bi thảm, thảm khốc, thê thảm đến mức không nỡ nhìn (cảnh tượng, tai nạn, hoàn cảnh)\nB. Cảnh tượng thảm khốc của thị trấn đổ nát vì động đất được đưa tin liên tục nhiều ngày.\n(1→寂しく chia tay bạn bè ở lễ tốt nghiệp buồn quá, nước mắt cứ rơi; 3→意地悪な anh ta tính xấu bụng, cứ thấy người khác thất bại là cười; 4→がっくりと trượt kỳ thi, anh ấy rũ vai thất vọng ra về)"
+  },
+  {
+    "wordId": "7a866362-b5c3-4ece-8268-8860f7161e2f",
+    "type": "m4",
+    "stem": "謙虚",
+    "options": [
+      "引っ越し先の部屋は<u>謙虚</u>で、家具を置くと足の踏み場もない。",
+      "この料理は塩分が<u>謙虚</u>で、高血圧の人にも安心だ。",
+      "式典は<u>謙虚</u>に執り行われ、身内だけが参列した。",
+      "彼は大きな賞を取っても、<u>謙虚</u>な姿勢を崩さない。"
+    ],
+    "answer": 4,
+    "explanation": "けんきょ： khiêm tốn, nhún nhường (thái độ, cách sống của con người)\nD. Dù đoạt giải thưởng lớn, anh ấy vẫn giữ thái độ khiêm tốn.\n(1→狭く phòng ở chỗ mới chật, kê đồ đạc vào là không còn chỗ đặt chân; 2→控えめ món này ít muối nên người cao huyết áp cũng yên tâm; 3→ひっそりと buổi lễ diễn ra lặng lẽ, chỉ có người nhà tham dự)"
+  },
+  {
+    "wordId": "8f8038cd-2021-4f4d-a647-ddd3e0de2a1a",
+    "type": "m4",
+    "stem": "用心深い",
+    "options": [
+      "彼は<u>用心深い</u>食欲で、ご飯を三杯もおかわりした。",
+      "彼は<u>用心深い</u>声で、大勢の前で堂々とスピーチした。",
+      "冬山は<u>用心深い</u>ので、装備を十分に整えてから登るべきだ。",
+      "<u>用心深い</u>彼は、家を出る前に必ず戸締まりを二度確かめる。"
+    ],
+    "answer": 4,
+    "explanation": "ようじんぶかい： rất cẩn thận, thận trọng, đề phòng kỹ (người, tính cách, hành động)\nD. Vốn cẩn thận, anh ấy bao giờ cũng kiểm tra khóa cửa hai lần trước khi ra khỏi nhà.\n(1→旺盛な anh ấy ăn rất khỏe, xới thêm tới ba bát cơm; 2→よく通る anh ấy đường hoàng diễn thuyết trước đông người bằng chất giọng vang rõ; 3→危険 núi mùa đông rất nguy hiểm, nên chuẩn bị đủ trang bị rồi mới leo)"
+  },
+  {
+    "wordId": "1c84d9b2-272d-4d03-b589-e7e2397c3b6b",
+    "type": "m4",
+    "stem": "凶暴",
+    "options": [
+      "株価が<u>凶暴</u>に上がり、投資家たちは大喜びした。",
+      "おとなしい動物でも、子育て中は<u>凶暴</u>になることがある。",
+      "祖父は<u>凶暴</u>な字で手紙を書くので、読むのに苦労する。",
+      "この店は<u>凶暴</u>に安く、いつも客でいっぱいだ。"
+    ],
+    "answer": 2,
+    "explanation": "きょうぼう： hung bạo, hung dữ, hay dùng bạo lực (người, động vật, tính khí)\nB. Ngay cả loài vật hiền lành cũng có thể trở nên hung dữ khi đang nuôi con.\n(1→急激に giá cổ phiếu tăng vọt, giới đầu tư mừng rỡ; 3→乱暴な ông viết thư bằng nét chữ ẩu nên đọc rất vất vả; 4→驚くほど tiệm này rẻ bất ngờ nên lúc nào cũng đông khách)"
+  },
+  {
+    "wordId": "160b7cc9-7a48-4ab4-b59b-6f7b6bd882d2",
+    "type": "m4",
+    "stem": "孤独",
+    "options": [
+      "この島は本土から<u>孤独</u>していて、船でしか行けない。",
+      "この店のラーメンは<u>孤独</u>な味がして、一度食べると忘れられない。",
+      "彼は誰にも頼らず、<u>孤独</u>で会社を立ち上げた。",
+      "都会で一人暮らしを始めたころは、よく<u>孤独</u>を感じた。"
+    ],
+    "answer": 4,
+    "explanation": "こどく： cô độc, lẻ loi, cô đơn một mình\nD. Hồi mới bắt đầu sống một mình ở thành phố, tôi hay cảm thấy cô đơn.\n(1→孤立 hòn đảo này tách biệt khỏi đất liền, chỉ đi được bằng thuyền; 2→独特な mì ở quán này có vị riêng, ăn một lần là nhớ mãi; 3→独力 anh ấy không dựa vào ai, tự lực lập công ty)"
+  },
+  {
+    "wordId": "74b8219f-bf22-4b30-9677-f3274d6af452",
+    "type": "m4",
+    "stem": "身近",
+    "options": [
+      "エレベーターは非常口の<u>身近</u>にあります。",
+      "この服は<u>身近</u>で動きやすいので、旅行にぴったりだ。",
+      "この講座は、環境問題を<u>身近</u>に感じるきっかけになった。",
+      "彼は<u>身近</u>な体格で、子どもに間違えられることもある。"
+    ],
+    "answer": 3,
+    "explanation": "みぢか： gần gũi, thân thuộc, gắn với đời sống của bản thân (vấn đề, người, sự vật)\nC. Khóa học này là dịp để tôi thấy vấn đề môi trường gần gũi với bản thân.\n(1→すぐそば thang máy ở ngay cạnh lối thoát hiểm; 2→軽く áo này nhẹ, dễ cử động nên rất hợp đi du lịch; 4→小柄な anh ấy dáng người nhỏ, có lúc bị nhầm là trẻ con)"
+  },
+  {
+    "wordId": "9b83e88a-6539-46c5-b66b-3a131e25734f",
+    "type": "m4",
+    "stem": "遺憾",
+    "options": [
+      "恩師の訃報を聞き、<u>遺憾</u>のあまり涙が止まらなかった。",
+      "長年の夢がかない、<u>遺憾</u>の気持ちでいっぱいだ。",
+      "健康診断の結果に<u>遺憾</u>を抱き、再検査を受けることにした。",
+      "今回の不祥事について、社長は「誠に<u>遺憾</u>に思う」と述べた。"
+    ],
+    "answer": 4,
+    "explanation": "いかん： đáng tiếc, lấy làm tiếc (lối nói trang trọng, dùng trong phát ngôn chính thức, xin lỗi, phản đối)\nD. Về vụ bê bối lần này, giám đốc phát biểu rằng ông thật sự lấy làm tiếc.\n(1→悲しみ nghe tin thầy mất, đau buồn đến mức nước mắt không ngừng; 2→喜び ước mơ bao năm đã thành hiện thực, lòng tôi tràn ngập niềm vui; 3→不安 lo lắng về kết quả khám sức khỏe nên quyết định khám lại)"
+  },
+  {
+    "wordId": "b546229a-20e9-43bc-9b56-db8818a08da4",
+    "type": "m1",
+    "stem": "この交差点では、追突事故が<u>頻繁</u>に起きている。",
+    "options": [
+      "ひんぱつ",
+      "ひんばん",
+      "びんぱん",
+      "ひんぱん"
+    ],
+    "answer": 4,
+    "explanation": "Thường xuyên, liên tục, dồn dập (sự việc lặp đi lặp lại)\nỞ ngã tư này, tai nạn đâm từ phía sau xảy ra thường xuyên."
+  },
+  {
+    "wordId": "18057e5a-35d2-42cb-b768-5c0642a237c2",
+    "type": "m1",
+    "stem": "元本保証で必ずもうかるという話は、どうも<u>胡散臭い</u>。",
+    "options": [
+      "うさんぐさい",
+      "うさんくさい",
+      "うざんくさい",
+      "うっさんくさい"
+    ],
+    "answer": 2,
+    "explanation": "Đáng ngờ, khả nghi, không đáng tin\nChuyện vừa bảo đảm vốn gốc vừa chắc chắn có lời thì nghe thế nào cũng thấy đáng ngờ."
+  },
+  {
+    "wordId": "3cdd2a8e-5585-4fad-9161-f5e321022fa0",
+    "type": "m1",
+    "stem": "娘は<u>強情</u>で、自分が悪いと分かっていてもなかなか謝ろうとしない。",
+    "options": [
+      "こうじょう",
+      "ごうじょう",
+      "ごうしょう",
+      "ごじょう"
+    ],
+    "answer": 2,
+    "explanation": "Cứng đầu, bướng bỉnh, ương ngạnh\nCon gái tôi rất bướng, dù biết mình sai vẫn nhất định không chịu xin lỗi."
+  },
+  {
+    "wordId": "97e09ca9-2a67-4295-97f7-28885a83f6c8",
+    "type": "m2",
+    "stem": "せっかくの二人の時間に、そんなことを聞くのは（　　）というものだ。",
+    "options": [
+      "粗野",
+      "無骨",
+      "野蛮",
+      "野暮"
+    ],
+    "answer": 4,
+    "explanation": "Hỏi chuyện đó vào lúc hai người khó khăn lắm mới có thời gian bên nhau thì thật là vô duyên.\n  A. そや： thô lỗ, cục cằn (lời nói, cử chỉ)\n  B. ぶこつ： thô kệch, cứng nhắc, vụng về\n  C. やばん： dã man, man rợ\n  D. やぼ： vô duyên, kém tế nhị, không hiểu ý tứ ✅"
+  },
+  {
+    "wordId": "6e99e08a-ca38-4555-98ac-289b6603ce8d",
+    "type": "m2",
+    "stem": "慣れない土地での一人暮らしだが、近くに姉が住んでいるので（　　）。",
+    "options": [
+      "心細い",
+      "手強い",
+      "心強い",
+      "根強い"
+    ],
+    "answer": 3,
+    "explanation": "Tuy sống một mình ở nơi xa lạ nhưng có chị gái ở gần nên tôi thấy vững dạ.\n  A. こころぼそい： lo lắng, bơ vơ\n  B. てごわい： khó đối phó, khó nhằn (đối thủ)\n  C. こころづよい： vững dạ, yên tâm vì có chỗ dựa ✅\n  D. ねづよい： ăn sâu, bền vững (niềm tin, sự ủng hộ)"
+  },
+  {
+    "wordId": "598f92d7-538c-406c-aafb-92db45b6a3a5",
+    "type": "m2",
+    "stem": "この哲学書は（　　）で、一ページ読むのに何十分もかかる。",
+    "options": [
+      "難解",
+      "難関",
+      "難航",
+      "難点"
+    ],
+    "answer": 1,
+    "explanation": "Cuốn sách triết học này khó hiểu, đọc một trang mất đến mấy chục phút.\n  A. なんかい： khó hiểu (văn chương, lý thuyết) ✅\n  B. なんかん： cửa ải khó vượt (kỳ thi, trường)\n  C. なんこう： tiến triển khó khăn, bế tắc (đàm phán, điều tra)\n  D. なんてん： điểm khó, nhược điểm"
+  },
+  {
+    "wordId": "d5200bb8-74c5-48e5-b6b7-51557049db6e",
+    "type": "m2",
+    "stem": "彼女は流行に（　　）で、話題の商品が出るとすぐに試してみる。",
+    "options": [
+      "敏感",
+      "機敏",
+      "俊敏",
+      "明敏"
+    ],
+    "answer": 1,
+    "explanation": "Cô ấy rất nhạy với xu hướng, hễ có sản phẩm nào được bàn tán là thử ngay.\n  A. びんかん： nhạy bén, nhạy cảm; đi với 流行に, 音に, 肌が ✅\n  B. きびん： nhanh nhẹn, lanh lẹ (động tác, hành động)\n  C. しゅんびん： nhanh nhẹn, lanh lợi (cử động cơ thể)\n  D. めいびん： sáng suốt, sắc sảo (đầu óc, phán đoán)"
+  },
+  {
+    "wordId": "af470940-225b-490c-aae5-51ce42c7ac32",
+    "type": "m2",
+    "stem": "父は（　　）な人で、家族との会話もほとんどない。",
+    "options": [
+      "無言",
+      "無口",
+      "無礼",
+      "無精"
+    ],
+    "answer": 2,
+    "explanation": "Bố tôi là người ít nói, gần như chẳng trò chuyện gì với gia đình.\n  A. むごん： im lặng không nói (trạng thái, dùng 無言の / 無言で)\n  B. むくち： ít nói, kiệm lời (tính người) ✅\n  C. ぶれい： vô lễ, hỗn láo\n  D. ぶしょう： lười biếng, ngại động tay chân"
+  },
+  {
+    "wordId": "8864d6ca-5569-4648-920b-982bb4abf621",
+    "type": "m2",
+    "stem": "消防隊の（　　）対応のおかげで、火事は小さな被害で済んだ。",
+    "options": [
+      "名高い",
+      "根強い",
+      "素早い",
+      "手痛い"
+    ],
+    "answer": 3,
+    "explanation": "Nhờ đội cứu hỏa ứng phó nhanh chóng mà đám cháy chỉ gây thiệt hại nhỏ.\n  A. なだかい： nổi tiếng, lừng danh\n  B. ねづよい： ăn sâu, bền vững (niềm tin, sự ủng hộ)\n  C. すばやい： nhanh nhẹn, mau lẹ (hành động, phản ứng) ✅\n  D. ていたい： nặng nề, đau đớn (tổn thất, thất bại)"
+  },
+  {
+    "wordId": "72a85df2-b13b-4873-81e0-6de50615fcf9",
+    "type": "m2",
+    "stem": "事件から一年がたち、町はようやく（　　）な日常を取り戻した。",
+    "options": [
+      "平坦",
+      "安易",
+      "平穏",
+      "温和"
+    ],
+    "answer": 3,
+    "explanation": "Một năm sau vụ việc, thị trấn cuối cùng đã lấy lại được cuộc sống yên bình thường ngày.\n  A. へいたん： bằng phẳng (đường sá, địa hình)\n  B. あんい： dễ dãi, hời hợt (cách nghĩ, cách làm)\n  C. へいおん： yên bình, êm ả, không biến động (cuộc sống, ngày thường) ✅\n  D. おんわ： ôn hòa (khí hậu, tính tình)"
+  },
+  {
+    "wordId": "268a6989-69a4-4ed4-ac8f-b69231ced7ac",
+    "type": "m2",
+    "stem": "交渉がまとまるまで、彼は（　　）相手の返事を待ち続けた。",
+    "options": [
+      "根強く",
+      "心強く",
+      "手強く",
+      "辛抱強く"
+    ],
+    "answer": 4,
+    "explanation": "Cho đến khi cuộc đàm phán ngã ngũ, anh ấy đã kiên nhẫn chờ đợi câu trả lời của đối phương.\n  A. ねづよく： ăn sâu, bền vững (niềm tin, tập quán)\n  B. こころづよく： vững dạ, yên tâm\n  C. てごわく： khó đối phó, khó nhằn\n  D. しんぼうづよく： kiên nhẫn, chịu đựng bền bỉ ✅"
+  },
+  {
+    "wordId": "9f820b61-d3cb-4f93-a90d-b630094c9deb",
+    "type": "m2",
+    "stem": "夏休みを利用して、カナダの語学学校に（　　）留学した。",
+    "options": [
+      "短気",
+      "短命",
+      "短期",
+      "短縮"
+    ],
+    "answer": 3,
+    "explanation": "Tôi tranh thủ kỳ nghỉ hè để đi du học ngắn hạn ở một trường ngôn ngữ tại Canada.\n  A. たんき： nóng tính, nóng nảy (viết 短気, khác chữ)\n  B. たんめい： đoản mệnh, tồn tại ngắn ngủi\n  C. たんき： ngắn hạn, thời gian ngắn; đi với 留学, 間, 契約 ✅\n  D. たんしゅく： rút ngắn (thời gian, khoảng cách)"
+  },
+  {
+    "wordId": "1e43da41-8a25-40b7-9975-de13c0341cf4",
+    "type": "m2",
+    "stem": "彼女は（　　）人で、大きな成果を上げても決して自分の手柄を自慢しない。",
+    "options": [
+      "慎み深い",
+      "欲深い",
+      "罪深い",
+      "情け深い"
+    ],
+    "answer": 1,
+    "explanation": "Cô ấy là người khiêm nhường, dù đạt thành tích lớn cũng không bao giờ khoe công.\n  A. つつしみぶかい： khiêm nhường, kín đáo, biết giữ chừng mực ✅\n  B. よくぶかい： tham lam\n  C. つみぶかい： tội lỗi nặng nề\n  D. なさけぶかい： giàu lòng nhân ái, hay thương người"
+  },
+  {
+    "wordId": "b5247059-c11d-464c-8cc0-15fc323aa8c5",
+    "type": "m2",
+    "stem": "育ち盛りの息子は食欲が（　　）で、いくら作ってもすぐになくなる。",
+    "options": [
+      "盛大",
+      "豊富",
+      "繁盛",
+      "旺盛"
+    ],
+    "answer": 4,
+    "explanation": "Thằng con đang tuổi lớn ăn rất khỏe, nấu bao nhiêu cũng hết ngay.\n  A. せいだい： hoành tráng, long trọng; đi với 式典, 拍手\n  B. ほうふ： phong phú, dồi dào (tài nguyên, kinh nghiệm, chủng loại)\n  C. はんじょう： làm ăn phát đạt, đông khách (cửa hàng)\n  D. おうせい： dồi dào, mạnh mẽ; đi với 食欲, 好奇心, 意欲 ✅"
+  },
+  {
+    "wordId": "23cd0848-5998-4a4a-afa4-d8c303953042",
+    "type": "m2",
+    "stem": "彼女は（　　）性格で、料理のおかわりを勧められても、なかなか受けようとしない。",
+    "options": [
+      "欲深い",
+      "執念深い",
+      "罪深い",
+      "遠慮深い"
+    ],
+    "answer": 4,
+    "explanation": "Cô ấy tính hay ngại, được mời ăn thêm cũng mãi không chịu nhận.\n  A. よくぶかい： tham lam\n  B. しゅうねんぶかい： thù dai, cố chấp\n  C. つみぶかい： tội lỗi nặng nề\n  D. えんりょぶかい： dè dặt, hay khách sáo, ngại làm phiền ✅"
+  },
+  {
+    "wordId": "f7bb20b2-79d9-41f1-a995-d03aaadbc676",
+    "type": "m2",
+    "stem": "瀬戸内地方は気候が（　　）で、一年を通して暮らしやすい。",
+    "options": [
+      "温和",
+      "温厚",
+      "穏健",
+      "柔和"
+    ],
+    "answer": 1,
+    "explanation": "Vùng Setouchi có khí hậu ôn hòa, sống dễ chịu quanh năm.\n  A. おんわ： ôn hòa, dễ chịu; dùng cho khí hậu, tính tình ✅\n  B. おんこう： hiền hậu, đôn hậu; chỉ dùng cho tính cách con người\n  C. おんけん： ôn hòa, không cực đoan; dùng cho chủ trương, đường lối\n  D. にゅうわ： hiền dịu, dịu dàng; dùng cho nét mặt, ánh mắt, tính tình"
+  },
+  {
+    "wordId": "3c59832a-7511-42b8-a3f9-c654a936148b",
+    "type": "m2",
+    "stem": "昇進が決まった部長は朝から（　　）で、鼻歌まで歌っている。",
+    "options": [
+      "神経質",
+      "上機嫌",
+      "不機嫌",
+      "上出来"
+    ],
+    "answer": 2,
+    "explanation": "Trưởng phòng được thăng chức nên từ sáng đã vui như tết, còn ngân nga hát nữa.\n  A. しんけいしつ： nhạy cảm, hay lo chuyện nhỏ\n  B. じょうきげん： tâm trạng vui vẻ, phấn chấn ✅\n  C. ふきげん： khó chịu, cáu kỉnh\n  D. じょうでき： kết quả tốt, làm khá"
+  },
+  {
+    "wordId": "ac361407-befe-46b0-a3f2-548a89c5392e",
+    "type": "m2",
+    "stem": "感情に流されず、（　　）に話し合うことが解決への第一歩だ。",
+    "options": [
+      "必然的",
+      "理性的",
+      "本能的",
+      "衝動的"
+    ],
+    "answer": 2,
+    "explanation": "Bước đầu tiên để giải quyết vấn đề là bàn bạc bằng lý trí, không để cảm xúc chi phối.\n  A. ひつぜんてき： tất yếu, không tránh khỏi\n  B. りせいてき： có lý trí, bình tĩnh dựa vào lý lẽ ✅\n  C. ほんのうてき： theo bản năng\n  D. しょうどうてき： bốc đồng, hành động theo cơn"
+  },
+  {
+    "wordId": "50ed45a7-7478-4d21-94ab-0e0082b75b74",
+    "type": "m2",
+    "stem": "彼の説明は（　　）すぎて、実際に何をすればいいのかわからない。",
+    "options": [
+      "一時的",
+      "抽象的",
+      "献身的",
+      "驚異的"
+    ],
+    "answer": 2,
+    "explanation": "Lời giải thích của anh ấy trừu tượng quá, chẳng biết thực tế phải làm gì.\n  A. いちじてき： tạm thời, nhất thời\n  B. ちゅうしょうてき： trừu tượng, chung chung ✅\n  C. けんしんてき： tận tụy, hết lòng vì người khác\n  D. きょういてき： đáng kinh ngạc (con số, tốc độ)"
+  },
+  {
+    "wordId": "1542093e-286d-4726-9fba-c7936eaffa59",
+    "type": "m3",
+    "stem": "住民の訴えに対する市役所の対応は<u>冷淡だった</u>。",
+    "options": [
+      "そっけなかった",
+      "遅かった",
+      "厳しかった",
+      "大げさだった"
+    ],
+    "answer": 1,
+    "explanation": "Cách tòa thị chính xử lý những kiến nghị của người dân rất lạnh nhạt.\n冷淡だった（れいたんだった） ≒ そっけなかった = lạnh nhạt, thờ ơ, không quan tâm.\n  A. そっけなかった： lạnh nhạt, hờ hững ✅\n  B. おそかった： chậm chạp\n  C. きびしかった： nghiêm khắc, gắt gao\n  D. おおげさだった： làm quá, phóng đại"
+  },
+  {
+    "wordId": "736b0972-1f74-419a-884d-ed7d776ba80d",
+    "type": "m3",
+    "stem": "<u>生半可な</u>知識で口を出すと、かえって混乱を招く。",
+    "options": [
+      "専門的な",
+      "確かな",
+      "豊富な",
+      "中途半端な"
+    ],
+    "answer": 4,
+    "explanation": "Đem chút hiểu biết nửa vời ra góp lời thì ngược lại chỉ gây thêm rối.\n生半可な（なまはんかな） ≒ 中途半端な（ちゅうとはんぱな） = nửa vời, không đến nơi đến chốn.\n  A. せんもんてきな： mang tính chuyên môn\n  B. たしかな： chắc chắn, đáng tin\n  C. ほうふな： phong phú, dồi dào\n  D. ちゅうとはんぱな： nửa vời, dở dang ✅"
+  },
+  {
+    "wordId": "4aad3921-6c2c-4203-8b40-c1481825cf52",
+    "type": "m3",
+    "stem": "わからないことがあれば、<u>気軽に</u>声をかけてください。",
+    "options": [
+      "速やかに",
+      "根気よく",
+      "丁寧に",
+      "遠慮なく"
+    ],
+    "answer": 4,
+    "explanation": "Nếu có gì không hiểu, cứ thoải mái gọi tôi nhé.\n気軽に（きがるに） ≒ 遠慮なく（えんりょなく） = thoải mái, không ngại ngần.\n  A. すみやかに： nhanh chóng, khẩn trương\n  B. こんきよく： kiên trì, bền bỉ\n  C. ていねいに： lịch sự, chu đáo\n  D. えんりょなく： đừng ngại, cứ tự nhiên ✅"
+  },
+  {
+    "wordId": "e8129f43-b7c0-4bf6-8f85-e532cfccd148",
+    "type": "m3",
+    "stem": "若いチームは、格上の相手にも<u>果敢に</u>挑んでいった。",
+    "options": [
+      "慎重に",
+      "黙って",
+      "計画的に",
+      "恐れずに"
+    ],
+    "answer": 4,
+    "explanation": "Đội trẻ đã mạnh dạn lao vào thử thách cả những đối thủ mạnh hơn mình.\n果敢に（かかんに） ≒ 恐れずに（おそれずに） = mạnh dạn, quả cảm, không ngại khó khăn.\n  A. しんちょうに： thận trọng\n  B. だまって： im lặng, lẳng lặng\n  C. けいかくてきに： có kế hoạch\n  D. おそれずに： không sợ hãi ✅"
+  },
+  {
+    "wordId": "df517472-41c0-4561-a711-c0960a89185a",
+    "type": "m3",
+    "stem": "新作映画は、評論家から<u>手厳しい</u>評価を受けた。",
+    "options": [
+      "好意的な",
+      "意外な",
+      "辛辣な",
+      "公平な"
+    ],
+    "answer": 3,
+    "explanation": "Bộ phim mới bị giới phê bình đánh giá gay gắt.\n手厳しい（てきびしい） ≒ 辛辣な（しんらつな） = gay gắt, không nể nang.\n  A. こういてきな： có thiện cảm, thiện ý\n  B. いがいな： bất ngờ, ngoài dự đoán\n  C. しんらつな： cay nghiệt, gay gắt ✅\n  D. こうへいな： công bằng"
+  },
+  {
+    "wordId": "6a3fdd4c-2e42-4d7d-87b1-878a43161939",
+    "type": "m3",
+    "stem": "記者たちは会見で、事故の原因について社長に<u>執拗に</u>質問を繰り返した。",
+    "options": [
+      "しつこく",
+      "遠慮がちに",
+      "手短に",
+      "興奮して"
+    ],
+    "answer": 1,
+    "explanation": "Tại buổi họp báo, các phóng viên dai dẳng hỏi đi hỏi lại giám đốc về nguyên nhân tai nạn.\n執拗に（しつように） ≒ しつこく = dai dẳng, lì lợm, không chịu buông.\n  A. しつこく： dai dẳng, lằng nhằng ✅\n  B. えんりょがちに： rụt rè, e dè\n  C. てみじかに： ngắn gọn\n  D. こうふんして： kích động, hăng máu"
+  },
+  {
+    "wordId": "e7efd25f-8b5d-483a-9bde-cbd34ea68a2b",
+    "type": "m3",
+    "stem": "初めて作ったにしては、このケーキは<u>上出来だ</u>。",
+    "options": [
+      "甘さが足りない",
+      "よくできている",
+      "見た目が地味だ",
+      "手間がかかっている"
+    ],
+    "answer": 2,
+    "explanation": "Với lần đầu tự làm thì chiếc bánh này như vậy là khá lắm rồi.\n上出来だ（じょうできだ） ≒ よくできている = làm tốt, kết quả tốt hơn mong đợi.\n  A. あまさがたりない： chưa đủ ngọt\n  B. よくできている： làm tốt, làm khéo ✅\n  C. みためがじみだ： trông đơn điệu, không bắt mắt\n  D. てまがかかっている： tốn công, làm công phu"
+  },
+  {
+    "wordId": "7446c7b3-2e18-4175-8226-c4bcd35b963b",
+    "type": "m3",
+    "stem": "駅にも近く緑も多い。家族で暮らすには<u>理想的な</u>物件だ。",
+    "options": [
+      "手頃な",
+      "人気の高い",
+      "見慣れない",
+      "申し分のない"
+    ],
+    "answer": 4,
+    "explanation": "Vừa gần ga lại nhiều cây xanh, đây là căn nhà lý tưởng để cả gia đình sinh sống.\n理想的な（りそうてきな） ≒ 申し分のない（もうしぶんのない） = hoàn hảo, không có gì để chê.\n  A. てごろな： (giá) phải chăng, vừa túi tiền\n  B. にんきのたかい： được nhiều người ưa chuộng\n  C. みなれない： lạ mắt, chưa từng thấy\n  D. もうしぶんのない： hoàn hảo, không chê vào đâu được ✅"
+  },
+  {
+    "wordId": "607ab329-d253-4313-8038-2cd29371647c",
+    "type": "m3",
+    "stem": "新人ながら、彼女の仕事ぶりは<u>完璧だ</u>。",
+    "options": [
+      "申し分ない",
+      "物足りない",
+      "危なっかしい",
+      "頼りない"
+    ],
+    "answer": 1,
+    "explanation": "Tuy là người mới nhưng cách làm việc của cô ấy rất hoàn hảo.\n完璧だ（かんぺきだ） ≒ 申し分ない（もうしぶんない） = hoàn hảo, không có khuyết điểm.\n  A. もうしぶんない： không chê vào đâu được ✅\n  B. ものたりない： chưa đủ, thiếu thiếu\n  C. あぶなっかしい： chông chênh, khiến người khác lo\n  D. たよりない： không đáng tin cậy, yếu ớt"
+  },
+  {
+    "wordId": "e41c6c3d-e5ba-4ba2-a77c-4b89764e793d",
+    "type": "m3",
+    "stem": "祖母は九十歳を過ぎた今も<u>達者</u>で、毎朝畑仕事をしている。",
+    "options": [
+      "元気",
+      "頑固",
+      "陽気",
+      "律儀"
+    ],
+    "answer": 1,
+    "explanation": "Bà tôi đã ngoài chín mươi mà vẫn khỏe mạnh, sáng nào cũng ra đồng làm việc.\n達者（たっしゃ） ≒ 元気（げんき） = khỏe mạnh, còn sung sức.\n  A. げんき： khỏe mạnh, sung sức ✅\n  B. がんこ： cứng đầu, bảo thủ\n  C. ようき： vui vẻ, tươi tỉnh\n  D. りちぎ： chu đáo, giữ đúng lễ nghĩa"
+  },
+  {
+    "wordId": "d67b1c2c-2a32-40d5-b7dc-52b80fd136e6",
+    "type": "m3",
+    "stem": "<u>極端な</u>食事制限は、かえって体を壊すもとになる。",
+    "options": [
+      "中途半端な",
+      "度を越した",
+      "自己流の",
+      "長期間の"
+    ],
+    "answer": 2,
+    "explanation": "Ăn kiêng quá mức ngược lại còn là nguyên nhân làm hỏng sức khỏe.\n極端な（きょくたんな） ≒ 度を越した（どをこした） = thái quá, lệch hẳn về một phía.\n  A. ちゅうとはんぱな： nửa vời, dở dang\n  B. どをこした： quá mức, vượt quá giới hạn ✅\n  C. じこりゅうの： theo kiểu tự mình nghĩ ra\n  D. ちょうきかんの： kéo dài thời gian dài"
+  },
+  {
+    "wordId": "8bae540b-27fe-4a17-a917-eba325de29bb",
+    "type": "m3",
+    "stem": "彼は<u>臆病な</u>ところがあって、なかなか新しいことに挑戦しようとしない。",
+    "options": [
+      "怖がりな",
+      "寂しがりな",
+      "欲張りな",
+      "目立ちたがりな"
+    ],
+    "answer": 1,
+    "explanation": "Anh ấy có phần nhút nhát, mãi không chịu thử sức với điều gì mới.\n臆病な（おくびょうな） ≒ 怖がりな（こわがりな） = nhút nhát, hay sợ hãi, trái nghĩa với 勇敢（ゆうかん）.\n  A. こわがりな： nhát, hay sợ ✅\n  B. さびしがりな： hay thấy cô đơn, sợ ở một mình\n  C. よくばりな： tham lam\n  D. めだちたがりな： thích gây chú ý, thích nổi bật"
+  },
+  {
+    "wordId": "8da6dc29-327f-42a9-bc98-6a62b04684b0",
+    "type": "m4",
+    "stem": "気弱",
+    "options": [
+      "このライトは光が<u>気弱</u>で、夜道では心もとない。",
+      "彼は<u>気弱</u>な性格で、頼まれるとどうしても断れない。",
+      "最近は物価が上がり、家計が<u>気弱</u>になっている。",
+      "試合の前には<u>気弱</u>に体を動かして、けがを防いでいる。"
+    ],
+    "answer": 2,
+    "explanation": "きよわ： yếu đuối, nhút nhát, không dám cứng rắn (tính cách con người)\nB. Anh ấy tính nhút nhát, hễ được nhờ là không sao từ chối được.\n(1→弱く đèn này ánh sáng yếu, đi đường đêm thấy không yên tâm; 3→苦しく dạo này vật giá tăng, chi tiêu trong nhà chật vật; 4→軽く trước trận đấu tôi vận động nhẹ để phòng chấn thương)"
+  },
+  {
+    "wordId": "a2c6e495-baa3-4266-aec9-634c2b907a68",
+    "type": "m4",
+    "stem": "邪悪",
+    "options": [
+      "長引く不況の影響で、会社の業績が年々<u>邪悪</u>になった。",
+      "昨夜から体調が<u>邪悪</u>で、今日は仕事を休んだ。",
+      "<u>邪悪</u>な風邪をひいてしまい、一週間も寝込んだ。",
+      "その小説は、人の心にひそむ<u>邪悪</u>な欲望を描いている。"
+    ],
+    "answer": 4,
+    "explanation": "じゃあく： tà ác, độc ác, đầy ác ý trong tâm địa\nD. Cuốn tiểu thuyết ấy khắc họa những ham muốn tà ác ẩn sâu trong lòng người.\n(1→悪化した do suy thoái kéo dài, kết quả kinh doanh của công ty xấu đi; 2→すぐれず từ tối qua người không khỏe nên hôm nay nghỉ làm; 3→たちの悪い bị cảm nặng dai dẳng, nằm liệt cả tuần)"
+  },
+  {
+    "wordId": "253bb163-a7dd-4ec9-89f6-a84dad9da480",
+    "type": "m4",
+    "stem": "非常識",
+    "options": [
+      "彼はコンピューターについては<u>非常識</u>で、メールの送り方も知らない。",
+      "祖父は<u>非常識</u>な病気にかかり、長く入院していた。",
+      "大切な書類をなくしてしまい、<u>非常識</u>な気持ちで一晩を過ごした。",
+      "深夜に大音量で音楽を流すなんて、<u>非常識</u>にもほどがある。"
+    ],
+    "answer": 4,
+    "explanation": "ひじょうしき： thiếu ý thức, trái lẽ thường, bất lịch sự (hành vi, con người)\nD. Nửa đêm mà mở nhạc ầm ĩ thì đúng là thiếu ý thức hết chỗ nói.\n(1→無知 anh ấy mù tịt về máy tính, đến cách gửi email cũng không biết; 2→珍しい ông tôi mắc một căn bệnh hiếm gặp và phải nằm viện lâu; 3→不安 làm mất giấy tờ quan trọng nên tôi trải qua một đêm đầy lo âu)"
+  },
+  {
+    "wordId": "50324e81-569f-4ce6-92b2-e2ed4e871156",
+    "type": "m4",
+    "stem": "広範囲",
+    "options": [
+      "彼は<u>広範囲</u>な性格で、細かいことはあまり気にしない。",
+      "この道路は<u>広範囲</u>なので、大型トラックも楽にすれ違える。",
+      "台風の影響で、県内の<u>広範囲</u>で停電が発生した。",
+      "新製品の売り上げは、当初の予想を<u>広範囲</u>に上回った。"
+    ],
+    "answer": 3,
+    "explanation": "こうはんい： phạm vi rộng, diện rộng (thiệt hại, khu vực, lĩnh vực)\nC. Do ảnh hưởng của bão, mất điện đã xảy ra trên diện rộng trong tỉnh.\n(1→おおらか anh ấy tính phóng khoáng, không mấy để ý chuyện nhỏ; 2→広い con đường này rộng nên xe tải lớn cũng tránh nhau dễ dàng; 4→大幅 doanh số sản phẩm mới vượt xa dự tính ban đầu)"
+  },
+  {
+    "wordId": "2b6a768c-bf5f-4f60-b6a2-11674f297710",
+    "type": "m4",
+    "stem": "保守的",
+    "options": [
+      "警備員が建物の入り口を<u>保守的</u>に見張っている。",
+      "彼は体が<u>保守的</u>で、めったに風邪をひかない。",
+      "この町は<u>保守的</u>な土地柄で、新しい店がなかなか根付かない。",
+      "祖母は<u>保守的</u>な手つきで、生まれたばかりの孫を抱き上げた。"
+    ],
+    "answer": 3,
+    "explanation": "ほしゅてき： bảo thủ, giữ nếp cũ, ngại cái mới (tư tưởng, tập quán, tổ chức)\nC. Thị trấn này có nếp nghĩ bảo thủ, cửa hàng mới khó mà trụ lại được.\n(1→厳重 nhân viên bảo vệ đang canh gác nghiêm ngặt lối vào tòa nhà; 2→丈夫 anh ấy khỏe mạnh, hiếm khi bị cảm; 4→慎重な bà tôi bế đứa cháu mới chào đời lên bằng động tác cẩn thận)"
+  },
+  {
+    "wordId": "de21c8db-1472-4541-b65b-6278c8fb6cae",
+    "type": "m4",
+    "stem": "頑固",
+    "options": [
+      "この金庫は<u>頑固</u>な作りで、ハンマーでたたいても壊れない。",
+      "父は<u>頑固</u>で、一度決めたことは誰が何と言っても曲げない。",
+      "彼の<u>頑固</u>な努力が実り、ついに司法試験に合格した。",
+      "記者会見では<u>頑固</u>な質問が相次ぎ、担当者は何度も答えに詰まった。"
+    ],
+    "answer": 2,
+    "explanation": "がんこ： cố chấp, bướng bỉnh, khư khư giữ ý mình (tính cách); khó dứt (vết bẩn, bệnh)\nB. Bố tôi rất cứng đầu, việc đã quyết thì ai nói gì cũng không thay đổi.\n(1→頑丈 két sắt này làm rất chắc, đập búa cũng không vỡ; 3→地道な nỗ lực bền bỉ của anh ấy được đền đáp, cuối cùng đã đỗ kỳ thi tư pháp; 4→鋭い những câu hỏi sắc bén liên tiếp khiến người phụ trách bí lời)"
+  },
+  {
+    "wordId": "76a2be1f-091e-4748-9fc5-bb76ec8a6e34",
+    "type": "m4",
+    "stem": "怠惰",
+    "options": [
+      "景気の<u>怠惰</u>が続き、失業率が上昇した。",
+      "休日を<u>怠惰</u>に過ごしてしまい、少し後悔している。",
+      "連日の残業で体が<u>怠惰</u>で、朝なかなか起きられない。",
+      "高速道路は事故の影響で、<u>怠惰</u>な流れが続いている。"
+    ],
+    "answer": 2,
+    "explanation": "たいだ： lười biếng, biếng nhác, sống buông thả không chịu làm\nB. Tôi đã sống lười nhác suốt ngày nghỉ nên giờ thấy hơi hối hận.\n(1→低迷 kinh tế trì trệ kéo dài, tỷ lệ thất nghiệp tăng; 3→だるく tăng ca liền mấy ngày nên người uể oải, sáng khó dậy; 4→のろのろとした do tai nạn, xe trên cao tốc vẫn nhích từng chút)"
+  },
+  {
+    "wordId": "e28d5de9-6c4e-422c-8930-f6a039019f84",
+    "type": "m4",
+    "stem": "本格的",
+    "options": [
+      "梅雨が明け、いよいよ<u>本格的</u>な夏がやってきた。",
+      "彼は<u>本格的</u>な性格で、冗談がまったく通じない。",
+      "申込書には<u>本格的</u>な氏名と住所を記入してください。",
+      "彼の言っていることは<u>本格的</u>で、反論の余地がない。"
+    ],
+    "answer": 1,
+    "explanation": "ほんかくてき： thực sự, đúng nghĩa, bài bản (sự bắt đầu, mùa, món ăn, công việc)\nA. Hết mùa mưa, cuối cùng mùa hè thực sự đã đến.\n(2→生真面目 anh ấy tính nghiêm nghị quá mức, chẳng hiểu đùa gì cả; 3→正確な hãy ghi chính xác họ tên và địa chỉ vào đơn; 4→もっとも điều anh ấy nói rất có lý, không còn chỗ để phản bác)"
+  },
+  {
+    "wordId": "c73c2a91-c53a-48eb-86a4-158387fef381",
+    "type": "m4",
+    "stem": "手堅い",
+    "options": [
+      "この肉は<u>手堅く</u>て、なかなか噛み切れない。",
+      "彼は無理な投資はせず、<u>手堅い</u>経営で会社を成長させてきた。",
+      "冬の朝は<u>手堅い</u>寒さで、なかなか布団から出られない。",
+      "初対面の相手にあまりに<u>手堅く</u>挨拶されて、少し戸惑ってしまった。"
+    ],
+    "answer": 2,
+    "explanation": "てがたい： chắc chắn, vững vàng, ít rủi ro (cách làm ăn, kinh doanh, lối chơi)\nB. Anh ấy không đầu tư liều lĩnh mà phát triển công ty bằng lối kinh doanh chắc chắn.\n(1→硬く miếng thịt này dai, mãi không cắn đứt được; 3→厳しい sáng mùa đông lạnh buốt, mãi không ra khỏi chăn được; 4→堅苦しく bị người mới gặp chào hỏi quá cứng nhắc nên tôi hơi lúng túng)"
+  },
+  {
+    "wordId": "829b38d5-e578-4db1-86fd-8cbd40ce9fd2",
+    "type": "m4",
+    "stem": "手早い",
+    "options": [
+      "この電車は<u>手早い</u>ので、都心まで三十分で着く。",
+      "春になると、日の出の時刻がだんだん<u>手早く</u>なる。",
+      "新しく入った彼は勘が<u>手早く</u>、何でもすぐに覚える。",
+      "彼女は<u>手早く</u>野菜を刻み、あっという間に夕食を作った。"
+    ],
+    "answer": 4,
+    "explanation": "てばやい： nhanh tay, làm nhanh gọn (việc tay chân, thao tác)\nD. Cô ấy thái rau thoăn thoắt, loáng cái đã nấu xong bữa tối.\n(1→速い tàu này chạy nhanh nên chỉ ba mươi phút là tới trung tâm thành phố; 2→早く sang xuân, mặt trời mọc ngày càng sớm; 3→鋭く cậu nhân viên mới rất nhạy bén, cái gì cũng học được ngay)"
+  },
+  {
+    "wordId": "b8f924f7-a127-459c-96e1-ff9f2f0f0307",
+    "type": "m4",
+    "stem": "神経質",
+    "options": [
+      "その外科医は<u>神経質</u>な手術を何度も成功させてきた。",
+      "彼は<u>神経質</u>で、机の上の物が少しずれていても落ち着かない。",
+      "この辺りは埋め立て地なので、地盤が<u>神経質</u>だ。",
+      "この地方は<u>神経質</u>な気候で、一日のうちに天気がころころ変わる。"
+    ],
+    "answer": 2,
+    "explanation": "しんけいしつ： nhạy cảm, hay lo lắng, để ý chuyện nhỏ nhặt (tính cách con người)\nB. Anh ấy rất hay để ý tiểu tiết, đồ trên bàn chỉ hơi xê dịch thôi cũng thấy bứt rứt.\n(1→難度の高い vị bác sĩ phẫu thuật đó đã nhiều lần thành công với những ca mổ khó; 3→軟弱 khu này là đất lấn biển nên nền đất yếu; 4→変わりやすい vùng này khí hậu thất thường, trong một ngày thời tiết thay đổi xoành xoạch)"
+  },
+  {
+    "wordId": "f655a5f6-dd2d-4eb1-b48b-3424485fd900",
+    "type": "m4",
+    "stem": "幸運",
+    "options": [
+      "彼は<u>幸運</u>な性格で、初対面の人ともすぐに打ち解ける。",
+      "車が大破する事故だったが、<u>幸運</u>にも運転手は軽いけがで済んだ。",
+      "合格の知らせを聞いて、母は<u>幸運</u>の涙を流した。",
+      "今年は天候に恵まれ、米が<u>幸運</u>だった。"
+    ],
+    "answer": 2,
+    "explanation": "こううん： may mắn, vận may (gặp điều tốt nhờ vận)\nB. Vụ tai nạn khiến xe hư hỏng nặng, nhưng may mắn là tài xế chỉ bị thương nhẹ.\n(1→社交的な anh ấy tính cởi mở, gặp người lạ cũng nhanh chóng thân thiết; 3→喜び nghe tin đỗ, mẹ rơi nước mắt vui mừng; 4→豊作 năm nay thời tiết thuận lợi, lúa được mùa)"
+  }
+]

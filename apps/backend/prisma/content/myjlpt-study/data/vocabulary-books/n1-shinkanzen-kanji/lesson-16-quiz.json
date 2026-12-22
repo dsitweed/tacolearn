@@ -1,0 +1,470 @@
+[
+  {
+    "wordId": "49fd8a7b-36ec-4a31-a8de-6df064210dfa",
+    "type": "m1",
+    "stem": "警察は犯人の逃走を<u>阻止</u>した。",
+    "options": [
+      "そし",
+      "そち",
+      "そうじ",
+      "そしき"
+    ],
+    "answer": 1,
+    "explanation": "Ngăn cản\nCảnh sát đã ngăn chặn việc tên tội phạm bỏ trốn."
+  },
+  {
+    "wordId": "71ec060d-c63b-4895-9a1f-efd111d27fb5",
+    "type": "m1",
+    "stem": "監督は選手たちを<u>激励</u>して試合に送り出した。",
+    "options": [
+      "げきじょう",
+      "げきぞう",
+      "げきれい",
+      "げきれつ"
+    ],
+    "answer": 3,
+    "explanation": "Khích lệ, động viên, cổ vũ\nHuấn luyện viên đã động viên các cầu thủ rồi đưa họ ra sân."
+  },
+  {
+    "wordId": "433557dc-2c2f-44de-9bdf-5077dc58a6c9",
+    "type": "m1",
+    "stem": "参加者全員に記念品を<u>進呈</u>します。",
+    "options": [
+      "しんせい",
+      "しんじょう",
+      "しんてん",
+      "しんてい"
+    ],
+    "answer": 4,
+    "explanation": "Tặng\nChúng tôi xin tặng quà lưu niệm cho toàn bộ người tham gia."
+  },
+  {
+    "wordId": "c961e90b-73b8-4936-9367-6688e4bd8df3",
+    "type": "m1",
+    "stem": "彼女は結婚式で見事な歌を<u>披露</u>した。",
+    "options": [
+      "びよう",
+      "ひろば",
+      "ひろう",
+      "ひりょう"
+    ],
+    "answer": 3,
+    "explanation": "Công bố, ra mắt; trình diễn\nCô ấy đã trình diễn một bài hát tuyệt vời tại đám cưới."
+  },
+  {
+    "wordId": "c8adf4eb-a298-4be3-a898-050052d0a21e",
+    "type": "m1",
+    "stem": "水道管が<u>破裂</u>して道路が水浸しになった。",
+    "options": [
+      "はさん",
+      "はんれい",
+      "はけん",
+      "はれつ"
+    ],
+    "answer": 4,
+    "explanation": "Nổ tung, vỡ toác; đổ vỡ (đàm phán)\nỐng nước vỡ toác khiến đường ngập nước."
+  },
+  {
+    "wordId": "ba145649-aa0f-4960-9121-5db71b74c106",
+    "type": "m1",
+    "stem": "カレーには様々な<u>香辛料</u>が使われている。",
+    "options": [
+      "こうりょう",
+      "こうしんりょう",
+      "こうつうりょう",
+      "こうしんきょく"
+    ],
+    "answer": 2,
+    "explanation": "Gia vị, hương liệu, chất tạo mùi\nMón cà ri dùng nhiều loại gia vị khác nhau."
+  },
+  {
+    "wordId": "47eea1f4-2178-4420-8fed-cd4cc3ff9e3a",
+    "type": "m1",
+    "stem": "親の<u>束縛</u>から逃れて自由に暮らしたい。",
+    "options": [
+      "そくばく",
+      "そくしん",
+      "そくばい",
+      "そくざ"
+    ],
+    "answer": 1,
+    "explanation": "Kiềm chế, hạn chế, trói buộc\nTôi muốn thoát khỏi sự trói buộc của cha mẹ để sống tự do."
+  },
+  {
+    "wordId": "fe98e189-3e9f-48a0-8182-dbb937db43c9",
+    "type": "m1",
+    "stem": "彼は不満を<u>露骨</u>に態度に表した。",
+    "options": [
+      "ろうか",
+      "ろこつ",
+      "ろくおん",
+      "ろんそう"
+    ],
+    "answer": 2,
+    "explanation": "Lộ liễu\nAnh ấy bộc lộ sự bất mãn một cách lộ liễu qua thái độ."
+  },
+  {
+    "wordId": "8288cbfc-f458-4419-8f21-1f08900ccddf",
+    "type": "m1",
+    "stem": "退職後は地域の<u>奉仕</u>活動に参加している。",
+    "options": [
+      "ぼうし",
+      "ほうこく",
+      "ほうしん",
+      "ほうし"
+    ],
+    "answer": 4,
+    "explanation": "Phụng sự\nSau khi nghỉ hưu, tôi tham gia hoạt động phụng sự cộng đồng."
+  },
+  {
+    "wordId": "3720c968-7ec3-4e5a-a547-1ad290af93f9",
+    "type": "m1",
+    "stem": "国民は平和の恩恵を<u>享受</u>している。",
+    "options": [
+      "きょうしゅ",
+      "きょうじ",
+      "きょうこう",
+      "きょうじゅ"
+    ],
+    "answer": 4,
+    "explanation": "Hưởng thụ\nNgười dân đang hưởng thụ những lợi ích của hòa bình."
+  },
+  {
+    "wordId": "81af4a43-cdb9-4ac3-ba89-858548939027",
+    "type": "m1",
+    "stem": "新しい市場を<u>開拓</u>するのが私の仕事だ。",
+    "options": [
+      "かいたい",
+      "かいたく",
+      "かいてい",
+      "かいせき"
+    ],
+    "answer": 2,
+    "explanation": "Khai phá\nCông việc của tôi là khai phá thị trường mới."
+  },
+  {
+    "wordId": "0fac1719-b71a-4f91-b216-cd6de635da69",
+    "type": "m1",
+    "stem": "お湯が<u>沸騰</u>したら火を止めてください。",
+    "options": [
+      "ふっとう",
+      "ふっこう",
+      "ふとう",
+      "ふっかつ"
+    ],
+    "answer": 1,
+    "explanation": "Sôi\nKhi nước sôi thì hãy tắt bếp."
+  },
+  {
+    "wordId": "7f6cd1f1-9a13-4787-8a2e-c91adcae05d3",
+    "type": "m1",
+    "stem": "和風と洋風を<u>折衷</u>した建物が人気だ。",
+    "options": [
+      "せっしょく",
+      "せっしょう",
+      "せっちゅう",
+      "せっちゃく"
+    ],
+    "answer": 3,
+    "explanation": "Dung hòa, chiết trung\nTòa nhà dung hòa kiểu Nhật và kiểu Tây rất được ưa chuộng."
+  },
+  {
+    "wordId": "253e09da-583c-4014-8c64-9cf0912d1e65",
+    "type": "m1",
+    "stem": "子どもたちは洞窟の<u>探検</u>に出かけた。",
+    "options": [
+      "たんけん",
+      "たんてい",
+      "たんき",
+      "たんしん"
+    ],
+    "answer": 1,
+    "explanation": "Thám hiểm\nBọn trẻ đi thám hiểm hang động."
+  },
+  {
+    "wordId": "5b84c7be-5c42-44a7-b4c2-ace3eabc7990",
+    "type": "m1",
+    "stem": "調査業務を外部の会社に<u>委託</u>する。",
+    "options": [
+      "いたい",
+      "いだい",
+      "いたく",
+      "いたん"
+    ],
+    "answer": 3,
+    "explanation": "Ủy thác\nGiao phó công việc điều tra cho công ty bên ngoài."
+  },
+  {
+    "wordId": "750f8798-f7c2-437f-a6b6-323b2083c94c",
+    "type": "m1",
+    "stem": "記者は政治家の不正を<u>暴露</u>した。",
+    "options": [
+      "ばくだん",
+      "ばくふ",
+      "ばくはつ",
+      "ばくろ"
+    ],
+    "answer": 4,
+    "explanation": "Phơi bày, vạch trần\nPhóng viên đã vạch trần hành vi gian lận của chính trị gia."
+  },
+  {
+    "wordId": "56e8e937-ee2a-4fb9-ac51-8039b7ac2e0e",
+    "type": "m1",
+    "stem": "夏は食べ物が<u>腐敗</u>しやすいので注意が必要だ。",
+    "options": [
+      "ふばい",
+      "ふへい",
+      "ふかい",
+      "ふはい"
+    ],
+    "answer": 4,
+    "explanation": "Thối rữa, hư hỏng; mục nát, tha hóa\nMùa hè đồ ăn dễ bị thối rữa nên cần chú ý."
+  },
+  {
+    "wordId": "257c66ec-5a9f-4555-a625-cfbdd67d469b",
+    "type": "m1",
+    "stem": "酔った友人を朝まで<u>介抱</u>した。",
+    "options": [
+      "かいぼう",
+      "かいほう",
+      "かいごう",
+      "かいこう"
+    ],
+    "answer": 2,
+    "explanation": "Chăm sóc, săn sóc (người ốm, người say)\nTôi đã chăm sóc người bạn say rượu đến sáng."
+  },
+  {
+    "wordId": "846d94fc-efad-49f2-974f-7a9360cc7f0b",
+    "type": "m1",
+    "stem": "借りていた土地を持ち主に<u>返還</u>した。",
+    "options": [
+      "へいかん",
+      "へんかく",
+      "へんかん",
+      "へんさい"
+    ],
+    "answer": 3,
+    "explanation": "Trả lại, hoàn trả\nTôi đã trả lại mảnh đất đã thuê cho chủ sở hữu."
+  },
+  {
+    "wordId": "acb90783-0a42-44ad-b71c-e798ccf7cac4",
+    "type": "m1",
+    "stem": "煙を吸い込んで<u>窒息</u>しそうになった。",
+    "options": [
+      "ちっそ",
+      "ちっそく",
+      "ちしき",
+      "ちそく"
+    ],
+    "answer": 2,
+    "explanation": "Ngạt thở\nTôi hít phải khói và suýt bị ngạt thở."
+  },
+  {
+    "wordId": "306c2fa8-aa9b-47dc-b19f-4c384dd33f1a",
+    "type": "m1",
+    "stem": "薬の<u>濫用</u>は健康に深刻な害を及ぼす。",
+    "options": [
+      "らんぼう",
+      "らんよう",
+      "らんぞう",
+      "らんざつ"
+    ],
+    "answer": 2,
+    "explanation": "Lạm dụng, sử dụng bừa bãi\nLạm dụng thuốc gây hại nghiêm trọng đến sức khỏe."
+  },
+  {
+    "wordId": "2b635507-1b1b-4720-a59d-dc1356c01a95",
+    "type": "m1",
+    "stem": "物価の上昇を<u>抑制</u>する政策が必要だ。",
+    "options": [
+      "よくせい",
+      "よくじつ",
+      "よくぼう",
+      "よくしつ"
+    ],
+    "answer": 1,
+    "explanation": "Kiềm chế, ức chế\nCần có chính sách kiềm chế đà tăng của giá cả."
+  },
+  {
+    "wordId": "d10452db-8440-48f7-88f0-c41ebbbdf4d4",
+    "type": "m1",
+    "stem": "材料を<u>吟味</u>してから料理を作る店だ。",
+    "options": [
+      "ぎんみ",
+      "しんみ",
+      "きんむ",
+      "ぎんまく"
+    ],
+    "answer": 1,
+    "explanation": "Kiểm tra kỹ\nĐây là quán chỉ nấu ăn sau khi kiểm tra kỹ nguyên liệu."
+  },
+  {
+    "wordId": "1cfdb24a-ad17-4868-a4e4-0eab197d4f44",
+    "type": "m1",
+    "stem": "党は二つのグループに<u>分裂</u>してしまった。",
+    "options": [
+      "ぶんれつ",
+      "ぶんるい",
+      "ぶんかつ",
+      "ぶんしょう"
+    ],
+    "answer": 1,
+    "explanation": "Rạn nứt, phân liệt\nĐảng đã rạn nứt thành hai nhóm."
+  },
+  {
+    "wordId": "3e2b69e5-ec49-4016-bde7-d769e49a4e25",
+    "type": "m1",
+    "stem": "政府は輸入規制を<u>緩和</u>する方針を発表した。",
+    "options": [
+      "かんわ",
+      "かんか",
+      "かんろ",
+      "かんよ"
+    ],
+    "answer": 1,
+    "explanation": "Nới lỏng, làm dịu, giảm nhẹ\nChính phủ công bố chủ trương nới lỏng quy định nhập khẩu."
+  },
+  {
+    "wordId": "922f6b02-06ee-483b-93bb-6c5f7c1ca68b",
+    "type": "m1",
+    "stem": "突然の知らせに皆が<u>動揺</u>した。",
+    "options": [
+      "どうこう",
+      "どうりょう",
+      "どうよう",
+      "どうとく"
+    ],
+    "answer": 3,
+    "explanation": "Dao động, mất bình tĩnh\nMọi người đều mất bình tĩnh trước tin đột ngột."
+  },
+  {
+    "wordId": "a621fe38-7ed5-4eec-9282-c7d060cf2b4e",
+    "type": "m1",
+    "stem": "工事の騒音で授業が<u>妨害</u>された。",
+    "options": [
+      "ぼうえい",
+      "ぼうがい",
+      "ほうかい",
+      "ぼうかん"
+    ],
+    "answer": 2,
+    "explanation": "Phương hại, cản trở\nTiếng ồn của công trình đã cản trở giờ học."
+  },
+  {
+    "wordId": "4cb0a43a-ac02-4013-a234-a96155738e3e",
+    "type": "m1",
+    "stem": "港町は貿易によって<u>繁栄</u>した。",
+    "options": [
+      "はんのう",
+      "はんえい",
+      "はんせい",
+      "はんかん"
+    ],
+    "answer": 2,
+    "explanation": "Phồn vinh\nThị trấn cảng đã phồn vinh nhờ thương mại."
+  },
+  {
+    "wordId": "a90cb0eb-f99b-43ac-99a2-eb3fa0f9139b",
+    "type": "m1",
+    "stem": "もう少しの<u>辛抱</u>だから頑張ろう。",
+    "options": [
+      "しんぼく",
+      "しんぽう",
+      "しんぼう",
+      "しんぞう"
+    ],
+    "answer": 3,
+    "explanation": "Gắng chịu\nChỉ cần gắng chịu thêm chút nữa thôi nên cố lên."
+  },
+  {
+    "wordId": "01d2897f-efa7-4c7b-8f7f-b988b61c0bf9",
+    "type": "m1",
+    "stem": "この地域の産業は年々<u>衰退</u>している。",
+    "options": [
+      "すいてい",
+      "すいじゃく",
+      "すいたい",
+      "すいせん"
+    ],
+    "answer": 3,
+    "explanation": "Suy thoái\nNgành công nghiệp của khu vực này suy thoái dần theo từng năm."
+  },
+  {
+    "wordId": "4b6059b2-0d34-4e2f-9422-c7f148b0c3da",
+    "type": "m1",
+    "stem": "独裁政権は国民の自由を<u>抑圧</u>した。",
+    "options": [
+      "よくぼう",
+      "よくじつ",
+      "よくあさ",
+      "よくあつ"
+    ],
+    "answer": 4,
+    "explanation": "Áp bức, đàn áp\nChính quyền độc tài đã áp bức quyền tự do của người dân."
+  },
+  {
+    "wordId": "72a580e7-6b58-4702-8ce3-a0d3e8259681",
+    "type": "m1",
+    "stem": "言葉の<u>変遷</u>を歴史的に研究する。",
+    "options": [
+      "へんかん",
+      "へんしん",
+      "へんせい",
+      "へんせん"
+    ],
+    "answer": 4,
+    "explanation": "Sự biến đổi\nNghiên cứu sự biến đổi của từ ngữ theo lịch sử."
+  },
+  {
+    "wordId": "9cffb951-05ca-44a4-909c-25b602865b59",
+    "type": "m1",
+    "stem": "他社の製品を<u>模倣</u>した商品が出回っている。",
+    "options": [
+      "もほう",
+      "もはん",
+      "もけい",
+      "もぞう"
+    ],
+    "answer": 1,
+    "explanation": "Bắt chước\nCác sản phẩm bắt chước hàng của công ty khác đang lưu hành."
+  },
+  {
+    "wordId": "7a19e5f4-16ec-4d58-876b-a50094076680",
+    "type": "m1",
+    "stem": "企業は利益の一部を社会に<u>還元</u>すべきだ。",
+    "options": [
+      "かんけん",
+      "かんげん",
+      "かんげき",
+      "かんけい"
+    ],
+    "answer": 2,
+    "explanation": "Hoàn lại, trả lại (lợi ích cho xã hội, khách hàng); khử (hóa học)\nDoanh nghiệp nên hoàn lại một phần lợi nhuận cho xã hội."
+  },
+  {
+    "wordId": "d15e664d-95d8-493c-914c-f75da82b484b",
+    "type": "m1",
+    "stem": "上司に相談したところ、すぐに<u>承諾</u>してくれた。",
+    "options": [
+      "しょうち",
+      "しょうたい",
+      "しょうだん",
+      "しょうだく"
+    ],
+    "answer": 4,
+    "explanation": "Đồng ý\nKhi trao đổi với cấp trên thì được đồng ý ngay."
+  },
+  {
+    "wordId": "bfa26470-aa80-4f9f-8b01-2594f105c133",
+    "type": "m1",
+    "stem": "彼は来月から大阪支社に<u>赴任</u>する予定だ。",
+    "options": [
+      "ふじん",
+      "ふあん",
+      "ふにん",
+      "ふにあい"
+    ],
+    "answer": 3,
+    "explanation": "Đi nhậm chức (đến nơi làm việc mới)\nAnh ấy dự định đi nhậm chức tại chi nhánh Osaka từ tháng sau."
+  }
+]

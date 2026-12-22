@@ -1,0 +1,730 @@
+[
+  {
+    "wordId": "6132b5b6-3a29-41e7-a279-33cb5b9faf70",
+    "type": "m1",
+    "stem": "道路の<u>溝</u>に車の車輪が落ちて、動けなくなった。",
+    "options": [
+      "みそ",
+      "みつ",
+      "みぞ",
+      "みず"
+    ],
+    "answer": 3,
+    "explanation": "Rãnh, mương; khoảng cách, sự rạn nứt (quan hệ)\nBánh xe rơi xuống rãnh bên đường nên xe không nhúc nhích được."
+  },
+  {
+    "wordId": "c1d886ed-451f-4b33-aa07-4b408e023965",
+    "type": "m1",
+    "stem": "この店では、毎朝作る味噌<u>汁</u>が人気だ。",
+    "options": [
+      "しる",
+      "しな",
+      "しり",
+      "しろ"
+    ],
+    "answer": 1,
+    "explanation": "Nước hoa quả ép, súp, canh\nỞ quán này, món canh miso nấu mỗi sáng rất được ưa chuộng."
+  },
+  {
+    "wordId": "87efad22-72e7-4f29-8ac5-b85108f0d86b",
+    "type": "m1",
+    "stem": "山奥には、高さ五十メートルの<u>滝</u>がある。",
+    "options": [
+      "たけ",
+      "たき",
+      "たこ",
+      "たな"
+    ],
+    "answer": 2,
+    "explanation": "Thác nước\nTrong núi sâu có một thác nước cao năm mươi mét."
+  },
+  {
+    "wordId": "b2833529-c45b-4ddf-b35f-985802cf2921",
+    "type": "m1",
+    "stem": "氷の<u>塊</u>を砕いて、飲み物に入れた。",
+    "options": [
+      "かたつむり",
+      "かたまり",
+      "かたみ",
+      "かたすみ"
+    ],
+    "answer": 2,
+    "explanation": "Cục, tảng, miếng (đá)\nTôi đập cục đá ra rồi cho vào đồ uống."
+  },
+  {
+    "wordId": "ccf4fb50-b704-4734-a917-92ce33421c48",
+    "type": "m1",
+    "stem": "非常口の<u>扉</u>は、いつも開けられるようにしておかなければならない。",
+    "options": [
+      "とかげ",
+      "とくい",
+      "とびうお",
+      "とびら"
+    ],
+    "answer": 4,
+    "explanation": "Cánh cửa\nCánh cửa thoát hiểm phải luôn được để ở trạng thái mở được."
+  },
+  {
+    "wordId": "e11e1e13-631e-4ee0-8852-79362b4d37a7",
+    "type": "m1",
+    "stem": "<u>潮</u>が引くと、岩の間に小さな魚が取り残されていた。",
+    "options": [
+      "しお",
+      "しろ",
+      "しか",
+      "しわ"
+    ],
+    "answer": 1,
+    "explanation": "Thuỷ triều, dòng nước\nKhi thủy triều rút, có những con cá nhỏ bị mắc lại giữa các tảng đá."
+  },
+  {
+    "wordId": "65108263-7d8a-4466-9db8-077b31ac3644",
+    "type": "m1",
+    "stem": "この映画は<u>筋</u>が複雑で、一度見ただけでは理解しにくい。",
+    "options": [
+      "すじ",
+      "すし",
+      "すず",
+      "すみ"
+    ],
+    "answer": 1,
+    "explanation": "Gân, cốt truyện\nBộ phim này cốt truyện phức tạp nên xem một lần khó mà hiểu."
+  },
+  {
+    "wordId": "83f03533-edf3-493b-ac15-1ca3cb2fcbd4",
+    "type": "m1",
+    "stem": "庭の<u>梅</u>が咲いて、春の訪れを感じる。",
+    "options": [
+      "うま",
+      "うみ",
+      "うで",
+      "うめ"
+    ],
+    "answer": 4,
+    "explanation": "Cây mơ (ume), hoa mơ\nHoa mơ trong vườn nở, tôi cảm nhận mùa xuân đang đến."
+  },
+  {
+    "wordId": "598febe9-72d4-49bc-87c5-f6c8bd1891d4",
+    "type": "m1",
+    "stem": "祖母は毎年、自分で<u>豆</u>を煮て、おせち料理を作る。",
+    "options": [
+      "まど",
+      "まゆ",
+      "まと",
+      "まめ"
+    ],
+    "answer": 4,
+    "explanation": "Đậu, đỗ\nHằng năm bà tôi tự nấu đậu để làm món osechi."
+  },
+  {
+    "wordId": "62abee95-592c-49a5-9d5e-889dbf8ee44d",
+    "type": "m1",
+    "stem": "靴下に<u>穴</u>があいていることに、出かけてから気づいた。",
+    "options": [
+      "あね",
+      "あに",
+      "あま",
+      "あな"
+    ],
+    "answer": 4,
+    "explanation": "Hố, lỗ, lỗ thủng\nRa khỏi nhà rồi tôi mới nhận ra tất bị thủng lỗ."
+  },
+  {
+    "wordId": "9b362d29-9291-48a0-b1f4-97b694706053",
+    "type": "m1",
+    "stem": "遠くで<u>雷</u>が鳴っているので、ゴルフを中止した。",
+    "options": [
+      "かみそり",
+      "かみさま",
+      "かみだな",
+      "かみなり"
+    ],
+    "answer": 4,
+    "explanation": "Sấm, sét\nVì có sấm ở xa nên chúng tôi hủy buổi chơi golf."
+  },
+  {
+    "wordId": "b858572f-db51-484e-a828-f41c7af34714",
+    "type": "m1",
+    "stem": "夏休みには、家族で<u>浜辺</u>を散歩するのが楽しみだ。",
+    "options": [
+      "はなび",
+      "はなみ",
+      "はまべ",
+      "はまち"
+    ],
+    "answer": 3,
+    "explanation": "Bãi biển, bờ biển\nKỳ nghỉ hè, tôi mong chờ được cả nhà đi dạo trên bãi biển."
+  },
+  {
+    "wordId": "245c35aa-bb25-45af-ac94-63da37022bee",
+    "type": "m1",
+    "stem": "花瓶に入れる前に、花の<u>茎</u>を少し切った。",
+    "options": [
+      "くち",
+      "くま",
+      "くき",
+      "くじ"
+    ],
+    "answer": 3,
+    "explanation": "Cọng, cuống\nTrước khi cắm vào bình, tôi cắt bớt một chút cuống hoa."
+  },
+  {
+    "wordId": "def19f1f-d24d-4614-a7d6-9b37009236cd",
+    "type": "m1",
+    "stem": "車は曲がりくねった<u>峠</u>道をゆっくり登っていった。",
+    "options": [
+      "とうふ",
+      "とうじ",
+      "とうげ",
+      "とうき"
+    ],
+    "answer": 3,
+    "explanation": "Đèo\nChiếc xe chậm rãi leo lên con đường đèo ngoằn ngoèo."
+  },
+  {
+    "wordId": "7514c91a-7bd0-4a22-b798-4bf46ac1dd93",
+    "type": "m1",
+    "stem": "ビールを注ぐときは、<u>泡</u>の量にも気を配る。",
+    "options": [
+      "あめ",
+      "あわ",
+      "あな",
+      "あせ"
+    ],
+    "answer": 2,
+    "explanation": "Bong bóng, bọt\nKhi rót bia, tôi cũng chú ý đến lượng bọt."
+  },
+  {
+    "wordId": "40bb9de0-7b0e-4ba3-8d8b-e67e794d477a",
+    "type": "m1",
+    "stem": "この<u>街</u>は、古い建物と新しい店が混在していて面白い。",
+    "options": [
+      "まど",
+      "まち",
+      "まな",
+      "まく"
+    ],
+    "answer": 2,
+    "explanation": "Phố\nKhu phố này có nhà cũ lẫn cửa hàng mới nên rất thú vị."
+  },
+  {
+    "wordId": "67022b43-e8dd-4c6d-8fdc-dfbc7a573a7d",
+    "type": "m1",
+    "stem": "暗い空に<u>稲光</u>が走り、数秒後に大きな音が響いた。",
+    "options": [
+      "いなびかり",
+      "いなずま",
+      "いなさく",
+      "いなほ"
+    ],
+    "answer": 1,
+    "explanation": "Chớp\nChớp lóe lên trên bầu trời tối, vài giây sau một tiếng nổ lớn vang lên."
+  },
+  {
+    "wordId": "80b28404-306e-4324-bb07-936c59bb3b87",
+    "type": "m1",
+    "stem": "町を見下ろす<u>丘</u>の上に、小さな教会が建っている。",
+    "options": [
+      "おか",
+      "おく",
+      "おけ",
+      "おの"
+    ],
+    "answer": 1,
+    "explanation": "Đồi, quả đồi\nTrên ngọn đồi nhìn xuống thị trấn có một nhà thờ nhỏ."
+  },
+  {
+    "wordId": "c8f16f8f-cec1-4135-b03a-017f903e96ae",
+    "type": "m1",
+    "stem": "公園の<u>芝</u>の上で、子どもたちが走り回っている。",
+    "options": [
+      "しま",
+      "しか",
+      "しわ",
+      "しば"
+    ],
+    "answer": 4,
+    "explanation": "Cỏ, cây cỏ thấp sát đất\nTrẻ con chạy nhảy trên bãi cỏ của công viên."
+  },
+  {
+    "wordId": "365221e5-fac6-4e5f-bf13-833e54d7f90d",
+    "type": "m1",
+    "stem": "川の流れが速く、あちこちに<u>渦</u>ができていた。",
+    "options": [
+      "うそ",
+      "うみ",
+      "うず",
+      "うた"
+    ],
+    "answer": 3,
+    "explanation": "Xoáy nước, vòng xoáy\nDòng sông chảy xiết nên nhiều chỗ có xoáy nước."
+  },
+  {
+    "wordId": "cbaa4227-a3a3-410e-9256-f744209079c2",
+    "type": "m1",
+    "stem": "きゅうりを<u>酢</u>で和えると、さっぱりして食べやすい。",
+    "options": [
+      "し",
+      "せ",
+      "て",
+      "す"
+    ],
+    "answer": 4,
+    "explanation": "Giấm\nTrộn dưa chuột với giấm thì thanh mát, dễ ăn."
+  },
+  {
+    "wordId": "a39720cf-940d-4788-8040-975eb56071bd",
+    "type": "m1",
+    "stem": "今年は<u>桃</u>が豊作で、市場にたくさん並んでいる。",
+    "options": [
+      "もち",
+      "もり",
+      "もも",
+      "もみ"
+    ],
+    "answer": 3,
+    "explanation": "Quả đào, hoa đào\nNăm nay đào được mùa nên bày bán đầy ở chợ."
+  },
+  {
+    "wordId": "34e29b8f-b4d9-4d60-8859-11577f2087cd",
+    "type": "m1",
+    "stem": "この農場では、約千頭の<u>豚</u>を飼っている。",
+    "options": [
+      "ぶた",
+      "ふた",
+      "ぶな",
+      "ぶり"
+    ],
+    "answer": 1,
+    "explanation": "Con lợn\nNông trại này nuôi khoảng một nghìn con lợn."
+  },
+  {
+    "wordId": "363958ef-bd14-401e-854a-8d7beb069139",
+    "type": "m1",
+    "stem": "この地域では、<u>杉</u>の花粉に悩まされる人が多い。",
+    "options": [
+      "すぎ",
+      "すな",
+      "すし",
+      "すき"
+    ],
+    "answer": 1,
+    "explanation": "Cây tuyết tùng\nỞ vùng này nhiều người khổ sở vì phấn hoa cây tuyết tùng."
+  },
+  {
+    "wordId": "3a923cf4-307f-49b9-bb64-572f91452142",
+    "type": "m1",
+    "stem": "台風で、大きな木の<u>幹</u>が途中から折れてしまった。",
+    "options": [
+      "みせ",
+      "みち",
+      "みき",
+      "みぎ"
+    ],
+    "answer": 3,
+    "explanation": "Thân cây\nDo bão, thân cây lớn bị gãy ngang giữa chừng."
+  },
+  {
+    "wordId": "0fbaa799-5889-4e0a-8228-ea0afc8fa1f2",
+    "type": "m1",
+    "stem": "赤ちゃんは、お母さんの<u>乳</u>を飲んで元気に育つ。",
+    "options": [
+      "ちえ",
+      "ちち",
+      "ちず",
+      "ちか"
+    ],
+    "answer": 2,
+    "explanation": "Sữa\nEm bé bú sữa mẹ và lớn lên khỏe mạnh."
+  },
+  {
+    "wordId": "f8eea856-8ce2-4127-a4f2-7e183b7e02f1",
+    "type": "m1",
+    "stem": "朝、<u>鶏</u>の鳴き声で目が覚めた。",
+    "options": [
+      "にんじん",
+      "にわとり",
+      "にわか",
+      "にわいじり"
+    ],
+    "answer": 2,
+    "explanation": "Con gà\nSáng ra, tôi tỉnh dậy vì tiếng gà gáy."
+  },
+  {
+    "wordId": "71924eb3-aa4f-4b52-ae3a-cc026529542f",
+    "type": "m1",
+    "stem": "春になると、木々の枝に新しい<u>芽</u>が出てくる。",
+    "options": [
+      "め",
+      "は",
+      "ね",
+      "き"
+    ],
+    "answer": 1,
+    "explanation": "Mầm, búp\nKhi xuân đến, những cành cây nhú lên mầm non."
+  },
+  {
+    "wordId": "a89398ed-6a3b-401c-bff5-e02388511dfd",
+    "type": "m1",
+    "stem": "春になったら、庭に野菜の<u>苗</u>を植える予定だ。",
+    "options": [
+      "なみ",
+      "なえ",
+      "なべ",
+      "なつ"
+    ],
+    "answer": 2,
+    "explanation": "Cây con\nSang xuân, tôi định trồng cây rau con trong vườn."
+  },
+  {
+    "wordId": "d9904a86-5d3f-4c49-802e-a055650027ea",
+    "type": "m1",
+    "stem": "昔は、村の人たちが共同の<u>井戸</u>から水をくんでいた。",
+    "options": [
+      "いど",
+      "いと",
+      "いろ",
+      "いけ"
+    ],
+    "answer": 1,
+    "explanation": "Giếng\nNgày xưa người làng lấy nước từ cái giếng chung."
+  },
+  {
+    "wordId": "8f21ebac-17be-4ef9-8f37-cfe2b53e680a",
+    "type": "m1",
+    "stem": "蛇口から落ちる<u>滴</u>の音が、夜の静けさの中で気になった。",
+    "options": [
+      "しずか",
+      "しずけさ",
+      "しずく",
+      "しずみ"
+    ],
+    "answer": 3,
+    "explanation": "Giọt (nước)\nTiếng giọt nước từ vòi nhỏ xuống khiến tôi để ý trong sự yên tĩnh của đêm."
+  },
+  {
+    "wordId": "48b62e98-c328-4107-8340-5192d5683864",
+    "type": "m1",
+    "stem": "漁船は夜明け前に<u>沖</u>へ向かって出発した。",
+    "options": [
+      "おく",
+      "おけ",
+      "おの",
+      "おき"
+    ],
+    "answer": 4,
+    "explanation": "Biển khơi, khơi\nTàu cá xuất phát ra khơi trước lúc bình minh."
+  },
+  {
+    "wordId": "c359724c-71b4-43c4-aea4-6b524e56d612",
+    "type": "m1",
+    "stem": "<u>道端</u>に咲いている小さな花に、ふと目を留めた。",
+    "options": [
+      "みちびき",
+      "みちばた",
+      "みちのり",
+      "みちしお"
+    ],
+    "answer": 2,
+    "explanation": "Ven đường, vệ đường\nTôi chợt chú ý đến bông hoa nhỏ nở bên vệ đường."
+  },
+  {
+    "wordId": "f66e6752-b959-463f-bcb4-f766ed39171f",
+    "type": "m1",
+    "stem": "来週には、公園の<u>桜</u>が満開になるだろう。",
+    "options": [
+      "さかな",
+      "さそり",
+      "さざえ",
+      "さくら"
+    ],
+    "answer": 4,
+    "explanation": "Hoa anh đào\nTuần sau chắc hoa anh đào trong công viên sẽ nở rộ."
+  },
+  {
+    "wordId": "52c8b878-9c03-42f2-b7e9-a036ddcb73fb",
+    "type": "m1",
+    "stem": "今朝は<u>霜</u>が降りて、畑の野菜が凍ってしまった。",
+    "options": [
+      "しも",
+      "しま",
+      "しみ",
+      "しめ"
+    ],
+    "answer": 1,
+    "explanation": "Sương giá, sương muối\nSáng nay có sương muối rơi nên rau ngoài ruộng bị đóng băng."
+  },
+  {
+    "wordId": "5120164d-0e6d-4e22-bd93-e5cc94dca518",
+    "type": "m1",
+    "stem": "秋の夜長に、焼き<u>芋</u>を食べながらゆっくり過ごした。",
+    "options": [
+      "いす",
+      "いか",
+      "いも",
+      "いえ"
+    ],
+    "answer": 3,
+    "explanation": "Khoai (khoai lang, khoai môn, khoai tây…)\nTôi thong thả trải qua đêm thu dài vừa ăn khoai nướng."
+  },
+  {
+    "wordId": "5e15c931-2afe-4cd1-90d7-e1916de1a252",
+    "type": "m1",
+    "stem": "隣の家との間には、低い<u>垣根</u>があるだけだ。",
+    "options": [
+      "かたな",
+      "かさね",
+      "かきね",
+      "かぎり"
+    ],
+    "answer": 3,
+    "explanation": "Hàng rào\nGiữa nhà tôi và nhà bên cạnh chỉ có một hàng rào thấp."
+  },
+  {
+    "wordId": "4e1c482d-24a9-472f-92f6-14e7d62b8137",
+    "type": "m1",
+    "stem": "秋になると、田んぼの<u>稲</u>が黄金色に実る。",
+    "options": [
+      "いし",
+      "いね",
+      "いか",
+      "いと"
+    ],
+    "answer": 2,
+    "explanation": "Lúa\nVào thu, lúa ngoài đồng chín vàng óng."
+  },
+  {
+    "wordId": "4fa1e582-7033-4986-b6a4-ce77f30f35f2",
+    "type": "m1",
+    "stem": "地震の後、<u>津波</u>の警報が出されて、住民は高台に避難した。",
+    "options": [
+      "つばめ",
+      "つなみ",
+      "つなひき",
+      "つながり"
+    ],
+    "answer": 2,
+    "explanation": "Sóng thần\nSau động đất, cảnh báo sóng thần được ban ra và người dân sơ tán lên vùng đất cao."
+  },
+  {
+    "wordId": "7bde8eb4-8a78-48c8-9a64-d8533225230d",
+    "type": "m1",
+    "stem": "朝日を浴びて、雪をかぶった<u>峰</u>が赤く染まった。",
+    "options": [
+      "みな",
+      "みね",
+      "みの",
+      "みせ"
+    ],
+    "answer": 2,
+    "explanation": "Chóp, ngọn, đỉnh\nĐón nắng mai, đỉnh núi phủ tuyết nhuốm một màu đỏ."
+  },
+  {
+    "wordId": "5151ddb2-87bf-40e9-828e-c4a13cb755f6",
+    "type": "m1",
+    "stem": "このポスターは<u>縦</u>が一メートル、横が七十センチある。",
+    "options": [
+      "たま",
+      "たな",
+      "たて",
+      "たけ"
+    ],
+    "answer": 3,
+    "explanation": "Bề dọc, chiều dọc, chiều cao\nTấm áp phích này cao một mét, ngang bảy mươi xen-ti-mét."
+  },
+  {
+    "wordId": "33354fe7-104c-4d86-bc04-e33b869a1a12",
+    "type": "m1",
+    "stem": "朝早く、草の葉に<u>露</u>がきらきらと光っていた。",
+    "options": [
+      "つき",
+      "つゆ",
+      "つる",
+      "つえ"
+    ],
+    "answer": 2,
+    "explanation": "Sương, giọt sương\nSáng sớm, sương long lanh trên những ngọn cỏ."
+  },
+  {
+    "wordId": "a8466fad-b70d-4f1c-8220-657a809e7356",
+    "type": "m1",
+    "stem": "新しい工場の<u>敷地</u>は、東京ドーム五個分の広さがある。",
+    "options": [
+      "しきたり",
+      "しきい",
+      "しきん",
+      "しきち"
+    ],
+    "answer": 4,
+    "explanation": "Khu đất, khuôn viên, mặt bằng\nKhu đất của nhà máy mới rộng bằng năm sân Tokyo Dome."
+  },
+  {
+    "wordId": "7cafa68a-27b7-4a30-93ca-3cccf8903d99",
+    "type": "m1",
+    "stem": "濃い<u>霧</u>のため、飛行機の到着が大幅に遅れた。",
+    "options": [
+      "きれ",
+      "きく",
+      "きし",
+      "きり"
+    ],
+    "answer": 4,
+    "explanation": "Sương mù\nVì sương mù dày, máy bay đến muộn rất nhiều."
+  },
+  {
+    "wordId": "5a7258c5-a927-46b6-8983-93bc41b12c8b",
+    "type": "m1",
+    "stem": "三時間かけて、ようやく山の<u>頂</u>にたどり着いた。",
+    "options": [
+      "いただき",
+      "いたずら",
+      "いたみ",
+      "いたって"
+    ],
+    "answer": 1,
+    "explanation": "Đỉnh\nMất ba tiếng, cuối cùng tôi cũng lên tới đỉnh núi."
+  },
+  {
+    "wordId": "61896533-9cc9-4fae-81bf-7c43019c8c89",
+    "type": "m1",
+    "stem": "<u>岬</u>の先端に白い灯台が立っている。",
+    "options": [
+      "みやこ",
+      "みさお",
+      "みなと",
+      "みさき"
+    ],
+    "answer": 4,
+    "explanation": "Mũi đất\nỞ mũi đất có một ngọn hải đăng trắng."
+  },
+  {
+    "wordId": "00d0a326-4afd-4dcf-b5f1-b04633d36281",
+    "type": "m1",
+    "stem": "この<u>沼</u>には、珍しい水鳥が集まってくる。",
+    "options": [
+      "ぬの",
+      "ぬし",
+      "ぬま",
+      "ぬり"
+    ],
+    "answer": 3,
+    "explanation": "Đầm lầy, đầm\nNhững loài chim nước hiếm lại tụ về đầm này."
+  },
+  {
+    "wordId": "aeb8b248-58f2-4129-8ece-a06802e8ee69",
+    "type": "m1",
+    "stem": "お盆には、家族そろって先祖の<u>墓</u>参りに行く。",
+    "options": [
+      "はか",
+      "はな",
+      "はし",
+      "はた"
+    ],
+    "answer": 1,
+    "explanation": "Ngôi mộ\nVào dịp Obon, cả nhà cùng đi viếng mộ tổ tiên."
+  },
+  {
+    "wordId": "9904e9f0-7ad6-456a-b551-eaa3688714cc",
+    "type": "m1",
+    "stem": "雪の上に、動物の足<u>跡</u>が点々と続いている。",
+    "options": [
+      "あき",
+      "あし",
+      "あと",
+      "あめ"
+    ],
+    "answer": 3,
+    "explanation": "Dấu vết, vết tích\nTrên tuyết, dấu chân động vật kéo dài thành từng chấm."
+  },
+  {
+    "wordId": "dea43b07-df8f-4de1-9bc9-252ec99d1f4b",
+    "type": "m1",
+    "stem": "海岸沿いには、古い<u>松</u>の木が並んでいる。",
+    "options": [
+      "まど",
+      "まつ",
+      "まゆ",
+      "まり"
+    ],
+    "answer": 2,
+    "explanation": "Cây thông\nDọc bờ biển có những hàng cây thông cổ thụ."
+  },
+  {
+    "wordId": "4eaace4f-fa9c-45a2-a25f-a9a125d4b4c2",
+    "type": "m1",
+    "stem": "コップの<u>縁</u>が欠けているので、使うときに気をつけてください。",
+    "options": [
+      "ふた",
+      "ふり",
+      "ふじ",
+      "ふち"
+    ],
+    "answer": 4,
+    "explanation": "Mép, viền, rìa\nMiệng cốc bị mẻ nên khi dùng hãy cẩn thận."
+  },
+  {
+    "wordId": "7af20654-222e-4bd0-82ad-57b98c60ded2",
+    "type": "m1",
+    "stem": "写真を額の<u>枠</u>にぴったり合わせて入れた。",
+    "options": [
+      "わく",
+      "わた",
+      "わき",
+      "わか"
+    ],
+    "answer": 1,
+    "explanation": "Cái khung\nTôi lồng bức ảnh vừa khít vào khung."
+  },
+  {
+    "wordId": "0eab449f-3079-4c60-aed4-35d1eb859139",
+    "type": "m1",
+    "stem": "電車が通るので、<u>踏切</u>の前で車を止めた。",
+    "options": [
+      "ふみきり",
+      "ふみだい",
+      "ふみえ",
+      "ふりこみ"
+    ],
+    "answer": 1,
+    "explanation": "Chỗ chắn tàu (đường sắt giao với đường bộ)\nVì tàu sắp chạy qua nên tôi dừng xe trước chỗ chắn tàu."
+  },
+  {
+    "wordId": "8810a077-cbe8-47da-9220-3f634451f5c2",
+    "type": "m1",
+    "stem": "壁に書かれた<u>矢印</u>に従って進むと、出口に着く。",
+    "options": [
+      "やじうま",
+      "やたい",
+      "やけど",
+      "やじるし"
+    ],
+    "answer": 4,
+    "explanation": "Mũi tên\nĐi theo mũi tên vẽ trên tường thì sẽ tới lối ra."
+  },
+  {
+    "wordId": "8615450e-8699-4d8f-8a79-8cffb98db30f",
+    "type": "m1",
+    "stem": "彼の家は、うちの<u>斜め</u>向かいにある。",
+    "options": [
+      "ながめ",
+      "はじめ",
+      "ななめ",
+      "かため"
+    ],
+    "answer": 3,
+    "explanation": "Chếch, chéo\nNhà anh ấy ở chéo đối diện nhà tôi."
+  },
+  {
+    "wordId": "a439203c-b2e1-4ead-a2d6-5fe03436501d",
+    "type": "m1",
+    "stem": "赤ちゃんが生まれて一か月後、<u>お宮</u>参りに行った。",
+    "options": [
+      "おまもり",
+      "おみや",
+      "おまわり",
+      "おみくじ"
+    ],
+    "answer": 2,
+    "explanation": "Đền thờ (Thần đạo)\nMột tháng sau khi em bé chào đời, chúng tôi đi lễ đền."
+  }
+]

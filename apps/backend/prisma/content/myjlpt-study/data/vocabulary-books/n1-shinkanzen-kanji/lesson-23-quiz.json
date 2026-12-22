@@ -1,0 +1,704 @@
+[
+  {
+    "wordId": "91860f97-0697-434a-b1eb-d3be9babed5a",
+    "type": "m1",
+    "stem": "彼は<u>奨学金</u>をもらって大学に通っている。",
+    "options": [
+      "しょうかくきん",
+      "しょうがっきん",
+      "しょうがくきん",
+      "しょうがくせい"
+    ],
+    "answer": 3,
+    "explanation": "Học bổng\nAnh ấy nhận học bổng để theo học đại học."
+  },
+  {
+    "wordId": "87724634-a757-4b5d-9a32-1f67978eb32d",
+    "type": "m1",
+    "stem": "翻訳だけでなく、<u>原典</u>にあたって意味を確認した。",
+    "options": [
+      "けんてん",
+      "げんでん",
+      "げんてん",
+      "げんてい"
+    ],
+    "answer": 3,
+    "explanation": "Nguyên bản, bản gốc\nKhông chỉ đọc bản dịch, tôi còn đối chiếu bản gốc để xác nhận ý nghĩa."
+  },
+  {
+    "wordId": "27dced3d-4c7f-409e-81eb-1600c5721ff7",
+    "type": "m1",
+    "stem": "図書館で<u>百科辞典</u>を開いて、歴史の資料を探した。",
+    "options": [
+      "ひゃくかじてん",
+      "ひゃっかじてん",
+      "ひゃっかじでん",
+      "ひゃっかしてん"
+    ],
+    "answer": 2,
+    "explanation": "Từ điển bách khoa\nTôi mở bách khoa toàn thư ở thư viện để tìm tư liệu lịch sử."
+  },
+  {
+    "wordId": "ce1b07ee-a932-44f7-b673-91fe2d248686",
+    "type": "m1",
+    "stem": "大学では日本の<u>古典</u>文学を専門に学んでいる。",
+    "options": [
+      "こうてん",
+      "ごてん",
+      "こてい",
+      "こてん"
+    ],
+    "answer": 4,
+    "explanation": "Cổ điển\nỞ đại học, tôi học chuyên về văn học cổ điển Nhật Bản."
+  },
+  {
+    "wordId": "eb43fb4f-9eb9-41aa-a92a-010e9e6d7bfe",
+    "type": "m1",
+    "stem": "意味がわからない言葉は<u>辞典</u>で調べなさい。",
+    "options": [
+      "じてん",
+      "じでん",
+      "しでん",
+      "してん"
+    ],
+    "answer": 1,
+    "explanation": "Từ điển\nTừ nào không hiểu nghĩa thì hãy tra từ điển."
+  },
+  {
+    "wordId": "6a1c89d6-91de-4260-8a25-5fa2bada2339",
+    "type": "m1",
+    "stem": "この映画は監督の最高の<u>傑作</u>と評価されている。",
+    "options": [
+      "けつさく",
+      "けいさく",
+      "けっさく",
+      "げっさく"
+    ],
+    "answer": 3,
+    "explanation": "Kiệt tác\nBộ phim này được đánh giá là kiệt tác nhất của đạo diễn."
+  },
+  {
+    "wordId": "41eff5bf-470e-42c2-ac12-bd31b7c297a3",
+    "type": "m1",
+    "stem": "新しい薬は、この病気に対して大きな<u>威力</u>を発揮した。",
+    "options": [
+      "いりょう",
+      "いりぐち",
+      "いりょく",
+      "いりえ"
+    ],
+    "answer": 3,
+    "explanation": "Sức mạnh\nLoại thuốc mới đã phát huy sức mạnh lớn đối với căn bệnh này."
+  },
+  {
+    "wordId": "2f80f3e4-fd07-4c0c-b5e8-c29da7aeaf8a",
+    "type": "m1",
+    "stem": "けが人を<u>担架</u>に乗せて救急車まで運んだ。",
+    "options": [
+      "だんか",
+      "たんか",
+      "たいか",
+      "たんがい"
+    ],
+    "answer": 2,
+    "explanation": "Cáng (khênh người)\nHọ đặt người bị thương lên cáng và khiêng đến xe cứu thương."
+  },
+  {
+    "wordId": "7b132aac-3c7c-46c5-97a6-56cd608325fb",
+    "type": "m1",
+    "stem": "論文の中で重要な<u>語句</u>に下線を引いた。",
+    "options": [
+      "こく",
+      "ごがく",
+      "ごこく",
+      "ごく"
+    ],
+    "answer": 4,
+    "explanation": "Cụm từ ngữ\nTôi gạch chân những từ ngữ quan trọng trong bài luận văn."
+  },
+  {
+    "wordId": "5f933cfd-2ab9-455f-93b9-b4646145599b",
+    "type": "m1",
+    "stem": "申込書には住所と氏名を正確に<u>記載</u>してください。",
+    "options": [
+      "きざい",
+      "きたい",
+      "きさい",
+      "きせい"
+    ],
+    "answer": 3,
+    "explanation": "Ghi vào (văn bản, giấy tờ)\nHãy ghi chính xác địa chỉ và họ tên vào đơn đăng ký."
+  },
+  {
+    "wordId": "fc5cd6d3-b763-4a91-a7f4-93b8d0bca418",
+    "type": "m1",
+    "stem": "入学の<u>願書</u>は今月末までに提出してください。",
+    "options": [
+      "がんじょ",
+      "がんしょ",
+      "げんしょ",
+      "がんそ"
+    ],
+    "answer": 2,
+    "explanation": "Đơn xin (dự thi, nhập học)\nHãy nộp đơn xin nhập học trước cuối tháng này."
+  },
+  {
+    "wordId": "40592d05-84ef-4023-b513-c6abe4863e20",
+    "type": "m1",
+    "stem": "授業の最後に、先生が詩を<u>朗読</u>してくれた。",
+    "options": [
+      "ろうとく",
+      "ろどく",
+      "ろうどう",
+      "ろうどく"
+    ],
+    "answer": 4,
+    "explanation": "Đọc to, đọc diễn cảm\nCuối giờ học, cô giáo đã đọc diễn cảm bài thơ cho chúng tôi."
+  },
+  {
+    "wordId": "3e8239c1-f2f1-40d0-98a7-f408dc4ab5a2",
+    "type": "m1",
+    "stem": "この小説は主人公の心の動きを丁寧に<u>描写</u>している。",
+    "options": [
+      "ひょうしゃ",
+      "びょうしゃ",
+      "びょうじゃ",
+      "びょうしつ"
+    ],
+    "answer": 2,
+    "explanation": "Miêu tả\nCuốn tiểu thuyết này miêu tả tỉ mỉ diễn biến tâm trạng của nhân vật chính."
+  },
+  {
+    "wordId": "0fb8a116-89c9-4245-afbb-5159e83623b1",
+    "type": "m1",
+    "stem": "その<u>詩人</u>は自然の美しさを繊細な言葉で表現した。",
+    "options": [
+      "しにん",
+      "じじん",
+      "しじん",
+      "しゅじん"
+    ],
+    "answer": 3,
+    "explanation": "Thi nhân\nNhà thơ đó đã diễn tả vẻ đẹp thiên nhiên bằng ngôn từ tinh tế."
+  },
+  {
+    "wordId": "741af81e-9eb1-444a-8615-1d91212ab686",
+    "type": "m1",
+    "stem": "田中<u>准教授</u>のゼミには多くの学生が集まる。",
+    "options": [
+      "じょきょうじゅ",
+      "じゅんきょうじゅ",
+      "じゅんきょう",
+      "じゅんきょうしゃ"
+    ],
+    "answer": 2,
+    "explanation": "Phó Giáo sư\nLớp chuyên đề của Phó Giáo sư Tanaka có rất nhiều sinh viên tham gia."
+  },
+  {
+    "wordId": "0abe8682-901c-451a-8254-e7f0dddec7b3",
+    "type": "m1",
+    "stem": "店頭には新作の商品が美しく<u>陳列</u>されている。",
+    "options": [
+      "ちんじゅつ",
+      "ちんぼつ",
+      "ちんたい",
+      "ちんれつ"
+    ],
+    "answer": 4,
+    "explanation": "Trưng bày\nCác sản phẩm mới được trưng bày đẹp mắt trước cửa hàng."
+  },
+  {
+    "wordId": "86f5df52-715a-4992-9672-168645f472e2",
+    "type": "m1",
+    "stem": "締め切りまでに<u>原稿</u>を編集部に送らなければならない。",
+    "options": [
+      "げんごう",
+      "けんこう",
+      "げんこく",
+      "げんこう"
+    ],
+    "answer": 4,
+    "explanation": "Bản thảo, bản gốc\nTôi phải gửi bản thảo cho ban biên tập trước hạn chót."
+  },
+  {
+    "wordId": "d0387e3d-6050-4711-a2df-57c1eb9599b8",
+    "type": "m1",
+    "stem": "本番の前に<u>模擬</u>試験を受けて実力を確かめた。",
+    "options": [
+      "もき",
+      "もじ",
+      "もぎり",
+      "もぎ"
+    ],
+    "answer": 4,
+    "explanation": "Mô phỏng, thử\nTrước kỳ thi thật, tôi làm bài thi thử để kiểm tra thực lực."
+  },
+  {
+    "wordId": "5c31ce1c-2345-4e5c-b86c-ef47fe7049f2",
+    "type": "m1",
+    "stem": "過去の成功に<u>執着</u>していては、新しい発想は生まれない。",
+    "options": [
+      "しゅちゃく",
+      "しゅうちゃく",
+      "しっちゃく",
+      "しゅうとく"
+    ],
+    "answer": 2,
+    "explanation": "Bám víu, quyến luyến, chấp trước\nNếu cứ bám víu vào thành công trong quá khứ thì sẽ không nảy ra ý tưởng mới."
+  },
+  {
+    "wordId": "78221963-abf2-4211-963d-24b76442f525",
+    "type": "m1",
+    "stem": "インターネットで必要な情報を<u>検索</u>した。",
+    "options": [
+      "けんざく",
+      "けんさく",
+      "げんさく",
+      "けんさつ"
+    ],
+    "answer": 2,
+    "explanation": "Tìm kiếm, tra cứu (thông tin, dữ liệu)\nTôi đã tìm kiếm thông tin cần thiết trên Internet."
+  },
+  {
+    "wordId": "af550a4e-2861-4e17-8696-0ec3613d7b2f",
+    "type": "m1",
+    "stem": "彼女は英語の小説を日本語に<u>翻訳</u>する仕事をしている。",
+    "options": [
+      "ほんにゃく",
+      "ぼんやく",
+      "ほんやく",
+      "ほうやく"
+    ],
+    "answer": 3,
+    "explanation": "Dịch thuật\nCô ấy làm công việc dịch tiểu thuyết tiếng Anh sang tiếng Nhật."
+  },
+  {
+    "wordId": "3722dff3-b4b8-4c7b-83ab-9f5829152ebe",
+    "type": "m1",
+    "stem": "彼は新しい長編小説の<u>執筆</u>に専念している。",
+    "options": [
+      "しっぴつ",
+      "しゅひつ",
+      "しっひつ",
+      "しっぱい"
+    ],
+    "answer": 1,
+    "explanation": "Chấp bút\nAnh ấy đang chuyên tâm viết một cuốn tiểu thuyết dài mới."
+  },
+  {
+    "wordId": "ac6bfe9b-59e0-4b3c-b39d-f4120fdd8763",
+    "type": "m1",
+    "stem": "作文では<u>句読点</u>の打ち方にも注意しなさい。",
+    "options": [
+      "くどうてん",
+      "くとうてん",
+      "くてん",
+      "とうてん"
+    ],
+    "answer": 2,
+    "explanation": "Dấu chấm câu, dấu phẩy\nKhi viết văn, hãy chú ý cả cách đặt dấu chấm câu."
+  },
+  {
+    "wordId": "584d153d-9606-4a60-a417-9ccc1f78896d",
+    "type": "m1",
+    "stem": "彼は怒りをこらえて、落ち着いた<u>口調</u>で話した。",
+    "options": [
+      "くちょう",
+      "こうちょう",
+      "くじょう",
+      "くうちょう"
+    ],
+    "answer": 1,
+    "explanation": "Giọng điệu\nAnh ấy kìm cơn giận và nói bằng giọng điệu bình tĩnh."
+  },
+  {
+    "wordId": "4e8df483-2806-472e-8985-e5a093a5f56f",
+    "type": "m1",
+    "stem": "これは現代社会の問題を示す<u>典型</u>的な例だ。",
+    "options": [
+      "てんこう",
+      "てんけい",
+      "でんけい",
+      "てんげい"
+    ],
+    "answer": 2,
+    "explanation": "Điển hình, kinh điển\nĐây là ví dụ điển hình cho các vấn đề của xã hội hiện đại."
+  },
+  {
+    "wordId": "d1705125-02b6-47dc-9595-d17f1facafa0",
+    "type": "m1",
+    "stem": "クラスを五つの<u>班</u>に分けて調査を行った。",
+    "options": [
+      "はん",
+      "ばん",
+      "はい",
+      "ぱん"
+    ],
+    "answer": 1,
+    "explanation": "Tổ\nChúng tôi chia lớp thành năm tổ để tiến hành khảo sát."
+  },
+  {
+    "wordId": "6955e930-2059-484d-be0d-b9126735c5c8",
+    "type": "m1",
+    "stem": "兄は大学で経済学を<u>専攻</u>している。",
+    "options": [
+      "せんごう",
+      "せんこう",
+      "せんこく",
+      "ぜんこう"
+    ],
+    "answer": 2,
+    "explanation": "Chuyên ngành\nAnh trai tôi chuyên ngành kinh tế học ở đại học."
+  },
+  {
+    "wordId": "b1dc64a2-5bc6-4a0a-9238-b2a1b30e4610",
+    "type": "m1",
+    "stem": "弟は週に三回、<u>塾</u>に通っている。",
+    "options": [
+      "じゅく",
+      "しゅく",
+      "じゅう",
+      "じゅん"
+    ],
+    "answer": 1,
+    "explanation": "Lớp học thêm\nEm trai tôi đi học thêm ba buổi mỗi tuần."
+  },
+  {
+    "wordId": "f995b0da-e025-43cb-bdcf-4bdc7c4a81a8",
+    "type": "m1",
+    "stem": "彼は<u>明朗</u>な性格で、だれからも好かれている。",
+    "options": [
+      "めいろう",
+      "めいりょう",
+      "めいかい",
+      "めいとう"
+    ],
+    "answer": 1,
+    "explanation": "Vui tươi, cởi mở; minh bạch\nAnh ấy có tính cách vui vẻ cởi mở nên ai cũng quý mến."
+  },
+  {
+    "wordId": "3536c022-8b18-44a6-9d65-b1491f76dddc",
+    "type": "m1",
+    "stem": "会社は新しい事業の方向性を<u>模索</u>している。",
+    "options": [
+      "もざく",
+      "もほう",
+      "もさく",
+      "もっか"
+    ],
+    "answer": 3,
+    "explanation": "Mò mẫm\nCông ty đang mò mẫm tìm hướng đi cho dự án kinh doanh mới."
+  },
+  {
+    "wordId": "aefe4c2c-d1a7-452c-b20c-447fd9b82cc4",
+    "type": "m1",
+    "stem": "久しぶりに会った友人は<u>随分</u>と変わっていた。",
+    "options": [
+      "ずいぶん",
+      "ずいふん",
+      "すいぶん",
+      "ずいひつ"
+    ],
+    "answer": 1,
+    "explanation": "Khá là, rất, cực kỳ\nNgười bạn lâu ngày mới gặp đã thay đổi khá nhiều."
+  },
+  {
+    "wordId": "610f7015-5017-4822-85be-510feedce91d",
+    "type": "m1",
+    "stem": "事件の経過を客観的に<u>叙述</u>することが求められる。",
+    "options": [
+      "じょうじゅつ",
+      "しょじゅつ",
+      "じょじゅつ",
+      "じょしゅつ"
+    ],
+    "answer": 3,
+    "explanation": "Mô tả\nCần mô tả diễn biến vụ việc một cách khách quan."
+  },
+  {
+    "wordId": "78c21894-be2c-47ea-bb88-aa1911be79d4",
+    "type": "m1",
+    "stem": "私の投稿が雑誌に<u>掲載</u>されることになった。",
+    "options": [
+      "けいざい",
+      "けいさつ",
+      "けいたい",
+      "けいさい"
+    ],
+    "answer": 4,
+    "explanation": "Đăng (báo, tạp chí)\nBài viết của tôi sắp được đăng trên tạp chí."
+  },
+  {
+    "wordId": "f306e284-3e22-49ec-b0c4-a337a86ebacb",
+    "type": "m1",
+    "stem": "古くなった<u>校舎</u>を建て替える計画が進んでいる。",
+    "options": [
+      "こうじゃ",
+      "こうさ",
+      "ごうしゃ",
+      "こうしゃ"
+    ],
+    "answer": 4,
+    "explanation": "Tòa nhà trường học\nKế hoạch xây lại tòa nhà trường đã cũ đang được tiến hành."
+  },
+  {
+    "wordId": "f8a4e46a-251d-40a4-a7e9-6d57f00e78f3",
+    "type": "m1",
+    "stem": "発表では論文の<u>要旨</u>を三分で説明してください。",
+    "options": [
+      "ようし",
+      "ようじ",
+      "ようち",
+      "よし"
+    ],
+    "answer": 1,
+    "explanation": "Cái cốt yếu, tóm lược\nTrong buổi báo cáo, hãy trình bày tóm lược luận văn trong ba phút."
+  },
+  {
+    "wordId": "cda86da5-17db-4a07-a929-fc57465a1ffd",
+    "type": "m1",
+    "stem": "調査結果は、景気が回復に向かうことを<u>示唆</u>している。",
+    "options": [
+      "じさ",
+      "しざ",
+      "しさい",
+      "しさ"
+    ],
+    "answer": 4,
+    "explanation": "Gợi ý\nKết quả khảo sát gợi ý rằng kinh tế đang hướng tới phục hồi."
+  },
+  {
+    "wordId": "2e731881-f728-49d9-8e07-11f5abc6553e",
+    "type": "m1",
+    "stem": "知りたい用語は巻末の<u>索引</u>を見ればすぐ見つかる。",
+    "options": [
+      "さくいん",
+      "さくじょ",
+      "さくらん",
+      "さくげん"
+    ],
+    "answer": 1,
+    "explanation": "Bảng tra cứu (ở cuối sách)\nThuật ngữ muốn biết chỉ cần xem bảng tra cứu cuối sách là tìm ra ngay."
+  },
+  {
+    "wordId": "b392f31c-2b80-4068-82c5-2d3973ba2841",
+    "type": "m1",
+    "stem": "長年の<u>念願</u>がかなって、自分の店を持つことができた。",
+    "options": [
+      "ねんげん",
+      "ねんかん",
+      "ねんがん",
+      "ねんが"
+    ],
+    "answer": 3,
+    "explanation": "Mong ước bấy lâu\nƯớc nguyện bấy lâu đã thành, tôi đã mở được cửa hàng riêng."
+  },
+  {
+    "wordId": "96c6e118-e818-44b8-9943-d072d1469502",
+    "type": "m1",
+    "stem": "何事も<u>基礎</u>をしっかり固めることが大切だ。",
+    "options": [
+      "きそ",
+      "きしょ",
+      "きそく",
+      "きそう"
+    ],
+    "answer": 1,
+    "explanation": "Cơ sở\nLàm việc gì cũng quan trọng là phải củng cố vững chắc phần cơ sở."
+  },
+  {
+    "wordId": "c1165fb2-4c5d-4d66-bcd5-acc030fbdb67",
+    "type": "m1",
+    "stem": "少し成績がいいからといって<u>威張る</u>のはよくない。",
+    "options": [
+      "いびる",
+      "いばる",
+      "いじる",
+      "いたる"
+    ],
+    "answer": 2,
+    "explanation": "Kiêu căng, hợm hĩnh\nChỉ vì thành tích khá hơn một chút mà tỏ vẻ kiêu căng là không tốt."
+  },
+  {
+    "wordId": "34e100bf-e7fd-4efd-a022-51ec820da666",
+    "type": "m1",
+    "stem": "この小説は<u>架空</u>の都市を舞台にしている。",
+    "options": [
+      "かくう",
+      "がくう",
+      "かこう",
+      "こうくう"
+    ],
+    "answer": 1,
+    "explanation": "Hư cấu\nCuốn tiểu thuyết này lấy một thành phố hư cấu làm bối cảnh."
+  },
+  {
+    "wordId": "4c8ef599-d4ae-4713-8252-0ba4df5a5322",
+    "type": "m1",
+    "stem": "彼女は毎晩、日記の最後に短い<u>詩</u>を書いている。",
+    "options": [
+      "じ",
+      "し",
+      "しゅ",
+      "せい"
+    ],
+    "answer": 2,
+    "explanation": "Bài thơ\nMỗi tối cô ấy viết một bài thơ ngắn ở cuối nhật ký."
+  },
+  {
+    "wordId": "508a2e1d-6726-419f-8477-4dfc3bb97bcd",
+    "type": "m1",
+    "stem": "旅の思い出を<u>随筆</u>にまとめて出版した。",
+    "options": [
+      "すいひつ",
+      "ずいぶん",
+      "ずいびつ",
+      "ずいひつ"
+    ],
+    "answer": 4,
+    "explanation": "Tuỳ bút\nTôi tổng hợp kỷ niệm chuyến đi thành một tập tùy bút và xuất bản."
+  },
+  {
+    "wordId": "46240dee-0fa5-4b06-b574-7927eb756569",
+    "type": "m1",
+    "stem": "客は料理の味に<u>文句</u>をつけて帰ってしまった。",
+    "options": [
+      "もんく",
+      "もんぐ",
+      "ぶんか",
+      "もんか"
+    ],
+    "answer": 1,
+    "explanation": "Lời phàn nàn\nVị khách phàn nàn về hương vị món ăn rồi bỏ về."
+  },
+  {
+    "wordId": "ef038a70-fb05-4953-88b9-e355fccd5bb1",
+    "type": "m1",
+    "stem": "あの<u>俳優</u>は舞台でも映画でも活躍している。",
+    "options": [
+      "はいゆう",
+      "ばいゆう",
+      "はいよう",
+      "はいやく"
+    ],
+    "answer": 1,
+    "explanation": "Diễn viên\nNam diễn viên đó hoạt động cả trên sân khấu lẫn điện ảnh."
+  },
+  {
+    "wordId": "5c8f7e1c-efb9-4b36-b952-ed9f39ae7f74",
+    "type": "m1",
+    "stem": "彼はこの分野の<u>権威</u>として世界的に知られている。",
+    "options": [
+      "げんい",
+      "けんえい",
+      "けんいん",
+      "けんい"
+    ],
+    "answer": 4,
+    "explanation": "Uy quyền\nÔng ấy nổi tiếng thế giới như một người có uy tín hàng đầu trong lĩnh vực này."
+  },
+  {
+    "wordId": "2c26a884-08e4-40c0-8cd6-b9113a2b0219",
+    "type": "m1",
+    "stem": "この<u>句</u>は松尾芭蕉が詠んだと言われている。",
+    "options": [
+      "こ",
+      "くう",
+      "く",
+      "ぐう"
+    ],
+    "answer": 3,
+    "explanation": "Câu, cụm từ; câu thơ (haiku)\nCâu thơ này được cho là do Matsuo Basho sáng tác."
+  },
+  {
+    "wordId": "d42cc564-af44-42d0-b4df-5b718b9b8f3d",
+    "type": "m1",
+    "stem": "子どもたちが季節の<u>俳句</u>を作って発表した。",
+    "options": [
+      "はいぐ",
+      "ばいく",
+      "はいきゅう",
+      "はいく"
+    ],
+    "answer": 4,
+    "explanation": "Haiku\nBọn trẻ sáng tác haiku về mùa và trình bày."
+  },
+  {
+    "wordId": "235ce8a1-1e4a-4e63-974b-551937de2f70",
+    "type": "m1",
+    "stem": "娘は来年から<u>幼稚園</u>に通う予定だ。",
+    "options": [
+      "ゆうえんち",
+      "ようちゅう",
+      "ようちえん",
+      "ようきゅう"
+    ],
+    "answer": 3,
+    "explanation": "Trường mẫu giáo\nCon gái tôi dự định đi học mẫu giáo từ năm sau."
+  },
+  {
+    "wordId": "4daf35c1-954e-4922-9986-19b6c0b138bc",
+    "type": "m1",
+    "stem": "出席者の<u>名簿</u>を作って、受付に置いておいてください。",
+    "options": [
+      "めいぼう",
+      "めいぼ",
+      "めいぶつ",
+      "めいぶん"
+    ],
+    "answer": 2,
+    "explanation": "Danh sách (tên)\nHãy lập danh sách người tham dự và để ở quầy lễ tân."
+  },
+  {
+    "wordId": "f5e1ad82-ee61-460d-9dbc-3c73e92fd300",
+    "type": "m1",
+    "stem": "この資料は図書館内でのみ<u>閲覧</u>できる。",
+    "options": [
+      "えつらん",
+      "えいらん",
+      "えっけん",
+      "えつらく"
+    ],
+    "answer": 1,
+    "explanation": "Đọc, xem (tài liệu, sách báo)\nTài liệu này chỉ được xem trong thư viện."
+  },
+  {
+    "wordId": "3ca0b416-a64b-41ad-b819-4d510f20f446",
+    "type": "m1",
+    "stem": "市は地元産の野菜の消費を<u>奨励</u>している。",
+    "options": [
+      "しょうりょう",
+      "そうれい",
+      "しょうり",
+      "しょうれい"
+    ],
+    "answer": 4,
+    "explanation": "Khuyến khích\nThành phố khuyến khích tiêu thụ rau củ sản xuất tại địa phương."
+  },
+  {
+    "wordId": "b7671ad5-4930-472c-b2e5-cacbd34b0164",
+    "type": "m1",
+    "stem": "そんな<u>幼稚</u>な言い訳は通用しないよ。",
+    "options": [
+      "ようじ",
+      "ようち",
+      "ゆうち",
+      "ようき"
+    ],
+    "answer": 2,
+    "explanation": "Ấu trĩ, non nớt\nLời biện minh ấu trĩ như vậy sẽ không có tác dụng đâu."
+  },
+  {
+    "wordId": "ea7dcb84-bf7e-4269-b3de-eb750938326b",
+    "type": "m1",
+    "stem": "調べ物をするとき、祖父は必ず<u>百科事典</u>を引く。",
+    "options": [
+      "びゃっかじてん",
+      "ひゃくかじてん",
+      "ひゃっかじてん",
+      "ひゃっかじでん"
+    ],
+    "answer": 3,
+    "explanation": "Từ điển bách khoa\nKhi tra cứu, ông tôi nhất định mở bách khoa toàn thư."
+  }
+]

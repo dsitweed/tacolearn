@@ -1,0 +1,44 @@
+{
+  "name": "tacolearn",
+  "version": "0.0.0",
+  "private": true,
+  "packageManager": "pnpm@10.30.3",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "pnpm --parallel --stream --filter ./apps/backend --filter ./apps/frontend run dev",
+    "dev:backend": "pnpm --filter ./apps/backend run dev",
+    "dev:frontend": "pnpm --filter ./apps/frontend run dev",
+    "build": "pnpm run build:contracts && pnpm --filter ./apps/backend run build && pnpm --filter ./apps/frontend run build",
+    "build:contracts": "pnpm --filter ./packages/contracts run build",
+    "typecheck": "pnpm run build:contracts && pnpm --filter ./apps/backend run typecheck && pnpm --filter ./apps/frontend run typecheck",
+    "lint": "pnpm --filter ./apps/backend run lint:check && pnpm --filter ./apps/frontend run lint:check",
+    "test": "pnpm run test:unit",
+    "test:unit": "pnpm --filter ./apps/backend exec jest --ci --runInBand && pnpm --filter ./apps/frontend exec jest --ci --runInBand",
+    "format": "pnpm --filter ./apps/backend run format && pnpm --filter ./apps/frontend run format",
+    "db:generate": "pnpm --filter ./apps/backend exec prisma generate",
+    "db:migrate": "pnpm --filter ./apps/backend exec prisma migrate deploy",
+    "db:seed": "pnpm --filter ./apps/backend run prisma:seed",
+    "db:studio": "pnpm --filter ./apps/backend exec prisma studio",
+    "openapi:generate": "pnpm --filter ./apps/backend run openapi:generate",
+    "verify": "tools/harness/verify.sh"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "@parcel/watcher",
+      "@prisma/engines",
+      "@swc/core",
+      "@tailwindcss/oxide",
+      "argon2",
+      "esbuild",
+      "prisma",
+      "protobufjs",
+      "sharp",
+      "unrs-resolver"
+    ],
+    "ignoredBuiltDependencies": [
+      "@scarf/scarf"
+    ]
+  }
+}

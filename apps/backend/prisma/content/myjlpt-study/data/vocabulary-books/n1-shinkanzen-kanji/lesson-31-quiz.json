@@ -1,0 +1,275 @@
+[
+  {
+    "wordId": "3f541f40-7dd3-492a-bafd-fca30e07645e",
+    "type": "m1",
+    "stem": "公園の<u>芝生</u>に入らないでください。",
+    "options": [
+      "しぼう",
+      "しばい",
+      "しばふ",
+      "しょうぶ"
+    ],
+    "answer": 3,
+    "explanation": "Bãi cỏ\nXin đừng đi vào bãi cỏ trong công viên."
+  },
+  {
+    "wordId": "cb74085b-b896-47bc-9b30-39f9a61b2a9c",
+    "type": "m1",
+    "stem": "このソファーは座り<u>心地</u>がとてもいい。",
+    "options": [
+      "ここち",
+      "こころ",
+      "こうち",
+      "こおり"
+    ],
+    "answer": 1,
+    "explanation": "Cảm giác, tâm trạng\nChiếc sofa này ngồi rất êm."
+  },
+  {
+    "wordId": "b3378d1b-c975-4663-8c1c-d347bed62b94",
+    "type": "m1",
+    "stem": "山岳地帯で<u>雪崩</u>が発生し、登山者が巻き込まれた。",
+    "options": [
+      "ながれ",
+      "なだれ",
+      "なみだ",
+      "ふぶき"
+    ],
+    "answer": 2,
+    "explanation": "Lở tuyết\nTuyết lở xảy ra ở vùng núi và những người leo núi đã bị cuốn vào."
+  },
+  {
+    "wordId": "23854d09-2b7f-4943-ace5-d804ad5088d7",
+    "type": "m1",
+    "stem": "<u>叔父</u>は大阪で小さな工場を経営している。",
+    "options": [
+      "おじ",
+      "おば",
+      "おい",
+      "おに"
+    ],
+    "answer": 1,
+    "explanation": "Chú, bác, cậu\nChú (bác) tôi đang điều hành một xưởng nhỏ ở Osaka."
+  },
+  {
+    "wordId": "b9d90ced-576c-4dd1-9bc5-5a6a19916986",
+    "type": "m1",
+    "stem": "彼は<u>素人</u>とは思えないほど写真が上手だ。",
+    "options": [
+      "くろうと",
+      "おとうと",
+      "しろうと",
+      "しろうど"
+    ],
+    "answer": 3,
+    "explanation": "Người nghiệp dư, người ngoại đạo\nAnh ấy chụp ảnh giỏi đến mức không nghĩ là dân nghiệp dư."
+  },
+  {
+    "wordId": "30164efd-e45f-437f-abe6-c868157ddafc",
+    "type": "m1",
+    "stem": "茶会では白い<u>足袋</u>を履くのが決まりだ。",
+    "options": [
+      "たび",
+      "たに",
+      "たね",
+      "たま"
+    ],
+    "answer": 1,
+    "explanation": "Tabi - loại vớ mang chung với Kimono\nỞ buổi trà đạo, quy định là phải đi tất tabi trắng."
+  },
+  {
+    "wordId": "005a441d-9412-42fa-979e-056549d3d5dd",
+    "type": "m1",
+    "stem": "夫の<u>浮気</u>が発覚し、夫婦は離婚に踏み切った。",
+    "options": [
+      "うわぎ",
+      "うわき",
+      "うわさ",
+      "うつわ"
+    ],
+    "answer": 2,
+    "explanation": "Ngoại tình, lăng nhăng\nChuyện ngoại tình của chồng bị phát hiện, và hai vợ chồng đã quyết định ly hôn."
+  },
+  {
+    "wordId": "e45a334c-54d7-4423-9562-04f36bd5c53a",
+    "type": "m1",
+    "stem": "雨でできた<u>凸凹</u>のせいで、自転車が走りにくい。",
+    "options": [
+      "ぼこぼこ",
+      "でこぼこ",
+      "でこぽこ",
+      "でこぽん"
+    ],
+    "answer": 2,
+    "explanation": "Lồi lõm, lởm chởm, ổ gà\nVì những chỗ lồi lõm do mưa tạo ra nên xe đạp khó chạy."
+  },
+  {
+    "wordId": "cb5e5cf3-6296-4f93-a33f-546bc4b11318",
+    "type": "m1",
+    "stem": "円高が進み、<u>為替</u>の変動が企業業績に影響している。",
+    "options": [
+      "かわら",
+      "かわり",
+      "かわせ",
+      "かわず"
+    ],
+    "answer": 3,
+    "explanation": "Hối đoái, ngân phiếu\nĐồng yên tăng giá, biến động tỷ giá hối đoái đang ảnh hưởng đến kết quả kinh doanh doanh nghiệp."
+  },
+  {
+    "wordId": "4de77991-c262-4532-833d-8ea50fef53a0",
+    "type": "m1",
+    "stem": "道に迷ったので、近くの<u>お巡りさん</u>に尋ねた。",
+    "options": [
+      "おばさん",
+      "おくさん",
+      "おまわりさん",
+      "おじさん"
+    ],
+    "answer": 3,
+    "explanation": "Cảnh sát\nVì bị lạc đường nên tôi đã hỏi anh cảnh sát gần đó."
+  },
+  {
+    "wordId": "f575b7ab-2c96-4e06-85fb-aee508ca899b",
+    "type": "m1",
+    "stem": "夏の<u>名残</u>を感じさせる暑い日が続いている。",
+    "options": [
+      "なごり",
+      "なごみ",
+      "なのり",
+      "なだれ"
+    ],
+    "answer": 1,
+    "explanation": "Tàn dư, dấu vết\nNhững ngày nóng còn vương lại dư vị của mùa hè vẫn tiếp diễn."
+  },
+  {
+    "wordId": "8bfa6d5e-1e7d-4596-be47-5c3d0da20620",
+    "type": "m1",
+    "stem": "定年後は<u>田舎</u>に引っ越して農業を始めたい。",
+    "options": [
+      "いなか",
+      "いなり",
+      "いなずま",
+      "いなほ"
+    ],
+    "answer": 1,
+    "explanation": "Quê, vùng quê, miền quê\nSau khi nghỉ hưu tôi muốn chuyển về quê làm nông."
+  },
+  {
+    "wordId": "3c68f19c-e5a8-405d-bc3e-e06bc916aed6",
+    "type": "m1",
+    "stem": "読書のときだけ<u>眼鏡</u>をかけている。",
+    "options": [
+      "かがみ",
+      "めがね",
+      "めがみ",
+      "ながめ"
+    ],
+    "answer": 2,
+    "explanation": "Kính mắt\nTôi chỉ đeo kính khi đọc sách."
+  },
+  {
+    "wordId": "57589645-35ba-4065-a574-e6f78792a7f5",
+    "type": "m1",
+    "stem": "季節の変わり目は<u>風邪</u>を引きやすい。",
+    "options": [
+      "かげ",
+      "かぜ",
+      "かぎ",
+      "かせ"
+    ],
+    "answer": 2,
+    "explanation": "Cảm lạnh\nLúc giao mùa rất dễ bị cảm lạnh."
+  },
+  {
+    "wordId": "51d79306-33db-491d-b85a-7bd36fbca970",
+    "type": "m1",
+    "stem": "<u>梅雨</u>が明けると、本格的な夏がやってくる。",
+    "options": [
+      "つき",
+      "つぼ",
+      "つゆ",
+      "つじ"
+    ],
+    "answer": 3,
+    "explanation": "Mùa mưa\nHết mùa mưa thì mùa hè thực sự sẽ đến."
+  },
+  {
+    "wordId": "b810ea0c-78ec-4810-8560-7bd7e3425169",
+    "type": "m1",
+    "stem": "<u>叔母</u>は毎年、手作りのジャムを送ってくれる。",
+    "options": [
+      "おじ",
+      "おば",
+      "おい",
+      "おか"
+    ],
+    "answer": 2,
+    "explanation": "Cô, dì, bác gái\nCô (dì) tôi năm nào cũng gửi mứt tự làm cho tôi."
+  },
+  {
+    "wordId": "b61264c0-a0db-4263-9e7f-6b48de85fe15",
+    "type": "m1",
+    "stem": "駐車場には<u>砂利</u>が敷き詰められている。",
+    "options": [
+      "じゃま",
+      "じゃり",
+      "しゃり",
+      "じゃぐち"
+    ],
+    "answer": 2,
+    "explanation": "Sỏi\nBãi đỗ xe được rải kín sỏi."
+  },
+  {
+    "wordId": "5a0873ec-8cd2-4f26-9c30-a5bb7b2fa523",
+    "type": "m1",
+    "stem": "祖父は毎場所、欠かさず<u>相撲</u>を観戦している。",
+    "options": [
+      "すもも",
+      "すもう",
+      "ずもう",
+      "すなお"
+    ],
+    "answer": 2,
+    "explanation": "Sumo\nÔng tôi kỳ giải nào cũng xem sumo không bỏ sót."
+  },
+  {
+    "wordId": "ac926afa-4879-4955-b120-0efeb4eb9d63",
+    "type": "m1",
+    "stem": "着物には<u>草履</u>を合わせるのが一般的だ。",
+    "options": [
+      "そうり",
+      "くさり",
+      "ぞうり",
+      "ぞうに"
+    ],
+    "answer": 3,
+    "explanation": "Dép Zori (dép cỏ)\nVới kimono thì thông thường người ta phối cùng dép zori."
+  },
+  {
+    "wordId": "40571c5e-f889-45d0-a9f3-b3ef4d32c35f",
+    "type": "m1",
+    "stem": "あの料理は<u>玄人</u>が作ったかのような出来栄えだった。",
+    "options": [
+      "しろうと",
+      "くろうと",
+      "くろうど",
+      "きょうと"
+    ],
+    "answer": 2,
+    "explanation": "Người trong nghề, dân chuyên nghiệp\nMón ăn đó có thành quả như thể do người trong nghề làm."
+  },
+  {
+    "wordId": "daa43de9-5f28-407b-a3e5-d6bccdc68430",
+    "type": "m1",
+    "stem": "夜更かしをすると、翌日の仕事に<u>差し支える</u>。",
+    "options": [
+      "ささえる",
+      "さしつかえる",
+      "さしかえる",
+      "さしそえる"
+    ],
+    "answer": 2,
+    "explanation": "Gây cản trở, gây trở ngại\nThức khuya thì sẽ gây trở ngại cho công việc ngày hôm sau."
+  }
+]

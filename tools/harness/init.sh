@@ -28,22 +28,20 @@ if [[ "$WITH_DB" == "1" ]]; then
   done
 fi
 
-# Three packages, three lockfiles: install from each directory, never from root.
-(cd "$ROOT/packages/contracts" && pnpm install --frozen-lockfile)
-(cd "$ROOT/packages/contracts" && pnpm run build)
-(cd "$ROOT/backend" && pnpm install --frozen-lockfile)
-(cd "$ROOT/frontend" && pnpm install --frozen-lockfile)
-(cd "$ROOT/frontend" && pnpm exec playwright install chromium)
+# One workspace, one lockfile: install from the root, then target packages.
+(cd "$ROOT" && pnpm install --frozen-lockfile)
+(cd "$ROOT" && pnpm --filter ./packages/contracts run build)
+(cd "$ROOT" && pnpm --filter ./apps/frontend exec playwright install chromium)
 
 export DATABASE_URL="$DB_URL"
 export DIRECT_URL="$DB_URL"
 export NODE_ENV=test
 
 # Prisma client is a generated artifact, absent on a clean clone.
-(cd "$ROOT/backend" && pnpm exec prisma generate)
+(cd "$ROOT" && pnpm --filter ./apps/backend exec prisma generate)
 node "$ROOT/tools/harness/db.mjs" ensure "$DB_URL"
-(cd "$ROOT/backend" && pnpm exec prisma migrate deploy)
-(cd "$ROOT/backend" && pnpm exec prisma db seed)
+(cd "$ROOT" && pnpm --filter ./apps/backend exec prisma migrate deploy)
+(cd "$ROOT" && pnpm --filter ./apps/backend exec prisma db seed)
 # Regenerate the tracked OpenAPI document from the contracts the app validates
 # against, so a schema drift shows up as a diff instead of a stale doc. Boot
 # validates every env key, and CI has no .env: pin throwaway values here.
@@ -58,6 +56,6 @@ export CLOUDFLARE_R2_PRIVATE_BUCKET_NAME=tacolearn-private
 export CLOUDFLARE_R2_PUBLIC_BUCKET_NAME=tacolearn-public
 export CLOUDFLARE_R2_PUBLIC_DOMAIN=https://cdn.harness.invalid
 export AUTH_EXPOSE_DEV_TOKENS=false
-(cd "$ROOT/backend" && pnpm run openapi:generate)
+(cd "$ROOT" && pnpm --filter ./apps/backend run openapi:generate)
 
 echo "Harness ready: $DB_URL"

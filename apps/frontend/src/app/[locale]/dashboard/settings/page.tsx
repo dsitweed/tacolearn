@@ -1,0 +1,213 @@
+'use client';
+
+import { Lock, User } from 'lucide-react';
+import { useState } from 'react';
+import { toast } from 'sonner';
+
+import { Button } from '@/components/ui/button';
+import {
+  Card,
+  CardContent,
+  CardDescription,
+  CardHeader,
+  CardTitle,
+} from '@/components/ui/card';
+import { Field, FieldLabel } from '@/components/ui/field';
+import { Input } from '@/components/ui/input';
+import { Spinner } from '@/components/ui/spinner';
+import { useChangePassword, useUpdateProfile } from '@/hooks/api/useAuth';
+import { useAuthStore } from '@/stores/authStore';
+
+export default function SettingsPage() {
+  const { user } = useAuthStore();
+  const updateProfileMutation = useUpdateProfile();
+  const changePasswordMutation = useChangePassword();
+
+  const [profileData, setProfileData] = useState({
+    firstName: user?.profile?.firstName || '',
+    lastName: user?.profile?.lastName || '',
+    phone: user?.profile?.phone || '',
+  });
+
+  const [passwordData, setPasswordData] = useState({
+    currentPassword: '',
+    newPassword: '',
+    confirmPassword: '',
+  });
+
+  const handleUpdateProfile = (e: React.FormEvent) => {
+    e.preventDefault();
+    updateProfileMutation.mutate(profileData, {
+      onSuccess: () => {
+        toast.success('Cập nhật thông tin thành công');
+      },
+    });
+  };
+
+  const handleChangePassword = (e: React.FormEvent) => {
+    e.preventDefault();
+    if (passwordData.newPassword !== passwordData.confirmPassword) {
+      toast.error('Mật khẩu xác nhận không khớp');
+      return;
+    }
+    changePasswordMutation.mutate(
+      {
+        currentPassword: passwordData.currentPassword,
+        password: passwordData.newPassword,
+        confirmPassword: passwordData.confirmPassword,
+      },
+      {
+        onSuccess: () => {
+          toast.success('Đổi mật khẩu thành công');
+          setPasswordData({
+            currentPassword: '',
+            newPassword: '',
+            confirmPassword: '',
+          });
+        },
+      },
+    );
+  };
+
+  return (
+    <div className="space-y-6">
+      {/* Header */}
+      <div>
+        <h1 className="text-2xl font-bold text-gray-900">Cài đặt</h1>
+        <p className="mt-1 text-sm text-gray-600">
+          Quản lý thông tin tài khoản và cài đặt
+        </p>
+      </div>
+
+      {/* Profile Settings */}
+      <Card>
+        <CardHeader>
+          <div className="flex items-center space-x-2">
+            <User className="h-5 w-5 text-gray-600" />
+            <CardTitle>Thông tin cá nhân</CardTitle>
+          </div>
+          <CardDescription>Cập nhật thông tin cá nhân của bạn</CardDescription>
+        </CardHeader>
+        <CardContent>
+          <form onSubmit={handleUpdateProfile} className="space-y-4">
+            <div className="grid grid-cols-2 gap-4">
+              <Field>
+                <FieldLabel htmlFor="lastName">Họ</FieldLabel>
+                <Input
+                  id="lastName"
+                  value={profileData.lastName}
+                  onChange={(e) =>
+                    setProfileData({ ...profileData, lastName: e.target.value })
+                  }
+                />
+              </Field>
+              <Field>
+                <FieldLabel htmlFor="firstName">Tên</FieldLabel>
+                <Input
+                  id="firstName"
+                  value={profileData.firstName}
+                  onChange={(e) =>
+                    setProfileData({ ...profileData, firstName: e.target.value })
+                  }
+                />
+              </Field>
+            </div>
+            <Field>
+              <FieldLabel htmlFor="email">Email</FieldLabel>
+              <Input
+                id="email"
+                type="email"
+                value={user?.email || ''}
+                disabled
+              />
+            </Field>
+            <Field>
+              <FieldLabel htmlFor="phone">Số điện thoại</FieldLabel>
+              <Input
+                id="phone"
+                type="tel"
+                value={profileData.phone}
+                onChange={(e) =>
+                  setProfileData({ ...profileData, phone: e.target.value })
+                }
+              />
+            </Field>
+            <Button type="submit" disabled={updateProfileMutation.isPending}>
+              {updateProfileMutation.isPending && <Spinner />}
+              Lưu thay đổi
+            </Button>
+          </form>
+        </CardContent>
+      </Card>
+
+      {/* Password Settings */}
+      <Card>
+        <CardHeader>
+          <div className="flex items-center space-x-2">
+            <Lock className="h-5 w-5 text-gray-600" />
+            <CardTitle>Đổi mật khẩu</CardTitle>
+          </div>
+          <CardDescription>Thay đổi mật khẩu của bạn</CardDescription>
+        </CardHeader>
+        <CardContent>
+          <form onSubmit={handleChangePassword} className="space-y-4">
+            <Field>
+              <FieldLabel htmlFor="currentPassword">
+                Mật khẩu hiện tại
+              </FieldLabel>
+              <Input
+                id="currentPassword"
+                type="password"
+                value={passwordData.currentPassword}
+                onChange={(e) =>
+                  setPasswordData({
+                    ...passwordData,
+                    currentPassword: e.target.value,
+                  })
+                }
+                required
+              />
+            </Field>
+            <Field>
+              <FieldLabel htmlFor="newPassword">Mật khẩu mới</FieldLabel>
+              <Input
+                id="newPassword"
+                type="password"
+                value={passwordData.newPassword}
+                onChange={(e) =>
+                  setPasswordData({
+                    ...passwordData,
+                    newPassword: e.target.value,
+                  })
+                }
+                required
+              />
+            </Field>
+            <Field>
+              <FieldLabel htmlFor="confirmPassword">
+                Xác nhận mật khẩu mới
+              </FieldLabel>
+              <Input
+                id="confirmPassword"
+                type="password"
+                value={passwordData.confirmPassword}
+                onChange={(e) =>
+                  setPasswordData({
+                    ...passwordData,
+                    confirmPassword: e.target.value,
+                  })
+                }
+                required
+              />
+            </Field>
+            <Button type="submit" disabled={changePasswordMutation.isPending}>
+              {changePasswordMutation.isPending && <Spinner />}
+              Đổi mật khẩu
+            </Button>
+          </form>
+        </CardContent>
+      </Card>
+
+    </div>
+  );
+}

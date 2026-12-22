@@ -1,0 +1,860 @@
+[
+  {
+    "wordId": "647cb78c-038c-49a7-bfe8-b3892bb79cf4",
+    "type": "m1",
+    "stem": "<u>雨天</u>の場合は、試合は明日に延期されます。",
+    "options": [
+      "うてん",
+      "ようてん",
+      "うんてん",
+      "きてん"
+    ],
+    "answer": 1,
+    "explanation": "Trời mưa\nNếu trời mưa, trận đấu sẽ được hoãn sang ngày mai."
+  },
+  {
+    "wordId": "1f980d22-f979-4645-b9b2-b4b7864d982d",
+    "type": "m1",
+    "stem": "鉄は空気中で<u>酸化</u>するとさびてしまう。",
+    "options": [
+      "さんが",
+      "ざんか",
+      "さんか",
+      "さんかい"
+    ],
+    "answer": 3,
+    "explanation": "Oxy hóa\nSắt bị oxy hóa trong không khí thì sẽ gỉ."
+  },
+  {
+    "wordId": "1afee9ae-65b5-4abe-bd9c-d2ab04478235",
+    "type": "m1",
+    "stem": "適切な温度と水分があれば、種は一週間ほどで<u>発芽</u>する。",
+    "options": [
+      "はっか",
+      "はつか",
+      "はつげん",
+      "はつが"
+    ],
+    "answer": 4,
+    "explanation": "Nảy mầm\nNếu có nhiệt độ và độ ẩm phù hợp, hạt giống sẽ nảy mầm trong khoảng một tuần."
+  },
+  {
+    "wordId": "965c7cf1-d320-4d11-a3e6-9a96071b2430",
+    "type": "m1",
+    "stem": "太陽系には八つの<u>惑星</u>がある。",
+    "options": [
+      "わくぐみ",
+      "わくせい",
+      "わくわく",
+      "わくちん"
+    ],
+    "answer": 2,
+    "explanation": "Hành tinh\nHệ Mặt Trời có tám hành tinh."
+  },
+  {
+    "wordId": "41afdee4-5a2a-4d1c-9155-53d9d7686ad8",
+    "type": "m1",
+    "stem": "<u>空腹</u>のまま薬を飲むと、胃が痛くなることがある。",
+    "options": [
+      "こうふく",
+      "くうそう",
+      "くうちゅう",
+      "くうふく"
+    ],
+    "answer": 4,
+    "explanation": "Bụng đói, sự đói bụng\nUống thuốc khi bụng đói đôi khi sẽ bị đau dạ dày."
+  },
+  {
+    "wordId": "e1b4afa0-9100-4c6e-9486-33ebc9fbc521",
+    "type": "m1",
+    "stem": "この図書館は<u>夏季</u>のみ開館時間が延長される。",
+    "options": [
+      "がき",
+      "かぎ",
+      "かき",
+      "かっき"
+    ],
+    "answer": 3,
+    "explanation": "Mùa hè\nThư viện này chỉ kéo dài giờ mở cửa vào mùa hè."
+  },
+  {
+    "wordId": "d9d1cfdd-e91d-4c83-9320-9ef6d1445cdf",
+    "type": "m1",
+    "stem": "<u>暑中</u>お見舞い申し上げます。",
+    "options": [
+      "しょちゅう",
+      "しょうちゅう",
+      "しょっちゅう",
+      "しょちょう"
+    ],
+    "answer": 1,
+    "explanation": "Giữa hè\nXin gửi lời thăm hỏi giữa mùa hè nóng bức."
+  },
+  {
+    "wordId": "a517ff69-ae3d-4221-b91d-21fae3e85d33",
+    "type": "m1",
+    "stem": "火山が<u>噴火</u>し、周辺の住民が避難した。",
+    "options": [
+      "ふんき",
+      "ふんそう",
+      "ふんか",
+      "ふんまつ"
+    ],
+    "answer": 3,
+    "explanation": "Phun trào (núi lửa)\nNúi lửa phun trào, cư dân quanh vùng đã sơ tán."
+  },
+  {
+    "wordId": "b340a069-7158-4f8e-b963-51a6c1d69816",
+    "type": "m1",
+    "stem": "カードを<u>磁気</u>の強いものに近づけると、データが消えることがある。",
+    "options": [
+      "じぎ",
+      "しき",
+      "じゃき",
+      "じき"
+    ],
+    "answer": 4,
+    "explanation": "Từ tính, từ khí\nNếu đưa thẻ lại gần vật có từ tính mạnh thì dữ liệu có thể bị mất."
+  },
+  {
+    "wordId": "669e369f-c7b7-4090-bc31-07e15242fe73",
+    "type": "m1",
+    "stem": "夏は<u>紫外線</u>が強いので、日焼け止めが欠かせない。",
+    "options": [
+      "せきがいせん",
+      "しがいせん",
+      "じがいせん",
+      "しがいち"
+    ],
+    "answer": 2,
+    "explanation": "Tia tử ngoại\nMùa hè tia tử ngoại mạnh nên không thể thiếu kem chống nắng."
+  },
+  {
+    "wordId": "4fd7cbbe-aeb3-41a7-94bd-9b7c2cf904c2",
+    "type": "m1",
+    "stem": "台風で、農家のりんごはほぼ<u>全滅</u>してしまった。",
+    "options": [
+      "ぜつめつ",
+      "ぜんめつ",
+      "ぜんめん",
+      "ぜんぶ"
+    ],
+    "answer": 2,
+    "explanation": "Bị tiêu diệt hoàn toàn, mất trắng\nVì bão, táo của nhà nông gần như bị mất trắng."
+  },
+  {
+    "wordId": "e4336904-c793-41af-bbf3-1a0a34b73b64",
+    "type": "m1",
+    "stem": "台風の接近により、<u>沿岸</u>部の住民に避難指示が出された。",
+    "options": [
+      "えんがい",
+      "えんかい",
+      "えんげき",
+      "えんがん"
+    ],
+    "answer": 4,
+    "explanation": "Bờ biển\nDo bão đến gần, lệnh sơ tán đã được ban ra cho cư dân vùng ven biển."
+  },
+  {
+    "wordId": "69ac9b52-b54f-4ae4-9d7d-e6875c05ee81",
+    "type": "m1",
+    "stem": "地面の割れ目から、高温のガスが<u>噴出</u>している。",
+    "options": [
+      "ふんしつ",
+      "ふんすい",
+      "ふんそう",
+      "ふんしゅつ"
+    ],
+    "answer": 4,
+    "explanation": "Phun ra, phụt ra\nKhí nóng đang phun ra từ khe nứt trên mặt đất."
+  },
+  {
+    "wordId": "346e29d2-a8aa-4fdf-8cb1-3d19ce40642c",
+    "type": "m1",
+    "stem": "この町は<u>海抜</u>が低く、高潮の被害を受けやすい。",
+    "options": [
+      "かいはつ",
+      "かいぼう",
+      "かいほう",
+      "かいばつ"
+    ],
+    "answer": 4,
+    "explanation": "Độ cao so với mực nước biển\nThị trấn này có độ cao so với mực nước biển thấp nên dễ chịu thiệt hại do triều cường."
+  },
+  {
+    "wordId": "943530f4-26a5-42d3-a4d1-335e60555e29",
+    "type": "m1",
+    "stem": "日本には<u>春夏秋冬</u>の変化がはっきりある。",
+    "options": [
+      "しゅんかじゅうとう",
+      "しゅんかしゅうとう",
+      "しゅんかしゅうどう",
+      "しゅんかしゅとう"
+    ],
+    "answer": 2,
+    "explanation": "Bốn mùa xuân hạ thu đông\nNhật Bản có sự thay đổi rõ rệt của bốn mùa xuân hạ thu đông."
+  },
+  {
+    "wordId": "d8168ec2-c654-4d1b-a0fc-9596e1db35e9",
+    "type": "m1",
+    "stem": "彼は<u>山岳</u>地帯での救助活動に長年携わってきた。",
+    "options": [
+      "さんかく",
+      "さんがく",
+      "さんがい",
+      "さんがつ"
+    ],
+    "answer": 2,
+    "explanation": "Núi non, vùng núi\nAnh ấy đã tham gia hoạt động cứu hộ ở vùng núi non trong nhiều năm."
+  },
+  {
+    "wordId": "aff16fe1-8ad5-4bc9-ab39-105d32b9c899",
+    "type": "m1",
+    "stem": "塩水を蒸発させると、白い塩の<u>結晶</u>が現れる。",
+    "options": [
+      "けっせい",
+      "けっこう",
+      "けっしょく",
+      "けっしょう"
+    ],
+    "answer": 4,
+    "explanation": "Kết tinh\nKhi làm bay hơi nước muối, tinh thể muối màu trắng sẽ xuất hiện."
+  },
+  {
+    "wordId": "c350c8c7-0fd0-4b5a-880b-183e41a1aba2",
+    "type": "m1",
+    "stem": "温暖化の影響で、<u>氷河</u>が年々小さくなっている。",
+    "options": [
+      "ひょうか",
+      "ひょうが",
+      "びょうが",
+      "ひょうかい"
+    ],
+    "answer": 2,
+    "explanation": "Sông băng\nDo ảnh hưởng của sự nóng lên toàn cầu, các sông băng nhỏ dần theo từng năm."
+  },
+  {
+    "wordId": "219ba49f-5f55-4990-9d90-f41f2b55b520",
+    "type": "m1",
+    "stem": "クマは<u>冬眠</u>する前にたくさん食べて栄養を蓄える。",
+    "options": [
+      "とうみん",
+      "とうめん",
+      "とうぶん",
+      "とうめい"
+    ],
+    "answer": 1,
+    "explanation": "Ngủ đông\nGấu ăn thật nhiều để tích trữ dinh dưỡng trước khi ngủ đông."
+  },
+  {
+    "wordId": "fcb4b1e0-1b3b-449d-9695-aff404af1579",
+    "type": "m1",
+    "stem": "その<u>山腹</u>には小さな神社が建っている。",
+    "options": [
+      "さんぷく",
+      "さんふく",
+      "さんぱい",
+      "さんぷ"
+    ],
+    "answer": 1,
+    "explanation": "Sườn núi\nTrên sườn núi có một ngôi đền nhỏ."
+  },
+  {
+    "wordId": "572f8060-38b0-43ea-b68e-154b5eb0168a",
+    "type": "m1",
+    "stem": "乱獲によって、多くの魚が<u>絶滅</u>の危機に瀕している。",
+    "options": [
+      "ぜつめつ",
+      "ぜつぼう",
+      "ぜつめい",
+      "ぜんめつ"
+    ],
+    "answer": 1,
+    "explanation": "Tuyệt chủng\nDo đánh bắt bừa bãi, nhiều loài cá đang đứng trước nguy cơ tuyệt chủng."
+  },
+  {
+    "wordId": "9abdc986-966a-4ff7-be21-e55f1e31768b",
+    "type": "m1",
+    "stem": "このコースは<u>起伏</u>が激しく、走るのに体力がいる。",
+    "options": [
+      "きふう",
+      "きほん",
+      "きふく",
+      "きぼう"
+    ],
+    "answer": 3,
+    "explanation": "Nhấp nhô, lên xuống (địa hình); thăng trầm (cảm xúc)\nĐường chạy này nhấp nhô dữ dội nên cần nhiều thể lực."
+  },
+  {
+    "wordId": "6fc5dd90-1380-449e-9b33-abc5b80ecd3d",
+    "type": "m1",
+    "stem": "<u>磁石</u>にくっつく金属とくっつかない金属がある。",
+    "options": [
+      "じしん",
+      "じしゃく",
+      "じしょく",
+      "じせき"
+    ],
+    "answer": 2,
+    "explanation": "Nam châm, quặng từ\nCó kim loại dính vào nam châm và có kim loại không dính."
+  },
+  {
+    "wordId": "16373e17-5426-4391-8a0d-fcafe950f420",
+    "type": "m1",
+    "stem": "薬品を水に溶かして<u>溶液</u>を作る。",
+    "options": [
+      "ゆうえき",
+      "ようしき",
+      "ようえき",
+      "ようやく"
+    ],
+    "answer": 3,
+    "explanation": "Dung dịch\nHòa tan hóa chất vào nước để tạo thành dung dịch."
+  },
+  {
+    "wordId": "493235f2-80eb-4661-a6d1-d1d55c96488f",
+    "type": "m1",
+    "stem": "この<u>海峡</u>は潮の流れが速く、航行が難しい。",
+    "options": [
+      "かいこう",
+      "がいきょう",
+      "かいぎょう",
+      "かいきょう"
+    ],
+    "answer": 4,
+    "explanation": "Eo biển\nEo biển này có dòng triều chảy xiết nên việc đi lại bằng tàu rất khó."
+  },
+  {
+    "wordId": "e301510c-11cf-4671-9613-53723e728954",
+    "type": "m1",
+    "stem": "この単語の意味は、<u>文脈</u>から判断するしかない。",
+    "options": [
+      "ぶんめい",
+      "ぶんみゃく",
+      "ぶんめん",
+      "ぶんかい"
+    ],
+    "answer": 2,
+    "explanation": "Mạch văn, ngữ cảnh\nNghĩa của từ này chỉ có thể suy ra từ ngữ cảnh."
+  },
+  {
+    "wordId": "eb35d301-70a3-4844-8110-45b08f0d941e",
+    "type": "m1",
+    "stem": "将来について<u>漠然</u>とした不安を抱えている。",
+    "options": [
+      "ばくだん",
+      "ばくぜん",
+      "ばくふ",
+      "ばくしょう"
+    ],
+    "answer": 2,
+    "explanation": "Mơ hồ\nTôi mang trong lòng một nỗi bất an mơ hồ về tương lai."
+  },
+  {
+    "wordId": "1bcb2437-1c52-4ab3-a002-c543e376fc70",
+    "type": "m1",
+    "stem": "この店では有田焼の<u>磁器</u>を扱っている。",
+    "options": [
+      "じき",
+      "じゃき",
+      "しき",
+      "じぎ"
+    ],
+    "answer": 1,
+    "explanation": "Đồ sứ\nCửa hàng này bán đồ sứ Arita."
+  },
+  {
+    "wordId": "872ddd89-b8e8-463b-994b-5f7e6089ec17",
+    "type": "m1",
+    "stem": "この土は<u>酸性</u>が強く、野菜が育ちにくい。",
+    "options": [
+      "さんしょう",
+      "さんせん",
+      "さんせき",
+      "さんせい"
+    ],
+    "answer": 4,
+    "explanation": "Tính axit\nĐất này có tính axit mạnh nên rau khó phát triển."
+  },
+  {
+    "wordId": "f2022394-1590-4dfb-b474-ca39b23439c4",
+    "type": "m1",
+    "stem": "広場の中央にある<u>噴水</u>の周りで子どもたちが遊んでいる。",
+    "options": [
+      "ふんすい",
+      "ふんすう",
+      "ふんしつ",
+      "ふんいき"
+    ],
+    "answer": 1,
+    "explanation": "Đài phun nước\nBọn trẻ đang chơi quanh đài phun nước ở giữa quảng trường."
+  },
+  {
+    "wordId": "d64d025c-e41e-4609-8a02-a9f332e00ee7",
+    "type": "m1",
+    "stem": "この地域は<u>寒冷</u>な気候で、稲作には向いていない。",
+    "options": [
+      "かんれい",
+      "かんりょう",
+      "かんそう",
+      "かんれん"
+    ],
+    "answer": 1,
+    "explanation": "Rét mướt, lạnh\nVùng này có khí hậu rét lạnh nên không thích hợp trồng lúa."
+  },
+  {
+    "wordId": "7f24dc3b-26e6-449e-83cb-2f21cbfa815a",
+    "type": "m1",
+    "stem": "夜空に浮かぶ<u>星座</u>の名前を子どもに教えた。",
+    "options": [
+      "せいさ",
+      "せいさん",
+      "せいざ",
+      "せいぞう"
+    ],
+    "answer": 3,
+    "explanation": "Chòm sao\nTôi đã dạy con tên các chòm sao trên bầu trời đêm."
+  },
+  {
+    "wordId": "a4609394-dc9c-4397-b499-1aeb7cfcb661",
+    "type": "m1",
+    "stem": "レモンのすっぱさは、<u>酸</u>が含まれているためだ。",
+    "options": [
+      "せん",
+      "さん",
+      "さい",
+      "そん"
+    ],
+    "answer": 2,
+    "explanation": "Axit\nVị chua của chanh là do có chứa axit."
+  },
+  {
+    "wordId": "82a47991-1be1-4f7b-bb3e-16b081336468",
+    "type": "m1",
+    "stem": "船は海に浮かぶ<u>氷山</u>を避けて進んだ。",
+    "options": [
+      "ひょうざん",
+      "ひょうしょう",
+      "ひょうほん",
+      "ひょうじ"
+    ],
+    "answer": 1,
+    "explanation": "Núi băng\nCon tàu tiến lên tránh những tảng núi băng trôi trên biển."
+  },
+  {
+    "wordId": "e831c90b-8540-4dec-9a15-7841834dd4b5",
+    "type": "m1",
+    "stem": "<u>冬季</u>オリンピックの開会式が来月行われる。",
+    "options": [
+      "どうき",
+      "とうぎ",
+      "とっき",
+      "とうき"
+    ],
+    "answer": 4,
+    "explanation": "Mùa đông\nLễ khai mạc Thế vận hội mùa đông sẽ được tổ chức vào tháng sau."
+  },
+  {
+    "wordId": "9a1b4f36-b8bc-459c-bf4f-2b9783d159f7",
+    "type": "m1",
+    "stem": "ゆで卵の殻をむくと、薄い<u>膜</u>が現れた。",
+    "options": [
+      "ばく",
+      "もく",
+      "まく",
+      "まご"
+    ],
+    "answer": 3,
+    "explanation": "Màng\nKhi bóc vỏ trứng luộc, một lớp màng mỏng hiện ra."
+  },
+  {
+    "wordId": "1efff6ad-950b-4e08-b773-8637772c1062",
+    "type": "m1",
+    "stem": "天気予報には気象<u>衛星</u>から送られる画像が使われている。",
+    "options": [
+      "えいしょう",
+      "えいぎょう",
+      "えいきゅう",
+      "えいせい"
+    ],
+    "answer": 4,
+    "explanation": "Vệ tinh\nDự báo thời tiết sử dụng hình ảnh gửi về từ vệ tinh khí tượng."
+  },
+  {
+    "wordId": "a987028b-1a03-4a13-80ef-c0adaf980f5a",
+    "type": "m1",
+    "stem": "夏休みの宿題で<u>昆虫</u>の標本を作った。",
+    "options": [
+      "こんちゅう",
+      "こんしゅう",
+      "こんじょう",
+      "こんだん"
+    ],
+    "answer": 1,
+    "explanation": "Côn trùng\nTôi đã làm mẫu vật côn trùng cho bài tập nghỉ hè."
+  },
+  {
+    "wordId": "8b7e6d83-4345-4610-a89c-a5604c5b997e",
+    "type": "m1",
+    "stem": "九月に入っても<u>残暑</u>が厳しい日が続いている。",
+    "options": [
+      "ざんしょう",
+      "ざんしょ",
+      "さんしょう",
+      "ざんぎょう"
+    ],
+    "answer": 2,
+    "explanation": "Cái nóng còn sót lại\nDù đã sang tháng Chín, những ngày nóng còn sót lại vẫn gay gắt."
+  },
+  {
+    "wordId": "6bfd5ed6-9f36-4480-9246-2b9267e45dbf",
+    "type": "m1",
+    "stem": "ロープウェイは山の<u>中腹</u>までしか行かない。",
+    "options": [
+      "ちゅうぷく",
+      "ちゅうふく",
+      "ちゅうしょく",
+      "ちゅうたい"
+    ],
+    "answer": 2,
+    "explanation": "Lưng chừng núi\nCáp treo chỉ đi đến lưng chừng núi."
+  },
+  {
+    "wordId": "cf7f7f90-e876-4ef8-81aa-65b27fe116d2",
+    "type": "m1",
+    "stem": "歴史を学ぶと、なぜその王国が<u>滅亡</u>したのかがわかる。",
+    "options": [
+      "めっぼう",
+      "めいぼう",
+      "めんぼう",
+      "めつぼう"
+    ],
+    "answer": 4,
+    "explanation": "Diệt vong\nKhi học lịch sử, ta hiểu vì sao vương quốc đó diệt vong."
+  },
+  {
+    "wordId": "266a056e-07cc-4e30-8c92-c2fb7ecb13db",
+    "type": "m1",
+    "stem": "この<u>液晶</u>テレビは薄くて軽い。",
+    "options": [
+      "えきじょう",
+      "えきたい",
+      "えきしょう",
+      "えいしょう"
+    ],
+    "answer": 3,
+    "explanation": "Tinh thể lỏng\nChiếc ti vi tinh thể lỏng này mỏng và nhẹ."
+  },
+  {
+    "wordId": "80c1e9c9-45d7-4f15-b459-8ebbee05fe94",
+    "type": "m1",
+    "stem": "山頂付近には巨大な<u>岩石</u>が転がっていた。",
+    "options": [
+      "がんしょ",
+      "がんせき",
+      "がんぜん",
+      "かんせん"
+    ],
+    "answer": 2,
+    "explanation": "Đá\nGần đỉnh núi có những tảng đá khổng lồ nằm lăn lóc."
+  },
+  {
+    "wordId": "603039e5-10f8-4070-b26c-fadd5af3a2aa",
+    "type": "m1",
+    "stem": "店員は飲み物をのせた<u>盆</u>を両手で運んできた。",
+    "options": [
+      "ほん",
+      "ぼん",
+      "ぼう",
+      "ばん"
+    ],
+    "answer": 2,
+    "explanation": "Mâm, khay\nNhân viên bưng chiếc khay đựng đồ uống bằng hai tay đến."
+  },
+  {
+    "wordId": "b61bdd8c-d7a7-4da4-910a-e78aee6f8e9f",
+    "type": "m1",
+    "stem": "会議では、予算の配分が議論の<u>焦点</u>となった。",
+    "options": [
+      "しょうてん",
+      "しょてん",
+      "しょうたい",
+      "しょうじょう"
+    ],
+    "answer": 1,
+    "explanation": "Tiêu điểm\nTrong cuộc họp, việc phân bổ ngân sách đã trở thành tiêu điểm của cuộc thảo luận."
+  },
+  {
+    "wordId": "f0117613-d507-47cf-84fe-ff8401dcdf77",
+    "type": "m1",
+    "stem": "この森林は<u>鳥獣</u>保護区に指定されている。",
+    "options": [
+      "ちょうしゅう",
+      "ちょうじょう",
+      "ちょうじゅう",
+      "ちょうじゅ"
+    ],
+    "answer": 3,
+    "explanation": "Chim thú\nKhu rừng này được chỉ định là khu bảo vệ chim thú."
+  },
+  {
+    "wordId": "9c6fe7dc-8296-47d9-ade8-0153e7abac09",
+    "type": "m1",
+    "stem": "高い山に登ると<u>酸素</u>が薄くなり、息が苦しくなる。",
+    "options": [
+      "さんそ",
+      "さんそう",
+      "さんぞく",
+      "さんそん"
+    ],
+    "answer": 1,
+    "explanation": "Oxy\nKhi leo lên núi cao, oxy loãng đi nên thấy khó thở."
+  },
+  {
+    "wordId": "0b0010d7-8b39-4bc2-852c-94834fbcc5fb",
+    "type": "m1",
+    "stem": "アルプス<u>山脈</u>はヨーロッパ中部に広がっている。",
+    "options": [
+      "さんみゃく",
+      "さんまい",
+      "さんめん",
+      "さんみつ"
+    ],
+    "answer": 1,
+    "explanation": "Dãy núi\nDãy Alps trải dài khắp miền trung châu Âu."
+  },
+  {
+    "wordId": "52d3635e-de4e-44f7-8f7b-ef7e6ee28af5",
+    "type": "m1",
+    "stem": "その選手は百メートル走で世界新記録を<u>樹立</u>した。",
+    "options": [
+      "しりつ",
+      "じりつ",
+      "じゅりょう",
+      "じゅりつ"
+    ],
+    "answer": 4,
+    "explanation": "Thiết lập, lập (kỷ lục)\nVận động viên đó đã lập kỷ lục thế giới mới ở nội dung chạy 100 mét."
+  },
+  {
+    "wordId": "c19d0938-bbff-4d64-85cf-83844f96b42f",
+    "type": "m1",
+    "stem": "体は何十兆個もの<u>細胞</u>でできている。",
+    "options": [
+      "さいほう",
+      "さいこう",
+      "さいがい",
+      "さいぼう"
+    ],
+    "answer": 4,
+    "explanation": "Tế bào\nCơ thể được tạo nên từ hàng chục nghìn tỷ tế bào."
+  },
+  {
+    "wordId": "9f6580f6-03f3-494a-a5d9-952862716a4c",
+    "type": "m1",
+    "stem": "大雨で<u>河川</u>が増水し、各地で洪水が心配されている。",
+    "options": [
+      "かせん",
+      "かいせん",
+      "かさん",
+      "かせい"
+    ],
+    "answer": 1,
+    "explanation": "Sông ngòi\nMưa lớn khiến sông ngòi dâng nước, nhiều nơi lo ngại lũ lụt."
+  },
+  {
+    "wordId": "566570c6-5686-481b-bbbe-0bfff6a7560b",
+    "type": "m1",
+    "stem": "ラクダは<u>砂漠</u>を移動する手段として使われてきた。",
+    "options": [
+      "さいく",
+      "さっか",
+      "さばく",
+      "さんぽ"
+    ],
+    "answer": 3,
+    "explanation": "Sa mạc\nLạc đà từ xưa đã được dùng làm phương tiện di chuyển qua sa mạc."
+  },
+  {
+    "wordId": "d4f38545-439b-4881-aafb-4a7b5e5c8885",
+    "type": "m1",
+    "stem": "<u>顕微鏡</u>を使って、水中の微生物を観察した。",
+    "options": [
+      "ぼうえんきょう",
+      "そうがんきょう",
+      "げんびきょう",
+      "けんびきょう"
+    ],
+    "answer": 4,
+    "explanation": "Kính hiển vi\nChúng tôi đã dùng kính hiển vi để quan sát vi sinh vật trong nước."
+  },
+  {
+    "wordId": "2a56bf51-4a05-49a6-8a0a-e625273f11be",
+    "type": "m1",
+    "stem": "タイヤと道路の<u>摩擦</u>が小さいと、車は滑りやすくなる。",
+    "options": [
+      "ますい",
+      "まさつ",
+      "まっさつ",
+      "まつり"
+    ],
+    "answer": 2,
+    "explanation": "Ma sát; xích mích, va chạm\nNếu ma sát giữa lốp xe và mặt đường nhỏ thì xe dễ bị trượt."
+  },
+  {
+    "wordId": "688e9017-83b4-4a15-8dbc-ba524e730d82",
+    "type": "m1",
+    "stem": "動物園では、飼育員が希少な動物を大切に<u>飼育</u>している。",
+    "options": [
+      "しゆう",
+      "しいん",
+      "しいく",
+      "ちいく"
+    ],
+    "answer": 3,
+    "explanation": "Nuôi, chăn nuôi (động vật)\nỞ sở thú, các nhân viên chăm sóc đang nuôi dưỡng cẩn thận những loài động vật quý hiếm."
+  },
+  {
+    "wordId": "d2f945b1-3f39-4cea-9dc4-6acecf140df8",
+    "type": "m1",
+    "stem": "公園には樹齢百年を超える<u>樹木</u>が何本もある。",
+    "options": [
+      "しゅもく",
+      "じゅもん",
+      "じゅもく",
+      "じゅよう"
+    ],
+    "answer": 3,
+    "explanation": "Cây cối\nTrong công viên có nhiều cây cối trên một trăm tuổi."
+  },
+  {
+    "wordId": "40814373-d73b-4e3e-9c8a-d35fd9ea791b",
+    "type": "m1",
+    "stem": "彼は新しく買った<u>望遠鏡</u>で土星を観察した。",
+    "options": [
+      "そうがんきょう",
+      "ぼうえんぎょう",
+      "ぼうえんきょう",
+      "けんびきょう"
+    ],
+    "answer": 3,
+    "explanation": "Kính viễn vọng\nAnh ấy quan sát sao Thổ bằng chiếc kính viễn vọng mới mua."
+  },
+  {
+    "wordId": "b49e8f54-3d5e-4c63-bdbc-c71dc7cffff3",
+    "type": "m1",
+    "stem": "市場は<u>飽和</u>状態にあり、新規参入は難しい。",
+    "options": [
+      "ほうわ",
+      "ほうか",
+      "ほうび",
+      "ほうき"
+    ],
+    "answer": 1,
+    "explanation": "Bão hòa\nThị trường đang ở trạng thái bão hòa nên khó có thể gia nhập mới."
+  },
+  {
+    "wordId": "485a4bca-62dc-484f-a84c-7cfa6f859f0d",
+    "type": "m1",
+    "stem": "今年の<u>梅雨</u>は例年より早く明けた。",
+    "options": [
+      "ばいりん",
+      "ばいう",
+      "ばいてん",
+      "ばいぞう"
+    ],
+    "answer": 2,
+    "explanation": "Mùa mưa\nMùa mưa năm nay kết thúc sớm hơn mọi năm."
+  },
+  {
+    "wordId": "b359f568-af96-4e52-ba0f-f8e2cf73a9de",
+    "type": "m1",
+    "stem": "外来種が<u>繁殖</u>して、在来種の生息地が脅かされている。",
+    "options": [
+      "はんじょう",
+      "はんしょく",
+      "はんそく",
+      "はんせい"
+    ],
+    "answer": 2,
+    "explanation": "Sự sinh sôi, phồn thực\nCác loài ngoại lai sinh sôi nảy nở đang đe dọa môi trường sống của loài bản địa."
+  },
+  {
+    "wordId": "49c0265e-8782-4cfa-b5b6-e40b6d8fec9c",
+    "type": "m1",
+    "stem": "医者は患者の手首に触れて<u>脈</u>をはかった。",
+    "options": [
+      "みやげ",
+      "みらい",
+      "みのり",
+      "みゃく"
+    ],
+    "answer": 4,
+    "explanation": "Mạch, nhịp mạch; mạch, dải\nBác sĩ chạm vào cổ tay bệnh nhân để bắt mạch."
+  },
+  {
+    "wordId": "7ce2fa58-20da-45d2-8520-e1c139716b5f",
+    "type": "m1",
+    "stem": "<u>火星</u>に人類が移住する計画が研究されている。",
+    "options": [
+      "かせい",
+      "かしょう",
+      "かぜい",
+      "かせん"
+    ],
+    "answer": 1,
+    "explanation": "Sao Hỏa\nNgười ta đang nghiên cứu kế hoạch đưa con người đến định cư trên sao Hỏa."
+  },
+  {
+    "wordId": "192cf496-3420-4627-943f-d544e5dc3705",
+    "type": "m1",
+    "stem": "京都は三方を山に囲まれた<u>盆地</u>で、夏は蒸し暑い。",
+    "options": [
+      "ぼんじん",
+      "ばんち",
+      "ぼんち",
+      "ぼんさい"
+    ],
+    "answer": 3,
+    "explanation": "Bồn địa, chỗ trũng, lòng chảo\nKyoto là một thung lũng bao quanh ba mặt bởi núi nên mùa hè oi bức."
+  },
+  {
+    "wordId": "9a4d5d7c-734d-4c74-ac02-994f9e33ee1f",
+    "type": "m1",
+    "stem": "なだらかな<u>丘陵</u>地に、ぶどう畑が広がっている。",
+    "options": [
+      "きょうりょう",
+      "きゅうそく",
+      "きゅうりょう",
+      "きゅうよう"
+    ],
+    "answer": 3,
+    "explanation": "Đồi gò\nNhững vườn nho trải rộng trên vùng đồi thoai thoải."
+  },
+  {
+    "wordId": "67fb4f3c-76ea-4ef6-ad1a-d8cd0ffb30e8",
+    "type": "m1",
+    "stem": "この<u>沿線</u>は新しい住宅地として人気が高い。",
+    "options": [
+      "えんせん",
+      "えんぜつ",
+      "えんしゅう",
+      "えんせい"
+    ],
+    "answer": 1,
+    "explanation": "Dọc tuyến tàu\nDọc tuyến tàu này đang rất được ưa chuộng như một khu dân cư mới."
+  },
+  {
+    "wordId": "41f0d4a4-8f3f-4cc1-8004-3d877a32067f",
+    "type": "m1",
+    "stem": "水中では<u>浮力</u>が働くので、体が軽く感じられる。",
+    "options": [
+      "ぶりょく",
+      "ふうりょく",
+      "ふりょく",
+      "ふりょう"
+    ],
+    "answer": 3,
+    "explanation": "Sức nổi\nDưới nước có sức nổi tác động nên cơ thể cảm thấy nhẹ hơn."
+  }
+]

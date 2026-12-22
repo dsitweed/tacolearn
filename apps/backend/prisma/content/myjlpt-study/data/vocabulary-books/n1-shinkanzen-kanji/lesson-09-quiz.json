@@ -1,0 +1,678 @@
+[
+  {
+    "wordId": "afcd46bc-d5e7-42fa-aa7e-4dc75931634e",
+    "type": "m1",
+    "stem": "料理の<u>善し悪し</u>は、素材の新鮮さで決まると言っても過言ではない。",
+    "options": [
+      "よなおし",
+      "よわむし",
+      "ゆびさし",
+      "よしあし"
+    ],
+    "answer": 4,
+    "explanation": "Tốt và xấu, đúng sai, thiện ác\nNói rằng ngon dở của món ăn do độ tươi của nguyên liệu quyết định cũng không quá lời."
+  },
+  {
+    "wordId": "3bd4c197-0d84-4de8-8c18-e2379194156b",
+    "type": "m1",
+    "stem": "久しぶりに会った祖父の<u>姿</u>は、以前より小さく見えた。",
+    "options": [
+      "すがお",
+      "すなお",
+      "すみか",
+      "すがた"
+    ],
+    "answer": 4,
+    "explanation": "Bóng dáng, phong thái, diện mạo\nDáng ông nội lâu ngày mới gặp trông nhỏ đi so với trước."
+  },
+  {
+    "wordId": "4457716a-7a75-4906-b6d1-2c5ccd4316ce",
+    "type": "m1",
+    "stem": "優勝チームの選手たちは、大きな<u>旗</u>を振りながら観客に応えた。",
+    "options": [
+      "はた",
+      "はだ",
+      "はな",
+      "はま"
+    ],
+    "answer": 1,
+    "explanation": "Cờ, lá cờ\nCác cầu thủ đội vô địch vừa vẫy lá cờ lớn vừa đáp lại khán giả."
+  },
+  {
+    "wordId": "4332980d-01ec-4104-941a-7f04762c669c",
+    "type": "m1",
+    "stem": "犬は<u>鎖</u>につながれたまま、庭先で吠え続けていた。",
+    "options": [
+      "くすり",
+      "くだり",
+      "くさり",
+      "くさび"
+    ],
+    "answer": 3,
+    "explanation": "Xích, xiềng\nCon chó vẫn bị xích, sủa mãi ở sân trước."
+  },
+  {
+    "wordId": "367a7330-ca4d-4a2e-869e-d3b06e361543",
+    "type": "m1",
+    "stem": "本が増えたので、壁に<u>棚</u>を取り付けることにした。",
+    "options": [
+      "たに",
+      "たね",
+      "たな",
+      "たま"
+    ],
+    "answer": 3,
+    "explanation": "Giá, kệ\nVì sách nhiều lên nên tôi quyết định gắn giá lên tường."
+  },
+  {
+    "wordId": "d1c8df42-fcc9-4f44-a26a-85d57d70529a",
+    "type": "m1",
+    "stem": "設計図は丸めて<u>筒</u>に入れ、現場へ持っていった。",
+    "options": [
+      "つた",
+      "つぼ",
+      "つめ",
+      "つつ"
+    ],
+    "answer": 4,
+    "explanation": "Ống\nTôi cuộn bản thiết kế bỏ vào ống rồi mang ra công trường."
+  },
+  {
+    "wordId": "c3439fde-e14a-453f-8ac2-023e2a7b3896",
+    "type": "m1",
+    "stem": "外国人の旅行者は、<u>身振り</u>を交えながら道を尋ねてきた。",
+    "options": [
+      "みのり",
+      "みぶり",
+      "みどり",
+      "みはり"
+    ],
+    "answer": 2,
+    "explanation": "Điệu bộ, cử chỉ\nDu khách nước ngoài vừa hỏi đường vừa kèm theo điệu bộ."
+  },
+  {
+    "wordId": "e2a41c28-6875-4993-b183-41769969dfb7",
+    "type": "m1",
+    "stem": "<u>左利き</u>の人にとって、このハサミは使いにくい。",
+    "options": [
+      "ひだりきき",
+      "みぎきき",
+      "ひだりまき",
+      "ひきぬき"
+    ],
+    "answer": 1,
+    "explanation": "Thuận tay trái\nĐối với người thuận tay trái, chiếc kéo này khó dùng."
+  },
+  {
+    "wordId": "dc5a2703-8f9f-4015-ae34-15be8fa723be",
+    "type": "m1",
+    "stem": "映画の主人公は、剣の腕が立つ<u>侍</u>である。",
+    "options": [
+      "さいわい",
+      "さびしい",
+      "さわがしい",
+      "さむらい"
+    ],
+    "answer": 4,
+    "explanation": "Samurai\nNhân vật chính của phim là một samurai kiếm thuật cao cường."
+  },
+  {
+    "wordId": "aff4c95c-978e-424e-8d39-6190a6f89681",
+    "type": "m1",
+    "stem": "会社は被害者に対し、誠意をもって<u>償い</u>をすると約束した。",
+    "options": [
+      "つくろい",
+      "つぐない",
+      "つつましい",
+      "つれない"
+    ],
+    "answer": 2,
+    "explanation": "Sự đền bù, chuộc lỗi\nCông ty hứa sẽ đền bù cho các nạn nhân một cách thành ý."
+  },
+  {
+    "wordId": "d9e194ba-6e3a-4db1-b9a1-5ae13f23d685",
+    "type": "m1",
+    "stem": "<u>我々</u>は今、重大な決断を迫られている。",
+    "options": [
+      "われわれ",
+      "われがち",
+      "わたしたち",
+      "あなたがた"
+    ],
+    "answer": 1,
+    "explanation": "Chúng tôi, chúng ta\nChúng ta hiện đang bị thúc ép phải đưa ra quyết định quan trọng."
+  },
+  {
+    "wordId": "8520695d-f69d-4ea0-a466-0fff091ce605",
+    "type": "m1",
+    "stem": "熱いお茶を飲んで、<u>舌</u>をやけどしてしまった。",
+    "options": [
+      "しま",
+      "しな",
+      "しお",
+      "した"
+    ],
+    "answer": 4,
+    "explanation": "Lưỡi\nTôi uống trà nóng nên bị bỏng lưỡi."
+  },
+  {
+    "wordId": "df47539a-c550-4290-b1e1-0bd74120b835",
+    "type": "m1",
+    "stem": "彼の<u>誠</u>のこもった謝罪に、被害者も許す気持ちになった。",
+    "options": [
+      "まくら",
+      "まごころ",
+      "まっさき",
+      "まこと"
+    ],
+    "answer": 4,
+    "explanation": "Sự chân thành, thành thật; sự thật\nTrước lời xin lỗi đầy chân thành của anh, nạn nhân cũng có ý tha thứ."
+  },
+  {
+    "wordId": "85d74bb2-dfec-4658-8f31-17eb1839b74a",
+    "type": "m1",
+    "stem": "突然の予定変更に、参加者たちは<u>戸惑い</u>を隠せなかった。",
+    "options": [
+      "とりあい",
+      "ともない",
+      "とまどい",
+      "とおい"
+    ],
+    "answer": 3,
+    "explanation": "Sự bối rối, lúng túng\nTrước sự thay đổi lịch trình đột ngột, những người tham dự không giấu được sự bối rối."
+  },
+  {
+    "wordId": "7ce77420-e6c6-4698-9113-568405dca69f",
+    "type": "m1",
+    "stem": "その姉妹は<u>双子</u>だが、性格はまったく違う。",
+    "options": [
+      "ふたり",
+      "ふたつ",
+      "ふたば",
+      "ふたご"
+    ],
+    "answer": 4,
+    "explanation": "Song sinh\nHai chị em đó là song sinh nhưng tính cách hoàn toàn khác nhau."
+  },
+  {
+    "wordId": "976c76eb-2c8b-4649-b7a4-435342cb98e1",
+    "type": "m1",
+    "stem": "寒さで<u>唇</u>が乾燥して、ひび割れてしまった。",
+    "options": [
+      "くちびる",
+      "くちぐせ",
+      "くちべに",
+      "くちぶえ"
+    ],
+    "answer": 1,
+    "explanation": "Môi\nVì lạnh, môi tôi bị khô và nứt nẻ."
+  },
+  {
+    "wordId": "db45ae00-4709-4e79-a057-4d09d2815b03",
+    "type": "m1",
+    "stem": "この町では、<u>若者</u>の人口が年々減り続けている。",
+    "options": [
+      "ばかもの",
+      "よそもの",
+      "わかもの",
+      "わがもの"
+    ],
+    "answer": 3,
+    "explanation": "Người trẻ, thanh niên\nỞ thị trấn này, dân số thanh niên giảm dần theo từng năm."
+  },
+  {
+    "wordId": "d2d4295e-1f74-42cc-bfb5-eb8edbe6511a",
+    "type": "m1",
+    "stem": "社長の海外出張には、秘書が<u>お供</u>として同行した。",
+    "options": [
+      "おとも",
+      "おとこ",
+      "おとな",
+      "おとめ"
+    ],
+    "answer": 1,
+    "explanation": "Sự đi theo, tháp tùng; người tháp tùng\nThư ký đã đi theo tháp tùng chuyến công tác nước ngoài của giám đốc."
+  },
+  {
+    "wordId": "0e623c7f-2354-4da2-94b1-c0dc15660361",
+    "type": "m1",
+    "stem": "彼は社長の娘と結婚し、社長の<u>婿</u>になった。",
+    "options": [
+      "むこ",
+      "むし",
+      "むね",
+      "むら"
+    ],
+    "answer": 1,
+    "explanation": "Con rể\nAnh ấy cưới con gái giám đốc và trở thành con rể của giám đốc."
+  },
+  {
+    "wordId": "d1c15112-dc54-47d7-93d4-5b2ab121a432",
+    "type": "m1",
+    "stem": "人前で大声を出してしまい、<u>恥</u>をかいた。",
+    "options": [
+      "はし",
+      "はは",
+      "はじ",
+      "はち"
+    ],
+    "answer": 3,
+    "explanation": "Sự xấu hổ, nỗi nhục\nTôi lỡ la lớn trước mặt mọi người nên bị xấu hổ."
+  },
+  {
+    "wordId": "f70cf1a1-7dbf-4219-a298-678cfbcc4e3b",
+    "type": "m1",
+    "stem": "突然の訃報を受け、彼は急いで<u>喪服</u>を用意した。",
+    "options": [
+      "しふく",
+      "ふふく",
+      "いふく",
+      "もふく"
+    ],
+    "answer": 4,
+    "explanation": "Tang phục\nNhận tin buồn đột ngột, anh vội vàng chuẩn bị tang phục."
+  },
+  {
+    "wordId": "975a3d47-c9bf-4575-85b6-0e3c7c11e3d5",
+    "type": "m1",
+    "stem": "この店では、職人が一つ一つ手作りした<u>器</u>を販売している。",
+    "options": [
+      "うつわ",
+      "うちわ",
+      "うでわ",
+      "うつつ"
+    ],
+    "answer": 1,
+    "explanation": "Đồ đựng, bát đĩa; tầm vóc, khí chất (người)\nCửa hàng này bán những đồ đựng do thợ thủ công làm thủ công từng chiếc."
+  },
+  {
+    "wordId": "52ce8329-7e56-46ff-b5b8-be2236a89667",
+    "type": "m1",
+    "stem": "結婚式で、新郎新婦は互いに<u>杯</u>を交わした。",
+    "options": [
+      "さかだち",
+      "さかずき",
+      "さかさま",
+      "さかみち"
+    ],
+    "answer": 2,
+    "explanation": "Chén rượu (sake)\nTrong lễ cưới, cô dâu chú rể trao chén rượu cho nhau."
+  },
+  {
+    "wordId": "7c19a60a-63ca-4ea7-9b31-a5edd313bb05",
+    "type": "m1",
+    "stem": "この神社には、先祖の<u>魂</u>が宿っていると信じられている。",
+    "options": [
+      "たましい",
+      "たくましい",
+      "たのしい",
+      "たやすい"
+    ],
+    "answer": 1,
+    "explanation": "Linh hồn\nNgười ta tin rằng linh hồn tổ tiên trú ngụ trong ngôi đền này."
+  },
+  {
+    "wordId": "84781a2c-a168-42ed-9e6d-ddb2c72afc30",
+    "type": "m1",
+    "stem": "漁師たちは朝早くから<u>網</u>を引き上げる作業に追われていた。",
+    "options": [
+      "あめ",
+      "あじ",
+      "あし",
+      "あみ"
+    ],
+    "answer": 4,
+    "explanation": "Lưới\nCác ngư dân từ sáng sớm đã bận kéo lưới lên."
+  },
+  {
+    "wordId": "b75146aa-8a73-45f4-b34d-21977d775e3c",
+    "type": "m1",
+    "stem": "赤ちゃんは<u>裸</u>のまま、うれしそうに部屋を走り回っていた。",
+    "options": [
+      "はだし",
+      "はだか",
+      "はだぎ",
+      "はなし"
+    ],
+    "answer": 2,
+    "explanation": "Khỏa thân\nĐứa bé cứ để trần như vậy chạy khắp phòng, trông rất vui."
+  },
+  {
+    "wordId": "518eef19-c633-498d-be5a-bf63667fb8a6",
+    "type": "m1",
+    "stem": "登山者は<u>綱</u>を伝って、急な崖をゆっくりと下りた。",
+    "options": [
+      "つな",
+      "つま",
+      "つめ",
+      "つぎ"
+    ],
+    "answer": 1,
+    "explanation": "Dây thừng, chão\nNgười leo núi men theo sợi dây thừng, từ từ xuống vách dốc."
+  },
+  {
+    "wordId": "59448f17-ebd3-4e86-ab0f-840b098c7fb6",
+    "type": "m1",
+    "stem": "彼は考え事をすると、髪を触る<u>癖</u>がある。",
+    "options": [
+      "くし",
+      "くみ",
+      "くせ",
+      "くま"
+    ],
+    "answer": 3,
+    "explanation": "Thói, tật\nAnh ấy có thói quen vuốt tóc mỗi khi suy nghĩ."
+  },
+  {
+    "wordId": "d7a77b75-db72-4f36-bca3-4f9226ce4b3e",
+    "type": "m1",
+    "stem": "彼は<u>情け</u>深い人で、困っている人を見ると放っておけない。",
+    "options": [
+      "たすけ",
+      "ひとけ",
+      "さむけ",
+      "なさけ"
+    ],
+    "answer": 4,
+    "explanation": "Lòng trắc ẩn, sự cảm thông\nAnh ấy là người giàu lòng trắc ẩn, thấy ai khó khăn là không thể làm ngơ."
+  },
+  {
+    "wordId": "761eb08c-0811-41bb-9ab3-c464fa9e41aa",
+    "type": "m1",
+    "stem": "この地方は、伝統的な<u>織物</u>の産地として知られている。",
+    "options": [
+      "おりもの",
+      "おくりもの",
+      "おきもの",
+      "たべもの"
+    ],
+    "answer": 1,
+    "explanation": "Vải dệt\nVùng này nổi tiếng là nơi sản xuất vải dệt truyền thống."
+  },
+  {
+    "wordId": "098db458-51f0-43e8-94c6-6e6b6d46e4f3",
+    "type": "m1",
+    "stem": "転んで膝に<u>傷</u>を作ってしまい、絆創膏を貼った。",
+    "options": [
+      "きし",
+      "きた",
+      "きず",
+      "きり"
+    ],
+    "answer": 3,
+    "explanation": "Vết thương, vết xước; sẹo\nTôi bị ngã làm xước đầu gối nên đã dán băng cá nhân."
+  },
+  {
+    "wordId": "7dd555bd-6730-46ae-a618-1f46de58e1e4",
+    "type": "m1",
+    "stem": "荷物が動かないように、太い<u>縄</u>でしっかりと縛った。",
+    "options": [
+      "なべ",
+      "なわ",
+      "なみ",
+      "なし"
+    ],
+    "answer": 2,
+    "explanation": "Dây thừng, chão\nTôi buộc chặt hành lý bằng sợi dây thừng to để nó không xê dịch."
+  },
+  {
+    "wordId": "a2fd8d6d-c58c-4025-a632-2215a4c99a30",
+    "type": "m1",
+    "stem": "自転車の<u>鈴</u>を鳴らして、前を歩く人に注意を促した。",
+    "options": [
+      "すし",
+      "すず",
+      "すみ",
+      "すき"
+    ],
+    "answer": 2,
+    "explanation": "Chuông nhỏ, lục lạc\nTôi rung chuông xe đạp để nhắc người đi phía trước chú ý."
+  },
+  {
+    "wordId": "d9d4b49c-c553-4645-9e19-b69b20b88382",
+    "type": "m1",
+    "stem": "昔話では、勇敢な少年が<u>鬼</u>を退治する。",
+    "options": [
+      "おの",
+      "おに",
+      "おび",
+      "おり"
+    ],
+    "answer": 2,
+    "explanation": "Quỷ\nTrong truyện cổ tích, cậu bé dũng cảm tiêu diệt con quỷ."
+  },
+  {
+    "wordId": "c1f188af-5477-4a39-876e-6ebba974295f",
+    "type": "m1",
+    "stem": "急に雨が降ってきたので、コンビニで<u>傘</u>を買った。",
+    "options": [
+      "かた",
+      "かま",
+      "かご",
+      "かさ"
+    ],
+    "answer": 4,
+    "explanation": "Ô\nTrời đột nhiên mưa nên tôi mua ô ở cửa hàng tiện lợi."
+  },
+  {
+    "wordId": "2cae317a-9cfd-4140-839a-5f04ac752b90",
+    "type": "m1",
+    "stem": "洗面所の<u>鏡</u>に映った自分の顔は、ひどく疲れて見えた。",
+    "options": [
+      "かがく",
+      "かがみ",
+      "かかし",
+      "かがり"
+    ],
+    "answer": 2,
+    "explanation": "Gương, gương soi\nGương mặt tôi phản chiếu trong gương nhà vệ sinh trông mệt mỏi vô cùng."
+  },
+  {
+    "wordId": "fd4aa8d8-71f1-408a-9e4e-e4d9f32c0755",
+    "type": "m1",
+    "stem": "<u>絹</u>のスカーフは肌触りがよく、贈り物として人気がある。",
+    "options": [
+      "きく",
+      "きた",
+      "きみ",
+      "きぬ"
+    ],
+    "answer": 4,
+    "explanation": "Lụa, vải lụa\nKhăn lụa mềm mịn khi chạm vào nên được ưa chuộng làm quà tặng."
+  },
+  {
+    "wordId": "88898b93-4c16-4083-9b84-fcd136515efa",
+    "type": "m1",
+    "stem": "若い頃に抱いた<u>志</u>を、彼は今も忘れていない。",
+    "options": [
+      "こころづかい",
+      "こころざし",
+      "こころもち",
+      "こころあたり"
+    ],
+    "answer": 2,
+    "explanation": "Chí hướng, hoài bão; tấm lòng, thành ý (quà)\nAnh vẫn không quên hoài bão mà mình ấp ủ thuở trẻ."
+  },
+  {
+    "wordId": "8af18287-e81d-4cea-830f-28c9376c579b",
+    "type": "m1",
+    "stem": "ズボンの<u>丈</u>が長すぎたので、店で直してもらった。",
+    "options": [
+      "たこ",
+      "たき",
+      "たけ",
+      "たま"
+    ],
+    "answer": 3,
+    "explanation": "Chiều cao; chiều dài (quần áo)\nQuần dài quá nên tôi nhờ cửa hàng sửa lại."
+  },
+  {
+    "wordId": "b4c3f743-5c09-4224-b2da-319c3fa211be",
+    "type": "m1",
+    "stem": "<u>嫁</u>と姑の関係に悩む女性は、今も少なくない。",
+    "options": [
+      "よこ",
+      "よめ",
+      "よる",
+      "よみ"
+    ],
+    "answer": 2,
+    "explanation": "Con dâu; vợ, cô dâu\nVẫn còn không ít phụ nữ khổ tâm vì quan hệ mẹ chồng nàng dâu."
+  },
+  {
+    "wordId": "0626a7ce-aaf5-4b6b-bcac-79f61590960b",
+    "type": "m1",
+    "stem": "優勝した選手の頭には、金色の<u>冠</u>が載せられた。",
+    "options": [
+      "かんぱい",
+      "かんむり",
+      "かんばん",
+      "かんづめ"
+    ],
+    "answer": 2,
+    "explanation": "Vương miện\nChiếc vương miện màu vàng được đặt lên đầu tuyển thủ vô địch."
+  },
+  {
+    "wordId": "5a8bfca4-1799-48f0-ac12-8314cdfa8304",
+    "type": "m1",
+    "stem": "夏用のシャツは、涼しい<u>麻</u>の素材で作られている。",
+    "options": [
+      "あし",
+      "あめ",
+      "あさ",
+      "あき"
+    ],
+    "answer": 3,
+    "explanation": "Vải lanh, cây gai\nÁo sơ mi mùa hè được làm từ chất liệu vải lanh mát mẻ."
+  },
+  {
+    "wordId": "db7329ca-5e8c-43d6-a9a5-d4ca15bd7971",
+    "type": "m1",
+    "stem": "同じ<u>過ち</u>を繰り返さないよう、原因を徹底的に調べた。",
+    "options": [
+      "あやまち",
+      "きもち",
+      "かたち",
+      "あいうち"
+    ],
+    "answer": 1,
+    "explanation": "Sai lầm, lỗi lầm\nChúng tôi điều tra triệt để nguyên nhân để không lặp lại sai lầm cũ."
+  },
+  {
+    "wordId": "840c21bb-ed55-4eaf-99a1-37119fbb1f46",
+    "type": "m1",
+    "stem": "お寺の<u>鐘</u>が夕方六時に町中に響き渡った。",
+    "options": [
+      "かね",
+      "かめ",
+      "かべ",
+      "かみ"
+    ],
+    "answer": 1,
+    "explanation": "Chuông lớn (chuông chùa)\nTiếng chuông chùa vang khắp thị trấn lúc sáu giờ chiều."
+  },
+  {
+    "wordId": "e38dc7bb-3adc-4855-80bc-9709273ec57f",
+    "type": "m1",
+    "stem": "派手な<u>柄</u>のネクタイは、仕事の場には向かないだろう。",
+    "options": [
+      "から",
+      "がら",
+      "あら",
+      "くら"
+    ],
+    "answer": 2,
+    "explanation": "Hoa văn, họa tiết; vóc dáng; tính cách\nCà vạt hoa văn lòe loẹt chắc không hợp với môi trường công sở."
+  },
+  {
+    "wordId": "ab666856-d3b8-42d3-9dfa-d18316cf38c3",
+    "type": "m1",
+    "stem": "盗賊の<u>頭</u>は、手下を集めて次の計画を話し始めた。",
+    "options": [
+      "かしわ",
+      "かたな",
+      "かしら",
+      "かもめ"
+    ],
+    "answer": 3,
+    "explanation": "Đầu; người đứng đầu, thủ lĩnh\nThủ lĩnh bọn trộm tập hợp đàn em và bắt đầu nói về kế hoạch tiếp theo."
+  },
+  {
+    "wordId": "5d11716e-bb47-496d-9d63-24bb9fb389f9",
+    "type": "m1",
+    "stem": "審判が<u>笛</u>を吹くと、試合は一時中断された。",
+    "options": [
+      "ふね",
+      "ふた",
+      "ふえ",
+      "ふで"
+    ],
+    "answer": 3,
+    "explanation": "Sáo; còi\nTrọng tài thổi còi, trận đấu bị tạm dừng."
+  },
+  {
+    "wordId": "aee94f42-72c0-427f-bca8-02012b670795",
+    "type": "m1",
+    "stem": "包丁の<u>柄</u>が緩んでいるので、修理に出すことにした。",
+    "options": [
+      "て",
+      "め",
+      "え",
+      "ね"
+    ],
+    "answer": 3,
+    "explanation": "Chuôi, cán, quai\nCán dao bếp bị lỏng nên tôi quyết định mang đi sửa."
+  },
+  {
+    "wordId": "24e13cb0-d38f-4548-810c-9d0fc9500274",
+    "type": "m1",
+    "stem": "江戸時代、農民は<u>地主</u>に土地代を納めなければならなかった。",
+    "options": [
+      "じもと",
+      "じぬし",
+      "じめん",
+      "じばん"
+    ],
+    "answer": 2,
+    "explanation": "Địa chủ\nThời Edo, nông dân phải nộp tiền thuê đất cho địa chủ."
+  },
+  {
+    "wordId": "fd428016-bcce-47d9-8f43-769c5202b083",
+    "type": "m1",
+    "stem": "夕焼けの空は、赤から<u>紫</u>へとゆっくり色を変えていった。",
+    "options": [
+      "むらさき",
+      "むらさめ",
+      "くらしき",
+      "むさし"
+    ],
+    "answer": 1,
+    "explanation": "Màu tím\nBầu trời hoàng hôn từ từ đổi màu từ đỏ sang tím."
+  },
+  {
+    "wordId": "b8f2669e-81c4-4414-a5c0-dad21b3011e5",
+    "type": "m1",
+    "stem": "政府の対応に対して、国民の<u>怒り</u>は日に日に高まっている。",
+    "options": [
+      "いのり",
+      "いなり",
+      "いかり",
+      "ひかり"
+    ],
+    "answer": 3,
+    "explanation": "Cơn giận, sự tức giận\nCơn giận của người dân đối với cách ứng phó của chính phủ ngày càng tăng."
+  },
+  {
+    "wordId": "255fe9a1-74e9-4118-8194-5c2f7b7956a3",
+    "type": "m1",
+    "stem": "映画では、最後に<u>悪者</u>が警察に捕まって物語が終わる。",
+    "options": [
+      "わがもの",
+      "ばかもの",
+      "よそもの",
+      "わるもの"
+    ],
+    "answer": 4,
+    "explanation": "Người xấu\nTrong phim, cuối cùng kẻ xấu bị cảnh sát bắt và câu chuyện kết thúc."
+  }
+]

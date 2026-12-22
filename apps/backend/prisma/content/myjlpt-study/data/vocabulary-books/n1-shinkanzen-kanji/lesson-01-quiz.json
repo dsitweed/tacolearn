@@ -1,0 +1,587 @@
+[
+  {
+    "wordId": "3f97c48b-805a-45c2-bd2e-6fda92dfbdc7",
+    "type": "m1",
+    "stem": "人の足を<u>踏む</u>ことがあれば、すぐに謝るのが礼儀だ。",
+    "options": [
+      "ふむ",
+      "かむ",
+      "くむ",
+      "つむ"
+    ],
+    "answer": 1,
+    "explanation": "Dẫm, đạp lên\nNếu lỡ giẫm phải chân người khác thì xin lỗi ngay là phép lịch sự."
+  },
+  {
+    "wordId": "a3ec564f-ce31-4fa4-85c6-2d5357d665ed",
+    "type": "m1",
+    "stem": "気分が悪くて、食べたものを<u>吐く</u>ほどだった。",
+    "options": [
+      "ふく",
+      "すく",
+      "はく",
+      "ひく"
+    ],
+    "answer": 3,
+    "explanation": "Nôn, nhổ ra\nTôi thấy khó chịu đến mức nôn cả thức ăn ra."
+  },
+  {
+    "wordId": "c3fd0675-a872-4915-aedd-0d4b3752162e",
+    "type": "m1",
+    "stem": "玄関で靴を<u>履く</u>とき、少し時間がかかった。",
+    "options": [
+      "ふく",
+      "かく",
+      "あく",
+      "はく"
+    ],
+    "answer": 4,
+    "explanation": "Đi, mang (giày, dép, quần, váy)\nKhi mang giày ở cửa ra vào tôi mất một chút thời gian."
+  },
+  {
+    "wordId": "a35dc1b1-333e-4518-ab29-c05deb4ce5a0",
+    "type": "m1",
+    "stem": "祖母は着物を自分で<u>縫う</u>のが得意だった。",
+    "options": [
+      "すう",
+      "ゆう",
+      "ぬぐう",
+      "ぬう"
+    ],
+    "answer": 4,
+    "explanation": "Khâu, vá\nBà tôi giỏi tự khâu kimono."
+  },
+  {
+    "wordId": "caf4181b-9946-43b1-962a-9a8f20025ed7",
+    "type": "m1",
+    "stem": "彼は学費を<u>稼ぐ</u>ためにアルバイトをしている。",
+    "options": [
+      "ふせぐ",
+      "いそぐ",
+      "およぐ",
+      "かせぐ"
+    ],
+    "answer": 4,
+    "explanation": "Kiếm tiền\nAnh ấy làm thêm để kiếm học phí."
+  },
+  {
+    "wordId": "d467bd92-12a3-4d8d-95fd-3a66cfa4f866",
+    "type": "m1",
+    "stem": "深くお詫び<u>致す</u>ところです。",
+    "options": [
+      "おとす",
+      "ならす",
+      "いたす",
+      "ゆるす"
+    ],
+    "answer": 3,
+    "explanation": "Làm (khiêm nhường)\nTôi xin gửi lời xin lỗi sâu sắc."
+  },
+  {
+    "wordId": "3d4e512d-599a-43f7-8b19-b66cc03ae8cf",
+    "type": "m1",
+    "stem": "機械が<u>狂う</u>と生産ラインが止まってしまう。",
+    "options": [
+      "くらう",
+      "かよう",
+      "さそう",
+      "くるう"
+    ],
+    "answer": 4,
+    "explanation": "Điên, loạn, trục trặc\nNếu máy móc trục trặc thì dây chuyền sản xuất sẽ dừng."
+  },
+  {
+    "wordId": "c42ffab8-faa0-4f32-94ba-f34ad65d2ec8",
+    "type": "m1",
+    "stem": "教室で生徒たちが<u>騒ぐ</u>ので、先生は困っていた。",
+    "options": [
+      "さわぐ",
+      "そそぐ",
+      "いそぐ",
+      "およぐ"
+    ],
+    "answer": 1,
+    "explanation": "Gây ồn ào, huyên náo\nHọc sinh làm ồn trong lớp nên giáo viên rất khó xử."
+  },
+  {
+    "wordId": "0a600f61-0ad3-4a76-a936-b7538b6c9bcb",
+    "type": "m1",
+    "stem": "岩を<u>砕く</u>ために大きな機械が使われた。",
+    "options": [
+      "かたむく",
+      "ほどく",
+      "うごく",
+      "くだく"
+    ],
+    "answer": 4,
+    "explanation": "Đập tan, phá vỡ\nNgười ta dùng máy lớn để đập vỡ tảng đá."
+  },
+  {
+    "wordId": "1e17df5c-d621-4ccb-a002-3dfcb6a3e401",
+    "type": "m1",
+    "stem": "毎朝、土鍋でご飯を<u>炊く</u>。",
+    "options": [
+      "なく",
+      "たく",
+      "すく",
+      "まく"
+    ],
+    "answer": 2,
+    "explanation": "Nấu cơm\nMỗi sáng tôi nấu cơm bằng nồi đất."
+  },
+  {
+    "wordId": "28b1d7dc-4419-4a0c-a0b9-47ba158dd9e7",
+    "type": "m1",
+    "stem": "選手は高く<u>跳ぶ</u>ために毎日練習している。",
+    "options": [
+      "あそぶ",
+      "とぶ",
+      "よぶ",
+      "ならぶ"
+    ],
+    "answer": 2,
+    "explanation": "Nhảy, bật lên\nVận động viên luyện tập mỗi ngày để nhảy cao."
+  },
+  {
+    "wordId": "191eb16e-6e4f-4004-bb37-5f80fb449020",
+    "type": "m1",
+    "stem": "子どもを<u>脅かす</u>のはやめてください。",
+    "options": [
+      "おどかす",
+      "うごかす",
+      "あかす",
+      "かわかす"
+    ],
+    "answer": 1,
+    "explanation": "Dọa, đe dọa; làm giật mình\nXin đừng dọa trẻ con."
+  },
+  {
+    "wordId": "4ddb25ed-c1a9-4c53-a297-64d784c802ab",
+    "type": "m1",
+    "stem": "友人を食事に<u>誘う</u>つもりだ。",
+    "options": [
+      "さそう",
+      "おそう",
+      "さからう",
+      "まよう"
+    ],
+    "answer": 1,
+    "explanation": "Mời, rủ\nTôi định rủ bạn đi ăn."
+  },
+  {
+    "wordId": "d95d930a-e1b0-4b5e-93e7-f539c0994006",
+    "type": "m1",
+    "stem": "旅先で思わぬ事故に<u>遭う</u>こともある。",
+    "options": [
+      "あう",
+      "おう",
+      "そう",
+      "とう"
+    ],
+    "answer": 1,
+    "explanation": "Gặp (tai nạn)\nKhi đi du lịch cũng có thể gặp tai nạn bất ngờ."
+  },
+  {
+    "wordId": "09c5a300-343c-43d2-8e06-699638c14221",
+    "type": "m1",
+    "stem": "布を二つに<u>裂く</u>と、きれいな音がした。",
+    "options": [
+      "かく",
+      "まく",
+      "おく",
+      "さく"
+    ],
+    "answer": 4,
+    "explanation": "Xé, xé toạc; chia cắt (thời gian)\nKhi xé tấm vải làm đôi thì có tiếng kêu rất rõ."
+  },
+  {
+    "wordId": "cec0d1c2-fbad-43db-8b32-b4a9354ef253",
+    "type": "m1",
+    "stem": "彼は二度と嘘をつかないと<u>誓う</u>と言った。",
+    "options": [
+      "ちがう",
+      "ちかう",
+      "つかう",
+      "あらそう"
+    ],
+    "answer": 2,
+    "explanation": "Thề\nAnh ấy nói sẽ thề không bao giờ nói dối nữa."
+  },
+  {
+    "wordId": "6a8ab956-b78b-471f-bd33-36a6252e9a85",
+    "type": "m1",
+    "stem": "無理をして体調を<u>崩す</u>人が増えている。",
+    "options": [
+      "くだす",
+      "こわす",
+      "ゆるす",
+      "くずす"
+    ],
+    "answer": 4,
+    "explanation": "Phá vỡ, làm sụp đổ, làm xáo trộn; đổi (tiền lẻ)\nNgày càng nhiều người làm việc quá sức và suy giảm sức khỏe."
+  },
+  {
+    "wordId": "bddc8f67-b754-48f4-9b1f-fd104b33deeb",
+    "type": "m1",
+    "stem": "武士は敵を<u>討つ</u>ために長い旅に出た。",
+    "options": [
+      "うつ",
+      "たつ",
+      "まつ",
+      "もつ"
+    ],
+    "answer": 1,
+    "explanation": "Thảo phạt, chinh phạt\nVõ sĩ đã lên đường dài để thảo phạt kẻ địch."
+  },
+  {
+    "wordId": "acd5e6f6-710e-402a-95a8-046878787181",
+    "type": "m1",
+    "stem": "家に入る前に靴を<u>脱ぐ</u>のが日本の習慣だ。",
+    "options": [
+      "つぐ",
+      "かぐ",
+      "ぬぐ",
+      "とぐ"
+    ],
+    "answer": 3,
+    "explanation": "Cởi, tháo\nCởi giày trước khi vào nhà là phong tục của Nhật Bản."
+  },
+  {
+    "wordId": "e3884a35-46b2-482a-a64d-0b999f7fa70d",
+    "type": "m1",
+    "stem": "私は毎晩ラジオを<u>聴く</u>のが習慣だ。",
+    "options": [
+      "かく",
+      "ひく",
+      "きく",
+      "つく"
+    ],
+    "answer": 3,
+    "explanation": "Nghe\nTôi có thói quen nghe radio mỗi tối."
+  },
+  {
+    "wordId": "62f6724d-ebea-47a1-b67c-9a59d55f483c",
+    "type": "m1",
+    "stem": "花瓶に新しい花を<u>挿す</u>と部屋が明るくなった。",
+    "options": [
+      "おす",
+      "さす",
+      "かす",
+      "ほす"
+    ],
+    "answer": 2,
+    "explanation": "Cắm, cài, gắn vào\nCắm hoa mới vào bình thì căn phòng trở nên tươi sáng hơn."
+  },
+  {
+    "wordId": "b2b39f7b-41e7-4915-ba8a-999d61d2db34",
+    "type": "m1",
+    "stem": "この店では輸入食品を<u>扱う</u>ことが多い。",
+    "options": [
+      "あらそう",
+      "うやまう",
+      "うたがう",
+      "あつかう"
+    ],
+    "answer": 4,
+    "explanation": "Đối xử, xử lý, sử dụng, cầm nắm\nCửa hàng này thường kinh doanh thực phẩm nhập khẩu."
+  },
+  {
+    "wordId": "05108d22-f977-4d1b-a1f3-6e4c4891cea1",
+    "type": "m1",
+    "stem": "彼は裏切った相手を<u>恨む</u>ようになった。",
+    "options": [
+      "うむ",
+      "うらむ",
+      "つつむ",
+      "たたむ"
+    ],
+    "answer": 2,
+    "explanation": "Hận, căm ghét, tức\nAnh ấy bắt đầu căm hận kẻ đã phản bội mình."
+  },
+  {
+    "wordId": "047cc15a-94a6-4c45-9c6a-81ab7701a79e",
+    "type": "m1",
+    "stem": "犯人に向けて銃を<u>撃つ</u>場面を見た。",
+    "options": [
+      "たつ",
+      "もつ",
+      "かつ",
+      "うつ"
+    ],
+    "answer": 4,
+    "explanation": "Bắn\nTôi đã thấy cảnh bắn súng vào tên tội phạm."
+  },
+  {
+    "wordId": "5e98410a-e785-47e3-920e-bfab2cbf6b3f",
+    "type": "m1",
+    "stem": "過去の失敗を<u>悔やむ</u>よりも未来を考えよう。",
+    "options": [
+      "ねたむ",
+      "たのむ",
+      "すくむ",
+      "くやむ"
+    ],
+    "answer": 4,
+    "explanation": "Hối hận, tiếc nuối\nThay vì hối tiếc thất bại trong quá khứ, hãy nghĩ đến tương lai."
+  },
+  {
+    "wordId": "d9a9bb71-6995-44cb-97fc-3492a1981f38",
+    "type": "m1",
+    "stem": "このセーターは洗うと<u>縮む</u>ので注意してください。",
+    "options": [
+      "つつむ",
+      "はずむ",
+      "ちぢむ",
+      "しずむ"
+    ],
+    "answer": 3,
+    "explanation": "Thu nhỏ, co lại\nChiếc áo len này giặt sẽ bị co nên hãy chú ý."
+  },
+  {
+    "wordId": "8c201efc-9d1b-4721-bb71-c5bb553cb5c8",
+    "type": "m1",
+    "stem": "社員は会社の規則に<u>従う</u>べきだ。",
+    "options": [
+      "したがう",
+      "したう",
+      "うたがう",
+      "あらがう"
+    ],
+    "answer": 1,
+    "explanation": "Theo, tuân theo\nNhân viên nên tuân theo nội quy công ty."
+  },
+  {
+    "wordId": "5e40c0f0-a646-48d7-8d42-25b3ea0d82b4",
+    "type": "m1",
+    "stem": "風船が<u>膨らむ</u>につれて、子どもたちは喜んだ。",
+    "options": [
+      "ふくらむ",
+      "ふくむ",
+      "はぐくむ",
+      "いたむ"
+    ],
+    "answer": 1,
+    "explanation": "Phồng lên\nKhi quả bóng bay phồng lên, bọn trẻ rất vui."
+  },
+  {
+    "wordId": "508fd4c3-1fcd-4b37-b0b4-0cd78374fe75",
+    "type": "m1",
+    "stem": "戦争は多くの人々の命を<u>奪う</u>。",
+    "options": [
+      "あらう",
+      "うばう",
+      "うたう",
+      "うかがう"
+    ],
+    "answer": 2,
+    "explanation": "Cướp, đoạt\nChiến tranh cướp đi sinh mạng của nhiều người."
+  },
+  {
+    "wordId": "645fa5b0-9dfa-4323-a1b7-e663f994171c",
+    "type": "m1",
+    "stem": "姉はピアノを<u>弾く</u>のが上手だ。",
+    "options": [
+      "ひく",
+      "ふく",
+      "しく",
+      "ぬく"
+    ],
+    "answer": 1,
+    "explanation": "Chơi (đàn), gảy, búng\nChị tôi chơi piano giỏi."
+  },
+  {
+    "wordId": "95386d34-a96b-4543-b45b-68b53479d0e2",
+    "type": "m1",
+    "stem": "教会の鐘の音が町中に<u>響く</u>。",
+    "options": [
+      "ひびく",
+      "つづく",
+      "うごく",
+      "かたむく"
+    ],
+    "answer": 1,
+    "explanation": "Vang, vang vọng, dội lại; ảnh hưởng\nTiếng chuông nhà thờ vang vọng khắp thị trấn."
+  },
+  {
+    "wordId": "adf16df8-ebba-4e9b-bd6f-945e9d5f7920",
+    "type": "m1",
+    "stem": "落ち込む友人を<u>励ます</u>ために手紙を書いた。",
+    "options": [
+      "さます",
+      "はげます",
+      "おどす",
+      "いやす"
+    ],
+    "answer": 2,
+    "explanation": "Khích lệ, động viên, cổ vũ\nTôi viết thư để động viên người bạn đang chán nản."
+  },
+  {
+    "wordId": "f0ca6796-337c-48b1-8efb-79fbfe668491",
+    "type": "m1",
+    "stem": "先人のやり方に<u>倣う</u>ことも大切だ。",
+    "options": [
+      "あらう",
+      "ねらう",
+      "ならう",
+      "さらう"
+    ],
+    "answer": 3,
+    "explanation": "Bắt chước, mô phỏng\nBắt chước cách làm của người đi trước cũng quan trọng."
+  },
+  {
+    "wordId": "fc2c815c-ede3-4a6a-b9be-2602d1e685a9",
+    "type": "m1",
+    "stem": "マンションでは犬を<u>飼う</u>ことが禁止されている。",
+    "options": [
+      "こう",
+      "かう",
+      "おう",
+      "とう"
+    ],
+    "answer": 2,
+    "explanation": "Nuôi\nỞ chung cư bị cấm nuôi chó."
+  },
+  {
+    "wordId": "03b92b1d-7d6f-402f-8477-09539ee36c4b",
+    "type": "m1",
+    "stem": "湖の水が<u>澄む</u>と底までよく見える。",
+    "options": [
+      "くむ",
+      "かむ",
+      "ふむ",
+      "すむ"
+    ],
+    "answer": 4,
+    "explanation": "Trở nên trong, sáng\nKhi nước hồ trong thì có thể nhìn rõ tận đáy."
+  },
+  {
+    "wordId": "e449564a-62ac-4483-8996-8d98a7c0f08e",
+    "type": "m1",
+    "stem": "床にカーペットを<u>敷く</u>と部屋が暖かくなる。",
+    "options": [
+      "しく",
+      "すく",
+      "ふく",
+      "とく"
+    ],
+    "answer": 1,
+    "explanation": "Trải, lát\nTrải thảm lên sàn thì căn phòng ấm hơn."
+  },
+  {
+    "wordId": "c28742c8-1b43-470a-baa7-66fd510a6d53",
+    "type": "m1",
+    "stem": "彼はお酒に弱く、少し飲んだだけですぐ<u>酔う</u>。",
+    "options": [
+      "よう",
+      "ゆう",
+      "おう",
+      "とう"
+    ],
+    "answer": 1,
+    "explanation": "Say\nAnh ấy yếu rượu, chỉ uống một chút là say ngay."
+  },
+  {
+    "wordId": "e88db34c-beb0-474a-b2fc-9091c0ce6829",
+    "type": "m1",
+    "stem": "夜空に星が<u>輝く</u>様子を眺めていた。",
+    "options": [
+      "かたむく",
+      "かがやく",
+      "はたらく",
+      "うごく"
+    ],
+    "answer": 2,
+    "explanation": "Lấp lánh, tỏa sáng\nTôi ngắm cảnh những vì sao tỏa sáng trên bầu trời đêm."
+  },
+  {
+    "wordId": "288fe81f-da41-49ea-86ad-c85064ae75d3",
+    "type": "m1",
+    "stem": "父は客に酒を<u>酌む</u>役を任されている。",
+    "options": [
+      "かむ",
+      "つむ",
+      "くむ",
+      "すむ"
+    ],
+    "answer": 3,
+    "explanation": "Rót (rượu); thông cảm, thấu hiểu (tâm tư)\nBố tôi được giao việc rót rượu cho khách."
+  },
+  {
+    "wordId": "70173f7f-061e-432e-867b-09e4c8afebcd",
+    "type": "m1",
+    "stem": "雪が山全体を白く<u>覆う</u>季節になった。",
+    "options": [
+      "おう",
+      "おそう",
+      "おおう",
+      "まよう"
+    ],
+    "answer": 3,
+    "explanation": "Che, phủ, gói, đậy\nĐã đến mùa tuyết phủ trắng cả ngọn núi."
+  },
+  {
+    "wordId": "dd80c72d-9734-471d-84ab-ca97a8c83c8e",
+    "type": "m1",
+    "stem": "開発には大きな危険が<u>伴う</u>。",
+    "options": [
+      "ととのう",
+      "ともなう",
+      "つくろう",
+      "まかなう"
+    ],
+    "answer": 2,
+    "explanation": "Theo, phát sinh, tương ứng\nViệc phát triển đi kèm nhiều rủi ro lớn."
+  },
+  {
+    "wordId": "28e5bc80-42c7-4c3d-a993-31d18d90d201",
+    "type": "m1",
+    "stem": "彼は故郷の風景を絵に<u>描く</u>のが好きだ。",
+    "options": [
+      "ひらく",
+      "えがく",
+      "みがく",
+      "はたらく"
+    ],
+    "answer": 2,
+    "explanation": "Vẽ, miêu tả; hình dung\nAnh ấy thích vẽ cảnh quê hương thành tranh."
+  },
+  {
+    "wordId": "11e2edf5-29a0-4010-bcd1-443843f6b4da",
+    "type": "m1",
+    "stem": "川に<u>沿う</u>道を三十分ほど歩いた。",
+    "options": [
+      "おう",
+      "とう",
+      "そう",
+      "こう"
+    ],
+    "answer": 3,
+    "explanation": "Dọc theo, men theo\nTôi đã đi bộ khoảng ba mươi phút trên con đường men theo bờ sông."
+  },
+  {
+    "wordId": "f4276d2c-9637-47b6-bada-71d0e6d109d6",
+    "type": "m1",
+    "stem": "運動のあとは喉が<u>渇く</u>。",
+    "options": [
+      "わく",
+      "ひらく",
+      "かわく",
+      "かがやく"
+    ],
+    "answer": 3,
+    "explanation": "Khát (nước); khao khát\nSau khi vận động thì khát nước."
+  },
+  {
+    "wordId": "a7b7729b-28b2-40f5-8306-5daea5d55340",
+    "type": "m1",
+    "stem": "同じ失敗を<u>繰り返す</u>と信用を失う。",
+    "options": [
+      "ひきかえす",
+      "とりかえす",
+      "くりかえす",
+      "みかえす"
+    ],
+    "answer": 3,
+    "explanation": "Lặp lại\nLặp lại cùng một sai lầm thì sẽ mất uy tín."
+  }
+]

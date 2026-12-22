@@ -1,0 +1,574 @@
+[
+  {
+    "wordId": "5e2476b0-f013-4ba1-af92-089c72e4964f",
+    "type": "m1",
+    "stem": "留学生の彼は、大学の公開講座を<u>聴講</u>している。",
+    "options": [
+      "ちょうごう",
+      "じょうこう",
+      "ちょうこく",
+      "ちょうこう"
+    ],
+    "answer": 4,
+    "explanation": "Nghe giảng\nDu học sinh ấy đang nghe giảng các khóa học mở của trường đại học."
+  },
+  {
+    "wordId": "e41156a5-a424-43ae-bae6-21870d40792a",
+    "type": "m1",
+    "stem": "風邪薬を飲んだら、<u>解熱</u>の効果が早く現れた。",
+    "options": [
+      "げねつ",
+      "げどく",
+      "げすい",
+      "かんねつ"
+    ],
+    "answer": 1,
+    "explanation": "Giải nhiệt, hạ sốt\nUống thuốc cảm xong, tác dụng hạ sốt đã xuất hiện nhanh."
+  },
+  {
+    "wordId": "0945a5a5-6f57-41a3-b363-48e58986726f",
+    "type": "m1",
+    "stem": "食中毒の原因は、調理器具に付いていた<u>細菌</u>だった。",
+    "options": [
+      "ざいきん",
+      "さいきょう",
+      "さいきん",
+      "さいけん"
+    ],
+    "answer": 3,
+    "explanation": "Vi khuẩn\nNguyên nhân ngộ độc thực phẩm là vi khuẩn bám trên dụng cụ nấu ăn."
+  },
+  {
+    "wordId": "632c7cd4-1f09-4302-b4bc-f6a87af4f1c1",
+    "type": "m1",
+    "stem": "新しい委員会は来月、正式に<u>発足</u>する予定だ。",
+    "options": [
+      "ほうそく",
+      "ほそく",
+      "ほっそく",
+      "ほっそり"
+    ],
+    "answer": 3,
+    "explanation": "Thành lập, ra đời\nỦy ban mới dự kiến sẽ chính thức thành lập vào tháng sau."
+  },
+  {
+    "wordId": "db07f81d-99ae-4318-9686-1809359533ff",
+    "type": "m1",
+    "stem": "彼女は<u>妊娠</u>が分かり、夫と一緒に大喜びした。",
+    "options": [
+      "にんじん",
+      "にんしき",
+      "にんじょう",
+      "にんしん"
+    ],
+    "answer": 4,
+    "explanation": "Thai nghén, có thai\nCô ấy biết mình có thai và đã vui mừng khôn xiết cùng chồng."
+  },
+  {
+    "wordId": "bdedfc77-59eb-4681-b95c-31e343c5ce2f",
+    "type": "m1",
+    "stem": "突然の<u>発作</u>に襲われ、彼は救急車で搬送された。",
+    "options": [
+      "ほさ",
+      "ほっさ",
+      "ほっき",
+      "ほうさく"
+    ],
+    "answer": 2,
+    "explanation": "Phát tác (bệnh)\nBị cơn phát bệnh bất ngờ ập đến, anh ấy đã được đưa đi bằng xe cấp cứu."
+  },
+  {
+    "wordId": "708081f4-ce1e-4a4a-8a8e-31af16668133",
+    "type": "m1",
+    "stem": "医師は丁寧に<u>診察</u>したうえで、薬を処方した。",
+    "options": [
+      "しんさい",
+      "しんさく",
+      "しんさつ",
+      "じんさい"
+    ],
+    "answer": 3,
+    "explanation": "Khám bệnh\nBác sĩ đã khám bệnh cẩn thận rồi mới kê thuốc."
+  },
+  {
+    "wordId": "cccb0495-f1f6-4203-9c3a-81f50415ddec",
+    "type": "m1",
+    "stem": "手術の前に、<u>麻酔</u>の説明を受けた。",
+    "options": [
+      "みすい",
+      "ますい",
+      "まずい",
+      "かすい"
+    ],
+    "answer": 2,
+    "explanation": "Gây mê, gây tê; thuốc mê\nTrước ca phẫu thuật, tôi đã được giải thích về việc gây mê."
+  },
+  {
+    "wordId": "0312e758-ad5c-4fe5-98c8-527e8e00c869",
+    "type": "m1",
+    "stem": "記者は事件の現場で関係者に<u>取材</u>を行った。",
+    "options": [
+      "しゅざい",
+      "しゅさい",
+      "しゅうさい",
+      "しょざい"
+    ],
+    "answer": 1,
+    "explanation": "Lấy tin, thu thập tư liệu\nPhóng viên đã phỏng vấn thu thập tin từ những người liên quan tại hiện trường vụ án."
+  },
+  {
+    "wordId": "8211b503-179c-4bfd-8378-fdfe744b6f37",
+    "type": "m1",
+    "stem": "彼は<u>近眼</u>なので、眼鏡がないと黒板の字が読めない。",
+    "options": [
+      "きんがん",
+      "きんがく",
+      "きんげん",
+      "きんかん"
+    ],
+    "answer": 1,
+    "explanation": "Cận thị\nCậu ấy bị cận thị nên không có kính thì không đọc được chữ trên bảng."
+  },
+  {
+    "wordId": "bd1f3533-15b9-46c8-89d8-74155549eb94",
+    "type": "m1",
+    "stem": "インフルエンザは人から人へ<u>伝染</u>しやすい病気だ。",
+    "options": [
+      "てんせん",
+      "でんせつ",
+      "でんしん",
+      "でんせん"
+    ],
+    "answer": 4,
+    "explanation": "Truyền nhiễm, lan truyền\nCúm là bệnh dễ lây truyền từ người sang người."
+  },
+  {
+    "wordId": "e141c3d7-6718-44aa-b33a-406952f149b7",
+    "type": "m1",
+    "stem": "長時間のデスクワークでは、正しい<u>姿勢</u>を保つことが重要だ。",
+    "options": [
+      "じせい",
+      "しぜん",
+      "しせい",
+      "しっせい"
+    ],
+    "answer": 3,
+    "explanation": "Tư thế; thái độ\nKhi làm việc bàn giấy lâu, việc giữ tư thế đúng là rất quan trọng."
+  },
+  {
+    "wordId": "bd3c7564-4240-40f5-a6d6-0f0ae359e660",
+    "type": "m1",
+    "stem": "彼は<u>胴</u>が長く、足が短いと言われる。",
+    "options": [
+      "どう",
+      "とう",
+      "のう",
+      "どく"
+    ],
+    "answer": 1,
+    "explanation": "Thân mình, phần thân\nAnh ấy bị bảo là thân dài mà chân ngắn."
+  },
+  {
+    "wordId": "57744d83-bd8c-4d22-b306-c8dd2fc02f43",
+    "type": "m1",
+    "stem": "ウイルスに<u>感染</u>した疑いがあるため、自宅で待機している。",
+    "options": [
+      "かんぜん",
+      "かんせい",
+      "かんせん",
+      "かんせつ"
+    ],
+    "answer": 3,
+    "explanation": "Lây nhiễm, nhiễm (bệnh)\nVì nghi bị nhiễm virus nên tôi đang ở nhà chờ."
+  },
+  {
+    "wordId": "ef815553-93e9-4f48-bd20-d80279fb0da8",
+    "type": "m1",
+    "stem": "試合中に<u>負傷</u>した選手は、そのまま退場した。",
+    "options": [
+      "ぶしょう",
+      "ふしょう",
+      "ふそう",
+      "ふじょう"
+    ],
+    "answer": 2,
+    "explanation": "Bị thương\nCầu thủ bị thương trong trận đấu đã rời sân ngay."
+  },
+  {
+    "wordId": "5da588bd-cec7-4a41-b738-3bb01ec9250e",
+    "type": "m1",
+    "stem": "交通事故で<u>重傷</u>を負った男性が、病院に運ばれた。",
+    "options": [
+      "しゅうしょう",
+      "じゅうそう",
+      "じゅうてん",
+      "じゅうしょう"
+    ],
+    "answer": 4,
+    "explanation": "Trọng thương\nNgười đàn ông bị thương nặng trong vụ tai nạn giao thông đã được đưa đến bệnh viện."
+  },
+  {
+    "wordId": "9e08e5b0-9fe5-47f6-aeb2-b61260946288",
+    "type": "m1",
+    "stem": "<u>睡眠</u>不足が続くと、集中力が落ちてしまう。",
+    "options": [
+      "すいめん",
+      "すいみん",
+      "すいえい",
+      "すいぎん"
+    ],
+    "answer": 2,
+    "explanation": "Giấc ngủ, sự ngủ\nNếu thiếu ngủ kéo dài thì khả năng tập trung sẽ giảm."
+  },
+  {
+    "wordId": "95bf66b2-188a-4fb4-80fa-353a8531ee03",
+    "type": "m1",
+    "stem": "熱が下がらないので、娘を<u>小児科</u>に連れて行った。",
+    "options": [
+      "しょうにん",
+      "しょうじき",
+      "しょうにか",
+      "しょうに"
+    ],
+    "answer": 3,
+    "explanation": "Nhi khoa\nVì sốt mãi không hạ nên tôi đã đưa con gái đến khoa nhi."
+  },
+  {
+    "wordId": "3a42848b-4cf2-416a-9dd2-668374c6a711",
+    "type": "m1",
+    "stem": "冷たいものを飲みすぎて、<u>下痢</u>になってしまった。",
+    "options": [
+      "けり",
+      "げんり",
+      "けんり",
+      "げり"
+    ],
+    "answer": 4,
+    "explanation": "Tiêu chảy\nTôi uống đồ lạnh quá nhiều nên bị tiêu chảy."
+  },
+  {
+    "wordId": "24fbd3fa-7e56-447d-8aac-46c90daed375",
+    "type": "m1",
+    "stem": "健康診断で、体の<u>脂肪</u>が多すぎると指摘された。",
+    "options": [
+      "しほう",
+      "しょほう",
+      "しっぽう",
+      "しぼう"
+    ],
+    "answer": 4,
+    "explanation": "Mỡ\nTrong đợt khám sức khỏe, tôi bị nhắc là lượng mỡ trong cơ thể quá nhiều."
+  },
+  {
+    "wordId": "68215ac3-2125-4bb1-a4bc-facf6e5e8b17",
+    "type": "m1",
+    "stem": "このジュースは、果物をそのまま搾った<u>果汁</u>百パーセントだ。",
+    "options": [
+      "かしゅう",
+      "かしゅ",
+      "かじゅう",
+      "かじょう"
+    ],
+    "answer": 3,
+    "explanation": "Nước ép trái cây\nLoại nước này là nước ép nguyên chất 100% từ trái cây vắt trực tiếp."
+  },
+  {
+    "wordId": "9a979de9-87c2-4b19-b085-fa0134c00491",
+    "type": "m1",
+    "stem": "医療の進歩により、人間の平均<u>寿命</u>は大きく延びた。",
+    "options": [
+      "じゅよう",
+      "じゅもく",
+      "じゅうみん",
+      "じゅみょう"
+    ],
+    "answer": 4,
+    "explanation": "Tuổi thọ, đời\nNhờ tiến bộ y học, tuổi thọ trung bình của con người đã tăng lên đáng kể."
+  },
+  {
+    "wordId": "dc29a9d1-740c-492c-97f9-6a6f3f4d930e",
+    "type": "m1",
+    "stem": "この病院では、<u>患者</u>の話をじっくり聞くことを大切にしている。",
+    "options": [
+      "かんしゃ",
+      "かんじゃ",
+      "けんじゃ",
+      "かんじ"
+    ],
+    "answer": 2,
+    "explanation": "Bệnh nhân\nBệnh viện này coi trọng việc lắng nghe kỹ bệnh nhân nói."
+  },
+  {
+    "wordId": "db9ebb48-75af-4f69-9484-696f56f3fc9c",
+    "type": "m1",
+    "stem": "長年の喫煙が原因で、<u>肺</u>の病気になった。",
+    "options": [
+      "はい",
+      "ばい",
+      "へい",
+      "かい"
+    ],
+    "answer": 1,
+    "explanation": "Phổi\nDo hút thuốc nhiều năm nên ông ấy bị bệnh về phổi."
+  },
+  {
+    "wordId": "ddd48357-7163-442d-b233-1e95aa877dd1",
+    "type": "m1",
+    "stem": "虫歯が痛むので、近所の<u>歯科</u>に予約を入れた。",
+    "options": [
+      "しか",
+      "じか",
+      "しが",
+      "しっか"
+    ],
+    "answer": 1,
+    "explanation": "Nha khoa\nVì sâu răng bị đau nên tôi đã đặt lịch ở nha khoa gần nhà."
+  },
+  {
+    "wordId": "427e4457-6568-4413-afe3-28dc107c7e5e",
+    "type": "m1",
+    "stem": "毎日トレーニングを続けた結果、<u>筋肉</u>がついてきた。",
+    "options": [
+      "きんにく",
+      "きんぞく",
+      "きんゆう",
+      "きんこつ"
+    ],
+    "answer": 1,
+    "explanation": "Cơ bắp\nNhờ luyện tập mỗi ngày, cơ bắp đã dần nở ra."
+  },
+  {
+    "wordId": "9fee73d8-3110-4a49-8539-444e6c4602cf",
+    "type": "m1",
+    "stem": "長いマラソンで、体力をひどく<u>消耗</u>した。",
+    "options": [
+      "しょうぼう",
+      "しょうもん",
+      "しょうもう",
+      "しょうこう"
+    ],
+    "answer": 3,
+    "explanation": "Tiêu hao, tiêu thụ\nChạy marathon dài khiến thể lực tôi hao tổn nặng nề."
+  },
+  {
+    "wordId": "0b104cba-d5a1-487f-9001-53be987cb15d",
+    "type": "m1",
+    "stem": "子どもが<u>黴菌</u>だらけの手でおやつを食べようとしている。",
+    "options": [
+      "ばいえん",
+      "ばいしん",
+      "かいきん",
+      "ばいきん"
+    ],
+    "answer": 4,
+    "explanation": "Vi trùng, vi khuẩn (cách nói thông thường)\nĐứa trẻ định ăn đồ ăn vặt bằng bàn tay đầy vi trùng."
+  },
+  {
+    "wordId": "886bf8ae-3f9c-4b36-8efd-10f718f4efea",
+    "type": "m1",
+    "stem": "この診療所では、内科だけでなく皮膚科の<u>診療</u>も行っている。",
+    "options": [
+      "しんりょう",
+      "しんりょ",
+      "しんりゃく",
+      "じんりょく"
+    ],
+    "answer": 1,
+    "explanation": "Khám chữa bệnh\nPhòng khám này không chỉ khám nội mà còn khám chữa cả bệnh da liễu."
+  },
+  {
+    "wordId": "e389a664-991c-4262-88fa-76264c99c15e",
+    "type": "m1",
+    "stem": "犬は人間よりもずっと<u>聴覚</u>が優れている。",
+    "options": [
+      "ちょうかん",
+      "ちょうこく",
+      "ちょうかく",
+      "ちょうかい"
+    ],
+    "answer": 3,
+    "explanation": "Thính giác\nLoài chó có thính giác tốt hơn con người rất nhiều."
+  },
+  {
+    "wordId": "5da67ccd-e96a-4f07-aefb-abfd5c24fede",
+    "type": "m1",
+    "stem": "事故で<u>眼球</u>を傷つけたが、手術のおかげで視力は守られた。",
+    "options": [
+      "げんきゅう",
+      "がんこう",
+      "がんきょう",
+      "がんきゅう"
+    ],
+    "answer": 4,
+    "explanation": "Nhãn cầu\nDù bị thương ở nhãn cầu trong tai nạn, nhưng nhờ phẫu thuật mà thị lực vẫn được giữ lại."
+  },
+  {
+    "wordId": "ed0f8ab6-4677-420d-bb02-a5811cd78ca9",
+    "type": "m1",
+    "stem": "健康状態を調べるため、<u>尿</u>の検査を受けた。",
+    "options": [
+      "にゅう",
+      "にょう",
+      "じょう",
+      "のう"
+    ],
+    "answer": 2,
+    "explanation": "Nước tiểu\nTôi đã làm xét nghiệm nước tiểu để kiểm tra tình trạng sức khỏe."
+  },
+  {
+    "wordId": "f653d9bf-277d-456f-a147-5f06853a5d8e",
+    "type": "m1",
+    "stem": "医学部の授業で、カエルの<u>解剖</u>をした。",
+    "options": [
+      "かいぼう",
+      "かいほう",
+      "がいぼう",
+      "かいこう"
+    ],
+    "answer": 1,
+    "explanation": "Giải phẫu\nTrong giờ học ở khoa y, chúng tôi đã mổ giải phẫu một con ếch."
+  },
+  {
+    "wordId": "16ffe31a-1124-4269-8f68-489b3a951707",
+    "type": "m1",
+    "stem": "転んだ拍子に、足の<u>甲</u>を強く打ってしまった。",
+    "options": [
+      "ごう",
+      "こう",
+      "こく",
+      "きょう"
+    ],
+    "answer": 2,
+    "explanation": "Mu (bàn tay, bàn chân); mai, vỏ cứng\nLúc vấp ngã, tôi đã đập mạnh vào mu bàn chân."
+  },
+  {
+    "wordId": "f0bcc07b-28e3-4a56-8355-044b892dff6a",
+    "type": "m1",
+    "stem": "花粉症がひどく、<u>耳鼻科</u>で薬をもらった。",
+    "options": [
+      "じびき",
+      "じびか",
+      "じびょう",
+      "しびん"
+    ],
+    "answer": 2,
+    "explanation": "Khoa tai mũi họng\nDị ứng phấn hoa nặng nên tôi đã lấy thuốc ở khoa tai mũi họng."
+  },
+  {
+    "wordId": "baf75f65-ab0b-48dc-a9c6-f61616261502",
+    "type": "m1",
+    "stem": "食べ過ぎたせいか、朝から<u>腸</u>の調子が悪い。",
+    "options": [
+      "じょう",
+      "ちょう",
+      "ちゅう",
+      "ちょく"
+    ],
+    "answer": 2,
+    "explanation": "Ruột\nCó lẽ do ăn quá nhiều nên từ sáng ruột tôi không khỏe."
+  },
+  {
+    "wordId": "fcaaeeba-b5e0-4e2f-9e61-6daebab4ca0c",
+    "type": "m1",
+    "stem": "昔の村では、<u>屎尿</u>は畑の肥料として使われていた。",
+    "options": [
+      "しんにょう",
+      "しにん",
+      "しにょう",
+      "しにせ"
+    ],
+    "answer": 3,
+    "explanation": "Phân và nước tiểu\nỞ các làng xưa, phân và nước tiểu được dùng làm phân bón cho ruộng."
+  },
+  {
+    "wordId": "fd93a8ee-5d48-483b-bd68-53e52e00d894",
+    "type": "m1",
+    "stem": "視力が急に落ちたので、<u>眼科</u>で検査を受けた。",
+    "options": [
+      "げんか",
+      "かんか",
+      "がんか",
+      "がんぐ"
+    ],
+    "answer": 3,
+    "explanation": "Khoa mắt\nThị lực đột nhiên giảm nên tôi đã đi khám ở khoa mắt."
+  },
+  {
+    "wordId": "33a41a10-ffe8-459e-af49-3a1adbb7cadc",
+    "type": "m1",
+    "stem": "工場の排水による川の<u>汚染</u>が、深刻な問題になっている。",
+    "options": [
+      "おせん",
+      "おぜん",
+      "おうせん",
+      "おんせん"
+    ],
+    "answer": 1,
+    "explanation": "Ô nhiễm\nSự ô nhiễm sông do nước thải nhà máy đang trở thành vấn đề nghiêm trọng."
+  },
+  {
+    "wordId": "c35369df-a845-42a8-8166-ce99de8acb48",
+    "type": "m1",
+    "stem": "連日の残業で、体にも心にも<u>疲労</u>がたまっている。",
+    "options": [
+      "びろう",
+      "ひよう",
+      "ひれつ",
+      "ひろう"
+    ],
+    "answer": 4,
+    "explanation": "Mệt mỏi\nDo tăng ca liên tục nhiều ngày, cả thể xác lẫn tinh thần đều tích tụ mệt mỏi."
+  },
+  {
+    "wordId": "88af4250-79e8-40c1-ab32-4cd40aa741d7",
+    "type": "m1",
+    "stem": "ビタミンの<u>摂取</u>が不足すると、体調を崩しやすくなる。",
+    "options": [
+      "せっしゅう",
+      "せっしゅ",
+      "せっしょう",
+      "せんしゅ"
+    ],
+    "answer": 2,
+    "explanation": "Hấp thu\nNếu hấp thụ thiếu vitamin thì cơ thể dễ bị suy yếu."
+  },
+  {
+    "wordId": "0aae2f48-e181-4747-bd59-2f54dfdcfb28",
+    "type": "m1",
+    "stem": "ネット上での<u>中傷</u>は、相手の心を深く傷つける。",
+    "options": [
+      "ちゅうしょう",
+      "じゅうしょう",
+      "ちゅうそう",
+      "ちゅうしゃ"
+    ],
+    "answer": 1,
+    "explanation": "Vu khống\nViệc vu khống trên mạng làm tổn thương sâu sắc tinh thần đối phương."
+  },
+  {
+    "wordId": "8ff48d3a-9378-4d01-ad1a-e2f9e4ad6751",
+    "type": "m1",
+    "stem": "検査の結果、軽い貧血という<u>診断</u>が下った。",
+    "options": [
+      "しんだい",
+      "しんたん",
+      "じんだい",
+      "しんだん"
+    ],
+    "answer": 4,
+    "explanation": "Chẩn đoán\nKết quả xét nghiệm đưa ra chẩn đoán là thiếu máu nhẹ."
+  },
+  {
+    "wordId": "cb946d7a-f1c8-4cc2-a3d4-4c8a2c032ca5",
+    "type": "m1",
+    "stem": "傷口から<u>菌</u>が入らないよう、すぐに消毒してください。",
+    "options": [
+      "ぎん",
+      "きん",
+      "きゅう",
+      "けん"
+    ],
+    "answer": 2,
+    "explanation": "Vi khuẩn, nấm, vi trùng\nHãy khử trùng ngay để vi khuẩn không xâm nhập qua vết thương."
+  }
+]

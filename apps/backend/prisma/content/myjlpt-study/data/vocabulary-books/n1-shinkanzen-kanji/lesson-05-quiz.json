@@ -1,0 +1,483 @@
+[
+  {
+    "wordId": "1fffa538-b5a0-4755-918f-eb6d579e9971",
+    "type": "m1",
+    "stem": "長男が家業を<u>継ぐ</u>ことになった。",
+    "options": [
+      "ぬぐ",
+      "つぐ",
+      "かぐ",
+      "さわぐ"
+    ],
+    "answer": 2,
+    "explanation": "Kế nghiệp\nCon trai cả sẽ kế nghiệp gia đình."
+  },
+  {
+    "wordId": "9319cd06-9b4f-4ca1-ab11-a34f67c86968",
+    "type": "m1",
+    "stem": "保護された子犬が新しい飼い主に<u>懐く</u>まで時間がかかった。",
+    "options": [
+      "まねく",
+      "なつく",
+      "ひらく",
+      "みがく"
+    ],
+    "answer": 2,
+    "explanation": "Quấn quýt, mến (trẻ con, con vật)\nChú chó con được cứu hộ mất một thời gian mới quấn quýt chủ mới."
+  },
+  {
+    "wordId": "7c1581ad-692d-4174-a9cf-a39057ff8353",
+    "type": "m1",
+    "stem": "その問題について専門家に指導を<u>仰ぐ</u>つもりだ。",
+    "options": [
+      "およぐ",
+      "さわぐ",
+      "あおぐ",
+      "ふせぐ"
+    ],
+    "answer": 3,
+    "explanation": "Nhìn lên, phụ thuộc, ngưỡng mộ, hỏi (ý kiến)\nTôi định xin chuyên gia chỉ dẫn về vấn đề đó."
+  },
+  {
+    "wordId": "da13422f-972a-459c-9b67-da5d028a313b",
+    "type": "m1",
+    "stem": "伝統的な機で美しい布を<u>織る</u>職人を取材した。",
+    "options": [
+      "うる",
+      "おる",
+      "ふる",
+      "とる"
+    ],
+    "answer": 2,
+    "explanation": "Dệt\nTôi đã phỏng vấn người thợ dệt vải đẹp bằng khung cửi truyền thống."
+  },
+  {
+    "wordId": "cd514244-b14f-4a79-972d-daa8b22fe53a",
+    "type": "m1",
+    "stem": "古い屋根から雨水が<u>漏る</u>ので、修理を頼んだ。",
+    "options": [
+      "もる",
+      "ぬる",
+      "ほる",
+      "のる"
+    ],
+    "answer": 1,
+    "explanation": "Rò, rỉ, dột\nMái cũ bị dột nước mưa nên tôi đã nhờ sửa."
+  },
+  {
+    "wordId": "3936cc56-b03d-428a-b062-9ee3494f0635",
+    "type": "m1",
+    "stem": "大雪が登山者の行く手を<u>阻む</u>。",
+    "options": [
+      "すすむ",
+      "たたむ",
+      "はばむ",
+      "あゆむ"
+    ],
+    "answer": 3,
+    "explanation": "Cản trở\nTuyết lớn cản trở lối đi của những người leo núi."
+  },
+  {
+    "wordId": "e54c3f87-a8bf-4943-8f31-430a4fdd0f3f",
+    "type": "m1",
+    "stem": "政府は国民の期待に<u>添う</u>政策を打ち出した。",
+    "options": [
+      "そう",
+      "かう",
+      "ならう",
+      "わらう"
+    ],
+    "answer": 1,
+    "explanation": "Đi kèm, theo sát; đáp ứng (kỳ vọng); kết đôi\nChính phủ đưa ra chính sách đáp ứng kỳ vọng của người dân."
+  },
+  {
+    "wordId": "d6f62bb9-57b1-4d1f-9398-89d64f40e3e5",
+    "type": "m1",
+    "stem": "久しぶりの再会で、会話が<u>弾む</u>。",
+    "options": [
+      "ふくむ",
+      "はずむ",
+      "はさむ",
+      "つつむ"
+    ],
+    "answer": 2,
+    "explanation": "Nảy, bật lên; rôm rả (câu chuyện)\nGặp lại sau lâu ngày nên cuộc trò chuyện rôm rả."
+  },
+  {
+    "wordId": "59861fb9-9acb-41cf-ab05-a2514fc2579e",
+    "type": "m1",
+    "stem": "異常気象が人々の生活を<u>脅かす</u>ようになった。",
+    "options": [
+      "おびやかす",
+      "ひやかす",
+      "ふやかす",
+      "あまやかす"
+    ],
+    "answer": 1,
+    "explanation": "Đe dọa, uy hiếp (sự an toàn, địa vị)\nThời tiết bất thường bắt đầu đe doạ cuộc sống của người dân."
+  },
+  {
+    "wordId": "d48fc4c0-1f14-49d5-94c0-28b896cc27d0",
+    "type": "m1",
+    "stem": "高等裁判所で判決が<u>覆る</u>可能性は低い。",
+    "options": [
+      "ひるがえる",
+      "さえぎる",
+      "くつがえる",
+      "ふるえる"
+    ],
+    "answer": 3,
+    "explanation": "Bị lật ngược, bị lật đổ\nKhả năng bản án bị lật ngược ở toà cấp cao là thấp."
+  },
+  {
+    "wordId": "cc3a1af2-88a3-47cb-8246-8d384b748c3e",
+    "type": "m1",
+    "stem": "長年の信頼が<u>揺らぐ</u>ような事件が起きた。",
+    "options": [
+      "やわらぐ",
+      "うすらぐ",
+      "さわぐ",
+      "ゆらぐ"
+    ],
+    "answer": 4,
+    "explanation": "Lung lay\nĐã xảy ra vụ việc làm lung lay niềm tin bao năm."
+  },
+  {
+    "wordId": "42084544-1cdb-4f91-a525-5e4a79dd90f3",
+    "type": "m1",
+    "stem": "裁判官は法に基づいて被告を<u>裁く</u>。",
+    "options": [
+      "はたく",
+      "みがく",
+      "ひらく",
+      "さばく"
+    ],
+    "answer": 4,
+    "explanation": "Xét xử, phán xử\nThẩm phán xét xử bị cáo dựa trên pháp luật."
+  },
+  {
+    "wordId": "5bd3a770-a613-4586-8564-2b52b4978f82",
+    "type": "m1",
+    "stem": "彼は不運を<u>嘆く</u>ばかりで行動しようとしない。",
+    "options": [
+      "なげく",
+      "なく",
+      "まねく",
+      "えがく"
+    ],
+    "answer": 1,
+    "explanation": "Than vãn\nAnh ấy chỉ than vãn về vận xui mà không chịu hành động."
+  },
+  {
+    "wordId": "ad92c75c-4dfb-45ff-94b6-6e3bf838518b",
+    "type": "m1",
+    "stem": "市は来月、記念の展示会を<u>催す</u>。",
+    "options": [
+      "ひやかす",
+      "もよおす",
+      "いかす",
+      "おどかす"
+    ],
+    "answer": 2,
+    "explanation": "Tổ chức\nThành phố sẽ tổ chức triển lãm kỷ niệm vào tháng sau."
+  },
+  {
+    "wordId": "83857b15-9995-489a-9a2f-d69f25095cd7",
+    "type": "m1",
+    "stem": "他人の権利を<u>侵す</u>行為は許されない。",
+    "options": [
+      "おかす",
+      "ためす",
+      "まかす",
+      "かえす"
+    ],
+    "answer": 1,
+    "explanation": "Xâm nhập, vi phạm, tấn công\nHành vi xâm phạm quyền của người khác là không thể chấp nhận."
+  },
+  {
+    "wordId": "d64ed5ae-ca4c-41d1-80ca-f325e4a12d0c",
+    "type": "m1",
+    "stem": "見知らぬ男に<u>脅す</u>ような電話をかけられた。",
+    "options": [
+      "かくす",
+      "おどす",
+      "はなす",
+      "けす"
+    ],
+    "answer": 2,
+    "explanation": "Doạ nạt, hăm doạ, đe doạ\nTôi nhận được cuộc gọi đe doạ từ một người đàn ông lạ."
+  },
+  {
+    "wordId": "2bf926df-0388-4e88-9cf5-9151def25e0d",
+    "type": "m1",
+    "stem": "彼は来月、新しい任地に<u>赴く</u>予定だ。",
+    "options": [
+      "きずく",
+      "まねく",
+      "みちびく",
+      "おもむく"
+    ],
+    "answer": 4,
+    "explanation": "Đi đến, lên đường tới; hướng tới\nTháng sau anh ấy dự định lên đường đến nơi công tác mới."
+  },
+  {
+    "wordId": "4cfe051c-fba3-4005-be78-08950b91349b",
+    "type": "m1",
+    "stem": "破れた服を<u>繕う</u>のは祖母の得意なことだ。",
+    "options": [
+      "よそおう",
+      "つくろう",
+      "おぎなう",
+      "やしなう"
+    ],
+    "answer": 2,
+    "explanation": "Sắp gọn gàng, sửa chữa, chăm chút, vá\nVá quần áo rách là sở trường của bà tôi."
+  },
+  {
+    "wordId": "2c544ce0-7cf7-4d7e-bfc5-d41b289f56c0",
+    "type": "m1",
+    "stem": "努力を<u>惜しむ</u>人は、成功をつかめない。",
+    "options": [
+      "おしむ",
+      "たのしむ",
+      "あやしむ",
+      "うらむ"
+    ],
+    "answer": 1,
+    "explanation": "Tiếc\nNgười tiếc công sức thì không nắm được thành công."
+  },
+  {
+    "wordId": "cd1d68a7-341c-446a-a121-4b3ce51480f1",
+    "type": "m1",
+    "stem": "台風が沿岸部を<u>襲う</u>前に、住民は避難した。",
+    "options": [
+      "あらう",
+      "おそう",
+      "ひろう",
+      "さそう"
+    ],
+    "answer": 2,
+    "explanation": "Tấn công\nTrước khi bão tấn công vùng ven biển, người dân đã sơ tán."
+  },
+  {
+    "wordId": "b649f796-88b8-4312-87a3-648d201fa07e",
+    "type": "m1",
+    "stem": "最後まで自分の信念を<u>貫く</u>ことが大切だ。",
+    "options": [
+      "つらぬく",
+      "つぶやく",
+      "まねく",
+      "きずく"
+    ],
+    "answer": 1,
+    "explanation": "Xuyên qua; giữ vững, quán triệt\nĐiều quan trọng là giữ vững niềm tin của mình đến cùng."
+  },
+  {
+    "wordId": "39edef00-29bd-4a94-811e-c3a68b90a1e1",
+    "type": "m1",
+    "stem": "寒い朝、手のひらを<u>擦る</u>と少し温かくなる。",
+    "options": [
+      "たる",
+      "ある",
+      "ふる",
+      "する"
+    ],
+    "answer": 4,
+    "explanation": "Quẹt, cọ, chà\nBuổi sáng lạnh, chà hai lòng bàn tay thì ấm lên một chút."
+  },
+  {
+    "wordId": "05780106-d654-44b0-9e7d-0cc874756153",
+    "type": "m1",
+    "stem": "多くの生徒が彼を<u>慕う</u>のは、誠実な人柄のためだ。",
+    "options": [
+      "うたう",
+      "まよう",
+      "したう",
+      "はらう"
+    ],
+    "answer": 3,
+    "explanation": "Mến mộ\nNhiều học sinh mến mộ ông ấy là nhờ con người chân thành."
+  },
+  {
+    "wordId": "152b14c7-2546-4640-bfff-6945477b9d4d",
+    "type": "m1",
+    "stem": "長時間のデスクワークで肩が<u>凝る</u>。",
+    "options": [
+      "きる",
+      "ける",
+      "こる",
+      "さる"
+    ],
+    "answer": 3,
+    "explanation": "Say mê; kỹ tính, cầu kỳ; mỏi cứng (vai)\nLàm việc bàn giấy lâu giờ nên vai bị mỏi cứng."
+  },
+  {
+    "wordId": "540f823c-e458-46a7-bde8-3004b1cb9c87",
+    "type": "m1",
+    "stem": "彼女は世界記録に<u>挑む</u>ために毎日練習している。",
+    "options": [
+      "なやむ",
+      "あゆむ",
+      "いどむ",
+      "いとなむ"
+    ],
+    "answer": 3,
+    "explanation": "Thách đấu, thử thách, đương đầu\nCô ấy luyện tập mỗi ngày để thách thức kỷ lục thế giới."
+  },
+  {
+    "wordId": "2682cdc3-8771-40d4-8e2d-1679da76f937",
+    "type": "m1",
+    "stem": "観光客が増えて町の経済が<u>潤う</u>ことが期待される。",
+    "options": [
+      "おぎなう",
+      "やしなう",
+      "よそおう",
+      "うるおう"
+    ],
+    "answer": 4,
+    "explanation": "Ẩm ướt, được thấm ẩm; khấm khá, sung túc\nNgười ta kỳ vọng kinh tế thị trấn sẽ khấm khá nhờ khách du lịch tăng."
+  },
+  {
+    "wordId": "ff40ec5e-7230-4b8c-999a-5fee8f74f664",
+    "type": "m1",
+    "stem": "日々の練習に<u>励む</u>ことで、技術は確実に上達する。",
+    "options": [
+      "はげむ",
+      "ふくむ",
+      "たのむ",
+      "かこむ"
+    ],
+    "answer": 1,
+    "explanation": "Nỗ lực\nChăm chỉ luyện tập mỗi ngày thì kỹ thuật chắc chắn sẽ tiến bộ."
+  },
+  {
+    "wordId": "e589dd4c-10a2-4a58-94e6-f787d607734a",
+    "type": "m1",
+    "stem": "常に<u>謹む</u>気持ちを忘れずに行動したい。",
+    "options": [
+      "いとなむ",
+      "くるしむ",
+      "たのしむ",
+      "つつしむ"
+    ],
+    "answer": 4,
+    "explanation": "Kính cẩn, trân trọng\nTôi muốn luôn hành động với lòng kính cẩn."
+  },
+  {
+    "wordId": "c48967fa-4bc2-4d64-8bec-abe4465adf2f",
+    "type": "m1",
+    "stem": "大事な試験に<u>臨む</u>前は、早めに休むようにしている。",
+    "options": [
+      "はさむ",
+      "たたむ",
+      "すすむ",
+      "のぞむ"
+    ],
+    "answer": 4,
+    "explanation": "Đối mặt, bước vào (kỳ thi, trận đấu); nhìn ra (biển)\nTrước khi bước vào kỳ thi quan trọng, tôi cố đi ngủ sớm."
+  },
+  {
+    "wordId": "c0987136-00d5-4a88-ad00-de4ba74d50fe",
+    "type": "m1",
+    "stem": "野菜を水に<u>浸す</u>と、苦みが抜ける。",
+    "options": [
+      "うつす",
+      "もどす",
+      "ひたす",
+      "ならす"
+    ],
+    "answer": 3,
+    "explanation": "Ngâm, nhúng (vào nước)\nNgâm rau trong nước thì vị đắng sẽ mất đi."
+  },
+  {
+    "wordId": "b63e458b-be55-42db-9355-242eaa8a3bf1",
+    "type": "m1",
+    "stem": "チームは勝利のために全力を<u>尽くす</u>と誓った。",
+    "options": [
+      "はたす",
+      "たおす",
+      "こらす",
+      "つくす"
+    ],
+    "answer": 4,
+    "explanation": "Dốc hết\nĐội đã thề sẽ dốc hết sức để giành chiến thắng."
+  },
+  {
+    "wordId": "2e9bf3f8-cbd2-4af3-a0e9-27c38c6a87bf",
+    "type": "m1",
+    "stem": "庭で花を<u>摘む</u>のが毎朝の楽しみだ。",
+    "options": [
+      "かむ",
+      "つむ",
+      "ふむ",
+      "すむ"
+    ],
+    "answer": 2,
+    "explanation": "Hái (hoa)\nHái hoa trong vườn là niềm vui mỗi sáng của tôi."
+  },
+  {
+    "wordId": "a4f92826-16e6-49db-bed3-fe3ea1efe970",
+    "type": "m1",
+    "stem": "政府は企業に対応を<u>促す</u>方針を示した。",
+    "options": [
+      "あらわす",
+      "ついやす",
+      "みたす",
+      "うながす"
+    ],
+    "answer": 4,
+    "explanation": "Thúc giục, thúc đẩy; nhắc (chú ý)\nChính phủ nêu phương châm thúc giục doanh nghiệp ứng phó."
+  },
+  {
+    "wordId": "a261553b-57c9-49ce-87c2-dcc505acca46",
+    "type": "m1",
+    "stem": "台所からカレーの香りが<u>漂う</u>。",
+    "options": [
+      "ただよう",
+      "うやまう",
+      "あらそう",
+      "になう"
+    ],
+    "answer": 1,
+    "explanation": "Lênh đênh\nHương cà ri thoang thoảng từ nhà bếp."
+  },
+  {
+    "wordId": "64af898d-64f8-4db7-8135-60eef7f29793",
+    "type": "m1",
+    "stem": "医師は患者に適切な治療を<u>施す</u>必要がある。",
+    "options": [
+      "ほどこす",
+      "ながす",
+      "あらわす",
+      "ついやす"
+    ],
+    "answer": 1,
+    "explanation": "Thực hiện, tiến hành (điều trị, biện pháp); ban phát\nBác sĩ cần tiến hành điều trị phù hợp cho bệnh nhân."
+  },
+  {
+    "wordId": "ef7cba03-cec0-4107-8a33-5323dccc58f9",
+    "type": "m1",
+    "stem": "必要な資金を寄付金で<u>賄う</u>ことにした。",
+    "options": [
+      "あらそう",
+      "になう",
+      "まかなう",
+      "うたがう"
+    ],
+    "answer": 3,
+    "explanation": "Trang trải\nChúng tôi quyết định trang trải số vốn cần thiết bằng tiền quyên góp."
+  },
+  {
+    "wordId": "ca7b539f-ed9d-44a0-8111-5d86fdc1328e",
+    "type": "m1",
+    "stem": "人を<u>欺く</u>行為は信用を失う原因になる。",
+    "options": [
+      "みちびく",
+      "かたむく",
+      "あざむく",
+      "つぶやく"
+    ],
+    "answer": 3,
+    "explanation": "Lừa gạt, bẫy\nHành vi lừa gạt người khác sẽ làm mất uy tín."
+  }
+]

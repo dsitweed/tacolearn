@@ -1,0 +1,743 @@
+[
+  {
+    "wordId": "330ab5c5-ac26-4998-b53b-bc29aed90ec2",
+    "type": "m1",
+    "stem": "この森には希少な植物の<u>群集</u>が見られる。",
+    "options": [
+      "ぐんじん",
+      "ぐんしゅく",
+      "ぐんしゅう",
+      "くんしゅ"
+    ],
+    "answer": 3,
+    "explanation": "Đám đông, quần thể\nTrong khu rừng này có thể thấy quần thể thực vật quý hiếm."
+  },
+  {
+    "wordId": "857ecc38-5479-4a41-8624-9cc47f482f9f",
+    "type": "m1",
+    "stem": "冬山で<u>遭難</u>した登山者が無事救助された。",
+    "options": [
+      "そうだん",
+      "そうなん",
+      "そうらん",
+      "そうめん"
+    ],
+    "answer": 2,
+    "explanation": "Gặp nạn\nNgười leo núi gặp nạn ở núi mùa đông đã được cứu an toàn."
+  },
+  {
+    "wordId": "74993558-08a9-48da-b49f-43839f1e0692",
+    "type": "m1",
+    "stem": "警官は容疑者に<u>手錠</u>をかけた。",
+    "options": [
+      "てがみ",
+      "てじょう",
+      "てじな",
+      "てあて"
+    ],
+    "answer": 2,
+    "explanation": "Xích tay, còng tay\nViên cảnh sát đã còng tay nghi phạm."
+  },
+  {
+    "wordId": "04fe03d6-7717-4954-95d6-3a4df59d2703",
+    "type": "m1",
+    "stem": "相手のミスに乗じて<u>反撃</u>に転じた。",
+    "options": [
+      "はんえい",
+      "はんげき",
+      "はんけつ",
+      "はんだん"
+    ],
+    "answer": 2,
+    "explanation": "Phản kích\nNhân lúc đối thủ mắc lỗi, họ chuyển sang phản công."
+  },
+  {
+    "wordId": "22e704ae-49e0-4b50-b925-195689531259",
+    "type": "m1",
+    "stem": "集中豪雨で多くの家屋が<u>浸水</u>した。",
+    "options": [
+      "しんすい",
+      "しんさい",
+      "しんぱい",
+      "しんぞう"
+    ],
+    "answer": 1,
+    "explanation": "Ngập nước, bị ngập\nNhiều ngôi nhà bị ngập nước do mưa lớn tập trung."
+  },
+  {
+    "wordId": "662c3f4a-67c3-4b72-9f58-2808681af761",
+    "type": "m1",
+    "stem": "社会の<u>秩序</u>を守るためにルールがある。",
+    "options": [
+      "ちじょう",
+      "ちしき",
+      "ちっそく",
+      "ちつじょ"
+    ],
+    "answer": 4,
+    "explanation": "Trật tự\nCó quy tắc là để giữ gìn trật tự xã hội."
+  },
+  {
+    "wordId": "b3ec144d-4640-4d1f-9e51-80f0d5b6186a",
+    "type": "m1",
+    "stem": "台風の接近に伴い、沿岸部では<u>警戒</u>が呼びかけられている。",
+    "options": [
+      "けいがい",
+      "けっかい",
+      "きょうかい",
+      "けいかい"
+    ],
+    "answer": 4,
+    "explanation": "Cảnh giác, cảnh giới, đề phòng\nCùng với việc bão đến gần, vùng ven biển đang được kêu gọi cảnh giác."
+  },
+  {
+    "wordId": "5381f81b-515a-43be-bd16-11063abfa1e5",
+    "type": "m1",
+    "stem": "会社は被害者に対して<u>賠償</u>金を支払った。",
+    "options": [
+      "ばいてん",
+      "ばいりつ",
+      "ばいしゅう",
+      "ばいしょう"
+    ],
+    "answer": 4,
+    "explanation": "Bồi thường\nCông ty đã trả tiền bồi thường cho nạn nhân."
+  },
+  {
+    "wordId": "e39f3a16-f9e7-43c9-8c49-3bd5ebec1414",
+    "type": "m1",
+    "stem": "容疑者は海外へ<u>逃亡</u>する恐れがある。",
+    "options": [
+      "とうよう",
+      "とうぶん",
+      "とうぼう",
+      "とうろく"
+    ],
+    "answer": 3,
+    "explanation": "Chạy trốn, bỏ chạy\nNghi phạm có nguy cơ bỏ trốn ra nước ngoài."
+  },
+  {
+    "wordId": "9988c725-f08b-4878-b90c-ae2d19cc77f3",
+    "type": "m1",
+    "stem": "駅前は人が多くて<u>騒々しい</u>。",
+    "options": [
+      "さわがしい",
+      "あわただしい",
+      "はなばなしい",
+      "そうぞうしい"
+    ],
+    "answer": 4,
+    "explanation": "Ồn ào, náo loạn, xôn xao\nKhu vực trước nhà ga đông người nên ồn ào."
+  },
+  {
+    "wordId": "780a2e54-147b-4011-93f6-de29659ab9e1",
+    "type": "m1",
+    "stem": "<u>刑罰</u>の重さは犯罪の内容によって異なる。",
+    "options": [
+      "けいばつ",
+      "けいさつ",
+      "けいべつ",
+      "けいぞく"
+    ],
+    "answer": 1,
+    "explanation": "Hình phạt, sự trừng phạt\nMức độ nặng của hình phạt khác nhau tùy theo nội dung tội phạm."
+  },
+  {
+    "wordId": "8cf98c33-5d11-4124-96b8-e4f82366ad18",
+    "type": "m1",
+    "stem": "高齢者を狙った<u>詐欺</u>の被害が後を絶たない。",
+    "options": [
+      "さき",
+      "さじ",
+      "さけ",
+      "さぎ"
+    ],
+    "answer": 4,
+    "explanation": "Lừa đảo\nCác vụ lừa đảo nhắm vào người cao tuổi vẫn không ngừng xảy ra."
+  },
+  {
+    "wordId": "6d30f664-b913-4462-92cf-e3a83b45ee3e",
+    "type": "m1",
+    "stem": "約束を破った者には<u>罰</u>が与えられる。",
+    "options": [
+      "はつ",
+      "ぼつ",
+      "ばつ",
+      "ばん"
+    ],
+    "answer": 3,
+    "explanation": "Hình phạt, sự trừng phạt\nNgười nào phá vỡ lời hứa sẽ bị trừng phạt."
+  },
+  {
+    "wordId": "c6c43b93-6516-488f-bee6-5386ab3e0001",
+    "type": "m1",
+    "stem": "迷い込んだクマが無事に<u>捕獲</u>された。",
+    "options": [
+      "ほかん",
+      "ほかく",
+      "ほこう",
+      "ほこく"
+    ],
+    "answer": 2,
+    "explanation": "Bắt được, sự bắt giữ\nCon gấu đi lạc vào đã được bắt giữ an toàn."
+  },
+  {
+    "wordId": "7fc88f16-a474-4a1b-acc5-bd6a315b2979",
+    "type": "m1",
+    "stem": "川の<u>堤防</u>が決壊し、周辺が水に浸かった。",
+    "options": [
+      "ていぼう",
+      "ていあん",
+      "ていねい",
+      "ていこう"
+    ],
+    "answer": 1,
+    "explanation": "Đê điều\nĐê sông bị vỡ và khu vực xung quanh chìm trong nước."
+  },
+  {
+    "wordId": "b4b42ab2-d17b-4610-8c01-ba5783f6457b",
+    "type": "m1",
+    "stem": "昔の<u>鉄砲</u>は火縄で火をつけて撃った。",
+    "options": [
+      "てっぽう",
+      "てっこう",
+      "てっきょう",
+      "てっぱん"
+    ],
+    "answer": 1,
+    "explanation": "Khẩu súng (thiết pháo)\nSúng thời xưa được bắn bằng cách châm lửa bằng dây ngòi."
+  },
+  {
+    "wordId": "cdf08ada-003e-4054-81d8-dbfcebadc0a6",
+    "type": "m1",
+    "stem": "犯人は車で現場から<u>逃走</u>した。",
+    "options": [
+      "とうさく",
+      "とうせい",
+      "とうそう",
+      "とうざい"
+    ],
+    "answer": 3,
+    "explanation": "Bỏ trốn, đào tẩu\nHung thủ đã bỏ trốn khỏi hiện trường bằng ô tô."
+  },
+  {
+    "wordId": "b3d27e70-6d0c-4017-9068-2ef652b1ee0d",
+    "type": "m1",
+    "stem": "敵の<u>攻撃</u>を受け、部隊は撤退を余儀なくされた。",
+    "options": [
+      "こうげい",
+      "こうけん",
+      "こうげき",
+      "こうせき"
+    ],
+    "answer": 3,
+    "explanation": "Công kích, tấn công\nBị địch tấn công, đơn vị buộc phải rút lui."
+  },
+  {
+    "wordId": "451221cd-4783-44d7-88d6-c723d4e7feb3",
+    "type": "m1",
+    "stem": "身代金を目的とした<u>誘拐</u>事件が発生した。",
+    "options": [
+      "ゆうがい",
+      "ゆうかん",
+      "ゆうかい",
+      "ゆうだい"
+    ],
+    "answer": 3,
+    "explanation": "Bắt cóc\nĐã xảy ra vụ bắt cóc nhằm đòi tiền chuộc."
+  },
+  {
+    "wordId": "547a8286-ef2f-481d-af89-62c09cb09a0d",
+    "type": "m1",
+    "stem": "日本では<u>死刑</u>制度の是非が議論されている。",
+    "options": [
+      "しげき",
+      "しんけい",
+      "しっけい",
+      "しけい"
+    ],
+    "answer": 4,
+    "explanation": "Tử hình\nỞ Nhật Bản, việc nên hay không nên duy trì chế độ tử hình đang được tranh luận."
+  },
+  {
+    "wordId": "a75043b0-a7c7-40d4-b648-96e00b9645f1",
+    "type": "m1",
+    "stem": "戦争で多くの市民が<u>犠牲</u>になった。",
+    "options": [
+      "きせい",
+      "ぎしき",
+      "ぎぞう",
+      "ぎせい"
+    ],
+    "answer": 4,
+    "explanation": "Hy sinh; nạn nhân\nRất nhiều thường dân đã trở thành nạn nhân của chiến tranh."
+  },
+  {
+    "wordId": "ba403d9d-d2e8-415b-8dab-a1def7680c22",
+    "type": "m1",
+    "stem": "彼の突然の辞任は業界に大きな<u>衝撃</u>を与えた。",
+    "options": [
+      "しょうがい",
+      "しょうげん",
+      "しょうげき",
+      "しょうかい"
+    ],
+    "answer": 3,
+    "explanation": "Cú sốc, chấn động, va đập\nViệc ông ấy đột ngột từ chức đã gây cú sốc lớn cho ngành."
+  },
+  {
+    "wordId": "ef71cae5-bfa0-4494-928c-c294c33099d3",
+    "type": "m1",
+    "stem": "新しい法案をめぐって国会は大きな<u>騒動</u>になった。",
+    "options": [
+      "そうとう",
+      "そうだい",
+      "そうどう",
+      "そうごう"
+    ],
+    "answer": 3,
+    "explanation": "Sự náo động\nQuốc hội đã náo động lớn xung quanh dự luật mới."
+  },
+  {
+    "wordId": "d081ca95-d3d7-4a79-8dcf-2359675fec19",
+    "type": "m1",
+    "stem": "交番の<u>巡査</u>が道を教えてくれた。",
+    "options": [
+      "じゅんかん",
+      "じゅんさ",
+      "しゅんさい",
+      "じゅんじょ"
+    ],
+    "answer": 2,
+    "explanation": "Cảnh sát viên, cảnh sát tuần tra\nViên cảnh sát ở đồn đã chỉ đường cho tôi."
+  },
+  {
+    "wordId": "312c5cda-1f15-4587-911a-2f248f47fc22",
+    "type": "m1",
+    "stem": "<u>刑事</u>は慎重に現場の状況を確認した。",
+    "options": [
+      "けいし",
+      "けんじ",
+      "せいじ",
+      "けいじ"
+    ],
+    "answer": 4,
+    "explanation": "Hình sự\nCảnh sát hình sự đã thận trọng kiểm tra tình hình hiện trường."
+  },
+  {
+    "wordId": "6d9df43c-90e6-4e92-8ad7-213b92057adc",
+    "type": "m1",
+    "stem": "銀行が武装した男に<u>襲撃</u>された。",
+    "options": [
+      "しゅうげき",
+      "じゅうげき",
+      "しゅうかく",
+      "しゅうだん"
+    ],
+    "answer": 1,
+    "explanation": "Tập kích, tấn công\nNgân hàng đã bị một người đàn ông có vũ trang tập kích."
+  },
+  {
+    "wordId": "4adff9e0-415c-4326-96b9-bf04bbb9dbbd",
+    "type": "m1",
+    "stem": "この事件の<u>背景</u>には複雑な事情がある。",
+    "options": [
+      "はいけい",
+      "はいけん",
+      "はいぐう",
+      "はいごう"
+    ],
+    "answer": 1,
+    "explanation": "Bối cảnh, cảnh nền\nĐằng sau vụ việc này có những hoàn cảnh phức tạp."
+  },
+  {
+    "wordId": "9b7943cd-ef9c-4ce9-b5c0-304e380cabf4",
+    "type": "m1",
+    "stem": "<u>覆面</u>をした男たちが店に押し入った。",
+    "options": [
+      "ふくそう",
+      "ふくざつ",
+      "ふくめん",
+      "ふくしゅう"
+    ],
+    "answer": 3,
+    "explanation": "Mặt nạ, khăn trùm mặt\nNhững người đàn ông trùm mặt đã xông vào cửa hàng."
+  },
+  {
+    "wordId": "31d1f1a3-413a-45d9-b9d1-3954c2cc76d7",
+    "type": "m1",
+    "stem": "彼は他人のパスポートを<u>偽造</u>した疑いで逮捕された。",
+    "options": [
+      "ぎぞう",
+      "きぞう",
+      "ぎそう",
+      "ぎぞく"
+    ],
+    "answer": 1,
+    "explanation": "Làm giả\nAnh ta bị bắt vì nghi làm giả hộ chiếu của người khác."
+  },
+  {
+    "wordId": "d90cc291-6885-435e-9d12-d39356c334a6",
+    "type": "m1",
+    "stem": "夜間の工事の<u>騒音</u>に近隣住民から苦情が出た。",
+    "options": [
+      "そうおん",
+      "そうだん",
+      "そうおう",
+      "そうぞう"
+    ],
+    "answer": 1,
+    "explanation": "Tiếng ồn\nCư dân lân cận đã phàn nàn về tiếng ồn của công trình ban đêm."
+  },
+  {
+    "wordId": "5f25f8e7-76e2-4586-bf89-96b9a1319c6d",
+    "type": "m1",
+    "stem": "彼の主張に<u>共鳴</u>する人が次第に増えている。",
+    "options": [
+      "きょうみ",
+      "きょうかい",
+      "きょうそう",
+      "きょうめい"
+    ],
+    "answer": 4,
+    "explanation": "Sự đồng cảm, cộng hưởng\nSố người đồng cảm với chủ trương của anh ấy đang dần tăng lên."
+  },
+  {
+    "wordId": "fd1c2ff4-448c-47c4-9f42-78d703858f60",
+    "type": "m1",
+    "stem": "裁判所は被告に懲役十年の<u>刑</u>を言い渡した。",
+    "options": [
+      "けい",
+      "きょう",
+      "げい",
+      "けん"
+    ],
+    "answer": 1,
+    "explanation": "Án, hình phạt, bản án\nTòa án đã tuyên bị cáo mức án mười năm tù."
+  },
+  {
+    "wordId": "cc48eb07-61dd-4de6-bc18-33fe36d89f72",
+    "type": "m1",
+    "stem": "広場に集まった<u>群衆</u>が一斉に歓声を上げた。",
+    "options": [
+      "ぐんたい",
+      "ぐんしゅう",
+      "ぐんしゅく",
+      "くんしゅ"
+    ],
+    "answer": 2,
+    "explanation": "Đám đông, quần chúng\nĐám đông tập trung ở quảng trường đồng loạt reo hò."
+  },
+  {
+    "wordId": "604db5c3-1b90-4266-85a8-a87da3bbecec",
+    "type": "m1",
+    "stem": "この車は十万キロ<u>走行</u>しても故障しなかった。",
+    "options": [
+      "そうごう",
+      "そうこ",
+      "そうこう",
+      "そうかい"
+    ],
+    "answer": 3,
+    "explanation": "Chạy, di chuyển\nChiếc xe này chạy tới một trăm nghìn km vẫn không hỏng."
+  },
+  {
+    "wordId": "9ac902be-9430-4c05-bd40-633ef91f59e2",
+    "type": "m1",
+    "stem": "行方不明の男性の<u>捜索</u>は夜になっても続いた。",
+    "options": [
+      "そうさく",
+      "そうさ",
+      "そうさい",
+      "そうぞく"
+    ],
+    "answer": 1,
+    "explanation": "Tìm kiếm, lục soát\nViệc tìm kiếm người đàn ông mất tích vẫn tiếp tục cả khi trời đã tối."
+  },
+  {
+    "wordId": "e7aae36b-7f14-4eb9-ba22-165eef966142",
+    "type": "m1",
+    "stem": "大雨で<u>土砂</u>が崩れ、道路が通行止めになった。",
+    "options": [
+      "どしゃ",
+      "どせい",
+      "どじょう",
+      "どよう"
+    ],
+    "answer": 1,
+    "explanation": "Đất cát, đất đá\nMưa lớn làm đất đá sạt lở và con đường bị cấm lưu thông."
+  },
+  {
+    "wordId": "1639c965-403f-4777-b2d5-0f4f06d58e6b",
+    "type": "m1",
+    "stem": "警察は事件の<u>捜査</u>を本格的に始めた。",
+    "options": [
+      "そうさく",
+      "そうさ",
+      "そうさい",
+      "そうじ"
+    ],
+    "answer": 2,
+    "explanation": "Điều tra (vụ án)\nCảnh sát đã bắt đầu điều tra vụ án một cách nghiêm túc."
+  },
+  {
+    "wordId": "d488cbd0-dea6-4064-a296-4dd16768d427",
+    "type": "m1",
+    "stem": "その<u>行為</u>は法律に違反している可能性がある。",
+    "options": [
+      "こうい",
+      "こうえい",
+      "ごうい",
+      "こうり"
+    ],
+    "answer": 1,
+    "explanation": "Hành vi\nHành vi đó có khả năng vi phạm pháp luật."
+  },
+  {
+    "wordId": "e4f412a5-be99-4796-b087-4fa4921929c9",
+    "type": "m1",
+    "stem": "工事の影響で貴重な自然が<u>破壊</u>されてしまった。",
+    "options": [
+      "はいかい",
+      "はかい",
+      "はくがい",
+      "はけん"
+    ],
+    "answer": 2,
+    "explanation": "Phá hoại\nDo ảnh hưởng của công trình, thiên nhiên quý giá đã bị phá hoại."
+  },
+  {
+    "wordId": "bc818233-f9e5-4b3e-987e-96f4a6c7c633",
+    "type": "m1",
+    "stem": "地震でビルが<u>崩壊</u>し、多くの人が下敷きになった。",
+    "options": [
+      "ほうがい",
+      "ほうかい",
+      "ほうかつ",
+      "ぼうかい"
+    ],
+    "answer": 2,
+    "explanation": "Sụp đổ\nTòa nhà đã sụp đổ vì động đất và nhiều người bị mắc kẹt bên dưới."
+  },
+  {
+    "wordId": "7b197ba1-3c1d-43c7-85ae-2d7b4db7a175",
+    "type": "m1",
+    "stem": "猟師は<u>銃</u>を構えて獲物を待った。",
+    "options": [
+      "しゅう",
+      "じゅう",
+      "じょう",
+      "ちゅう"
+    ],
+    "answer": 2,
+    "explanation": "Súng\nNgười thợ săn lăm lăm khẩu súng chờ con mồi."
+  },
+  {
+    "wordId": "5b3a49d9-b4fb-493f-b309-dae39b9c9c83",
+    "type": "m1",
+    "stem": "法律は人を<u>罰する</u>ためだけにあるのではない。",
+    "options": [
+      "はっする",
+      "ばっする",
+      "ぼっする",
+      "ほっする"
+    ],
+    "answer": 2,
+    "explanation": "Bắt tội, trách phạt\nPháp luật không chỉ tồn tại để trừng phạt con người."
+  },
+  {
+    "wordId": "31cc2971-365c-440f-97a4-bd22ccc343de",
+    "type": "m1",
+    "stem": "住民は工場を相手取って<u>訴訟</u>を起こした。",
+    "options": [
+      "そしき",
+      "そしつ",
+      "そじょう",
+      "そしょう"
+    ],
+    "answer": 4,
+    "explanation": "Vụ tố tụng\nNgười dân đã khởi kiện nhà máy."
+  },
+  {
+    "wordId": "242c3c53-11fc-4a5b-a780-84d231a962e2",
+    "type": "m1",
+    "stem": "計画の<u>盲点</u>を指摘されて言葉に詰まった。",
+    "options": [
+      "もうどく",
+      "もうれつ",
+      "もうてん",
+      "もうふ"
+    ],
+    "answer": 3,
+    "explanation": "Điểm mù\nBị chỉ ra điểm mù của kế hoạch, tôi cứng họng."
+  },
+  {
+    "wordId": "70d65f22-ec36-41c7-9470-08daa9889f0d",
+    "type": "m1",
+    "stem": "山間部では一メートルを超える<u>積雪</u>が観測された。",
+    "options": [
+      "せっきょく",
+      "せきにん",
+      "せっせい",
+      "せきせつ"
+    ],
+    "answer": 4,
+    "explanation": "Tuyết đọng, lớp tuyết phủ\nỞ vùng núi đã ghi nhận lớp tuyết phủ dày hơn một mét."
+  },
+  {
+    "wordId": "1d1e726d-b56f-4430-afb5-23df589d6ee3",
+    "type": "m1",
+    "stem": "突然、<u>背後</u>から名前を呼ばれて振り返った。",
+    "options": [
+      "はいぐう",
+      "はいけん",
+      "はいふ",
+      "はいご"
+    ],
+    "answer": 4,
+    "explanation": "Phía sau\nĐột nhiên bị gọi tên từ phía sau, tôi quay lại."
+  },
+  {
+    "wordId": "157017b8-fc76-46ce-ab90-de2ff370e43a",
+    "type": "m1",
+    "stem": "津波警報が出たため、住民は高台に<u>避難</u>した。",
+    "options": [
+      "ひかん",
+      "ひてい",
+      "ひにん",
+      "ひなん"
+    ],
+    "answer": 4,
+    "explanation": "Lánh nạn\nVì có cảnh báo sóng thần nên người dân đã lánh nạn lên vùng đất cao."
+  },
+  {
+    "wordId": "0e7e62f0-129f-42c6-8f72-48e17058bf08",
+    "type": "m1",
+    "stem": "警察は強盗の容疑者を<u>逮捕</u>した。",
+    "options": [
+      "たいほう",
+      "たいほ",
+      "たいそう",
+      "たいぼう"
+    ],
+    "answer": 2,
+    "explanation": "Bắt giữ\nCảnh sát đã bắt giữ nghi phạm cướp."
+  },
+  {
+    "wordId": "425e0ace-cc95-41ab-9861-9aadd5f6933d",
+    "type": "m1",
+    "stem": "書類を<u>順序</u>どおりに並べて提出してください。",
+    "options": [
+      "じゅんじょ",
+      "じゅんしゅ",
+      "じゅんじょう",
+      "じゅんさ"
+    ],
+    "answer": 1,
+    "explanation": "Theo thứ tự, thứ bậc\nHãy sắp xếp các giấy tờ đúng thứ tự rồi nộp."
+  },
+  {
+    "wordId": "3bb283f4-c81d-4795-9094-9f661fc63c80",
+    "type": "m1",
+    "stem": "夜道は<u>物騒</u>だから、一人で歩かないほうがいい。",
+    "options": [
+      "ぶそう",
+      "ぶっそう",
+      "ぶっしつ",
+      "ぶっしょく"
+    ],
+    "answer": 2,
+    "explanation": "Loạn lạc, không yên, nguy hiểm\nĐường ban đêm nguy hiểm nên đừng đi một mình thì hơn."
+  },
+  {
+    "wordId": "6b463225-e3eb-4d50-8b27-6e956f151325",
+    "type": "m1",
+    "stem": "交差点で二台の車が<u>衝突</u>した。",
+    "options": [
+      "しょうたい",
+      "しょうどく",
+      "しょうとつ",
+      "しょうとう"
+    ],
+    "answer": 3,
+    "explanation": "Xung đột, va chạm\nHai chiếc xe đã va chạm nhau ở ngã tư."
+  },
+  {
+    "wordId": "c26eae1f-5701-4a0f-8837-c2858f36e98b",
+    "type": "m1",
+    "stem": "暗闇の中で突然<u>悲鳴</u>が聞こえた。",
+    "options": [
+      "ひみつ",
+      "ひがい",
+      "ひめい",
+      "ひなん"
+    ],
+    "answer": 3,
+    "explanation": "Tiếng kêu gào, la hét\nTrong bóng tối, đột nhiên nghe thấy tiếng thét."
+  },
+  {
+    "wordId": "f03fd713-effd-4343-9396-ad374c2006e6",
+    "type": "m1",
+    "stem": "犯人は<u>人質</u>を取って店に立てこもった。",
+    "options": [
+      "ひとごみ",
+      "ひとがら",
+      "ひとじち",
+      "ひとだすけ"
+    ],
+    "answer": 3,
+    "explanation": "Con tin\nTên tội phạm bắt con tin và cố thủ trong cửa hàng."
+  },
+  {
+    "wordId": "e9e5318f-0b6f-4cc0-8c0f-fe779162db58",
+    "type": "m1",
+    "stem": "証人は<u>法廷</u>で事実を語った。",
+    "options": [
+      "ほうそく",
+      "ほうしき",
+      "ほうじょう",
+      "ほうてい"
+    ],
+    "answer": 4,
+    "explanation": "Toà án, pháp đình\nNhân chứng đã khai sự thật tại tòa án."
+  },
+  {
+    "wordId": "64413a16-da7e-4d13-9021-05f6e72f4804",
+    "type": "m1",
+    "stem": "カップ麺に<u>熱湯</u>を注いで三分待つ。",
+    "options": [
+      "ねっしん",
+      "ねっとう",
+      "ねんとう",
+      "ねっきょう"
+    ],
+    "answer": 2,
+    "explanation": "Nước sôi\nRót nước sôi vào mì ly rồi đợi ba phút."
+  },
+  {
+    "wordId": "717c8161-1da3-4d4f-b3f1-6c847182a268",
+    "type": "m1",
+    "stem": "不正を行った社員は厳しく<u>処罰</u>された。",
+    "options": [
+      "しょばつ",
+      "しょぶん",
+      "しょほう",
+      "しょうばい"
+    ],
+    "answer": 1,
+    "explanation": "Xử phạt\nNhân viên làm sai trái đã bị xử phạt nghiêm khắc."
+  },
+  {
+    "wordId": "357cc797-9988-415f-a8ef-3a1f9115f1cf",
+    "type": "m1",
+    "stem": "彼の演技力は同世代の中でも<u>群</u>を抜いている。",
+    "options": [
+      "くん",
+      "ぐう",
+      "ぐん",
+      "ぎん"
+    ],
+    "answer": 3,
+    "explanation": "Bầy, đàn, nhóm\nKhả năng diễn xuất của anh ấy vượt trội ngay cả trong số những người cùng thế hệ."
+  }
+]

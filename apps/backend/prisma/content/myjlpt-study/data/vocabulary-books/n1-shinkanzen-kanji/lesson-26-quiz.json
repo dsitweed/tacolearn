@@ -1,0 +1,756 @@
+[
+  {
+    "wordId": "a46b69aa-241d-4971-a335-31436ffa1c6b",
+    "type": "m1",
+    "stem": "<u>遊牧</u>民は季節ごとに移動して暮らす。",
+    "options": [
+      "ゆうぼう",
+      "ゆうもう",
+      "ゆうめい",
+      "ゆうぼく"
+    ],
+    "answer": 4,
+    "explanation": "Du mục\nDân du mục di chuyển theo từng mùa để sinh sống."
+  },
+  {
+    "wordId": "a5f0af0c-03a8-49a3-8acb-cd8d8b98a9b7",
+    "type": "m1",
+    "stem": "ようやく危機を<u>脱する</u>ことができた。",
+    "options": [
+      "ぼっする",
+      "きっする",
+      "だっする",
+      "めっする"
+    ],
+    "answer": 3,
+    "explanation": "Thoát khỏi\nCuối cùng chúng tôi cũng thoát khỏi khủng hoảng."
+  },
+  {
+    "wordId": "a3550c47-d332-47a0-81e6-8149253e4b30",
+    "type": "m1",
+    "stem": "面接の前は<u>緊張</u>して眠れなかった。",
+    "options": [
+      "きんじょ",
+      "きんぞく",
+      "きんちょう",
+      "きんしょう"
+    ],
+    "answer": 3,
+    "explanation": "Căng thẳng, hồi hộp\nTrước buổi phỏng vấn tôi căng thẳng đến mức không ngủ được."
+  },
+  {
+    "wordId": "71288be8-6672-4269-8d43-c459d493889b",
+    "type": "m1",
+    "stem": "サーバーに大きな<u>負荷</u>がかかっている。",
+    "options": [
+      "ぶか",
+      "ふけ",
+      "ふか",
+      "ぶんか"
+    ],
+    "answer": 3,
+    "explanation": "Phụ tải\nMáy chủ đang chịu phụ tải lớn."
+  },
+  {
+    "wordId": "53e017ec-b778-4cdb-81e9-3c61c43020f1",
+    "type": "m1",
+    "stem": "<u>捕鯨</u>をめぐる国際的な議論が続いている。",
+    "options": [
+      "ほけつ",
+      "ほげい",
+      "ぼけい",
+      "ほしゅう"
+    ],
+    "answer": 2,
+    "explanation": "Bắt cá voi\nCuộc tranh luận quốc tế về việc săn bắt cá voi vẫn tiếp diễn."
+  },
+  {
+    "wordId": "c98a41be-8cfd-4bcb-be3a-18eb8a5cb109",
+    "type": "m1",
+    "stem": "この服は天然の<u>繊維</u>でできている。",
+    "options": [
+      "せんい",
+      "ぜんい",
+      "せんえい",
+      "せんりょう"
+    ],
+    "answer": 1,
+    "explanation": "Sợi; chất xơ\nChiếc áo này được làm từ sợi tự nhiên."
+  },
+  {
+    "wordId": "f34efbef-402d-4d1b-bf42-2a2319749233",
+    "type": "m1",
+    "stem": "家から会社まで<u>往復</u>二時間かかる。",
+    "options": [
+      "おうふく",
+      "おうよう",
+      "おうぼう",
+      "おうへい"
+    ],
+    "answer": 1,
+    "explanation": "Khứ hồi\nTừ nhà đến công ty đi về mất hai tiếng."
+  },
+  {
+    "wordId": "c02984ba-781c-4075-b068-a1fce921efd9",
+    "type": "m1",
+    "stem": "<u>車掌</u>が切符を確認しに来た。",
+    "options": [
+      "しゃしょう",
+      "しゃじょう",
+      "しゃそう",
+      "しゃかい"
+    ],
+    "answer": 1,
+    "explanation": "Nhân viên soát vé, trưởng tàu\nNhân viên soát vé đến kiểm tra vé."
+  },
+  {
+    "wordId": "6b1acec6-3920-402e-badd-33a9ae316dea",
+    "type": "m1",
+    "stem": "重い荷物を<u>運搬</u>する作業は大変だ。",
+    "options": [
+      "うんてん",
+      "うんどう",
+      "うんが",
+      "うんぱん"
+    ],
+    "answer": 4,
+    "explanation": "Vận tải, chuyên chở\nCông việc vận chuyển hàng nặng rất vất vả."
+  },
+  {
+    "wordId": "ec485089-6abc-46e2-84aa-a1103b2f5953",
+    "type": "m1",
+    "stem": "冷夏のため、今年は<u>凶作</u>となった。",
+    "options": [
+      "きょうさく",
+      "こうさく",
+      "きょうさい",
+      "きょうさん"
+    ],
+    "answer": 1,
+    "explanation": "Mất mùa\nDo mùa hè lạnh, năm nay bị mất mùa."
+  },
+  {
+    "wordId": "6456ad19-1296-4087-9f40-619ec8fbc7ae",
+    "type": "m1",
+    "stem": "日本の<u>鉄鋼</u>業は世界有数の規模だ。",
+    "options": [
+      "てっきょう",
+      "てっこう",
+      "てっとう",
+      "てっこつ"
+    ],
+    "answer": 2,
+    "explanation": "Gang thép, sắt thép\nNgành thép của Nhật Bản có quy mô hàng đầu thế giới."
+  },
+  {
+    "wordId": "9ed7a7fb-72ba-4143-aa46-3c1daa6243b8",
+    "type": "m1",
+    "stem": "火事の建物から無事に<u>脱出</u>した。",
+    "options": [
+      "だっしゅう",
+      "だっしゅつ",
+      "だっしょく",
+      "だっしゅ"
+    ],
+    "answer": 2,
+    "explanation": "Thoát khỏi\nTôi đã thoát khỏi tòa nhà đang cháy an toàn."
+  },
+  {
+    "wordId": "c8dd40cf-de3e-4b63-96f3-e4543b0f8374",
+    "type": "m1",
+    "stem": "<u>臨時</u>のバスが運行される。",
+    "options": [
+      "りんり",
+      "りんじ",
+      "りんしょう",
+      "りんご"
+    ],
+    "answer": 2,
+    "explanation": "Tạm thời, lâm thời\nXe buýt tạm thời sẽ được chạy."
+  },
+  {
+    "wordId": "0a35afeb-e255-422a-b99e-57f26ef6b4b7",
+    "type": "m1",
+    "stem": "川を<u>汽船</u>が行き来していた。",
+    "options": [
+      "きせい",
+      "きせん",
+      "きせつ",
+      "きぜん"
+    ],
+    "answer": 2,
+    "explanation": "Tàu hơi nước, tàu thủy\nTàu hơi nước từng qua lại trên sông."
+  },
+  {
+    "wordId": "b0c3cd6b-3aae-4697-a40f-93ecfbd55b20",
+    "type": "m1",
+    "stem": "空港は<u>旅客</u>で混雑している。",
+    "options": [
+      "りょかん",
+      "りょけん",
+      "りょこう",
+      "りょかく"
+    ],
+    "answer": 4,
+    "explanation": "Hành khách\nSân bay đang đông nghẹt hành khách."
+  },
+  {
+    "wordId": "25cda8a1-338a-44ca-9d0b-d76fcd9dc37e",
+    "type": "m1",
+    "stem": "災害に備えて<u>食糧</u>を備蓄する。",
+    "options": [
+      "しょくりん",
+      "しょくよう",
+      "しょくりょう",
+      "しょくぎょう"
+    ],
+    "answer": 3,
+    "explanation": "Lương thực\nTích trữ lương thực để phòng thiên tai."
+  },
+  {
+    "wordId": "500f4b81-9f62-444e-b136-1148f09fe593",
+    "type": "m1",
+    "stem": "<u>街頭</u>で署名活動が行われた。",
+    "options": [
+      "こうとう",
+      "げんとう",
+      "がいとう",
+      "がいこう"
+    ],
+    "answer": 3,
+    "explanation": "Trên đường phố\nHoạt động thu thập chữ ký đã được tổ chức trên đường phố."
+  },
+  {
+    "wordId": "b9d1aafe-12d7-409d-83d0-dad8a254d092",
+    "type": "m1",
+    "stem": "ハウスでトマトを<u>栽培</u>している。",
+    "options": [
+      "さいはい",
+      "さいばん",
+      "さいぼう",
+      "さいばい"
+    ],
+    "answer": 4,
+    "explanation": "Trồng trọt, trồng (cây)\nTôi trồng cà chua trong nhà kính."
+  },
+  {
+    "wordId": "84f08b33-bd3c-4945-b3c5-b856d73c63f5",
+    "type": "m1",
+    "stem": "彼は組合から<u>脱退</u>した。",
+    "options": [
+      "だったい",
+      "ぜったい",
+      "せったい",
+      "だんたい"
+    ],
+    "answer": 1,
+    "explanation": "Rút khỏi, rời khỏi (tổ chức, nhóm)\nAnh ấy đã rút khỏi công đoàn."
+  },
+  {
+    "wordId": "0931fe77-e3ed-4290-b247-7f71763fd902",
+    "type": "m1",
+    "stem": "畑に<u>肥料</u>をまいた。",
+    "options": [
+      "ひろう",
+      "びりょう",
+      "ひりょう",
+      "ひれい"
+    ],
+    "answer": 3,
+    "explanation": "Phân bón\nTôi đã rải phân bón lên ruộng."
+  },
+  {
+    "wordId": "6b1976fe-de21-4d37-8059-51cb9f214222",
+    "type": "m1",
+    "stem": "<u>新幹線</u>で大阪まで二時間半だ。",
+    "options": [
+      "しんぜんせん",
+      "しんこうせん",
+      "しんがんせん",
+      "しんかんせん"
+    ],
+    "answer": 4,
+    "explanation": "Tàu siêu tốc\nĐi tàu Shinkansen đến Osaka mất hai tiếng rưỡi."
+  },
+  {
+    "wordId": "d79d5c88-ed3a-44ea-ad77-2f7665592126",
+    "type": "m1",
+    "stem": "会社の<u>幹部</u>が記者会見を開いた。",
+    "options": [
+      "かんぷ",
+      "かんぼう",
+      "かんぶ",
+      "かんぱ"
+    ],
+    "answer": 3,
+    "explanation": "Ban lãnh đạo, cán bộ chủ chốt\nBan lãnh đạo công ty đã tổ chức họp báo."
+  },
+  {
+    "wordId": "e26fc231-6331-45a8-b3af-7c4e5366cf8f",
+    "type": "m1",
+    "stem": "ロケットは予定の<u>軌道</u>に乗った。",
+    "options": [
+      "きとう",
+      "きどく",
+      "きどう",
+      "きょうどう"
+    ],
+    "answer": 3,
+    "explanation": "Quỹ đạo\nTên lửa đã vào đúng quỹ đạo dự kiến."
+  },
+  {
+    "wordId": "754212b4-74c3-4c7f-a730-42ff11ed0311",
+    "type": "m1",
+    "stem": "日曜日に教会で<u>牧師</u>の話を聞いた。",
+    "options": [
+      "ぼくし",
+      "ぼうし",
+      "ぼくそう",
+      "ぼくめつ"
+    ],
+    "answer": 1,
+    "explanation": "Mục sư\nChủ nhật tôi nghe mục sư giảng ở nhà thờ."
+  },
+  {
+    "wordId": "d9fc0f91-dc3e-4af5-ac15-efa172f427a6",
+    "type": "m1",
+    "stem": "この一帯では古くから稲の<u>耕作</u>が行われてきた。",
+    "options": [
+      "こうさつ",
+      "こうさい",
+      "こうさく",
+      "こうさん"
+    ],
+    "answer": 3,
+    "explanation": "Canh tác\nỞ vùng này từ xưa đã canh tác lúa."
+  },
+  {
+    "wordId": "0366d475-e075-428b-856e-a037e1ddb74c",
+    "type": "m1",
+    "stem": "健康を<u>維持</u>するために、毎日運動を続けている。",
+    "options": [
+      "いじ",
+      "いし",
+      "ぎじ",
+      "ゆうじ"
+    ],
+    "answer": 1,
+    "explanation": "Duy trì\nTôi tập thể dục mỗi ngày để duy trì sức khỏe."
+  },
+  {
+    "wordId": "02c28658-1ee2-4483-a43b-36d5b316f8fc",
+    "type": "m1",
+    "stem": "駅前の商店<u>街</u>は夜も明るい。",
+    "options": [
+      "げい",
+      "がい",
+      "けい",
+      "せい"
+    ],
+    "answer": 2,
+    "explanation": "Phố, khu\nKhu phố mua sắm trước nhà ga ban đêm vẫn sáng đèn."
+  },
+  {
+    "wordId": "762c152e-0786-477a-a67e-98b71ae71b42",
+    "type": "m1",
+    "stem": "行き詰まった状況を<u>打開</u>する方法を探す。",
+    "options": [
+      "たかい",
+      "たいかい",
+      "だかい",
+      "だっかい"
+    ],
+    "answer": 3,
+    "explanation": "Mở lối thoát\nTìm cách mở lối thoát cho tình thế bế tắc."
+  },
+  {
+    "wordId": "0e10a522-500c-41d0-af01-0830fae56188",
+    "type": "m1",
+    "stem": "古い<u>市街</u>地を歩いて観光した。",
+    "options": [
+      "しかい",
+      "じがい",
+      "しがく",
+      "しがい"
+    ],
+    "answer": 4,
+    "explanation": "Phố xá, đô thị, nội thành\nTôi đi bộ tham quan khu nội thành cổ."
+  },
+  {
+    "wordId": "d9e56222-4041-4e85-bfae-d7c5dbf6ee6c",
+    "type": "m1",
+    "stem": "世界的に<u>穀物</u>の価格が上昇している。",
+    "options": [
+      "こくふく",
+      "こっかく",
+      "こくもつ",
+      "こくぞく"
+    ],
+    "answer": 3,
+    "explanation": "Ngũ cốc\nGiá ngũ cốc đang tăng trên toàn thế giới."
+  },
+  {
+    "wordId": "87270025-34b6-43ee-8953-9bbd12327a00",
+    "type": "m1",
+    "stem": "山が多く、<u>耕地</u>面積が限られている。",
+    "options": [
+      "こうじ",
+      "こうてい",
+      "こうせい",
+      "こうち"
+    ],
+    "answer": 4,
+    "explanation": "Đất canh tác\nNúi nhiều nên diện tích đất canh tác bị hạn chế."
+  },
+  {
+    "wordId": "b5e300d1-daa8-4695-b975-f428373bbd34",
+    "type": "m1",
+    "stem": "円高は輸出企業に大きな<u>打撃</u>を与えた。",
+    "options": [
+      "かげき",
+      "ひげき",
+      "しげき",
+      "だげき"
+    ],
+    "answer": 4,
+    "explanation": "Cú đánh, đòn; thiệt hại nặng, cú sốc\nĐồng yên tăng giá đã giáng một đòn nặng vào các doanh nghiệp xuất khẩu."
+  },
+  {
+    "wordId": "6a73ff00-ea95-4822-b589-487f61ccf541",
+    "type": "m1",
+    "stem": "夏休みに北海道の<u>牧場</u>を訪れた。",
+    "options": [
+      "ほうじょう",
+      "ぼくじょう",
+      "ぼくそう",
+      "ぼうしょう"
+    ],
+    "answer": 2,
+    "explanation": "Bãi chăn thả\nKỳ nghỉ hè tôi đã đến thăm một trang trại chăn thả ở Hokkaido."
+  },
+  {
+    "wordId": "9c6d0879-5091-46ef-8434-f50aa0ebf71c",
+    "type": "m1",
+    "stem": "春になると<u>水田</u>に水が張られる。",
+    "options": [
+      "すいどう",
+      "すいでん",
+      "すいてん",
+      "すいえい"
+    ],
+    "answer": 2,
+    "explanation": "Ruộng lúa nước\nVào mùa xuân, ruộng lúa nước được dẫn nước vào."
+  },
+  {
+    "wordId": "0a62a46c-08cd-4ce4-8da1-d7e61bd607b6",
+    "type": "m1",
+    "stem": "海底に石油が<u>埋蔵</u>されている。",
+    "options": [
+      "まいぞう",
+      "まいそう",
+      "まいぼつ",
+      "ほうぞう"
+    ],
+    "answer": 1,
+    "explanation": "Chôn giấu; trữ lượng (khoáng sản) trong lòng đất\nDưới đáy biển có trữ lượng dầu mỏ."
+  },
+  {
+    "wordId": "6e18c684-8450-42f4-80e6-3fc19d01da92",
+    "type": "m1",
+    "stem": "遺跡の<u>発掘</u>調査が行われている。",
+    "options": [
+      "はっくつ",
+      "はっけん",
+      "はっこう",
+      "はっさく"
+    ],
+    "answer": 1,
+    "explanation": "Khai quật; phát hiện (nhân tài)\nCuộc khảo sát khai quật di tích đang được tiến hành."
+  },
+  {
+    "wordId": "63e57603-5a45-4b29-a890-684233c079b6",
+    "type": "m1",
+    "stem": "北海道では<u>酪農</u>が盛んだ。",
+    "options": [
+      "らくえん",
+      "らくのう",
+      "らくだい",
+      "らっか"
+    ],
+    "answer": 2,
+    "explanation": "Chăn nuôi bò sữa, sản xuất sữa\nỞ Hokkaido nghề chăn nuôi bò sữa rất phát triển."
+  },
+  {
+    "wordId": "fefb372a-2ea5-442c-8d65-8da5f38da994",
+    "type": "m1",
+    "stem": "明治時代に<u>紡績</u>工場が各地に建てられた。",
+    "options": [
+      "ぼうえき",
+      "ほうせき",
+      "ぼうさい",
+      "ぼうせき"
+    ],
+    "answer": 4,
+    "explanation": "Kéo sợi\nVào thời Minh Trị, các nhà máy kéo sợi được xây dựng ở nhiều nơi."
+  },
+  {
+    "wordId": "4686d064-d7a3-45e8-858f-e12fff9382f1",
+    "type": "m1",
+    "stem": "今年は米の<u>収穫</u>量が例年を上回った。",
+    "options": [
+      "しゅうがく",
+      "しゅかく",
+      "しゅうかん",
+      "しゅうかく"
+    ],
+    "answer": 4,
+    "explanation": "Thu hoạch\nNăm nay sản lượng thu hoạch lúa gạo vượt mức mọi năm."
+  },
+  {
+    "wordId": "104fb760-8960-4556-adcf-eb33d7b3df71",
+    "type": "m1",
+    "stem": "警察は事故現場を<u>封鎖</u>した。",
+    "options": [
+      "ふさい",
+      "ふうさ",
+      "ふさ",
+      "ふうせん"
+    ],
+    "answer": 2,
+    "explanation": "Phong toả\nCảnh sát đã phong tỏa hiện trường vụ tai nạn."
+  },
+  {
+    "wordId": "ff829e78-f802-4614-a1f6-cd2c4873592a",
+    "type": "m1",
+    "stem": "飛行機が山に<u>墜落</u>した。",
+    "options": [
+      "ついせき",
+      "ついらく",
+      "ついきゅう",
+      "ついおく"
+    ],
+    "answer": 2,
+    "explanation": "Rơi từ trên cao (máy bay)\nMáy bay đã rơi xuống núi."
+  },
+  {
+    "wordId": "2e127eb5-117a-4fd7-9550-d34dd19d3f22",
+    "type": "m1",
+    "stem": "港には大型の<u>船舶</u>が停泊している。",
+    "options": [
+      "せんぱい",
+      "せんばつ",
+      "せんぱく",
+      "せんぱつ"
+    ],
+    "answer": 3,
+    "explanation": "Tàu, thuyền\nTàu thuyền cỡ lớn đang neo đậu ở cảng."
+  },
+  {
+    "wordId": "d3e07560-dcf8-442d-8e2a-9de1bd00eee2",
+    "type": "m1",
+    "stem": "石炭の<u>採掘</u>は昔ほど盛んではない。",
+    "options": [
+      "さいけつ",
+      "さいせき",
+      "さいぼう",
+      "さいくつ"
+    ],
+    "answer": 4,
+    "explanation": "Khai thác (khoáng sản), khai mỏ\nViệc khai thác than không còn sôi động như xưa."
+  },
+  {
+    "wordId": "ceb56fba-38a4-4ff0-9fbf-57900d998c1d",
+    "type": "m1",
+    "stem": "道路を<u>舗装</u>する工事が始まった。",
+    "options": [
+      "ほそう",
+      "ほそく",
+      "ほうそう",
+      "ほぞん"
+    ],
+    "answer": 1,
+    "explanation": "Lát đường, rải nhựa mặt đường\nCông trình rải nhựa mặt đường đã bắt đầu."
+  },
+  {
+    "wordId": "12b7c1ea-8aef-400b-a729-f6890936b42e",
+    "type": "m1",
+    "stem": "昔は<u>汽車</u>で通学していた。",
+    "options": [
+      "きしゃ",
+      "きしゅ",
+      "きしょう",
+      "きしつ"
+    ],
+    "answer": 1,
+    "explanation": "Tàu hoả\nNgày xưa tôi đi học bằng tàu hỏa."
+  },
+  {
+    "wordId": "aab3d290-29e0-4ca6-8832-9243a1cd8264",
+    "type": "m1",
+    "stem": "台風の影響で、野菜の<u>出荷</u>が遅れている。",
+    "options": [
+      "しゅうか",
+      "しゅっか",
+      "しゅっこ",
+      "しゅっこう"
+    ],
+    "answer": 2,
+    "explanation": "Xuất hàng\nDo ảnh hưởng của bão, việc xuất hàng rau củ bị chậm trễ."
+  },
+  {
+    "wordId": "1a37210b-8667-4644-bda3-29f7a6e85224",
+    "type": "m1",
+    "stem": "窓の外には<u>田園</u>風景が広がっている。",
+    "options": [
+      "でんえん",
+      "えんえん",
+      "でんしん",
+      "でんせん"
+    ],
+    "answer": 1,
+    "explanation": "Ruộng vườn\nBên ngoài cửa sổ là khung cảnh đồng quê trải rộng."
+  },
+  {
+    "wordId": "83ddcb76-c7c7-4897-9bd6-1bdc9f248ff5",
+    "type": "m1",
+    "stem": "電車が<u>脱線</u>する事故が起きた。",
+    "options": [
+      "だんせん",
+      "たっせい",
+      "はっせい",
+      "だっせん"
+    ],
+    "answer": 4,
+    "explanation": "Trật đường ray; lạc đề\nĐã xảy ra tai nạn tàu điện bị trật đường ray."
+  },
+  {
+    "wordId": "c7685442-c356-4b5f-8ffb-bcf3b9af8b8e",
+    "type": "m1",
+    "stem": "工場は来月で<u>閉鎖</u>される。",
+    "options": [
+      "へいせい",
+      "へいし",
+      "へいさ",
+      "へいがい"
+    ],
+    "answer": 3,
+    "explanation": "Đóng cửa\nNhà máy sẽ đóng cửa vào tháng sau."
+  },
+  {
+    "wordId": "a7bc573a-97d1-4b34-9c58-38ba3bff5555",
+    "type": "m1",
+    "stem": "昔の<u>街道</u>沿いには宿場町が残っている。",
+    "options": [
+      "かいどう",
+      "がいどう",
+      "かいとう",
+      "かいこう"
+    ],
+    "answer": 1,
+    "explanation": "Đường cái, đường trục (nối các vùng)\nDọc theo con đường cái ngày xưa vẫn còn những thị trấn trạm dừng chân."
+  },
+  {
+    "wordId": "eb5e913c-0cb8-4189-9e0d-4d8b674d054c",
+    "type": "m1",
+    "stem": "<u>緊急</u>の会議が開かれた。",
+    "options": [
+      "きんきょう",
+      "きんきゅう",
+      "きんこう",
+      "きんぎょ"
+    ],
+    "answer": 2,
+    "explanation": "Cấp bách\nMột cuộc họp khẩn cấp đã được triệu tập."
+  },
+  {
+    "wordId": "e6374c0f-1c97-48cf-9a4b-64f421075be8",
+    "type": "m1",
+    "stem": "主要な<u>幹線</u>道路が渋滞している。",
+    "options": [
+      "かんぜん",
+      "かんせん",
+      "かんせい",
+      "かんしん"
+    ],
+    "answer": 2,
+    "explanation": "Trục chính, đường chính\nCác tuyến đường trục chính đang bị ùn tắc."
+  },
+  {
+    "wordId": "8b1f7371-564c-459e-9483-695a733cbeea",
+    "type": "m1",
+    "stem": "この地域では<u>牧畜</u>が主な産業だ。",
+    "options": [
+      "ぼくじょう",
+      "ぼくとう",
+      "ぼくちく",
+      "ぼうちょう"
+    ],
+    "answer": 3,
+    "explanation": "Sự chăn nuôi\nỞ vùng này chăn nuôi là ngành nghề chính."
+  },
+  {
+    "wordId": "44a6736b-61ed-4838-93c8-9bc6cb9cabed",
+    "type": "m1",
+    "stem": "彼は小型飛行機を<u>操縦</u>できる。",
+    "options": [
+      "そうしょく",
+      "そうじ",
+      "そうしん",
+      "そうじゅう"
+    ],
+    "answer": 4,
+    "explanation": "Lái, điều khiển (máy bay, tàu, máy móc); điều khiển (người)\nAnh ấy có thể lái máy bay nhỏ."
+  },
+  {
+    "wordId": "a2a1b188-0d36-4749-b2fb-20e4879deeea",
+    "type": "m1",
+    "stem": "機械を自動で<u>制御</u>する装置を開発した。",
+    "options": [
+      "せいぎょ",
+      "せいぎ",
+      "せいぞう",
+      "せいぎょう"
+    ],
+    "answer": 1,
+    "explanation": "Điều khiển\nChúng tôi đã phát triển thiết bị điều khiển máy móc tự động."
+  },
+  {
+    "wordId": "b6b74404-d6a5-4977-a4ea-40bbc4b6517e",
+    "type": "m1",
+    "stem": "<u>農耕</u>の技術が人々の暮らしを変えた。",
+    "options": [
+      "のうこう",
+      "のうぎょう",
+      "のうそん",
+      "のうえん"
+    ],
+    "answer": 1,
+    "explanation": "Công việc đồng áng\nKỹ thuật làm nông đã thay đổi cuộc sống của con người."
+  },
+  {
+    "wordId": "63bc5e19-f112-444f-93e9-4e07b196aeff",
+    "type": "m1",
+    "stem": "医者が患者の家へ<u>往診</u>に出かけた。",
+    "options": [
+      "おうしゅう",
+      "おうせつ",
+      "おうぼう",
+      "おうしん"
+    ],
+    "answer": 4,
+    "explanation": "Bác sĩ đến khám tại nhà\nBác sĩ đã đi khám bệnh tại nhà bệnh nhân."
+  },
+  {
+    "wordId": "f06d3b4b-f5e9-47e2-8b1a-907ac14bb846",
+    "type": "m1",
+    "stem": "<u>化繊</u>の服は乾きが早い。",
+    "options": [
+      "かせき",
+      "かせん",
+      "かぜい",
+      "かいせん"
+    ],
+    "answer": 2,
+    "explanation": "Sợi tổng hợp\nQuần áo sợi tổng hợp khô nhanh."
+  }
+]

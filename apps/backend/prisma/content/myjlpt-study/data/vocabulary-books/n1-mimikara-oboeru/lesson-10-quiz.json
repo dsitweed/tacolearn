@@ -1,0 +1,977 @@
+[
+  {
+    "wordId": "42ce2197-6424-4b7f-89ba-a29d04947bfb",
+    "type": "m2",
+    "stem": "あれこれ機能を詰め込むより、操作が（　　）ほうが高齢者には使いやすい。",
+    "options": [
+      "シンプルな",
+      "ハードな",
+      "ラフな",
+      "ソフトな"
+    ],
+    "answer": 1,
+    "explanation": "So với nhồi nhét đủ thứ chức năng, thao tác đơn giản thì người cao tuổi dễ dùng hơn.\n  A. シンプルな： đơn giản, gọn, không rườm rà (デザイン, 操作, 料理) ✅\n  B. ハードな： vất vả, khắc nghiệt (仕事, トレーニング)\n  C. ラフな： xuề xòa, qua loa (服装, 下書き)\n  D. ソフトな： mềm mại, nhẹ nhàng (手触り, 口調)"
+  },
+  {
+    "wordId": "836af004-b7b6-4336-a978-f636fcd7a550",
+    "type": "m2",
+    "stem": "会員登録をしないと、このサイトの一部のページには（　　）できない。",
+    "options": [
+      "アプローチ",
+      "アクセス",
+      "エントリー",
+      "チェンジ"
+    ],
+    "answer": 2,
+    "explanation": "Nếu không đăng ký thành viên thì không thể truy cập một số trang của trang web này.\n  A. アプローチ： tiếp cận (một người, một vấn đề)\n  B. アクセス： truy cập (trang web, dữ liệu) ✅\n  C. エントリー： đăng ký tham gia (cuộc thi, tuyển dụng)\n  D. チェンジ： thay đổi, đổi"
+  },
+  {
+    "wordId": "37832090-9162-4b95-898d-feee18e2ade3",
+    "type": "m2",
+    "stem": "マラソンは後半になると（　　）が切れて、急にペースが落ちる選手が多い。",
+    "options": [
+      "テンション",
+      "スタミナ",
+      "ムード",
+      "センス"
+    ],
+    "answer": 2,
+    "explanation": "Trong marathon, đến nửa sau nhiều vận động viên bị cạn sức bền, tốc độ tụt hẳn.\n  A. テンション： sự hứng khởi, tâm trạng phấn chấn (テンションが上がる)\n  B. スタミナ： sức bền, thể lực (スタミナが切れる, スタミナをつける) ✅\n  C. ムード： bầu không khí (ムードが盛り上がる)\n  D. センス： khiếu, gu (センスがある)"
+  },
+  {
+    "wordId": "da17a6f7-07cb-45e9-ab00-92234e8ea337",
+    "type": "m2",
+    "stem": "この画家は、大胆な構図と力強い筆づかいによる（　　）作風で知られている。",
+    "options": [
+      "ダイナミックな",
+      "デリケートな",
+      "ナイーブな",
+      "ルーズな"
+    ],
+    "answer": 1,
+    "explanation": "Họa sĩ này nổi tiếng với phong cách mạnh mẽ, sống động nhờ bố cục táo bạo và nét bút đầy lực.\n  A. ダイナミックな： mạnh mẽ, sống động, đầy năng lượng (作風, 動き, 表現) ✅\n  B. デリケートな： tinh tế, mỏng manh, dễ tổn thương\n  C. ナイーブな： nhạy cảm, ngây thơ, dễ tổn thương\n  D. ルーズな： lỏng lẻo, cẩu thả"
+  },
+  {
+    "wordId": "a42c25fe-147a-4d8a-9df7-ef021b92403c",
+    "type": "m2",
+    "stem": "白い壁と黒い屋根の（　　）が美しい、昔ながらの町並みが残っている。",
+    "options": [
+      "コントラスト",
+      "ギャップ",
+      "トーン",
+      "ニュアンス"
+    ],
+    "answer": 1,
+    "explanation": "Nơi đây vẫn còn những dãy phố cổ xưa với vẻ đẹp tương phản giữa tường trắng và mái đen.\n  A. コントラスト： sự tương phản, đối lập rõ (màu sắc, sáng tối) ✅\n  B. ギャップ： khoảng cách, độ vênh không hòa hợp (理想と現実のギャップ)\n  C. トーン： tông, âm điệu (声のトーン, 色のトーン)\n  D. ニュアンス： sắc thái (言葉のニュアンス)"
+  },
+  {
+    "wordId": "dee7a15e-8540-423d-84dd-7045964c4119",
+    "type": "m2",
+    "stem": "初めて会ったときから彼とは（　　）が合い、すぐに親しくなった。",
+    "options": [
+      "タイミング",
+      "ムード",
+      "フィーリング",
+      "ニュアンス"
+    ],
+    "answer": 3,
+    "explanation": "Ngay từ lần đầu gặp tôi đã thấy hợp với anh ấy, nên chúng tôi nhanh chóng thân nhau.\n  A. タイミング： thời điểm, thời cơ (タイミングが合う: đúng lúc)\n  B. ムード： bầu không khí (ムードがいい)\n  C. フィーリング： cảm nhận, cảm tính (フィーリングが合う: hợp nhau về cảm nhận) ✅\n  D. ニュアンス： sắc thái (言葉のニュアンス)"
+  },
+  {
+    "wordId": "a57c37d0-5881-45dd-b7a6-42f45fef0e48",
+    "type": "m2",
+    "stem": "この掃除機は小型ながら吸引（　　）が強く、カーペットの奥のごみまでしっかり取れる。",
+    "options": [
+      "スピード",
+      "エネルギー",
+      "パワー",
+      "テンション"
+    ],
+    "answer": 3,
+    "explanation": "Chiếc máy hút bụi này tuy nhỏ gọn nhưng lực hút mạnh, hút sạch cả bụi nằm sâu trong thảm.\n  A. スピード： tốc độ (スピードが速い)\n  B. エネルギー： năng lượng (エネルギーを消費する)\n  C. パワー： sức mạnh, công suất, lực (吸引パワー, パワーが強い) ✅\n  D. テンション： hứng khởi, tâm trạng phấn chấn (テンションが高い)"
+  },
+  {
+    "wordId": "1c6cbdac-5849-4f26-90e2-7777a6492d03",
+    "type": "m2",
+    "stem": "毎年同じ企画ばかりでは（　　）になるので、今年は若手社員の意見を取り入れることにした。",
+    "options": [
+      "マンネリ",
+      "スランプ",
+      "ブランク",
+      "ルーズ"
+    ],
+    "answer": 1,
+    "explanation": "Năm nào cũng toàn kế hoạch giống nhau thì sẽ thành nhàm chán rập khuôn, nên năm nay chúng tôi quyết định tiếp thu ý kiến của nhân viên trẻ.\n  A. マンネリ： nhàm chán vì lặp đi lặp lại theo một khuôn (マンネリになる, マンネリ化) ✅\n  B. スランプ： phong độ sa sút (của người: vận động viên, nghệ sĩ)\n  C. ブランク： khoảng trống, thời gian gián đoạn\n  D. ルーズ： lỏng lẻo, cẩu thả (時間にルーズ)"
+  },
+  {
+    "wordId": "f26cc66d-650e-4262-867c-2d6fc26ff6eb",
+    "type": "m2",
+    "stem": "新しい店長は人当たりが（　　）ので、アルバイトの学生たちにも慕われている。",
+    "options": [
+      "ルーズな",
+      "ソフトな",
+      "ナイーブな",
+      "ラフな"
+    ],
+    "answer": 2,
+    "explanation": "Cửa hàng trưởng mới có thái độ ứng xử nhẹ nhàng, nên được cả các bạn sinh viên làm thêm quý mến.\n  A. ルーズな： lỏng lẻo, cẩu thả (時間にルーズな人: người không đúng giờ)\n  B. ソフトな： mềm mỏng, nhẹ nhàng, hòa nhã (人当たり, 口調, 声) ✅\n  C. ナイーブな： dễ tổn thương, nhạy cảm (tâm hồn, tính cách)\n  D. ラフな： xuề xòa, thoải mái, không chỉn chu (ラフな服装)"
+  },
+  {
+    "wordId": "60b632be-3c69-416e-b85e-142e88dc2a5f",
+    "type": "m2",
+    "stem": "記念写真を撮るとき、子どもたちは思い思いの（　　）をとった。",
+    "options": [
+      "モード",
+      "ムード",
+      "シフト",
+      "ポーズ"
+    ],
+    "answer": 4,
+    "explanation": "Khi chụp ảnh kỷ niệm, bọn trẻ mỗi đứa tạo một dáng theo ý thích.\n  A. モード： chế độ; thời trang, mốt\n  B. ムード： bầu không khí, tâm trạng\n  C. シフト： ca làm việc; sự chuyển dịch\n  D. ポーズ： dáng, tư thế tạo ra khi chụp ảnh, làm mẫu ✅"
+  },
+  {
+    "wordId": "f321dfbd-8ed4-43c7-97a0-6fa7bd193ee7",
+    "type": "m2",
+    "stem": "この店の弁当は種類が多く、毎日食べても飽きないほど（　　）に富んでいる。",
+    "options": [
+      "ボリューム",
+      "バラエティー",
+      "ユーモア",
+      "センス"
+    ],
+    "answer": 2,
+    "explanation": "Cơm hộp của quán này nhiều loại, phong phú đến mức ăn hằng ngày cũng không chán.\n  A. ボリューム： lượng, khối lượng nhiều (ボリュームがある)\n  B. バラエティー： sự đa dạng, phong phú (バラエティーに富む) ✅\n  C. ユーモア： sự hài hước (ユーモアのある人)\n  D. センス： khiếu, gu thẩm mỹ (センスがいい)"
+  },
+  {
+    "wordId": "d5900c7f-139a-4188-9796-a6b16b0e3173",
+    "type": "m2",
+    "stem": "来週から夜の（　　）に入ることになり、生活のリズムが大きく変わりそうだ。",
+    "options": [
+      "ポーズ",
+      "ベース",
+      "サイクル",
+      "シフト"
+    ],
+    "answer": 4,
+    "explanation": "Từ tuần sau tôi sẽ vào ca đêm, có vẻ nhịp sinh hoạt sẽ thay đổi nhiều.\n  A. ポーズ： tư thế, dáng (khi chụp ảnh)\n  B. ベース： nền tảng, cơ sở\n  C. サイクル： chu kỳ lặp lại\n  D. シフト： ca làm việc; sự chuyển dịch ✅"
+  },
+  {
+    "wordId": "5c681078-c541-4c8d-8b2f-f57c34eb4d45",
+    "type": "m2",
+    "stem": "水道水を浄水器の（　　）に通すと、塩素のにおいがほとんど気にならなくなる。",
+    "options": [
+      "ホース",
+      "タンク",
+      "フィルター",
+      "バルブ"
+    ],
+    "answer": 3,
+    "explanation": "Cho nước máy chảy qua bộ lọc của máy lọc nước thì gần như không còn ngửi thấy mùi clo nữa.\n  A. ホース： ống mềm dẫn nước\n  B. タンク： bồn chứa, thùng chứa (nước, xăng)\n  C. フィルター： bộ lọc, màng lọc tạp chất ✅\n  D. バルブ： van đóng mở dòng chảy"
+  },
+  {
+    "wordId": "42f181a4-9cf6-458c-b2b7-b304c5a22506",
+    "type": "m2",
+    "stem": "その広告は、真っ赤な背景に一言だけ書かれた大胆なデザインで、見る人に強い（　　）を与えた。",
+    "options": [
+      "ニュアンス",
+      "ギャップ",
+      "コントラスト",
+      "インパクト"
+    ],
+    "answer": 4,
+    "explanation": "Mẫu quảng cáo đó với thiết kế táo bạo, chỉ một câu viết trên nền đỏ rực, đã gây ấn tượng mạnh cho người xem.\n  A. ニュアンス： sắc thái (nghĩa, cảm xúc)\n  B. ギャップ： khoảng cách, độ vênh giữa hai thứ\n  C. コントラスト： độ tương phản, sự đối lập\n  D. インパクト： ấn tượng mạnh, tác động (インパクトを与える) ✅"
+  },
+  {
+    "wordId": "18ffaffb-ea8b-4707-a874-5d0788005491",
+    "type": "m2",
+    "stem": "「大人の隠れ家」を（　　）にしたこのホテルは、あえて客室にテレビを置いていない。",
+    "options": [
+      "プロセス",
+      "テクニック",
+      "レッテル",
+      "コンセプト"
+    ],
+    "answer": 4,
+    "explanation": "Khách sạn này lấy ý tưởng chủ đạo là \"nơi ẩn náu của người lớn\" nên cố ý không đặt tivi trong phòng.\n  A. プロセス： quá trình, các bước\n  B. テクニック： kỹ thuật, tay nghề\n  C. レッテル： cái mác gán cho người (を貼る)\n  D. コンセプト： ý tưởng chủ đạo khi tạo ra sản phẩm, dịch vụ ✅"
+  },
+  {
+    "wordId": "35b70177-4fad-48bd-bc07-8574fd993463",
+    "type": "m2",
+    "stem": "この映画は、監督自身の少年時代の体験を（　　）にして作られている。",
+    "options": [
+      "ベース",
+      "ペース",
+      "レベル",
+      "ポジション"
+    ],
+    "answer": 1,
+    "explanation": "Bộ phim này được làm dựa trên nền tảng là trải nghiệm thời niên thiếu của chính đạo diễn.\n  A. ベース： nền tảng, cơ sở, cốt lõi (〜をベースにする) ✅\n  B. ペース： nhịp độ, tốc độ (làm việc, chạy)\n  C. レベル： trình độ, mức độ\n  D. ポジション： vị trí, chức vụ"
+  },
+  {
+    "wordId": "78d0833d-28d3-4d03-babc-50051201dcaa",
+    "type": "m2",
+    "stem": "アンケートで集めた利用者の声を開発チームに（　　）し、製品の改良に生かしている。",
+    "options": [
+      "リサイクル",
+      "フィードバック",
+      "リターン",
+      "アクセス"
+    ],
+    "answer": 2,
+    "explanation": "Chúng tôi phản hồi ý kiến người dùng thu thập qua phiếu khảo sát cho nhóm phát triển và tận dụng vào việc cải tiến sản phẩm.\n  A. リサイクル： tái chế (đồ dùng, tài nguyên)\n  B. フィードバック： phản hồi, chuyển kết quả, ý kiến lại cho bên liên quan để cải thiện ✅\n  C. リターン： quay về; lợi nhuận thu lại (đầu tư)\n  D. アクセス： truy cập; đường đi đến một nơi"
+  },
+  {
+    "wordId": "7a2ff484-e5c7-4665-9623-ea8d3fc27202",
+    "type": "m2",
+    "stem": "水泳では、正しい（　　）で泳がないと、肩を痛めることがある。",
+    "options": [
+      "フォーム",
+      "ポーズ",
+      "ベース",
+      "ステップ"
+    ],
+    "answer": 1,
+    "explanation": "Trong bơi lội, nếu không bơi đúng tư thế thì có khi sẽ bị đau vai.\n  A. フォーム： tư thế, động tác chuẩn khi chơi thể thao ✅\n  B. ポーズ： dáng đứng, tư thế tạo dáng (chụp ảnh, làm mẫu)\n  C. ベース： nền tảng, cơ sở\n  D. ステップ： bước chân (khi nhảy); bước, giai đoạn"
+  },
+  {
+    "wordId": "dd007a2b-48b4-421b-b701-279ad8fa8e44",
+    "type": "m2",
+    "stem": "帰省ラッシュは明日の午前中に（　　）を迎えると予想されている。",
+    "options": [
+      "トップ",
+      "ゴール",
+      "ピーク",
+      "リミット"
+    ],
+    "answer": 3,
+    "explanation": "Người ta dự đoán dòng người về quê sẽ lên đến đỉnh điểm vào sáng mai.\n  A. トップ： vị trí đứng đầu (トップに立つ)\n  B. ゴール： đích, mục tiêu (ゴールに着く)\n  C. ピーク： đỉnh điểm, lúc cao nhất (ラッシュ, 混雑, 人気) ✅\n  D. リミット： giới hạn, hạn chót (タイムリミット)"
+  },
+  {
+    "wordId": "b6d3736f-2549-47f2-b6b2-3a136f7a15c8",
+    "type": "m3",
+    "stem": "この仕事は体力的にかなり<u>ハードだ</u>。",
+    "options": [
+      "地味だ",
+      "きつい",
+      "面倒だ",
+      "単調だ"
+    ],
+    "answer": 2,
+    "explanation": "Công việc này khá vất vả về mặt thể lực.\nハードだ ≒ きつい = vất vả, nặng nhọc, quá sức.\n  A. じみだ： giản dị, không nổi bật, âm thầm\n  B. きつい： vất vả, nặng nhọc, quá sức ✅\n  C. めんどうだ： phiền phức, rắc rối, ngại làm\n  D. たんちょうだ： đơn điệu, nhàm chán vì lặp lại"
+  },
+  {
+    "wordId": "4891f61d-7da3-4d4b-a6d0-59fcd058005a",
+    "type": "m3",
+    "stem": "脳が記憶を保存する<u>メカニズム</u>は、まだ完全には解明されていない。",
+    "options": [
+      "仕組み",
+      "能力",
+      "目的",
+      "場所"
+    ],
+    "answer": 1,
+    "explanation": "Cơ chế não bộ lưu giữ ký ức vẫn chưa được làm sáng tỏ hoàn toàn.\nメカニズム ≒ 仕組（しく）み = cơ chế, cấu tạo và cách vận hành.\n  A. しくみ： cơ chế, cách cấu tạo ✅\n  B. のうりょく： năng lực\n  C. もくてき： mục đích\n  D. ばしょ： nơi chốn, vị trí"
+  },
+  {
+    "wordId": "1ece75cc-068f-42c1-ae51-1d6ab2ba2fe0",
+    "type": "m3",
+    "stem": "最新の<u>テクノロジー</u>を活用して、農作業の負担を減らす試みが進んでいる。",
+    "options": [
+      "流行",
+      "理論",
+      "科学技術",
+      "知恵"
+    ],
+    "answer": 3,
+    "explanation": "Những nỗ lực tận dụng công nghệ mới nhất để giảm bớt gánh nặng công việc đồng áng đang được đẩy mạnh.\nテクノロジー ≒ 科学技術（かがくぎじゅつ） = công nghệ, kỹ thuật ứng dụng khoa học.\n  A. りゅうこう： trào lưu, mốt\n  B. りろん： lý thuyết\n  C. かがくぎじゅつ： khoa học kỹ thuật, công nghệ ✅\n  D. ちえ： trí khôn, sự khôn ngoan"
+  },
+  {
+    "wordId": "83ecb3a9-f8ee-462b-bdc5-dc7bf5919739",
+    "type": "m3",
+    "stem": "上司に転職の話を切り出す<u>タイミング</u>を逃してしまった。",
+    "options": [
+      "理由",
+      "勇気",
+      "方法",
+      "機会"
+    ],
+    "answer": 4,
+    "explanation": "Tôi đã lỡ mất thời điểm để mở lời với cấp trên chuyện chuyển việc.\nタイミング ≒ 機会（きかい） = thời điểm, cơ hội thích hợp.\n  A. りゆう： lý do\n  B. ゆうき： dũng khí, can đảm\n  C. ほうほう： phương pháp, cách làm\n  D. きかい： cơ hội, dịp ✅"
+  },
+  {
+    "wordId": "def09fc4-90be-472a-84fc-1bdc6a5f75c2",
+    "type": "m3",
+    "stem": "この言葉は、日本語と英語では<u>ニュアンス</u>が少し違う。",
+    "options": [
+      "発音の仕方",
+      "意味合い",
+      "使われる頻度",
+      "由来"
+    ],
+    "answer": 2,
+    "explanation": "Từ này trong tiếng Nhật và tiếng Anh có sắc thái hơi khác nhau.\nニュアンス ≒ 意味合（いみあ）い = sắc thái ý nghĩa, hàm ý tinh tế.\n  A. はつおんのしかた： cách phát âm\n  B. いみあい： sắc thái nghĩa, hàm ý ✅\n  C. つかわれるひんど： tần suất được dùng\n  D. ゆらい： nguồn gốc, xuất xứ"
+  },
+  {
+    "wordId": "25834b8d-db72-437e-9031-20f8ff0292d5",
+    "type": "m3",
+    "stem": "資金不足で、チームは今、大きな<u>ピンチ</u>を迎えている。",
+    "options": [
+      "転機",
+      "変化",
+      "節目",
+      "危機"
+    ],
+    "answer": 4,
+    "explanation": "Do thiếu vốn, đội bóng hiện đang đối mặt với một cơn nguy khốn lớn.\nピンチ ≒ 危機（きき） = tình thế nguy cấp, khủng hoảng.\n  A. てんき： bước ngoặt, thời điểm chuyển biến\n  B. へんか： sự thay đổi, biến đổi\n  C. ふしめ： cột mốc, mốc đánh dấu một giai đoạn\n  D. きき： nguy cơ, khủng hoảng, tình thế nguy cấp ✅"
+  },
+  {
+    "wordId": "b5c2cb98-3dae-4d63-b1dc-1760511c624f",
+    "type": "m3",
+    "stem": "今年の業界の状況は、昨年以上に<u>シビアだ</u>。",
+    "options": [
+      "複雑だ",
+      "意外だ",
+      "厳しい",
+      "不透明だ"
+    ],
+    "answer": 3,
+    "explanation": "Tình hình của ngành năm nay còn khắc nghiệt hơn năm ngoái.\nシビアだ ≒ 厳（きび）しい = khắc nghiệt, gay gắt, nghiêm khắc.\n  A. ふくざつだ： phức tạp, rối rắm\n  B. いがいだ： bất ngờ, ngoài dự đoán\n  C. きびしい： khắc nghiệt, gay gắt, nghiêm khắc ✅\n  D. ふとうめいだ： không rõ ràng, khó đoán trước"
+  },
+  {
+    "wordId": "e9ea3c4c-7970-4812-8d5d-e66bb30c0bbe",
+    "type": "m4",
+    "stem": "スムーズな",
+    "options": [
+      "冷たい水で顔を洗ったら、眠気が覚めて頭が<u>スムーズに</u>なった。",
+      "事前に打ち合わせをしておいたので、式は<u>スムーズに</u>進行した。",
+      "彼女は<u>スムーズな</u>人柄で、職場の誰からも慕われている。",
+      "父は時間に<u>スムーズで</u>、約束に遅れたことが一度もない。"
+    ],
+    "answer": 2,
+    "explanation": "スムーズな： trôi chảy, suôn sẻ, không bị vướng (進行、手続き、会話がスムーズに進む)\nB. Vì đã bàn bạc trước nên buổi lễ diễn ra suôn sẻ.\n(1→すっきり rửa mặt bằng nước lạnh xong tôi tỉnh ngủ, đầu óc sảng khoái hẳn; 3→温厚な cô ấy có tính cách ôn hòa nên ai ở chỗ làm cũng quý mến; 4→正確 bố tôi rất đúng giờ, chưa từng trễ hẹn lần nào)"
+  },
+  {
+    "wordId": "442448e1-2525-4431-88d3-55e7db2e74d1",
+    "type": "m4",
+    "stem": "ドライ",
+    "options": [
+      "彼女の話し方は<u>ドライで</u>、聞いているとつい眠くなってしまう。",
+      "彼は感情が<u>ドライで</u>、ちょっとしたことですぐ泣いたり怒ったりする。",
+      "彼は人間関係を<u>ドライに</u>割り切るタイプで、職場の飲み会にもほとんど参加しない。",
+      "長年の努力が実り、彼の英語はかなり<u>ドライに</u>なった。"
+    ],
+    "answer": 3,
+    "explanation": "ドライ： lý trí, thực tế, không ủy mị (tính cách, cách suy nghĩ, cách xử lý); khô\nC. Anh ấy là kiểu người nhìn các mối quan hệ thực tế, dứt khoát, hầu như không tham gia cả các buổi nhậu ở công ty.\n(1→単調で cách nói của cô ấy đều đều, nghe một lúc là buồn ngủ; 2→豊かで anh ấy giàu cảm xúc, chuyện nhỏ cũng khóc hay nổi giận ngay; 4→流暢に nhờ nhiều năm nỗ lực, tiếng Anh của anh ấy đã khá trôi chảy)"
+  },
+  {
+    "wordId": "06142ca2-8ab7-46a6-a182-3d3fd3af7e06",
+    "type": "m4",
+    "stem": "バイタリティー",
+    "options": [
+      "彼女は<u>バイタリティー</u>にあふれ、仕事のかたわら三つのボランティア団体の代表を務めている。",
+      "この薬には<u>バイタリティー</u>があり、飲むとすぐに熱が下がる。",
+      "このスマートフォンは<u>バイタリティー</u>が大きく、一度の充電で三日間使える。",
+      "その評論家の文章は<u>バイタリティー</u>に富み、どの記事も読者を笑わせてくれる。"
+    ],
+    "answer": 1,
+    "explanation": "バイタリティー： sức sống, sinh lực, năng lượng hoạt động dồi dào (của con người)\nA. Cô ấy tràn đầy sức sống, vừa đi làm vừa đảm nhận chức đại diện của ba tổ chức tình nguyện.\n(2→効き目 thuốc này có tác dụng, uống vào là hạ sốt ngay; 3→バッテリー容量 chiếc điện thoại này dung lượng pin lớn, sạc một lần dùng được ba ngày; 4→ユーモア văn của nhà bình luận đó rất hài hước, bài nào cũng làm người đọc bật cười)"
+  },
+  {
+    "wordId": "6c2c4152-8366-4ec6-8f3b-aaa2f1e037df",
+    "type": "m4",
+    "stem": "クライマックス",
+    "options": [
+      "この山の<u>クライマックス</u>からは、天気がよければ富士山が見える。",
+      "気温は午後二時ごろに<u>クライマックス</u>に達し、三十八度を記録した。",
+      "申し込みの<u>クライマックス</u>は今月末なので、早めに書類を出してください。",
+      "映画が<u>クライマックス</u>に差しかかると、館内は静まり返り、誰もが画面に見入った。"
+    ],
+    "answer": 4,
+    "explanation": "クライマックス： cao trào, đoạn gay cấn nhất (phim, kịch, tiểu thuyết, buổi lễ)\nD. Khi bộ phim đến đoạn cao trào, cả rạp lặng như tờ, ai cũng dán mắt vào màn hình.\n(1→頂上 từ đỉnh núi này, trời đẹp có thể nhìn thấy núi Phú Sĩ; 2→ピーク nhiệt độ lên cao nhất vào khoảng hai giờ chiều, ghi nhận ba mươi tám độ; 3→締め切り hạn chót đăng ký là cuối tháng này, nên hãy nộp hồ sơ sớm)"
+  },
+  {
+    "wordId": "f5bd7eca-93ab-46e0-b887-45f6012c3686",
+    "type": "m4",
+    "stem": "アピールする",
+    "options": [
+      "面接では、自分の強みを具体的なエピソードで<u>アピール</u>することが大切だ。",
+      "新しい部長は前任者と<u>アピール</u>して、来月から着任する予定だ。",
+      "駅からの<u>アピール</u>がよいので、このホテルはいつも予約でいっぱいだ。",
+      "彼はどんなに難しい曲でも、巧みな<u>アピール</u>で弾きこなしてしまう。"
+    ],
+    "answer": 1,
+    "explanation": "アピールする： quảng bá, thể hiện, nhấn mạnh để người khác chú ý và ủng hộ (長所、魅力をアピールする)\nA. Khi phỏng vấn, điều quan trọng là thể hiện điểm mạnh của mình bằng những câu chuyện cụ thể.\n(2→交代 trưởng phòng mới sẽ thay thế người tiền nhiệm và nhận chức từ tháng sau; 3→アクセス khách sạn này đi từ ga đến rất thuận tiện nên lúc nào cũng kín phòng; 4→テクニック dù bản nhạc khó đến đâu anh ấy cũng chơi được nhờ kỹ thuật điêu luyện)"
+  },
+  {
+    "wordId": "cc172d03-be68-4b32-929c-50fa8e7a0652",
+    "type": "m4",
+    "stem": "レッテル",
+    "options": [
+      "一度の失敗で、周囲から「頼りにならない人」という<u>レッテル</u>を貼られてしまった。",
+      "カメラのレンズに<u>レッテル</u>を取り付けて、入ってくる光の量を調節した。",
+      "災害に備えて、地域の住民どうしで連絡を取り合う<u>レッテル</u>を作った。",
+      "今回のイベントの<u>レッテル</u>は「環境にやさしい暮らし」で、展示もそれに沿っている。"
+    ],
+    "answer": 1,
+    "explanation": "レッテル： cái mác, nhãn mà người khác gán cho ai đó, thường mang nghĩa xấu (を貼る、を貼られる)\nA. Chỉ vì một lần thất bại mà tôi bị người xung quanh gắn cho cái mác \"người không đáng tin cậy\".\n(2→フィルター lắp kính lọc vào ống kính máy ảnh để điều chỉnh lượng ánh sáng; 3→ネットワーク lập mạng lưới liên lạc giữa người dân trong khu vực để phòng thiên tai; 4→コンセプト ý tưởng chủ đạo của sự kiện lần này là lối sống thân thiện với môi trường)"
+  },
+  {
+    "wordId": "adafcbc6-db0d-4fd2-b2d9-1066eb55038e",
+    "type": "m4",
+    "stem": "ギャップ",
+    "options": [
+      "仕事を辞めて三年の<u>ギャップ</u>があるので、再就職できるか不安だ。",
+      "この道路は<u>ギャップ</u>が多く、車で走るとかなり揺れる。",
+      "普段は無口な彼が、カラオケでは別人のように盛り上げ役になるという<u>ギャップ</u>に驚いた。",
+      "この時計は一日に数秒の<u>ギャップ</u>が出るので、ときどき時刻を合わせている。"
+    ],
+    "answer": 3,
+    "explanation": "ギャップ： khoảng cách, độ vênh, sự không ăn khớp giữa hai đối tượng (suy nghĩ, lý tưởng và thực tế, hình ảnh thường ngày)\nC. Tôi ngạc nhiên trước sự khác biệt: anh ấy bình thường ít nói mà ở karaoke lại như người khác, làm người khuấy động không khí.\n(1→ブランク đã nghỉ việc ba năm nên tôi lo không biết có xin việc lại được không; 2→凸凹 con đường này nhiều ổ gà, đi ô tô rất xóc; 4→狂い chiếc đồng hồ này mỗi ngày chạy sai vài giây nên thỉnh thoảng phải chỉnh giờ)"
+  },
+  {
+    "wordId": "fa6c080e-08b0-46fc-9554-e0cbdf845a0f",
+    "type": "m4",
+    "stem": "テクニック",
+    "options": [
+      "人工知能などの先端<u>テクニック</u>が、私たちの暮らしを大きく変えつつある。",
+      "この模型を使えば、時計の針が動く<u>テクニック</u>がよくわかる。",
+      "新しいカフェの<u>テクニック</u>は「本に囲まれて過ごす時間」だそうだ。",
+      "彼女は話し方の<u>テクニック</u>を磨いて、営業成績を大きく伸ばした。"
+    ],
+    "answer": 4,
+    "explanation": "テクニック： kỹ thuật, kỹ năng, mẹo của một người khi làm việc gì (演奏、話し方、料理のテクニック)\nD. Cô ấy đã trau dồi kỹ năng ăn nói và nâng thành tích bán hàng lên rất nhiều.\n(1→テクノロジー những công nghệ tiên tiến như trí tuệ nhân tạo đang làm thay đổi lớn cuộc sống của chúng ta; 2→仕組み dùng mô hình này sẽ hiểu rõ cơ chế chuyển động của kim đồng hồ; 3→コンセプト nghe nói ý tưởng chủ đạo của quán cà phê mới là khoảng thời gian được bao quanh bởi sách)"
+  },
+  {
+    "wordId": "36202528-5c94-42c2-a3cc-b43260b18a92",
+    "type": "m4",
+    "stem": "プロセス",
+    "options": [
+      "彼の走る<u>プロセス</u>には無駄がなく、見ていて美しい。",
+      "新薬が承認されるまでの<u>プロセス</u>には、通常十年以上かかる。",
+      "写真を撮りますから、皆さん自然な<u>プロセス</u>をとってください。",
+      "発言する<u>プロセス</u>を誤って、会議の雰囲気を悪くしてしまった。"
+    ],
+    "answer": 2,
+    "explanation": "プロセス： quá trình, các bước trải qua cho đến khi đạt kết quả (〜までのプロセス、製造プロセス)\nB. Quá trình cho đến khi một loại thuốc mới được phê duyệt thường mất hơn mười năm.\n(1→フォーム dáng chạy của anh ấy không thừa động tác nào, nhìn rất đẹp; 3→ポーズ tôi chụp ảnh đây, mọi người hãy tạo dáng tự nhiên nhé; 4→タイミング tôi chọn sai thời điểm phát biểu nên làm bầu không khí cuộc họp xấu đi)"
+  },
+  {
+    "wordId": "0af571c7-8733-4668-8eb0-751361fdd822",
+    "type": "m4",
+    "stem": "ポリシー",
+    "options": [
+      "この小説は、実際に起きた事件を<u>ポリシー</u>にして書かれている。",
+      "洗濯機の<u>ポリシー</u>が詰まっていたので、掃除をした。",
+      "来週の<u>ポリシー</u>表を見たら、土日がすべて出勤になっていた。",
+      "私は借金はしないという<u>ポリシー</u>を守り、車も現金で買った。"
+    ],
+    "answer": 4,
+    "explanation": "ポリシー： phương châm, nguyên tắc hành động mà một người hay tổ chức đặt ra (個人のポリシー、会社のポリシー)\nD. Tôi giữ nguyên tắc không vay nợ nên mua cả ô tô bằng tiền mặt.\n(1→ベース cuốn tiểu thuyết này được viết dựa trên một vụ án có thật; 2→フィルター bộ lọc của máy giặt bị tắc nên tôi đã vệ sinh nó; 3→シフト xem bảng phân ca tuần sau thì thấy thứ Bảy, Chủ nhật đều phải đi làm)"
+  },
+  {
+    "wordId": "49cf636c-18aa-4373-86da-f7ed68d3094b",
+    "type": "m4",
+    "stem": "チェンジする",
+    "options": [
+      "彼女は髪を短く切って、すっかりイメージを<u>チェンジ</u>した。",
+      "来月から、夜勤のある<u>チェンジ</u>で働くことになった。",
+      "道を間違えたので、次の交差点で<u>チェンジ</u>して元の道に戻った。",
+      "申し込み<u>チェンジ</u>に必要事項を入力して、送信ボタンを押した。"
+    ],
+    "answer": 1,
+    "explanation": "チェンジする： thay đổi, đổi sang cái khác (イメージ、メンバー、席をチェンジする)\nA. Cô ấy cắt tóc ngắn và thay đổi hẳn hình ảnh của mình.\n(2→シフト từ tháng sau tôi sẽ làm theo ca có trực đêm; 3→Uターン tôi đi nhầm đường nên quay đầu ở ngã tư tiếp theo để về lại đường cũ; 4→フォーム tôi điền các mục cần thiết vào mẫu đăng ký rồi bấm nút gửi)"
+  },
+  {
+    "wordId": "2a062b0c-1038-4d98-a0ce-9ca19a43fe7b",
+    "type": "m4",
+    "stem": "ラスト",
+    "options": [
+      "新製品の<u>ラスト</u>は「誰でも迷わず使える」ことだそうだ。",
+      "会社のパソコンからは、一部の外部サイトに<u>ラスト</u>できない。",
+      "マラソンの<u>ラスト</u>で一気にスパートをかけ、前の二人を抜き去った。",
+      "地球上の水は、蒸発と降雨という<u>ラスト</u>を繰り返している。"
+    ],
+    "answer": 3,
+    "explanation": "ラスト： phần cuối, đoạn chót (thời gian, vị trí, thứ hạng) (ラストスパート、ラストシーン)\nC. Ở đoạn cuối cuộc thi marathon, tôi tăng tốc một mạch và vượt qua hai người phía trước.\n(1→コンセプト nghe nói ý tưởng chủ đạo của sản phẩm mới là ai cũng dùng được không chút bối rối; 2→アクセス từ máy tính công ty không thể truy cập một số trang web bên ngoài; 4→サイクル nước trên Trái Đất lặp đi lặp lại chu kỳ bốc hơi và mưa rơi)"
+  },
+  {
+    "wordId": "8f6dcbed-eefe-48c3-8bb2-23ba89439fca",
+    "type": "m2",
+    "stem": "各地の支店をオンラインの（　　）で結び、在庫の情報をすぐに共有できるようにした。",
+    "options": [
+      "パターン",
+      "フレーム",
+      "ステージ",
+      "ネットワーク"
+    ],
+    "answer": 4,
+    "explanation": "Công ty đã nối các chi nhánh khắp nơi bằng mạng trực tuyến để có thể chia sẻ ngay thông tin hàng tồn kho.\n  A. パターン： khuôn mẫu, kiểu lặp lại\n  B. フレーム： khung (ảnh, kính, xe)\n  C. ステージ： sân khấu; giai đoạn\n  D. ネットワーク： mạng lưới kết nối (máy tính, con người, cơ sở) ✅"
+  },
+  {
+    "wordId": "cc172d03-be68-4b32-929c-50fa8e7a0652",
+    "type": "m2",
+    "stem": "一度「無責任な人」という（　　）を貼られると、それをはがすのは容易ではない。",
+    "options": [
+      "イメージ",
+      "レッテル",
+      "キャッチフレーズ",
+      "スローガン"
+    ],
+    "answer": 2,
+    "explanation": "Một khi đã bị gắn cái mác \"người vô trách nhiệm\" thì không dễ gì gỡ bỏ được.\n  A. イメージ： hình ảnh, ấn tượng (đi với がつく、を持たれる, không đi với 貼る)\n  B. レッテル： cái mác, nhãn đánh giá gán cho một người (を貼る、を貼られる) ✅\n  C. キャッチフレーズ： câu quảng cáo bắt tai\n  D. スローガン： khẩu hiệu hành động (を掲げる)"
+  },
+  {
+    "wordId": "981fa651-828b-4275-a9e4-5fbece20f62e",
+    "type": "m2",
+    "stem": "駅まで全力で走り、発車ベルが鳴り終わる直前に飛び乗って、何とか（　　）だった。",
+    "options": [
+      "アウト",
+      "ベスト",
+      "クリア",
+      "セーフ"
+    ],
+    "answer": 4,
+    "explanation": "Tôi chạy hết sức đến ga, nhảy lên tàu ngay trước khi chuông khởi hành dứt, thế là cũng kịp.\n  A. アウト： hỏng, không kịp, bị loại\n  B. ベスト： tốt nhất, hết mình (ベストを尽くす)\n  C. クリア： trong trẻo, rõ nét; vượt qua (ステージをクリアする)\n  D. セーフ： kịp, thoát, an toàn (không bị trễ, không bị trượt) ✅"
+  },
+  {
+    "wordId": "83ecb3a9-f8ee-462b-bdc5-dc7bf5919739",
+    "type": "m2",
+    "stem": "ボールを打つ（　　）が少しずれただけで、打球の方向は大きく変わる。",
+    "options": [
+      "サイクル",
+      "タイミング",
+      "プロセス",
+      "ポーズ"
+    ],
+    "answer": 2,
+    "explanation": "Chỉ cần thời điểm đánh bóng lệch đi một chút là hướng bóng bay đã thay đổi rất nhiều.\n  A. サイクル： chu kỳ lặp lại\n  B. タイミング： thời điểm, khoảnh khắc thích hợp để làm gì ✅\n  C. プロセス： quá trình, các bước\n  D. ポーズ： dáng, tư thế tạo dáng"
+  },
+  {
+    "wordId": "f5bd7eca-93ab-46e0-b887-45f6012c3686",
+    "type": "m2",
+    "stem": "今回の選挙では、各候補者が若者向けの政策を盛んに（　　）している。",
+    "options": [
+      "アピール",
+      "アクセス",
+      "フィードバック",
+      "リサイクル"
+    ],
+    "answer": 1,
+    "explanation": "Trong cuộc bầu cử lần này, các ứng viên đều ra sức quảng bá những chính sách dành cho giới trẻ.\n  A. アピール： quảng bá, nhấn mạnh để thu hút sự chú ý, ủng hộ ✅\n  B. アクセス： truy cập; đường đi đến\n  C. フィードバック： phản hồi kết quả, ý kiến\n  D. リサイクル： tái chế"
+  },
+  {
+    "wordId": "fa91b442-4305-4d97-b238-3b5ceae0d8bf",
+    "type": "m2",
+    "stem": "「看護師は女性の仕事」といった（　　）にまつわる固定観念は、少しずつ見直されてきている。",
+    "options": [
+      "ジェンダー",
+      "ジェネレーション",
+      "ポリシー",
+      "コンセプト"
+    ],
+    "answer": 1,
+    "explanation": "Những định kiến liên quan đến giới như \"y tá là nghề của phụ nữ\" đang dần được nhìn nhận lại.\n  A. ジェンダー： giới, vai trò nam nữ về mặt xã hội ✅\n  B. ジェネレーション： thế hệ\n  C. ポリシー： phương châm, chủ trương\n  D. コンセプト： ý tưởng chủ đạo"
+  },
+  {
+    "wordId": "adafcbc6-db0d-4fd2-b2d9-1066eb55038e",
+    "type": "m2",
+    "stem": "入社前に思い描いていた仕事と実際の仕事との（　　）に悩み、半年で辞めてしまう新人も少なくない。",
+    "options": [
+      "コントラスト",
+      "ブランク",
+      "ハンデ",
+      "ギャップ"
+    ],
+    "answer": 4,
+    "explanation": "Không ít nhân viên mới khổ sở vì khoảng cách giữa công việc hình dung trước khi vào công ty và công việc thực tế, rồi nghỉ việc chỉ sau nửa năm.\n  A. コントラスト： độ tương phản (màu sắc, sáng tối)\n  B. ブランク： khoảng trống, thời gian gián đoạn\n  C. ハンデ： bất lợi, điểm chấp\n  D. ギャップ： khoảng cách, độ vênh (理想と現実のギャップ) ✅"
+  },
+  {
+    "wordId": "442448e1-2525-4431-88d3-55e7db2e74d1",
+    "type": "m2",
+    "stem": "彼は仕事に私情を挟まず、取引先の倒産も「よくあることだ」と（　　）割り切っている。",
+    "options": [
+      "ドライに",
+      "ソフトに",
+      "ルーズに",
+      "ナイーブに"
+    ],
+    "answer": 1,
+    "explanation": "Anh ấy không để tình cảm riêng xen vào công việc, ngay cả chuyện đối tác phá sản cũng thản nhiên, thực tế coi là \"chuyện thường tình\".\n  A. ドライに： lý trí, thực tế, không ủy mị (ドライに割り切る) ✅\n  B. ソフトに： mềm mỏng, nhẹ nhàng (ソフトに伝える)\n  C. ルーズに： lỏng lẻo, cẩu thả (時間にルーズな人)\n  D. ナイーブに： nhạy cảm, dễ tổn thương"
+  },
+  {
+    "wordId": "25834b8d-db72-437e-9031-20f8ff0292d5",
+    "type": "m2",
+    "stem": "九回裏、ノーアウト満塁の（　　）を、エースが三者連続三振で切り抜けた。",
+    "options": [
+      "リスク",
+      "ハンデ",
+      "ピンチ",
+      "ブランク"
+    ],
+    "answer": 3,
+    "explanation": "Ở nửa cuối hiệp chín, không ai bị loại mà các gôn đều kín người, cầu thủ ném bóng chủ lực đã thoát khỏi tình thế nguy cấp bằng ba cú strikeout liên tiếp.\n  A. リスク： rủi ro, nguy cơ có thể xảy ra (リスクを避ける)\n  B. ハンデ： bất lợi, điểm chấp (ハンデを背負う)\n  C. ピンチ： tình thế nguy cấp, cơn nguy khốn (ピンチを切り抜ける) ✅\n  D. ブランク： khoảng trống, thời gian gián đoạn (三年のブランク)"
+  },
+  {
+    "wordId": "7e21190b-ba93-4005-a126-df0820eef2f0",
+    "type": "m2",
+    "stem": "自然界では、植物が育ち、やがて枯れて土に返るという（　　）が繰り返されている。",
+    "options": [
+      "ペース",
+      "ベース",
+      "サイクル",
+      "レンジ"
+    ],
+    "answer": 3,
+    "explanation": "Trong tự nhiên, vòng tuần hoàn cây cối lớn lên rồi khô héo và trở về với đất cứ lặp đi lặp lại.\n  A. ペース： nhịp độ, tốc độ\n  B. ベース： nền tảng, cơ sở\n  C. サイクル： chu kỳ, vòng tuần hoàn lặp lại ✅\n  D. レンジ： phạm vi, biên độ; lò vi sóng"
+  },
+  {
+    "wordId": "f730f707-c250-4ddd-87be-60c2c333a807",
+    "type": "m2",
+    "stem": "授賞式は格式の高いホテルで行われるため、男性はタキシードなどの（　　）服装で出席するよう求められている。",
+    "options": [
+      "カジュアルな",
+      "ノーマルな",
+      "ラフな",
+      "フォーマルな"
+    ],
+    "answer": 4,
+    "explanation": "Lễ trao giải được tổ chức tại một khách sạn sang trọng, nên nam giới được yêu cầu tham dự trong trang phục lịch sự trang trọng như tuxedo.\n  A. カジュアルな： thoải mái, thường ngày, không trang trọng\n  B. ノーマルな： bình thường, thông thường, đúng chuẩn mực chung\n  C. ラフな： xuề xòa, tùy tiện, không chỉn chu\n  D. フォーマルな： trang trọng, đúng nghi thức (服装, 場, ドレス) ✅"
+  },
+  {
+    "wordId": "5f4ca6e7-7b0e-478e-b1df-9f571c17016f",
+    "type": "m2",
+    "stem": "新しい道路ができた場合の交通量の変化を、コンピューターで（　　）した。",
+    "options": [
+      "フィードバック",
+      "インストール",
+      "シミュレーション",
+      "アクセス"
+    ],
+    "answer": 3,
+    "explanation": "Chúng tôi đã mô phỏng trên máy tính sự thay đổi lưu lượng giao thông trong trường hợp có con đường mới.\n  A. フィードバック： phản hồi kết quả, ý kiến\n  B. インストール： cài đặt (phần mềm)\n  C. シミュレーション： mô phỏng, giả lập tình huống để dự đoán ✅\n  D. アクセス： truy cập"
+  },
+  {
+    "wordId": "fa6c080e-08b0-46fc-9554-e0cbdf845a0f",
+    "type": "m2",
+    "stem": "彼の演奏は（　　）こそ完璧だが、聴く人の心に訴えるものが足りない。",
+    "options": [
+      "テクノロジー",
+      "メカニズム",
+      "テクニック",
+      "システム"
+    ],
+    "answer": 3,
+    "explanation": "Phần trình diễn của anh ấy thì kỹ thuật hoàn hảo thật đấy, nhưng lại thiếu thứ chạm đến trái tim người nghe.\n  A. テクノロジー： công nghệ (của khoa học, ngành sản xuất)\n  B. メカニズム： cơ chế, cách vận hành của sự vật\n  C. テクニック： kỹ thuật, tay nghề của một người khi làm gì đó ✅\n  D. システム： hệ thống, chế độ vận hành"
+  },
+  {
+    "wordId": "b5c2cb98-3dae-4d63-b1dc-1760511c624f",
+    "type": "m2",
+    "stem": "新製品の売れ行きについて、社長は「このままでは撤退もやむを得ない」と（　　）見方を示した。",
+    "options": [
+      "ハードな",
+      "シビアな",
+      "タイトな",
+      "ヘビーな"
+    ],
+    "answer": 2,
+    "explanation": "Về tình hình tiêu thụ sản phẩm mới, giám đốc đưa ra nhận định khắt khe rằng \"cứ thế này thì rút khỏi thị trường cũng là điều không tránh khỏi\".\n  A. ハードな： vất vả, nặng nhọc (仕事, トレーニング)\n  B. シビアな： khắt khe, nghiêm khắc, gay gắt (見方, 評価, 状況) ✅\n  C. タイトな： sít sao, chật (スケジュール, スカート)\n  D. ヘビーな： nặng, nặng nề (ヘビーな食事, ヘビーな話題)"
+  },
+  {
+    "wordId": "4891f61d-7da3-4d4b-a6d0-59fcd058005a",
+    "type": "m2",
+    "stem": "地震が発生する（　　）を正しく理解すれば、防災への意識も変わるはずだ。",
+    "options": [
+      "メカニズム",
+      "テクニック",
+      "コンセプト",
+      "ポリシー"
+    ],
+    "answer": 1,
+    "explanation": "Nếu hiểu đúng cơ chế phát sinh động đất thì ý thức phòng chống thiên tai hẳn cũng sẽ thay đổi.\n  A. メカニズム： cơ chế, cấu tạo, cách thức vận hành của sự vật, hiện tượng ✅\n  B. テクニック： kỹ thuật, tay nghề của con người\n  C. コンセプト： ý tưởng chủ đạo của sản phẩm, kế hoạch\n  D. ポリシー： phương châm, chủ trương hành động"
+  },
+  {
+    "wordId": "b6d3736f-2549-47f2-b6b2-3a136f7a15c8",
+    "type": "m2",
+    "stem": "毎朝五時に起きて十キロ走るという（　　）トレーニングを、彼は十年間続けている。",
+    "options": [
+      "シャープな",
+      "ラフな",
+      "ハードな",
+      "スリムな"
+    ],
+    "answer": 3,
+    "explanation": "Anh ấy đã duy trì suốt mười năm chế độ luyện tập vất vả là sáng nào cũng dậy lúc năm giờ để chạy mười cây số.\n  A. シャープな： sắc bén, sắc nét (頭の回転, 画像, 切れ味)\n  B. ラフな： qua loa, xuề xòa, không chỉn chu (ラフな格好, ラフなスケッチ)\n  C. ハードな： vất vả, khắc nghiệt, nặng nhọc (仕事, トレーニング, スケジュール) ✅\n  D. スリムな： thon gọn, mảnh mai (体型, デザイン)"
+  },
+  {
+    "wordId": "06142ca2-8ab7-46a6-a182-3d3fd3af7e06",
+    "type": "m2",
+    "stem": "祖父は八十歳を過ぎても毎日畑に出て、地域の活動にも参加するなど、（　　）にあふれている。",
+    "options": [
+      "ボリューム",
+      "キャリア",
+      "ポリシー",
+      "バイタリティー"
+    ],
+    "answer": 4,
+    "explanation": "Ông tôi đã ngoài tám mươi mà ngày nào cũng ra đồng, lại còn tham gia cả hoạt động của khu phố, tràn đầy sức sống.\n  A. ボリューム： lượng, khối lượng (ボリュームのある料理)\n  B. キャリア： sự nghiệp, kinh nghiệm làm việc (キャリアを積む)\n  C. ポリシー： chính sách, nguyên tắc sống (自分のポリシー)\n  D. バイタリティー： sức sống, sinh lực dồi dào (バイタリティーにあふれる) ✅"
+  },
+  {
+    "wordId": "1158b7f0-139b-41bc-af43-bcb6397e2ef7",
+    "type": "m2",
+    "stem": "電話に出た母の声の（　　）がいつもより低く、何かあったのだとすぐに分かった。",
+    "options": [
+      "ペース",
+      "トーン",
+      "テンポ",
+      "ムード"
+    ],
+    "answer": 2,
+    "explanation": "Giọng mẹ khi nghe máy trầm hơn mọi khi, tôi biết ngay là đã có chuyện gì.\n  A. ペース： nhịp độ, tốc độ (仕事のペース)\n  B. トーン： tông giọng, âm điệu (声のトーンが低い) ✅\n  C. テンポ： nhịp, tiết tấu (曲のテンポ, 話のテンポ)\n  D. ムード： bầu không khí, tâm trạng chung"
+  },
+  {
+    "wordId": "42f181a4-9cf6-458c-b2b7-b304c5a22506",
+    "type": "m3",
+    "stem": "彼のスピーチは短かったが、<u>インパクト</u>があった。",
+    "options": [
+      "強い印象",
+      "説得力",
+      "ユーモア",
+      "落ち着き"
+    ],
+    "answer": 1,
+    "explanation": "Bài phát biểu của anh ấy tuy ngắn nhưng gây ấn tượng mạnh.\nインパクト ≒ 強（つよ）い印象（いんしょう） = ấn tượng mạnh, tác động lớn đến người xem, người nghe.\n  A. つよいいんしょう： ấn tượng mạnh ✅\n  B. せっとくりょく： sức thuyết phục\n  C. ユーモア： sự hài hước\n  D. おちつき： sự điềm tĩnh, bình tĩnh"
+  },
+  {
+    "wordId": "42ce2197-6424-4b7f-89ba-a29d04947bfb",
+    "type": "m3",
+    "stem": "彼女はいつも<u>シンプルな</u>服装を好む。",
+    "options": [
+      "飾りの少ない",
+      "値段の安い",
+      "流行の",
+      "着心地のいい"
+    ],
+    "answer": 1,
+    "explanation": "Cô ấy lúc nào cũng thích trang phục đơn giản.\nシンプルな ≒ 飾り（かざり）の少ない = đơn giản, ít chi tiết trang trí.\n  A. かざりのすくない： ít trang trí, không cầu kỳ ✅\n  B. ねだんのやすい： giá rẻ\n  C. りゅうこうの： đang thịnh hành, hợp mốt\n  D. きごこちのいい： mặc thấy dễ chịu, thoải mái"
+  },
+  {
+    "wordId": "b038e92a-caf7-4ac8-85e0-6d74aea21379",
+    "type": "m3",
+    "stem": "その映画の登場人物は、どれも<u>ステレオタイプな</u>描かれ方をしている。",
+    "options": [
+      "誇張された",
+      "現実離れした",
+      "型にはまった",
+      "細やかな"
+    ],
+    "answer": 3,
+    "explanation": "Các nhân vật trong bộ phim đó đều được khắc họa theo kiểu rập khuôn.\nステレオタイプな ≒ 型（かた）にはまった = rập khuôn, sáo mòn, theo một khuôn mẫu có sẵn.\n  A. こちょうされた： bị phóng đại, cường điệu\n  B. げんじつばなれした： xa rời thực tế\n  C. かたにはまった： rập khuôn, theo khuôn sáo ✅\n  D. こまやかな： tỉ mỉ, tinh tế, sâu sắc"
+  },
+  {
+    "wordId": "0af571c7-8733-4668-8eb0-751361fdd822",
+    "type": "m3",
+    "stem": "社長は「顧客の信頼を何よりも優先する」という<u>ポリシー</u>を貫いてきた。",
+    "options": [
+      "習慣",
+      "評判",
+      "方針",
+      "予算"
+    ],
+    "answer": 3,
+    "explanation": "Giám đốc đã kiên trì giữ vững phương châm \"đặt niềm tin của khách hàng lên trên hết\".\nポリシー ≒ 方針（ほうしん） = phương châm, chủ trương hành động.\n  A. しゅうかん： thói quen, tập quán\n  B. ひょうばん： tiếng tăm, lời đồn\n  C. ほうしん： phương châm, đường lối ✅\n  D. よさん： ngân sách"
+  },
+  {
+    "wordId": "35b70177-4fad-48bd-bc07-8574fd993463",
+    "type": "m3",
+    "stem": "新しい制度は、現場の声を<u>ベース</u>にして検討された。",
+    "options": [
+      "目標",
+      "土台",
+      "結論",
+      "口実"
+    ],
+    "answer": 2,
+    "explanation": "Chế độ mới đã được xem xét trên nền tảng ý kiến của những người làm việc thực tế.\nベース ≒ 土台（どだい） = nền tảng, cơ sở để dựa vào.\n  A. もくひょう： mục tiêu\n  B. どだい： nền móng, nền tảng ✅\n  C. けつろん： kết luận\n  D. こうじつ： cái cớ, lý do viện ra"
+  },
+  {
+    "wordId": "106c3018-6246-493d-94c9-c52b95fe5372",
+    "type": "m3",
+    "stem": "大地震で、この地域の<u>インフラ</u>は大きな被害を受けた。",
+    "options": [
+      "住宅や商店などの建物",
+      "道路や水道などの設備",
+      "歴史ある観光名所",
+      "田畑や森林などの自然"
+    ],
+    "answer": 2,
+    "explanation": "Do trận động đất lớn, cơ sở hạ tầng của khu vực này đã bị thiệt hại nặng nề.\nインフラ ≒ 道路（どうろ）や水道（すいどう）などの設備（せつび） = cơ sở hạ tầng phục vụ đời sống và sản xuất.\n  A. じゅうたくやしょうてんなどのたてもの： nhà ở, cửa hàng và các công trình kiến trúc\n  B. どうろやすいどうなどのせつび： hệ thống đường sá, cấp nước… ✅\n  C. れきしあるかんこうめいしょ： danh lam thắng cảnh có lịch sử\n  D. たはたやしんりんなどのしぜん： thiên nhiên như ruộng đồng, rừng núi"
+  },
+  {
+    "wordId": "36202528-5c94-42c2-a3cc-b43260b18a92",
+    "type": "m3",
+    "stem": "結果だけでなく、そこに至るまでの<u>プロセス</u>もきちんと評価したい。",
+    "options": [
+      "過程",
+      "原因",
+      "期限",
+      "条件"
+    ],
+    "answer": 1,
+    "explanation": "Tôi muốn đánh giá nghiêm túc không chỉ kết quả mà cả quá trình đi đến kết quả đó.\nプロセス ≒ 過程（かてい） = quá trình, các bước diễn ra.\n  A. かてい： quá trình ✅\n  B. げんいん： nguyên nhân\n  C. きげん： thời hạn\n  D. じょうけん： điều kiện"
+  },
+  {
+    "wordId": "78d0833d-28d3-4d03-babc-50051201dcaa",
+    "type": "m4",
+    "stem": "フィードバックする",
+    "options": [
+      "留学を終えて、五年ぶりに日本に<u>フィードバック</u>した。",
+      "新製品の便利さを消費者に<u>フィードバック</u>する広告を作った。",
+      "研修の後、講師が一人一人の発表について<u>フィードバック</u>してくれた。",
+      "本番の前に、災害時の避難の流れをパソコンで<u>フィードバック</u>しておいた。"
+    ],
+    "answer": 3,
+    "explanation": "フィードバックする： phản hồi, góp ý lại về kết quả để người kia cải thiện (意見、評価をフィードバックする)\nC. Sau buổi tập huấn, giảng viên đã góp ý phản hồi cho từng bài thuyết trình của mỗi người.\n(1→帰国 học xong ở nước ngoài, sau năm năm tôi trở về Nhật; 2→アピール chúng tôi làm quảng cáo nhấn mạnh sự tiện lợi của sản phẩm mới tới người tiêu dùng; 4→シミュレーション trước khi làm thật, tôi đã mô phỏng trên máy tính trình tự sơ tán khi có thiên tai)"
+  },
+  {
+    "wordId": "def09fc4-90be-472a-84fc-1bdc6a5f75c2",
+    "type": "m4",
+    "stem": "ニュアンス",
+    "options": [
+      "この料理は<u>ニュアンス</u>が強く、辛いものが苦手な人には向かない。",
+      "「結構です」は、言い方によって断りにも承諾にもなる、<u>ニュアンス</u>の難しい言葉だ。",
+      "彼は<u>ニュアンス</u>が悪く、いつも大事な場面で失敗してしまう。",
+      "会議の<u>ニュアンス</u>は来週の水曜日に決まった。"
+    ],
+    "answer": 2,
+    "explanation": "ニュアンス： sắc thái tinh tế (của từ ngữ, lời nói, biểu cảm, màu sắc)\nB. \"Kekkou desu\" là từ có sắc thái khó nắm, tùy cách nói mà có thể thành từ chối hay đồng ý.\n(1→刺激 món này cay nồng, không hợp với người kém ăn cay; 3→タイミング anh ấy chọn thời điểm không tốt, lúc quan trọng lúc nào cũng hỏng; 4→日程 lịch họp đã chốt vào thứ tư tuần sau)"
+  },
+  {
+    "wordId": "f26cc66d-650e-4262-867c-2d6fc26ff6eb",
+    "type": "m4",
+    "stem": "ソフトな",
+    "options": [
+      "新しい担当者は口調が<u>ソフトな</u>ので、クレームの電話でも相手を怒らせることが少ない。",
+      "この地域は冬でも気候が<u>ソフトで</u>、雪はほとんど降らない。",
+      "彼は規則に<u>ソフトな</u>性格で、遅刻や提出物の遅れがしょっちゅうある。",
+      "そのラーメン店のスープは塩分が<u>ソフトで</u>、健康に気を遣う人にも人気だ。"
+    ],
+    "answer": 1,
+    "explanation": "ソフト： mềm mại, nhẹ nhàng, hòa nhã (cảm giác khi chạm, giọng nói, giọng điệu, thái độ ứng xử)\nA. Người phụ trách mới có giọng điệu mềm mỏng, nên dù là cuộc gọi khiếu nại cũng ít khi làm đối phương nổi giận.\n(2→温暖で vùng này mùa đông khí hậu vẫn ấm áp, hầu như không có tuyết; 3→ルーズな anh ta tính lỏng lẻo với quy định, thường xuyên đi muộn, nộp bài trễ; 4→控えめで nước dùng của quán ramen đó ít muối nên được cả người chú ý sức khỏe ưa chuộng)"
+  },
+  {
+    "wordId": "3e157cb0-dead-4bf8-a9b9-6278144a81f2",
+    "type": "m4",
+    "stem": "カジュアルな",
+    "options": [
+      "この問題は<u>カジュアルな</u>計算で解けるので、小学生でもすぐ答えが出せる。",
+      "今日の食事会は<u>カジュアルな</u>集まりなので、普段着で気軽に来てください。",
+      "この川は流れが<u>カジュアルな</u>ので、子どもでも安心して水遊びができる。",
+      "取引先との契約は<u>カジュアルに</u>進み、予定より一週間早く締結できた。"
+    ],
+    "answer": 2,
+    "explanation": "カジュアル： thoải mái, thường ngày, không trang trọng (trang phục, kiểu dáng, buổi gặp, cuộc trò chuyện)\nB. Buổi ăn hôm nay là buổi gặp mặt thân mật, nên mọi người cứ mặc đồ thường ngày mà đến thoải mái nhé.\n(1→簡単な bài này giải được bằng phép tính đơn giản nên học sinh tiểu học cũng ra đáp án ngay; 3→緩やかな dòng sông này chảy chậm nên trẻ con chơi nước cũng yên tâm; 4→順調に hợp đồng với đối tác tiến triển suôn sẻ, ký kết sớm hơn dự định một tuần)"
+  },
+  {
+    "wordId": "b3a8e25e-93e0-4063-83c8-be356eb1e936",
+    "type": "m4",
+    "stem": "クリア",
+    "options": [
+      "新しいテレビは画面が<u>クリアで</u>、細かい文字まではっきり見える。",
+      "彼の部屋はいつも<u>クリアに</u>片付いていて、床には何も置かれていない。",
+      "この店は値段が<u>クリアで</u>、学生でも気軽に食事ができる。",
+      "彼女は性格が<u>クリアで</u>、誰とでもすぐに打ち解ける。"
+    ],
+    "answer": 1,
+    "explanation": "クリア： trong, rõ nét, ở trạng thái tốt (hình ảnh, âm thanh, đầu óc)\nA. Tivi mới màn hình rõ nét, nhìn rõ đến cả chữ nhỏ.\n(2→きれいに phòng anh ấy lúc nào cũng dọn gọn gàng, sàn không để thứ gì; 3→手ごろで quán này giá phải chăng nên sinh viên cũng ăn uống thoải mái; 4→気さくで cô ấy tính cởi mở, với ai cũng nhanh chóng thân thiết)"
+  },
+  {
+    "wordId": "da17a6f7-07cb-45e9-ab00-92234e8ea337",
+    "type": "m4",
+    "stem": "ダイナミックな",
+    "options": [
+      "彼は細かい作業が得意で、時計の修理も<u>ダイナミックに</u>こなす。",
+      "舞台いっぱいに跳び回る<u>ダイナミックな</u>ダンスに、観客は総立ちになった。",
+      "この喫茶店は照明が<u>ダイナミックで</u>、静かに読書をするのにちょうどいい。",
+      "彼の説明はいつも<u>ダイナミックで</u>、要点だけを短くまとめてくれる。"
+    ],
+    "answer": 2,
+    "explanation": "ダイナミック： mạnh mẽ, sống động, đầy năng lượng (động tác, biểu diễn, bút pháp, hành động)\nB. Trước điệu nhảy mạnh mẽ, bay nhảy khắp sân khấu, khán giả đồng loạt đứng dậy.\n(1→器用に anh ấy giỏi việc tỉ mỉ, sửa đồng hồ cũng khéo léo; 3→落ち着いていて quán cà phê này ánh đèn dịu, rất hợp để đọc sách yên tĩnh; 4→簡潔で lời giải thích của anh ấy lúc nào cũng ngắn gọn, chỉ tóm ý chính)"
+  },
+  {
+    "wordId": "7a2ff484-e5c7-4665-9623-ea8d3fc27202",
+    "type": "m4",
+    "stem": "フォーム",
+    "options": [
+      "彼の小説は、自分の旅行体験が<u>フォーム</u>になっているものが多い。",
+      "ゴルフを始めたばかりの頃は、コーチに何度も<u>フォーム</u>を直された。",
+      "エアコンの<u>フォーム</u>にほこりがたまり、冷房の効きが悪くなっていた。",
+      "会議では発言する<u>フォーム</u>がつかめず、結局一言も話せなかった。"
+    ],
+    "answer": 2,
+    "explanation": "フォーム： tư thế, động tác cơ thể khi chơi thể thao; mẫu điền thông tin (投球フォーム、入力フォーム)\nB. Hồi mới bắt đầu chơi golf, tôi bị huấn luyện viên chỉnh tư thế không biết bao nhiêu lần.\n(1→ベース nhiều tiểu thuyết của anh ấy lấy trải nghiệm du lịch của bản thân làm nền tảng; 3→フィルター bụi bám đầy bộ lọc điều hòa nên máy làm lạnh kém đi; 4→タイミング trong cuộc họp tôi không nắm được thời điểm để phát biểu, rốt cuộc chẳng nói được câu nào)"
+  },
+  {
+    "wordId": "836af004-b7b6-4336-a978-f636fcd7a550",
+    "type": "m4",
+    "stem": "アクセス",
+    "options": [
+      "社長は記者会見で、自社製品の安全性を強く<u>アクセス</u>した。",
+      "父は定年を迎えると、生まれ故郷に<u>アクセス</u>して農業を始めた。",
+      "このホテルは空港からの<u>アクセス</u>がよく、出張客に人気がある。",
+      "練習試合で、コーチは投手の<u>アクセス</u>を細かくチェックした。"
+    ],
+    "answer": 3,
+    "explanation": "アクセス： đường đi, cách đi đến một nơi; truy cập (交通アクセス、サイトにアクセスする)\nC. Khách sạn này đi từ sân bay đến rất tiện nên được khách đi công tác ưa chuộng.\n(1→アピール trong buổi họp báo, giám đốc đã nhấn mạnh độ an toàn của sản phẩm công ty; 2→Uターン bố tôi nghỉ hưu xong thì về quê làm nông; 4→フォーム trong trận đấu tập, huấn luyện viên kiểm tra kỹ tư thế ném của cầu thủ ném bóng)"
+  },
+  {
+    "wordId": "bbf6f01d-e75e-49bd-ad2a-e0fef9bd92d1",
+    "type": "m4",
+    "stem": "Uターンする",
+    "options": [
+      "会社は主力事業を、製造からサービスへと<u>Uターン</u>させた。",
+      "東京で十年働いた後、地元に<u>Uターン</u>して家業を継いだ。",
+      "試合の<u>Uターン</u>で逆転ゴールを決め、チームを優勝に導いた。",
+      "彼は写真を撮られるとき、いつも同じ<u>Uターン</u>をとる。"
+    ],
+    "answer": 2,
+    "explanation": "Uターンする： quay đầu xe; quay về quê làm việc sau một thời gian sống ở thành phố (地元にUターンする)\nB. Sau mười năm làm việc ở Tokyo, tôi quay về quê nối nghiệp gia đình.\n(1→シフト công ty đã chuyển trọng tâm kinh doanh chính từ sản xuất sang dịch vụ; 3→ラスト ghi bàn lội ngược dòng ở cuối trận và đưa đội đến chức vô địch; 4→ポーズ mỗi khi được chụp ảnh anh ấy luôn tạo cùng một dáng)"
+  },
+  {
+    "wordId": "dd007a2b-48b4-421b-b701-279ad8fa8e44",
+    "type": "m4",
+    "stem": "ピーク",
+    "options": [
+      "この小説は最初の<u>ピーク</u>から読者を引き込み、一気に最後まで読ませる。",
+      "彼はチームの<u>ピーク</u>として、二十人の部下をまとめている。",
+      "この地域の観光客数は、紅葉の時期の十一月に<u>ピーク</u>を迎える。",
+      "今月の電気代は先月の<u>ピーク</u>だったので、節電を心がけることにした。"
+    ],
+    "answer": 3,
+    "explanation": "ピーク： đỉnh điểm, thời điểm cao nhất (giờ cao điểm, lượng khách, phong độ, mức độ)\nC. Lượng khách du lịch ở vùng này lên đến đỉnh điểm vào tháng mười một, mùa lá đỏ.\n(1→一ページ cuốn tiểu thuyết này cuốn hút người đọc ngay từ trang đầu, khiến đọc một mạch đến cuối; 2→リーダー anh ấy là trưởng nhóm, quản lý hai mươi nhân viên; 4→倍 tiền điện tháng này gấp đôi tháng trước nên tôi quyết định chú ý tiết kiệm điện)"
+  },
+  {
+    "wordId": "1c6cbdac-5849-4f26-90e2-7777a6492d03",
+    "type": "m4",
+    "stem": "マンネリ",
+    "options": [
+      "その歌手は長い<u>マンネリ</u>を経て、五年ぶりに新曲を発表した。",
+      "新人の彼はまだ仕事に<u>マンネリ</u>しておらず、毎日のように失敗している。",
+      "主力選手のけがで、チームは<u>マンネリ</u>な状況に追い込まれた。",
+      "結婚して十年もたつと、夫婦の会話も<u>マンネリ</u>になりがちだ。"
+    ],
+    "answer": 4,
+    "explanation": "マンネリ： nhàm chán vì cứ lặp đi lặp lại một kiểu (cuộc sống, công việc, kế hoạch, tác phẩm)\nD. Kết hôn đến mười năm thì chuyện trò của vợ chồng cũng dễ trở nên nhàm chán, lặp lại.\n(1→ブランク sau thời gian dài gián đoạn, ca sĩ đó ra bài hát mới sau năm năm; 2→慣れて cậu nhân viên mới chưa quen việc, ngày nào cũng mắc lỗi; 3→苦しい vì cầu thủ chủ lực bị thương, đội bị dồn vào tình thế khó khăn)"
+  },
+  {
+    "wordId": "d5900c7f-139a-4188-9796-a6b16b0e3173",
+    "type": "m4",
+    "stem": "シフトする",
+    "options": [
+      "記念写真を撮るので、皆さん好きな<u>シフト</u>をとってください。",
+      "新幹線の開通で、都心への<u>シフト</u>が格段に便利になった。",
+      "環境を守ることの大切さを、世界に向けて<u>シフト</u>したい。",
+      "少子化を受けて、その塾は主な対象を子どもから社会人へと<u>シフト</u>させた。"
+    ],
+    "answer": 4,
+    "explanation": "シフト： chuyển dịch trọng tâm, phương hướng sang chỗ khác; ca làm việc (〜へシフトする、シフトを組む)\nD. Trước tình trạng ít trẻ em, trung tâm luyện thi đó đã chuyển đối tượng chính từ trẻ em sang người đi làm.\n(1→ポーズ chúng tôi chụp ảnh kỷ niệm, mọi người cứ tạo dáng tùy thích nhé; 2→アクセス nhờ tàu Shinkansen khai trương, việc đi vào trung tâm thành phố đã tiện hơn hẳn; 3→アピール tôi muốn kêu gọi cả thế giới về tầm quan trọng của việc bảo vệ môi trường)"
+  }
+]

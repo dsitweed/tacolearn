@@ -1,0 +1,431 @@
+[
+  {
+    "wordId": "d7088759-f2cc-45da-a5a1-4db04d20005a",
+    "type": "m1",
+    "stem": "この十年で、市の人口は<u>著しい</u>増加を見せている。",
+    "options": [
+      "いさぎよい",
+      "いちじるしい",
+      "いそがしい",
+      "いやらしい"
+    ],
+    "answer": 2,
+    "explanation": "Rõ rệt, đáng kể\nTrong mười năm qua, dân số thành phố tăng rõ rệt."
+  },
+  {
+    "wordId": "3363a49b-f006-4a17-a3cd-5cbae7fe25d7",
+    "type": "m1",
+    "stem": "この二つの言葉は意味が<u>紛らわしい</u>ので、使い分けに注意が必要だ。",
+    "options": [
+      "まぶしい",
+      "まばゆい",
+      "まぎらわしい",
+      "まどろっこしい"
+    ],
+    "answer": 3,
+    "explanation": "Dễ nhầm\nHai từ này nghĩa dễ nhầm nên cần chú ý khi phân biệt cách dùng."
+  },
+  {
+    "wordId": "57c858a3-c1a5-4a8a-9d9a-17d226621d13",
+    "type": "m1",
+    "stem": "彼は<u>堅い</u>意志を持って、計画を最後までやり遂げた。",
+    "options": [
+      "かるい",
+      "からい",
+      "かゆい",
+      "かたい"
+    ],
+    "answer": 4,
+    "explanation": "Cứng, vững vàng, vững chắc\nAnh ấy với ý chí vững chắc đã hoàn thành kế hoạch đến cùng."
+  },
+  {
+    "wordId": "a0fddcd9-abf4-4655-ab0b-6103a3141f62",
+    "type": "m1",
+    "stem": "工事の音で、朝から周りが<u>騒がしい</u>。",
+    "options": [
+      "さびしい",
+      "やかましい",
+      "さわがしい",
+      "さもしい"
+    ],
+    "answer": 3,
+    "explanation": "Inh ỏi, ồn ào\nVì tiếng thi công, xung quanh ồn ào từ sáng."
+  },
+  {
+    "wordId": "0cbc2e31-f9d4-46b3-9227-298a4831d63a",
+    "type": "m1",
+    "stem": "自分の<u>醜い</u>嫉妬心に気づいて、恥ずかしくなった。",
+    "options": [
+      "みじかい",
+      "みにくい",
+      "みやすい",
+      "みずくさい"
+    ],
+    "answer": 2,
+    "explanation": "Xấu xí\nNhận ra lòng ghen tị xấu xí của bản thân, tôi thấy xấu hổ."
+  },
+  {
+    "wordId": "9bad25a3-7245-42d5-afe8-b31bd22252b0",
+    "type": "m1",
+    "stem": "人の命ほど<u>尊い</u>ものはないと、祖父はよく言っていた。",
+    "options": [
+      "とおい",
+      "とうめい",
+      "とぼしい",
+      "とうとい"
+    ],
+    "answer": 4,
+    "explanation": "Quý giá, cao quý\nÔng tôi thường nói không gì quý giá bằng sinh mạng con người."
+  },
+  {
+    "wordId": "0aaeee51-d1da-438d-ad87-2f1434033115",
+    "type": "m1",
+    "stem": "試合に負けて、<u>悔しい</u>思いで一杯だった。",
+    "options": [
+      "くやしい",
+      "くるしい",
+      "くわしい",
+      "くさい"
+    ],
+    "answer": 1,
+    "explanation": "Cay cú, tức tối, ấm ức\nThua trận, lòng tôi đầy cay cú."
+  },
+  {
+    "wordId": "8ec43043-982a-43df-b0ab-bcbb9d39615e",
+    "type": "m1",
+    "stem": "夜中に<u>怪しい</u>人影が庭を歩いているのを見かけた。",
+    "options": [
+      "あやうい",
+      "あやしい",
+      "あたらしい",
+      "あさましい"
+    ],
+    "answer": 2,
+    "explanation": "Đáng ngờ, khả nghi; không chắc chắn\nNửa đêm tôi thấy một bóng người đáng ngờ đi trong vườn."
+  },
+  {
+    "wordId": "bcc03cc4-c044-4815-a10f-be74149bd192",
+    "type": "m1",
+    "stem": "災害の中で人々が助け合った<u>貴い</u>経験を忘れてはならない。",
+    "options": [
+      "とうとい",
+      "とおい",
+      "とくい",
+      "とぼしい"
+    ],
+    "answer": 1,
+    "explanation": "Quý giá, cao quý\nKhông được quên kinh nghiệm quý giá khi mọi người giúp đỡ nhau trong thiên tai."
+  },
+  {
+    "wordId": "ee76d8f9-2826-4156-8256-d48defe34dc2",
+    "type": "m1",
+    "stem": "子どもが独立して、家の中が急に<u>寂しい</u>感じになった。",
+    "options": [
+      "さむい",
+      "さわがしい",
+      "さびしい",
+      "さかしい"
+    ],
+    "answer": 3,
+    "explanation": "Buồn, cô đơn, hẻo lánh\nCon cái ra riêng, trong nhà bỗng thấy cô đơn."
+  },
+  {
+    "wordId": "14082b35-0234-4c8f-9fb5-1a86c7babd49",
+    "type": "m1",
+    "stem": "体重が減って、ズボンが<u>緩い</u>と感じるようになった。",
+    "options": [
+      "ゆかい",
+      "うすい",
+      "ゆるい",
+      "やすい"
+    ],
+    "answer": 3,
+    "explanation": "Lỏng, rộng (quần áo), loãng\nSụt cân nên tôi thấy quần bị rộng."
+  },
+  {
+    "wordId": "ae48b6e7-0a5f-4d84-b369-ad2881f1fcf2",
+    "type": "m1",
+    "stem": "冷蔵庫の中の魚が<u>臭い</u>ので、すぐに捨てた。",
+    "options": [
+      "くさい",
+      "くらい",
+      "くろい",
+      "くどい"
+    ],
+    "answer": 1,
+    "explanation": "Hôi, thối, tanh tưởi\nCá trong tủ lạnh bị hôi nên tôi vứt ngay."
+  },
+  {
+    "wordId": "6399339c-47cf-4c6f-8e4b-c80c1cede39d",
+    "type": "m1",
+    "stem": "この写真は画質が<u>粗い</u>ため、拡大するとぼやけてしまう。",
+    "options": [
+      "あさい",
+      "あらい",
+      "あかい",
+      "あつい"
+    ],
+    "answer": 2,
+    "explanation": "Thô ráp, gồ ghề, lổn nhổn\nBức ảnh này chất lượng thô nên khi phóng to sẽ bị mờ."
+  },
+  {
+    "wordId": "11fb42d1-dcda-495e-a83b-a5e2c67e60d9",
+    "type": "m1",
+    "stem": "空には<u>淡い</u>水色の雲が広がっていた。",
+    "options": [
+      "あおい",
+      "あさい",
+      "あわい",
+      "あまい"
+    ],
+    "answer": 3,
+    "explanation": "Nhạt, nhẹ (màu, ánh sáng, hương); mong manh (hy vọng, tình cảm)\nTrên bầu trời trải rộng những đám mây xanh nhạt."
+  },
+  {
+    "wordId": "6b8f506a-b007-49cd-b39a-41c66659763b",
+    "type": "m1",
+    "stem": "人をだますような<u>汚らわしい</u>行為は許されない。",
+    "options": [
+      "けむたい",
+      "けがらわしい",
+      "けたたましい",
+      "けわしい"
+    ],
+    "answer": 2,
+    "explanation": "Bẩn, bẩn thỉu, hạ cấp\nHành vi bẩn thỉu như lừa người không thể tha thứ."
+  },
+  {
+    "wordId": "937b0988-acb7-4817-92fe-e00ed344a345",
+    "type": "m1",
+    "stem": "役所の手続きは<u>煩わしい</u>ので、つい後回しにしてしまう。",
+    "options": [
+      "わざとらしい",
+      "わかわかしい",
+      "わびしい",
+      "わずらわしい"
+    ],
+    "answer": 4,
+    "explanation": "Phiền toái\nThủ tục ở cơ quan hành chính phiền toái nên tôi hay để lại sau."
+  },
+  {
+    "wordId": "b2c94f4f-2f37-4670-81f9-60efb69fd9e2",
+    "type": "m1",
+    "stem": "新しい部長は部下に対して<u>厳しい</u>ことで知られている。",
+    "options": [
+      "きたない",
+      "きいろい",
+      "きよい",
+      "きびしい"
+    ],
+    "answer": 4,
+    "explanation": "Nghiêm khắc, khó tính\nTrưởng phòng mới nổi tiếng là nghiêm khắc với cấp dưới."
+  },
+  {
+    "wordId": "48d2881a-1e91-40fb-8cd7-2b030f95f1e5",
+    "type": "m1",
+    "stem": "古いアルバムを見ていたら、学生時代が<u>懐かしい</u>と思えた。",
+    "options": [
+      "なさけない",
+      "なやましい",
+      "ながい",
+      "なつかしい"
+    ],
+    "answer": 4,
+    "explanation": "Nhớ tiếc, nhớ\nXem album cũ, tôi thấy nhớ thời học sinh."
+  },
+  {
+    "wordId": "00fa078d-8c8b-4767-8671-29c7e7e0b4e7",
+    "type": "m1",
+    "stem": "彼は<u>華々しい</u>デビューを飾り、一躍有名になった。",
+    "options": [
+      "はなはだしい",
+      "はずかしい",
+      "はなばなしい",
+      "はげしい"
+    ],
+    "answer": 3,
+    "explanation": "Rực rỡ, huy hoàng, hoành tráng\nAnh ấy có màn ra mắt rực rỡ và nổi tiếng chỉ sau một đêm."
+  },
+  {
+    "wordId": "d882b310-4a4c-4fcb-a57f-6d6b3aba5183",
+    "type": "m1",
+    "stem": "今回の提案は条件が<u>良い</u>ので、前向きに検討したい。",
+    "options": [
+      "よい",
+      "ようい",
+      "うまい",
+      "おそい"
+    ],
+    "answer": 1,
+    "explanation": "Tốt, đẹp, hay\nĐề xuất lần này có điều kiện tốt nên tôi muốn xem xét tích cực."
+  },
+  {
+    "wordId": "3f663f50-8c0a-4688-9a81-250602911341",
+    "type": "m1",
+    "stem": "会社の経営は<u>危うい</u>状態が続いている。",
+    "options": [
+      "あやしい",
+      "あぶない",
+      "あたたかい",
+      "あやうい"
+    ],
+    "answer": 4,
+    "explanation": "Nguy hiểm, đáng lo\nViệc kinh doanh của công ty vẫn tiếp tục ở tình trạng nguy hiểm."
+  },
+  {
+    "wordId": "3231824b-d9ce-412e-9db2-7d02375f2988",
+    "type": "m1",
+    "stem": "お金のために嘘をつくような<u>卑しい</u>真似はしたくない。",
+    "options": [
+      "いやらしい",
+      "いそがしい",
+      "いやしい",
+      "いさましい"
+    ],
+    "answer": 3,
+    "explanation": "Ti tiện, hạ cấp, đáng khinh bỉ\nTôi không muốn làm việc đê tiện như nói dối vì tiền."
+  },
+  {
+    "wordId": "4a652d76-ddd6-4608-ab4a-a029c936e55f",
+    "type": "m1",
+    "stem": "人材不足は、わが社にとって<u>悩ましい</u>問題だ。",
+    "options": [
+      "なやましい",
+      "なつかしい",
+      "なさけない",
+      "なまなましい"
+    ],
+    "answer": 1,
+    "explanation": "Nan giải, đau đầu\nThiếu nhân lực là vấn đề đau đầu đối với công ty chúng tôi."
+  },
+  {
+    "wordId": "887e2c6b-2c84-4b22-859a-8e5294971cc3",
+    "type": "m1",
+    "stem": "事故の経緯について、<u>詳しい</u>説明を求めた。",
+    "options": [
+      "くやしい",
+      "くわしい",
+      "くるしい",
+      "くどい"
+    ],
+    "answer": 2,
+    "explanation": "Chi tiết, tỉ mỉ; am hiểu, rành\nTôi yêu cầu giải thích chi tiết về diễn biến vụ tai nạn."
+  },
+  {
+    "wordId": "9b50608f-dc27-4c20-be53-f34eb0df545b",
+    "type": "m1",
+    "stem": "粘土を手で<u>平たい</u>形に伸ばしてから、型で抜く。",
+    "options": [
+      "ひろい",
+      "ひくい",
+      "ひとしい",
+      "ひらたい"
+    ],
+    "answer": 4,
+    "explanation": "Dẹt\nDùng tay cán đất sét thành hình dẹt rồi cắt bằng khuôn."
+  },
+  {
+    "wordId": "769dfada-6b03-4163-8f88-da3136bfb842",
+    "type": "m1",
+    "stem": "あと一点で合格だったのに、<u>惜しい</u>ことをした。",
+    "options": [
+      "おしい",
+      "おもい",
+      "おそい",
+      "おいしい"
+    ],
+    "answer": 1,
+    "explanation": "Tiếc, thương, quý giá\nChỉ thiếu một điểm là đỗ, thật đáng tiếc."
+  },
+  {
+    "wordId": "4ff70926-5d49-4bb1-8149-de8cedf1f2e4",
+    "type": "m1",
+    "stem": "今回の対応には、<u>甚だしい</u>誤解が含まれている。",
+    "options": [
+      "はずかしい",
+      "はなはだしい",
+      "はなばなしい",
+      "はげしい"
+    ],
+    "answer": 2,
+    "explanation": "Cực kỳ, quá mức, nghiêm trọng\nCách xử lý lần này chứa đựng sự hiểu lầm nghiêm trọng."
+  },
+  {
+    "wordId": "b5e1181c-e404-4841-aa36-77669c62b0d7",
+    "type": "m1",
+    "stem": "台風の影響で、<u>激しい</u>雨が一晩中降り続いた。",
+    "options": [
+      "はげしい",
+      "はずかしい",
+      "はなはだしい",
+      "はかない"
+    ],
+    "answer": 1,
+    "explanation": "Dữ dội, mãnh liệt, kịch liệt\nDo ảnh hưởng bão, mưa dữ dội rơi suốt cả đêm."
+  },
+  {
+    "wordId": "e10c13a1-3a2b-4449-a100-a747dcd23b2c",
+    "type": "m1",
+    "stem": "この柿はまだ<u>渋い</u>ので、もう少し置いてから食べよう。",
+    "options": [
+      "しろい",
+      "しぶい",
+      "しぶとい",
+      "しつこい"
+    ],
+    "answer": 2,
+    "explanation": "Chát; trang nhã, kín đáo; (mặt) nhăn nhó\nQuả hồng này vẫn còn chát nên để thêm chút nữa rồi ăn."
+  },
+  {
+    "wordId": "1cbebafc-a2b7-475c-b404-577f53a8bdae",
+    "type": "m1",
+    "stem": "年度末は仕事が多く、毎日が<u>慌ただしい</u>。",
+    "options": [
+      "あわただしい",
+      "あたらしい",
+      "あつかましい",
+      "あまったるい"
+    ],
+    "answer": 1,
+    "explanation": "Bận rộn, không yên ổn\nCuối năm tài chính nhiều việc nên ngày nào cũng bận rộn."
+  },
+  {
+    "wordId": "8cc09f4e-ff20-4893-8850-c21e289d9c58",
+    "type": "m1",
+    "stem": "朝の<u>快い</u>風に吹かれながら、公園を散歩した。",
+    "options": [
+      "こころない",
+      "こころづよい",
+      "こころよい",
+      "こころぼそい"
+    ],
+    "answer": 3,
+    "explanation": "Dễ chịu, sảng khoái; vui lòng\nTôi dạo công viên trong làn gió buổi sáng dễ chịu."
+  },
+  {
+    "wordId": "c7e38301-90eb-4844-87e1-16a202957d07",
+    "type": "m1",
+    "stem": "この地域は水資源に<u>乏しい</u>ため、農業が難しい。",
+    "options": [
+      "とおい",
+      "とうとい",
+      "とくい",
+      "とぼしい"
+    ],
+    "answer": 4,
+    "explanation": "Thiếu thốn\nVùng này nghèo tài nguyên nước nên nông nghiệp khó khăn."
+  },
+  {
+    "wordId": "912f0867-9a69-4bf1-8011-a6d985adb8d4",
+    "type": "m1",
+    "stem": "このみかんは思ったより<u>酸っぱい</u>ので、砂糖をかけて食べた。",
+    "options": [
+      "すっぱい",
+      "すばやい",
+      "すばらしい",
+      "すくない"
+    ],
+    "answer": 1,
+    "explanation": "Chua\nQuả quýt này chua hơn tôi nghĩ nên tôi rắc đường rồi ăn."
+  }
+]

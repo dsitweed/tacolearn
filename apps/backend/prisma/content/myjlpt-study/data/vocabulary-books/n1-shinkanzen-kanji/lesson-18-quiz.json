@@ -1,0 +1,795 @@
+[
+  {
+    "wordId": "e8660006-ab7c-4a0f-946b-ba31e75f364f",
+    "type": "m1",
+    "stem": "宇宙は今も<u>膨張</u>を続けていると言われる。",
+    "options": [
+      "ぼうちょう",
+      "ぼうとう",
+      "ぼうけん",
+      "ぼうそう"
+    ],
+    "answer": 1,
+    "explanation": "Bành trướng, gia tăng, giãn nở\nNgười ta nói vũ trụ hiện vẫn đang giãn nở."
+  },
+  {
+    "wordId": "c0d1ae86-2eb5-4a79-8dac-8ef9fb19598e",
+    "type": "m1",
+    "stem": "工事区間では、すべての車が<u>徐行</u>しなければならない。",
+    "options": [
+      "じょこう",
+      "じょうこう",
+      "しょうこう",
+      "じょうほう"
+    ],
+    "answer": 1,
+    "explanation": "Chạy chậm, giảm tốc (xe cộ)\nỞ đoạn đang thi công, tất cả các xe phải chạy chậm."
+  },
+  {
+    "wordId": "970be861-225b-4304-b0e9-39c1e4ebb067",
+    "type": "m1",
+    "stem": "会議中、<u>突如</u>として警報が鳴り響いた。",
+    "options": [
+      "とつぜん",
+      "とっくん",
+      "とうじょう",
+      "とつじょ"
+    ],
+    "answer": 4,
+    "explanation": "Đột nhiên\nGiữa cuộc họp, chuông báo động đột nhiên vang lên."
+  },
+  {
+    "wordId": "bd8a5edf-ba4a-486b-8b30-916964cdc90c",
+    "type": "m1",
+    "stem": "戦争の<u>悲惨</u>さを、後世に語り継ぎたい。",
+    "options": [
+      "ひさい",
+      "ひかん",
+      "ひさく",
+      "ひさん"
+    ],
+    "answer": 4,
+    "explanation": "Bi thảm\nTôi muốn truyền lại cho đời sau nỗi bi thảm của chiến tranh."
+  },
+  {
+    "wordId": "70b4c76f-736d-48d6-b31d-ab0be33b522c",
+    "type": "m1",
+    "stem": "その件については、私は<u>一切</u>関知しておりません。",
+    "options": [
+      "いっせい",
+      "いっさつ",
+      "いっそう",
+      "いっさい"
+    ],
+    "answer": 4,
+    "explanation": "Hoàn toàn (không); toàn bộ, tất cả\nVề việc đó, tôi hoàn toàn không hay biết."
+  },
+  {
+    "wordId": "51b888bb-46d6-455a-aef1-a4e4e14bf3ca",
+    "type": "m1",
+    "stem": "結婚式は<u>豪華</u>なホテルで行われた。",
+    "options": [
+      "ごうか",
+      "こうか",
+      "ごうけい",
+      "ごうかく"
+    ],
+    "answer": 1,
+    "explanation": "Sang trọng, xa hoa, lộng lẫy\nLễ cưới được tổ chức ở một khách sạn sang trọng."
+  },
+  {
+    "wordId": "d845961d-4755-470a-ab10-5ae86fc15640",
+    "type": "m1",
+    "stem": "今朝から、体の調子が<u>妙</u>だ。",
+    "options": [
+      "びょう",
+      "みょう",
+      "みょうじ",
+      "ひょう"
+    ],
+    "answer": 2,
+    "explanation": "Kỳ lạ, không bình thường\nTừ sáng nay, tình trạng cơ thể tôi cứ lạ lạ."
+  },
+  {
+    "wordId": "3d8aa584-25ad-49b1-b123-dd3212d4062b",
+    "type": "m1",
+    "stem": "駅前の商店街は、いつも客でにぎわい、<u>繁盛</u>している。",
+    "options": [
+      "はんせい",
+      "はんしょう",
+      "はんじょう",
+      "はんじ"
+    ],
+    "answer": 3,
+    "explanation": "Phồn thịnh\nKhu phố mua sắm trước ga lúc nào cũng đông khách và làm ăn phát đạt."
+  },
+  {
+    "wordId": "12732cdb-e9da-410d-9d35-68f81d1d8112",
+    "type": "m1",
+    "stem": "天気は、午後から<u>徐々に</u>回復するでしょう。",
+    "options": [
+      "だんだんに",
+      "じょじょに",
+      "ついに",
+      "じょうずに"
+    ],
+    "answer": 2,
+    "explanation": "Dần dần, từ từ\nThời tiết có lẽ sẽ dần dần khá lên từ buổi chiều."
+  },
+  {
+    "wordId": "8863b536-e5f5-4686-976a-1569abb9d8ef",
+    "type": "m1",
+    "stem": "そのパーティーには、国内外の<u>富豪</u>が集まった。",
+    "options": [
+      "ふこう",
+      "ふくごう",
+      "ふっこう",
+      "ふごう"
+    ],
+    "answer": 4,
+    "explanation": "Người giàu\nBữa tiệc ấy quy tụ các nhà giàu trong và ngoài nước."
+  },
+  {
+    "wordId": "a455c469-8414-4146-9e7b-4a2b537ce674",
+    "type": "m1",
+    "stem": "成人式には、<u>盛装</u>した若者たちの姿が見られた。",
+    "options": [
+      "せいぞう",
+      "せいそく",
+      "せっそう",
+      "せいそう"
+    ],
+    "answer": 4,
+    "explanation": "Ăn mặc lộng lẫy, trang phục lộng lẫy\nTại lễ thành nhân, có thể thấy hình ảnh các bạn trẻ ăn mặc lộng lẫy."
+  },
+  {
+    "wordId": "9716012d-fd3f-437e-9ad1-3e2631bbc62c",
+    "type": "m1",
+    "stem": "<u>平凡</u>な毎日の中にこそ、幸せがあるのかもしれない。",
+    "options": [
+      "へいほう",
+      "へいわ",
+      "へいぼん",
+      "へいおん"
+    ],
+    "answer": 3,
+    "explanation": "Bình thường, tầm thường\nCó lẽ hạnh phúc nằm ngay trong những ngày bình thường."
+  },
+  {
+    "wordId": "239e95aa-94dd-49b8-8111-9598592a4725",
+    "type": "m1",
+    "stem": "創立百周年を記念して、<u>盛大</u>な式典が開かれた。",
+    "options": [
+      "せいだい",
+      "せいたい",
+      "せいかい",
+      "しょうたい"
+    ],
+    "answer": 1,
+    "explanation": "Long trọng\nĐể kỷ niệm tròn trăm năm thành lập, một buổi lễ long trọng đã được tổ chức."
+  },
+  {
+    "wordId": "e5f69a2f-2cef-400c-b2f1-f5b2de32cea7",
+    "type": "m1",
+    "stem": "あの店では<u>奇妙</u>な形をした野菜が売られていた。",
+    "options": [
+      "きみつ",
+      "きびょう",
+      "きみょう",
+      "きしょう"
+    ],
+    "answer": 3,
+    "explanation": "Kỳ lạ, kỳ quặc\nỞ cửa hàng đó có bán những loại rau hình thù kỳ quặc."
+  },
+  {
+    "wordId": "b3b4a999-2af2-4440-87c9-633e0ff7f4ea",
+    "type": "m1",
+    "stem": "この論文には、客観的な視点が<u>欠如</u>している。",
+    "options": [
+      "けっこん",
+      "けっそく",
+      "けつじょ",
+      "けつろん"
+    ],
+    "answer": 3,
+    "explanation": "Thiếu\nBài luận văn này thiếu góc nhìn khách quan."
+  },
+  {
+    "wordId": "ff4e5bbd-3d21-4923-ad1f-91fa90f54aea",
+    "type": "m1",
+    "stem": "彼の説明は<u>抽象</u>的で、具体例がなくわかりにくい。",
+    "options": [
+      "ちゅうしゃ",
+      "ちゅうしょく",
+      "ちゅうしょう",
+      "ちゅうしん"
+    ],
+    "answer": 3,
+    "explanation": "Trừu tượng\nLời giải thích của anh ấy trừu tượng, không có ví dụ cụ thể nên khó hiểu."
+  },
+  {
+    "wordId": "46d0a62b-f3b4-4f70-86e8-d3b4ebca3e17",
+    "type": "m1",
+    "stem": "両国の話し合いは<u>円滑</u>に進んだ。",
+    "options": [
+      "えんかつ",
+      "えんかい",
+      "えんかく",
+      "えんそく"
+    ],
+    "answer": 1,
+    "explanation": "Trôi chảy\nCuộc thương lượng giữa hai nước đã diễn ra trôi chảy."
+  },
+  {
+    "wordId": "98bca361-950b-4e67-8981-d92a8468c026",
+    "type": "m1",
+    "stem": "川の水は<u>透明</u>で、底の石まで見えた。",
+    "options": [
+      "とうめい",
+      "どうめい",
+      "とうみん",
+      "とうみょう"
+    ],
+    "answer": 1,
+    "explanation": "Trong suốt\nNước sông trong suốt đến mức nhìn thấy cả đá dưới đáy."
+  },
+  {
+    "wordId": "b8c9dfff-b3dd-4d9e-911d-5207061c8a96",
+    "type": "m1",
+    "stem": "当選者は<u>抽選</u>で決まる。",
+    "options": [
+      "ちゅうせい",
+      "ちゅうしょう",
+      "ちゅうしん",
+      "ちゅうせん"
+    ],
+    "answer": 4,
+    "explanation": "Rút thăm\nNgười trúng tuyển được quyết định bằng rút thăm."
+  },
+  {
+    "wordId": "eb5b8162-4c0b-4e34-94ca-186f84fae363",
+    "type": "m1",
+    "stem": "留学生には、住居などの<u>便宜</u>を図っている。",
+    "options": [
+      "べんき",
+      "べんかい",
+      "べんぴ",
+      "べんぎ"
+    ],
+    "answer": 4,
+    "explanation": "Điều kiện thuận lợi\nChúng tôi tạo điều kiện thuận lợi về chỗ ở cho du học sinh."
+  },
+  {
+    "wordId": "439a738a-3452-4402-8b11-80a7e92591c9",
+    "type": "m1",
+    "stem": "頂上から見下ろす景色は、実に<u>壮大</u>だった。",
+    "options": [
+      "そうだん",
+      "そうだい",
+      "そうたい",
+      "ぞうだい"
+    ],
+    "answer": 2,
+    "explanation": "Tráng lệ, hùng vĩ, lộng lẫy\nCảnh nhìn xuống từ đỉnh núi thật sự hùng vĩ."
+  },
+  {
+    "wordId": "fc5addb0-104f-4a0c-b340-bf6e8a8653b8",
+    "type": "m1",
+    "stem": "新しい工場の建設が、環境に与える影響を<u>懸念</u>している。",
+    "options": [
+      "けいねん",
+      "けいやく",
+      "けんしん",
+      "けねん"
+    ],
+    "answer": 4,
+    "explanation": "Quan ngại\nTôi quan ngại về ảnh hưởng của việc xây nhà máy mới đối với môi trường."
+  },
+  {
+    "wordId": "8167f611-7f00-48e5-8176-7c0132db8a71",
+    "type": "m1",
+    "stem": "事故の<u>詳細</u>については、現在調査中です。",
+    "options": [
+      "しょうさん",
+      "そうさい",
+      "しょうさい",
+      "しょうがい"
+    ],
+    "answer": 3,
+    "explanation": "Chi tiết\nVề chi tiết vụ tai nạn, hiện đang trong quá trình điều tra."
+  },
+  {
+    "wordId": "bfcbdc36-acc2-4832-a8d1-ad357dce4552",
+    "type": "m1",
+    "stem": "問題が発生したため、<u>至急</u>対応してください。",
+    "options": [
+      "しきゅう",
+      "しゅうきゅう",
+      "じきゅう",
+      "しきん"
+    ],
+    "answer": 1,
+    "explanation": "Cấp tốc\nVì đã phát sinh sự cố, xin hãy xử lý cấp tốc."
+  },
+  {
+    "wordId": "8e77c9dc-342e-4513-81fe-00c1f8262674",
+    "type": "m1",
+    "stem": "あの歌手が<u>全盛</u>だった頃は、どの店でも彼の曲が流れていた。",
+    "options": [
+      "ぜんしん",
+      "ぜんせい",
+      "ぜんせん",
+      "ぜんぜん"
+    ],
+    "answer": 2,
+    "explanation": "Cực thịnh, thời hoàng kim\nHồi ca sĩ đó đang cực thịnh, quán nào cũng phát nhạc của anh ấy."
+  },
+  {
+    "wordId": "e0a053a4-a667-4d9c-aaa7-835a430e462a",
+    "type": "m1",
+    "stem": "この問題は、<u>早急</u>な対策が求められる。",
+    "options": [
+      "そうきゅう",
+      "そうこう",
+      "そうきん",
+      "そっきょう"
+    ],
+    "answer": 1,
+    "explanation": "Gấp\nVấn đề này đòi hỏi biện pháp gấp rút."
+  },
+  {
+    "wordId": "ce7c110a-6ac1-4dfd-993c-dc5a8dc58337",
+    "type": "m1",
+    "stem": "この薬品の扱いには<u>特殊</u>な技術が必要だ。",
+    "options": [
+      "とくしゅう",
+      "とくしゅ",
+      "とくしょく",
+      "とっきゅう"
+    ],
+    "answer": 2,
+    "explanation": "Đặc thù, đặc biệt\nViệc xử lý loại hóa chất này cần kỹ thuật đặc thù."
+  },
+  {
+    "wordId": "c1d8ec80-ae4b-4ff6-88c2-fcf5cf2a0e27",
+    "type": "m1",
+    "stem": "平安時代の<u>貴族</u>は、和歌や音楽をたしなんだ。",
+    "options": [
+      "きそく",
+      "きぞう",
+      "ぎぞく",
+      "きぞく"
+    ],
+    "answer": 4,
+    "explanation": "Quý tộc\nQuý tộc thời Heian thạo cả thơ waka lẫn âm nhạc."
+  },
+  {
+    "wordId": "80e5a6b0-5d51-42ff-b5fe-0e386f688a3e",
+    "type": "m1",
+    "stem": "開始の合図とともに、選手たちは<u>一斉に</u>走り出した。",
+    "options": [
+      "いっしょに",
+      "いっぱいに",
+      "いっせいに",
+      "いっこうに"
+    ],
+    "answer": 3,
+    "explanation": "Cùng một lúc, đồng loạt\nCùng với hiệu lệnh bắt đầu, các vận động viên đồng loạt chạy đi."
+  },
+  {
+    "wordId": "8afed9a4-d87d-49b6-9b6e-8037ee7f0836",
+    "type": "m1",
+    "stem": "実験データは<u>厳密</u>に検証する必要がある。",
+    "options": [
+      "げんめい",
+      "げんみつ",
+      "げんまい",
+      "げんかく"
+    ],
+    "answer": 2,
+    "explanation": "Chặt chẽ, nghiêm ngặt, chính xác\nDữ liệu thí nghiệm cần được kiểm chứng một cách chặt chẽ."
+  },
+  {
+    "wordId": "d6154e17-7f26-4904-8ec0-9943c96cd9fe",
+    "type": "m1",
+    "stem": "犯人は<u>巧妙</u>な手口で、警察の目をくらませた。",
+    "options": [
+      "こうひょう",
+      "こうめい",
+      "こうみん",
+      "こうみょう"
+    ],
+    "answer": 4,
+    "explanation": "Khéo léo, tinh vi\nThủ phạm đã dùng thủ đoạn tinh vi để qua mắt cảnh sát."
+  },
+  {
+    "wordId": "143bfe1f-6afc-4c51-8822-50b69b278ae2",
+    "type": "m1",
+    "stem": "法律を現実に<u>即する</u>ように改正する必要がある。",
+    "options": [
+      "ぞくする",
+      "そうする",
+      "そくする",
+      "そんする"
+    ],
+    "answer": 3,
+    "explanation": "Phù hợp với, sát với (thực tế)\nCần sửa đổi luật cho phù hợp với thực tế."
+  },
+  {
+    "wordId": "8f872897-3f92-4b22-a0d9-cb3fd017a76c",
+    "type": "m1",
+    "stem": "最近、この路線では事故が<u>頻繁</u>に起きている。",
+    "options": [
+      "ひんしゅ",
+      "ひんこん",
+      "ひんぱん",
+      "ひんぱつ"
+    ],
+    "answer": 3,
+    "explanation": "Thường xuyên, liên tiếp\nGần đây trên tuyến này tai nạn xảy ra thường xuyên."
+  },
+  {
+    "wordId": "b96d9a5f-fa3c-4fb5-b9da-879d834d9819",
+    "type": "m1",
+    "stem": "調査のために、<u>膨大</u>な量の資料を読み込んだ。",
+    "options": [
+      "ぼうはん",
+      "ぼうだん",
+      "ぼうえい",
+      "ぼうだい"
+    ],
+    "answer": 4,
+    "explanation": "Khổng lồ\nĐể điều tra, tôi đã đọc một lượng tài liệu khổng lồ."
+  },
+  {
+    "wordId": "f9f4b1c2-6b9c-4440-b972-2cb87d1e3255",
+    "type": "m1",
+    "stem": "会費は、<u>銘々</u>が支払うことになっている。",
+    "options": [
+      "めいれい",
+      "めいしょ",
+      "めいぼ",
+      "めいめい"
+    ],
+    "answer": 4,
+    "explanation": "Mỗi người, mỗi cá thể\nHội phí quy định mỗi người tự trả."
+  },
+  {
+    "wordId": "27a789b8-feb2-4f64-8ebf-9383cf8c7165",
+    "type": "m1",
+    "stem": "彼の回復の早さは、医師も<u>驚異</u>に感じるほどだった。",
+    "options": [
+      "きょうえい",
+      "きょうみ",
+      "きょうそう",
+      "きょうい"
+    ],
+    "answer": 4,
+    "explanation": "Kỳ diệu, kỳ tích\nTốc độ hồi phục của anh ấy nhanh đến mức bác sĩ cũng thấy kỳ diệu."
+  },
+  {
+    "wordId": "0c1d1592-40f2-41d7-ab7c-5fcd77aa48db",
+    "type": "m1",
+    "stem": "子どもたちは<u>無邪気</u>に雪の中で遊んでいた。",
+    "options": [
+      "むじゃき",
+      "むじゅん",
+      "むじひ",
+      "むしゃ"
+    ],
+    "answer": 1,
+    "explanation": "Hồn nhiên\nBọn trẻ chơi đùa hồn nhiên trong tuyết."
+  },
+  {
+    "wordId": "fb5a96f7-4fb4-4a71-a6d6-5f0c6cdac77d",
+    "type": "m1",
+    "stem": "作業の<u>邪魔</u>にならないよう、部屋の隅に立っていた。",
+    "options": [
+      "じゃま",
+      "じゃり",
+      "じゃぐち",
+      "しゃめん"
+    ],
+    "answer": 1,
+    "explanation": "Quấy rầy, phiền hà\nĐể khỏi cản trở công việc, tôi đứng ở góc phòng."
+  },
+  {
+    "wordId": "390cb74a-b098-43f8-9913-07363d172dee",
+    "type": "m1",
+    "stem": "この焼き菓子は<u>素朴</u>な味わいで、どこか懐かしい。",
+    "options": [
+      "そぼ",
+      "そぼく",
+      "そくばく",
+      "そうぼう"
+    ],
+    "answer": 2,
+    "explanation": "Mộc mạc\nBánh nướng này có vị mộc mạc, có chút gì đó hoài niệm."
+  },
+  {
+    "wordId": "a23abbef-5a04-40db-adee-11d55cae7b22",
+    "type": "m1",
+    "stem": "消防士たちは、<u>懸命</u>に消火活動を続けた。",
+    "options": [
+      "けんみん",
+      "けんめい",
+      "けんかい",
+      "げんめい"
+    ],
+    "answer": 2,
+    "explanation": "Hết sức, tận lực, dốc sức\nCác lính cứu hỏa dốc sức tiếp tục việc dập lửa."
+  },
+  {
+    "wordId": "21f89b7f-d6ca-4313-a623-08a1b69af922",
+    "type": "m1",
+    "stem": "質問されると、彼は<u>即座に</u>答えた。",
+    "options": [
+      "ただちに",
+      "そくざに",
+      "すみやかに",
+      "にわかに"
+    ],
+    "answer": 2,
+    "explanation": "Ngay lập tức\nKhi bị hỏi, anh ấy trả lời ngay lập tức."
+  },
+  {
+    "wordId": "c9031410-2297-49ce-8d4c-c41d1ee2d984",
+    "type": "m1",
+    "stem": "伝統的な木の<u>細工</u>は、熟練した職人でなければ作れない。",
+    "options": [
+      "さいこう",
+      "さいく",
+      "さいきん",
+      "さいくつ"
+    ],
+    "answer": 2,
+    "explanation": "Đồ thủ công tinh xảo; mánh khóe\nĐồ thủ công mộc truyền thống chỉ thợ lành nghề mới làm được."
+  },
+  {
+    "wordId": "33c87229-cfbb-4a6b-8281-25f07b6f3ff4",
+    "type": "m1",
+    "stem": "彼は試験に向けて、<u>一生懸命</u>勉強した。",
+    "options": [
+      "いっしょうがい",
+      "いっちょういっせき",
+      "いっしょうけんめい",
+      "いっきょりょうとく"
+    ],
+    "answer": 3,
+    "explanation": "Hết sức mình\nAnh ấy đã học hết sức mình cho kỳ thi."
+  },
+  {
+    "wordId": "e013b73a-5c94-4c02-bccf-86052b8664e1",
+    "type": "m1",
+    "stem": "食べ物を<u>粗末</u>にしてはいけないと、祖母に教えられた。",
+    "options": [
+      "そまつ",
+      "そぼく",
+      "そうび",
+      "そくど"
+    ],
+    "answer": 1,
+    "explanation": "Sơ sài, xoàng, đạm bạc; coi rẻ, phung phí\nTôi được bà dạy rằng không được phung phí đồ ăn."
+  },
+  {
+    "wordId": "6485509d-71d1-4053-8029-52fb2731916a",
+    "type": "m1",
+    "stem": "その映画は、観客に<u>強烈</u>な印象を残した。",
+    "options": [
+      "きょうれつ",
+      "きょうりょく",
+      "きょうりつ",
+      "きょうそう"
+    ],
+    "answer": 1,
+    "explanation": "Mãnh liệt, mạnh mẽ, dữ dội\nBộ phim đó để lại ấn tượng mạnh mẽ cho khán giả."
+  },
+  {
+    "wordId": "339eed7e-9f26-40f2-bd16-bf1a1e03e7fd",
+    "type": "m1",
+    "stem": "準備の段階では、<u>肝心</u>な点を見落とさないことが大切だ。",
+    "options": [
+      "かんしん",
+      "かんじん",
+      "かんじ",
+      "かんじょう"
+    ],
+    "answer": 2,
+    "explanation": "Cốt yếu\nỞ giai đoạn chuẩn bị, điều quan trọng là không bỏ sót điểm cốt yếu."
+  },
+  {
+    "wordId": "f81af05c-bf57-408f-90d4-f42f06b1e111",
+    "type": "m1",
+    "stem": "この時計は部品が小さく、<u>精巧</u>に作られている。",
+    "options": [
+      "せいとう",
+      "せいかく",
+      "せいこう",
+      "せいりょく"
+    ],
+    "answer": 3,
+    "explanation": "Tinh xảo\nChiếc đồng hồ này có linh kiện nhỏ và được chế tác tinh xảo."
+  },
+  {
+    "wordId": "f95d89cd-586f-427a-b339-7dcba0a0e5b7",
+    "type": "m1",
+    "stem": "長引く不況で、生活の<u>窮乏</u>を訴える人が増えている。",
+    "options": [
+      "きゅうほう",
+      "きょうぼう",
+      "きゅうぼう",
+      "きゅうそう"
+    ],
+    "answer": 3,
+    "explanation": "Cùng quẫn, túng thiếu\nDo suy thoái kéo dài, ngày càng nhiều người kêu than về cảnh túng thiếu."
+  },
+  {
+    "wordId": "8fda2370-5b69-4620-8248-65305df659b3",
+    "type": "m1",
+    "stem": "定年後は、田舎で<u>悠々</u>と暮らしたい。",
+    "options": [
+      "ゆうゆう",
+      "ゆうえき",
+      "ゆうめい",
+      "ゆうびん"
+    ],
+    "answer": 1,
+    "explanation": "Nhàn tản, ung dung\nSau khi nghỉ hưu, tôi muốn sống ung dung ở miền quê."
+  },
+  {
+    "wordId": "a1eb8807-5f07-4fea-bb17-532f052bd4ee",
+    "type": "m1",
+    "stem": "資料は、<u>適宜</u>に配布してください。",
+    "options": [
+      "てきせい",
+      "てきおう",
+      "てきぎ",
+      "てっきょ"
+    ],
+    "answer": 3,
+    "explanation": "Thích hợp\nXin hãy phát tài liệu một cách thích hợp."
+  },
+  {
+    "wordId": "f883f05f-21c0-4cc8-a4f0-eb9506be6a6f",
+    "type": "m1",
+    "stem": "昔話に出てくる<u>悪魔</u>は、人の心につけ込むという。",
+    "options": [
+      "あくび",
+      "あくにん",
+      "あくしゅ",
+      "あくま"
+    ],
+    "answer": 4,
+    "explanation": "Ma quỷ\nNghe nói con quỷ trong truyện cổ tích thường lợi dụng lòng người."
+  },
+  {
+    "wordId": "762bca76-5ffa-47a9-8afa-bf92cb78255a",
+    "type": "m1",
+    "stem": "彼は意志が<u>薄弱</u>で、すぐに誘惑に負けてしまう。",
+    "options": [
+      "はくじょう",
+      "はくじゃく",
+      "はくしゃく",
+      "はくしゅ"
+    ],
+    "answer": 2,
+    "explanation": "Yếu ớt (ý chí); thiếu căn cứ\nAnh ấy ý chí yếu ớt nên dễ bị cám dỗ đánh bại."
+  },
+  {
+    "wordId": "09a780e3-d1a6-4346-bba5-b3d03136d3be",
+    "type": "m1",
+    "stem": "台風は<u>猛烈</u>な風を伴って、海岸に上陸した。",
+    "options": [
+      "もうてん",
+      "もうれつ",
+      "もうじゅう",
+      "もうふ"
+    ],
+    "answer": 2,
+    "explanation": "Mãnh liệt\nCơn bão đổ bộ vào bờ biển kèm theo gió dữ dội."
+  },
+  {
+    "wordId": "3aa11a51-73cd-44c8-a195-d396b0d0a207",
+    "type": "m1",
+    "stem": "新しいスーツは肩のあたりが<u>窮屈</u>で動きにくい。",
+    "options": [
+      "きゅうけい",
+      "きゅうくつ",
+      "きゅうきょく",
+      "きゅうしゅう"
+    ],
+    "answer": 2,
+    "explanation": "Chật chội; gò bó\nBộ vest mới chật ở phần vai nên khó cử động."
+  },
+  {
+    "wordId": "58475f37-2a06-400b-8c21-4c263a4bd668",
+    "type": "m1",
+    "stem": "機密文書は<u>厳重</u>に保管されている。",
+    "options": [
+      "げんじゅう",
+      "げんしゅ",
+      "げんしゅう",
+      "げんじつ"
+    ],
+    "answer": 1,
+    "explanation": "Nghiêm ngặt, cẩn mật\nTài liệu mật được bảo quản nghiêm ngặt."
+  },
+  {
+    "wordId": "82976e6d-8167-4620-b1e2-31da83372510",
+    "type": "m1",
+    "stem": "アンケートに答えると、<u>懸賞</u>に応募できる。",
+    "options": [
+      "けんしょう",
+      "げんしょう",
+      "けんじょう",
+      "けんそう"
+    ],
+    "answer": 1,
+    "explanation": "Giải thưởng, phần thưởng\nTrả lời bảng khảo sát là có thể tham gia dự thi nhận giải thưởng."
+  },
+  {
+    "wordId": "62c02905-5d64-4fc9-9e6f-46386283f376",
+    "type": "m1",
+    "stem": "朝市では<u>新鮮</u>な野菜が安く手に入る。",
+    "options": [
+      "しんせい",
+      "しんぜん",
+      "しんせつ",
+      "しんせん"
+    ],
+    "answer": 4,
+    "explanation": "Tươi mới\nỞ chợ sáng có thể mua rau tươi với giá rẻ."
+  },
+  {
+    "wordId": "19ed9ca3-fd64-4447-a6cb-ae3701276cc6",
+    "type": "m1",
+    "stem": "3や5は<u>奇数</u>で、4や6は偶数だ。",
+    "options": [
+      "きしゅう",
+      "きそう",
+      "きすう",
+      "きしょう"
+    ],
+    "answer": 3,
+    "explanation": "Số lẻ\n3 và 5 là số lẻ, còn 4 và 6 là số chẵn."
+  },
+  {
+    "wordId": "c3d4b81f-0b1c-49cf-91a9-a47f4c7f4819",
+    "type": "m1",
+    "stem": "予定より、<u>若干</u>遅れて到着する見込みです。",
+    "options": [
+      "じゃくてん",
+      "じゃっかん",
+      "しゃっきん",
+      "じゃっき"
+    ],
+    "answer": 2,
+    "explanation": "Một chút\nDự kiến sẽ đến muộn hơn kế hoạch một chút."
+  },
+  {
+    "wordId": "37a2e932-d2c5-478e-b4c6-534f01abb922",
+    "type": "m1",
+    "stem": "水分の<u>過剰</u>な摂取は、かえって体に悪い。",
+    "options": [
+      "かしょう",
+      "かいじょう",
+      "かじょう",
+      "がじょう"
+    ],
+    "answer": 3,
+    "explanation": "Vượt quá, dư thừa\nUống nước quá mức ngược lại còn có hại cho cơ thể."
+  },
+  {
+    "wordId": "2bbd2d22-b1d4-4401-8933-e06a9954eb34",
+    "type": "m1",
+    "stem": "この写真は、当時の様子を伝える<u>貴重</u>な資料だ。",
+    "options": [
+      "きちょう",
+      "きじょう",
+      "きしょう",
+      "きょうちょう"
+    ],
+    "answer": 1,
+    "explanation": "Quý giá, quý báu\nBức ảnh này là tư liệu quý giá truyền đạt tình hình thời đó."
+  }
+]

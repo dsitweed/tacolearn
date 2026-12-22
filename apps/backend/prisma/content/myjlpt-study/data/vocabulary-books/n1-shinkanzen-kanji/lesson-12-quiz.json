@@ -1,0 +1,717 @@
+[
+  {
+    "wordId": "6977b22e-6c32-49fb-a371-cf8b6c7ffc7c",
+    "type": "m1",
+    "stem": "病院で、インフルエンザの予防<u>注射</u>を受けた。",
+    "options": [
+      "ちゅうしゃ",
+      "ちゅうしょう",
+      "ちゅうしん",
+      "ちゅうしょく"
+    ],
+    "answer": 1,
+    "explanation": "Tiêm, chích (thuốc)\ntôi đã đến bệnh viện tiêm phòng cúm."
+  },
+  {
+    "wordId": "543f894b-20dc-419d-b64b-86c16bc5c543",
+    "type": "m1",
+    "stem": "この映画は、北海道の雪原で<u>撮影</u>された。",
+    "options": [
+      "さいえん",
+      "さつえい",
+      "さつがい",
+      "さつじん"
+    ],
+    "answer": 2,
+    "explanation": "Quay phim, chụp ảnh\nbộ phim này được quay trên cánh đồng tuyết ở Hokkaido."
+  },
+  {
+    "wordId": "09dcf5d2-d652-4ba3-b599-70429d31c8f1",
+    "type": "m1",
+    "stem": "粘り強い努力の末、実験はついに<u>成功</u>した。",
+    "options": [
+      "せこう",
+      "せいぞう",
+      "せいこう",
+      "せいかく"
+    ],
+    "answer": 3,
+    "explanation": "Thành công\nsau những nỗ lực bền bỉ, cuối cùng thí nghiệm đã thành công."
+  },
+  {
+    "wordId": "6da6d07a-005c-4b78-818e-cccc1c77e9ee",
+    "type": "m1",
+    "stem": "雪原は日光を<u>反射</u>して、まぶしいほど白く輝いている。",
+    "options": [
+      "はんせい",
+      "はんそく",
+      "はんしゃ",
+      "はんしょく"
+    ],
+    "answer": 3,
+    "explanation": "Phản xạ\ncánh đồng tuyết phản chiếu ánh nắng và sáng trắng chói mắt."
+  },
+  {
+    "wordId": "73f9bb9e-2816-4ef5-a50b-fb52d503b35b",
+    "type": "m1",
+    "stem": "彼は何かと<u>理屈</u>をこねて、なかなか行動に移さない。",
+    "options": [
+      "りくつ",
+      "りくち",
+      "りくぐん",
+      "りこう"
+    ],
+    "answer": 1,
+    "explanation": "Lý lẽ\nanh ta cứ viện đủ thứ lý lẽ nên mãi không chịu bắt tay vào hành động."
+  },
+  {
+    "wordId": "3d4f3130-02fa-4204-8fad-e6a937c61bb0",
+    "type": "m1",
+    "stem": "彼は長年、地域の発展に<u>貢献</u>してきた。",
+    "options": [
+      "こうげん",
+      "こうかん",
+      "こうけつ",
+      "こうけん"
+    ],
+    "answer": 4,
+    "explanation": "Cống hiến, đóng góp\nông ấy đã đóng góp cho sự phát triển của địa phương trong nhiều năm."
+  },
+  {
+    "wordId": "6b74f963-d520-41ab-910e-b99a4c5e0a9f",
+    "type": "m1",
+    "stem": "この映画は、観客の好奇心を<u>刺激</u>する仕掛けに満ちている。",
+    "options": [
+      "しげき",
+      "しげん",
+      "しこう",
+      "じげん"
+    ],
+    "answer": 1,
+    "explanation": "Kích thích\nbộ phim này đầy những thủ pháp kích thích sự tò mò của khán giả."
+  },
+  {
+    "wordId": "7accbcd6-8333-4053-aad5-fd24f06ffeed",
+    "type": "m1",
+    "stem": "新入社員を<u>歓迎</u>する会が、来週の金曜日に開かれる。",
+    "options": [
+      "かんげい",
+      "かんけい",
+      "かんげき",
+      "かんこう"
+    ],
+    "answer": 1,
+    "explanation": "Hoan nghênh, chào mừng\nbuổi tiệc chào mừng nhân viên mới sẽ được tổ chức vào thứ Sáu tuần sau."
+  },
+  {
+    "wordId": "ae6582e5-7d74-4a0d-b613-e72f7d8eb4b2",
+    "type": "m1",
+    "stem": "事故の前後のことは、<u>記憶</u>が曖昧でほとんど思い出せない。",
+    "options": [
+      "きかく",
+      "きおん",
+      "きぐ",
+      "きおく"
+    ],
+    "answer": 4,
+    "explanation": "Kí ức, trí nhớ\nvề những chuyện trước và sau vụ tai nạn, ký ức mơ hồ nên gần như không nhớ nổi."
+  },
+  {
+    "wordId": "fe36a797-55c9-40aa-94ca-af0943b7ef8d",
+    "type": "m1",
+    "stem": "新商品の発売後、予想を上回る<u>反響</u>があった。",
+    "options": [
+      "はんこう",
+      "はんえい",
+      "はんのう",
+      "はんきょう"
+    ],
+    "answer": 4,
+    "explanation": "Tiếng vang, phản hồi; dội lại\nsau khi sản phẩm mới ra mắt, đã có phản hồi vượt ngoài dự đoán."
+  },
+  {
+    "wordId": "eb6eda79-8d1c-4755-859a-9ec039ce4190",
+    "type": "m1",
+    "stem": "来週にかけて、気温は<u>上昇</u>する見込みだ。",
+    "options": [
+      "しょうしょう",
+      "じょうだん",
+      "じょうしょう",
+      "じょうほう"
+    ],
+    "answer": 3,
+    "explanation": "Tăng lên, gia tăng\ndự kiến nhiệt độ sẽ tăng lên cho đến tuần sau."
+  },
+  {
+    "wordId": "44a2ef04-e9de-4578-9a68-2ca3d1a4e9fa",
+    "type": "m1",
+    "stem": "論文を書くために、関連する<u>文献</u>を集めている。",
+    "options": [
+      "ぶんけい",
+      "ぶんけん",
+      "ぶんがく",
+      "ぶんかい"
+    ],
+    "answer": 2,
+    "explanation": "Văn hiến, tài liệu (tham khảo)\nđể viết luận văn, tôi đang thu thập các tài liệu liên quan."
+  },
+  {
+    "wordId": "9f7ffd56-fcd6-4b57-b470-c45201215af9",
+    "type": "m1",
+    "stem": "クジラは魚ではなく、哺乳類に<u>属する</u>。",
+    "options": [
+      "ぞくする",
+      "しょくする",
+      "そくする",
+      "そうする"
+    ],
+    "answer": 1,
+    "explanation": "Thuộc vào nhóm, loại\ncá voi không phải là cá mà thuộc loài có vú."
+  },
+  {
+    "wordId": "592c3b17-14cd-4f27-95df-66e0f2a1fa90",
+    "type": "m1",
+    "stem": "今朝は気温が<u>急激</u>に下がり、霜が降りた。",
+    "options": [
+      "きゅうそく",
+      "きゅうしゅう",
+      "きゅうこう",
+      "きゅうげき"
+    ],
+    "answer": 4,
+    "explanation": "Đột ngột, dữ dội (thay đổi nhanh và lớn)\nsáng nay nhiệt độ giảm đột ngột nên có sương giá."
+  },
+  {
+    "wordId": "afd59ffc-34a5-4d6e-a794-61692b384798",
+    "type": "m1",
+    "stem": "市は来年度から、図書館の設備を<u>拡充</u>する方針だ。",
+    "options": [
+      "かくしゅう",
+      "かくちょう",
+      "かくじゅう",
+      "かくじつ"
+    ],
+    "answer": 3,
+    "explanation": "Mở rộng\ntừ năm tài chính tới, thành phố có chủ trương mở rộng trang thiết bị thư viện."
+  },
+  {
+    "wordId": "8b4fc20f-e270-4bf5-8dc9-ec670032ce68",
+    "type": "m1",
+    "stem": "この部品は、軽くて丈夫な<u>金属</u>でできている。",
+    "options": [
+      "きんそく",
+      "きんぞく",
+      "きんじょ",
+      "きんがく"
+    ],
+    "answer": 2,
+    "explanation": "Kim loại\nlinh kiện này được làm bằng kim loại vừa nhẹ vừa bền."
+  },
+  {
+    "wordId": "3745db45-96c1-4d3e-a899-409eae4c8f7d",
+    "type": "m1",
+    "stem": "国会で、新しい環境保護法案が<u>採択</u>された。",
+    "options": [
+      "さいたく",
+      "さいしゅう",
+      "さいばい",
+      "さいてん"
+    ],
+    "answer": 1,
+    "explanation": "Lựa chọn, thông qua (nghị quyết, đề án)\ntại Quốc hội, dự luật bảo vệ môi trường mới đã được thông qua."
+  },
+  {
+    "wordId": "1cca9947-7455-4866-94f4-932ece23300a",
+    "type": "m1",
+    "stem": "この条文は、<u>解釈</u>によって意味が大きく変わる。",
+    "options": [
+      "かいしゃく",
+      "かいせき",
+      "かいしょう",
+      "かいしゃ"
+    ],
+    "answer": 1,
+    "explanation": "Lý giải, cách hiểu, diễn giải\nđiều khoản này có ý nghĩa thay đổi nhiều tùy theo cách diễn giải."
+  },
+  {
+    "wordId": "5d224503-7826-432d-832a-ff246c47e613",
+    "type": "m1",
+    "stem": "彼女は海外のリーグでも<u>活躍</u>している有名な選手だ。",
+    "options": [
+      "かつよう",
+      "かつどう",
+      "かつやく",
+      "かっこう"
+    ],
+    "answer": 3,
+    "explanation": "Hoạt động tích cực, tỏa sáng\ncô ấy là vận động viên nổi tiếng đang tỏa sáng cả ở giải đấu nước ngoài."
+  },
+  {
+    "wordId": "8c1501c4-289f-410d-bbef-014cf13c5e3e",
+    "type": "m1",
+    "stem": "光が水に入ると、<u>屈折</u>して進む方向が変わる。",
+    "options": [
+      "くっさく",
+      "くっしん",
+      "くっせつ",
+      "くっきょう"
+    ],
+    "answer": 3,
+    "explanation": "Khúc xạ; gấp khúc, quanh co; (tâm lý) uẩn khúc\nkhi ánh sáng đi vào nước, nó bị khúc xạ và đổi hướng truyền."
+  },
+  {
+    "wordId": "4aa639ec-226f-4951-be1c-7ec8863bcdfe",
+    "type": "m1",
+    "stem": "血液の<u>循環</u>が悪くなると、手足が冷えやすくなる。",
+    "options": [
+      "じゅんかん",
+      "しゅんかん",
+      "じゅんばん",
+      "じゅんかい"
+    ],
+    "answer": 1,
+    "explanation": "Tuần hoàn\nkhi tuần hoàn máu kém, tay chân dễ bị lạnh."
+  },
+  {
+    "wordId": "8e1c6ac1-c454-4de8-b705-caafd714703b",
+    "type": "m1",
+    "stem": "定年後は、<u>充実</u>した毎日を送りたいと思っている。",
+    "options": [
+      "しゅうじつ",
+      "じゅうじつ",
+      "じゅうじゅん",
+      "じゅうたく"
+    ],
+    "answer": 2,
+    "explanation": "Đầy đủ, phong phú, trọn vẹn\nsau khi nghỉ hưu, tôi muốn sống những ngày trọn vẹn và phong phú."
+  },
+  {
+    "wordId": "2efe5351-287a-4d34-9247-c9109365a082",
+    "type": "m1",
+    "stem": "上司の説明を聞いても、どうしても<u>納得</u>できなかった。",
+    "options": [
+      "なっとく",
+      "なっとう",
+      "なっぱ",
+      "なっつ"
+    ],
+    "answer": 1,
+    "explanation": "Hiểu, chấp nhận\ndù nghe cấp trên giải thích, tôi vẫn không sao chấp nhận được."
+  },
+  {
+    "wordId": "afab0e76-6148-4c6d-9d78-b8a563274cf6",
+    "type": "m1",
+    "stem": "決勝戦の模様は、全国に生<u>中継</u>で放送される。",
+    "options": [
+      "ちゅうかい",
+      "ちゅうけん",
+      "ちゅうせい",
+      "ちゅうけい"
+    ],
+    "answer": 4,
+    "explanation": "Tiếp sóng, truyền hình trực tiếp; trung chuyển\ntrận chung kết sẽ được truyền hình trực tiếp trên toàn quốc."
+  },
+  {
+    "wordId": "ebfd8505-970d-4d23-a55a-ee9c5adc6ead",
+    "type": "m1",
+    "stem": "お忙しいところ、わざわざお越しいただき、<u>恐縮</u>です。",
+    "options": [
+      "きょうしゅう",
+      "きょしゅ",
+      "きょうしゅく",
+      "きょうしつ"
+    ],
+    "answer": 3,
+    "explanation": "Ngại quá, áy náy; cảm ơn (khiêm nhường)\nanh chị đang bận mà còn đến tận nơi, tôi thật áy náy."
+  },
+  {
+    "wordId": "ff85717b-9114-4ead-b466-a1d323aea10c",
+    "type": "m1",
+    "stem": "原発事故で、大量の<u>放射</u>性物質が放出された。",
+    "options": [
+      "ほうしゅう",
+      "ほうそう",
+      "ほうしん",
+      "ほうしゃ"
+    ],
+    "answer": 4,
+    "explanation": "Bức xạ, phát xạ\ndo sự cố nhà máy điện hạt nhân, một lượng lớn chất phóng xạ đã bị thải ra."
+  },
+  {
+    "wordId": "92073a41-a3c9-4ac2-acf9-ce2a83fc1cd3",
+    "type": "m1",
+    "stem": "このソフトを使えば、データを<u>圧縮</u>して保存できる。",
+    "options": [
+      "あっとう",
+      "あっしゅく",
+      "あっか",
+      "あっぱく"
+    ],
+    "answer": 2,
+    "explanation": "Nén, kìm, ép\nnếu dùng phần mềm này, có thể nén dữ liệu rồi lưu lại."
+  },
+  {
+    "wordId": "878dffcb-be78-45b2-be64-9d56bbd69e15",
+    "type": "m1",
+    "stem": "新しい工法で、工事の期間を大幅に<u>短縮</u>できた。",
+    "options": [
+      "たんじゅん",
+      "たんしょ",
+      "たんしん",
+      "たんしゅく"
+    ],
+    "answer": 4,
+    "explanation": "Rút ngắn\nnhờ phương pháp thi công mới, chúng tôi đã rút ngắn đáng kể thời gian công trình."
+  },
+  {
+    "wordId": "7837715c-fb21-4ec1-abe3-19cc3a2a275c",
+    "type": "m1",
+    "stem": "今週の<u>献立</u>は、栄養士が考えたものだ。",
+    "options": [
+      "こんだん",
+      "こうだい",
+      "こんだて",
+      "こんたん"
+    ],
+    "answer": 3,
+    "explanation": "Thực đơn\nthực đơn tuần này do chuyên gia dinh dưỡng nghĩ ra."
+  },
+  {
+    "wordId": "55ea4beb-6ed3-4498-ac31-162ca96b0aea",
+    "type": "m1",
+    "stem": "この研究は、十年にわたって<u>継続</u>されてきた。",
+    "options": [
+      "けいさつ",
+      "けいそつ",
+      "けいぞく",
+      "けいかく"
+    ],
+    "answer": 3,
+    "explanation": "Kế tục, tiếp nối\nnghiên cứu này đã được tiếp nối liên tục suốt mười năm."
+  },
+  {
+    "wordId": "9901aed8-cd30-4262-bb68-5de2ff8e14f1",
+    "type": "m1",
+    "stem": "彼は課長への<u>昇進</u>が決まり、周囲から祝福された。",
+    "options": [
+      "しょうじん",
+      "しょうしん",
+      "しょうしゃ",
+      "しょうしょう"
+    ],
+    "answer": 2,
+    "explanation": "Thăng tiến\nanh ấy được quyết định thăng chức lên trưởng phòng và được mọi người xung quanh chúc mừng."
+  },
+  {
+    "wordId": "8277b1e1-50c5-436b-9b51-15c36c0d1b62",
+    "type": "m1",
+    "stem": "注文された商品は、今週中に<u>納入</u>する予定です。",
+    "options": [
+      "のうりょく",
+      "のうぎょう",
+      "のうぜい",
+      "のうにゅう"
+    ],
+    "answer": 4,
+    "explanation": "Nộp (tiền), giao (hàng)\nsản phẩm được đặt hàng dự kiến sẽ được giao trong tuần này."
+  },
+  {
+    "wordId": "4672dfea-da21-4c4f-99bc-26bc5d1b2676",
+    "type": "m1",
+    "stem": "会議が長引いたので、三十分の<u>休憩</u>を取ることにした。",
+    "options": [
+      "きゅうけい",
+      "きゅうかい",
+      "きゅうせい",
+      "きゅうけつ"
+    ],
+    "answer": 1,
+    "explanation": "Nghỉ giải lao\nvì cuộc họp kéo dài nên chúng tôi quyết định nghỉ giải lao ba mươi phút."
+  },
+  {
+    "wordId": "613b878e-53b0-4153-a0eb-441f2860ebbc",
+    "type": "m1",
+    "stem": "二つの案から一つを<u>選択</u>しなければならない。",
+    "options": [
+      "せんぞく",
+      "せんたく",
+      "せんたん",
+      "せんこう"
+    ],
+    "answer": 2,
+    "explanation": "Lựa chọn\nchúng ta phải lựa chọn một trong hai phương án."
+  },
+  {
+    "wordId": "84a5e480-7132-42f3-b4e6-f0683a4b8095",
+    "type": "m1",
+    "stem": "地元のチームを<u>応援</u>するために、大勢のファンがスタジアムに集まった。",
+    "options": [
+      "こうえん",
+      "おうえん",
+      "おうだん",
+      "ようえん"
+    ],
+    "answer": 2,
+    "explanation": "Cổ vũ, cổ động\nđông đảo người hâm mộ đã tập trung ở sân vận động để cổ vũ cho đội bóng địa phương."
+  },
+  {
+    "wordId": "895d6941-b0ed-4feb-b18d-420694a733fd",
+    "type": "m1",
+    "stem": "円安は輸入品の価格に大きな<u>影響</u>を与えている。",
+    "options": [
+      "えいきょう",
+      "えいこう",
+      "えいぎょう",
+      "えんきょく"
+    ],
+    "answer": 1,
+    "explanation": "Ảnh hưởng\nđồng yên giảm giá đang gây ảnh hưởng lớn đến giá hàng nhập khẩu."
+  },
+  {
+    "wordId": "64877e9a-53e2-4f7f-b227-b366d87dec6f",
+    "type": "m1",
+    "stem": "試験の結果は、明日の朝、掲示板に<u>掲示</u>される。",
+    "options": [
+      "けいし",
+      "けいじ",
+      "けいこ",
+      "けんじ"
+    ],
+    "answer": 2,
+    "explanation": "Niêm yết, dán thông báo\nkết quả kỳ thi sẽ được niêm yết trên bảng thông báo vào sáng mai."
+  },
+  {
+    "wordId": "f44835d4-4e1b-482f-801c-5b102210be5e",
+    "type": "m1",
+    "stem": "授業が単調で、<u>退屈</u>のあまり眠ってしまった。",
+    "options": [
+      "たいいく",
+      "たいぐう",
+      "たいけつ",
+      "たいくつ"
+    ],
+    "answer": 4,
+    "explanation": "Buồn chán, tẻ nhạt, nhàm chán\nbài giảng đơn điệu, chán quá nên tôi ngủ gật mất."
+  },
+  {
+    "wordId": "bfb116e8-0722-4eca-8b46-fdf47b3ec50b",
+    "type": "m1",
+    "stem": "彼は大学のサッカー部に<u>所属</u>している。",
+    "options": [
+      "しょうぞく",
+      "しょぞう",
+      "しょぞく",
+      "しょうぞう"
+    ],
+    "answer": 3,
+    "explanation": "Thuộc về, nằm trong\nanh ấy thuộc câu lạc bộ bóng đá của trường đại học."
+  },
+  {
+    "wordId": "4345dd73-16ed-46fb-b6a2-34be9f68d4b8",
+    "type": "m1",
+    "stem": "選手たちは日頃の練習の成果を十分に<u>発揮</u>した。",
+    "options": [
+      "はっけん",
+      "はっかく",
+      "はっき",
+      "はっきょう"
+    ],
+    "answer": 3,
+    "explanation": "Phát huy\ncác tuyển thủ đã phát huy đầy đủ thành quả luyện tập hằng ngày."
+  },
+  {
+    "wordId": "2407641a-1073-4977-abb0-0cd1cf51d766",
+    "type": "m1",
+    "stem": "人手不足のため、新たに三名の社員を<u>補充</u>した。",
+    "options": [
+      "ほしゅう",
+      "ほじょ",
+      "ほしゅ",
+      "ほじゅう"
+    ],
+    "answer": 4,
+    "explanation": "Bổ sung\ndo thiếu nhân lực nên chúng tôi đã bổ sung thêm ba nhân viên mới."
+  },
+  {
+    "wordId": "52fcc40a-55c4-4cb2-802c-641954b79256",
+    "type": "m1",
+    "stem": "彼の長年の<u>功績</u>が認められ、勲章が授与された。",
+    "options": [
+      "こうしゃく",
+      "こうせき",
+      "こうさく",
+      "こうせい"
+    ],
+    "answer": 2,
+    "explanation": "Công lao, thành tích\ncông lao nhiều năm của ông được ghi nhận và ông được trao huân chương."
+  },
+  {
+    "wordId": "f9bf47c2-b66b-4115-98e0-1853841a8f8b",
+    "type": "m1",
+    "stem": "観光客が<u>激増</u>し、この町のホテルは常に満室だ。",
+    "options": [
+      "げきじょう",
+      "げきぞう",
+      "げきてき",
+      "げきどう"
+    ],
+    "answer": 2,
+    "explanation": "Tăng đột biến\nlượng khách du lịch tăng đột biến nên khách sạn ở thị trấn này lúc nào cũng kín phòng."
+  },
+  {
+    "wordId": "aff0bcda-9773-4347-9cde-76c16eb30fb7",
+    "type": "m1",
+    "stem": "彼は有名な楽団で長年<u>指揮</u>をとってきた。",
+    "options": [
+      "しっき",
+      "しき",
+      "じき",
+      "しょき"
+    ],
+    "answer": 2,
+    "explanation": "Chỉ huy\nông ấy đã đảm nhận việc chỉ huy tại một dàn nhạc nổi tiếng trong nhiều năm."
+  },
+  {
+    "wordId": "d3978b82-59e8-4ce6-a774-ed0266f7c3a1",
+    "type": "m1",
+    "stem": "彼の話は前半と後半で<u>矛盾</u>していて、信用できない。",
+    "options": [
+      "むじょう",
+      "むじゅん",
+      "むしん",
+      "むじゃき"
+    ],
+    "answer": 2,
+    "explanation": "Mâu thuẫn\nlời anh ta nói nửa đầu và nửa sau mâu thuẫn nhau nên không đáng tin."
+  },
+  {
+    "wordId": "834e4c39-46a7-42a6-b4b2-67d4c6e7edbf",
+    "type": "m1",
+    "stem": "彼は大きな困難を<u>克服</u>して、再びマラソンに出場した。",
+    "options": [
+      "こくはく",
+      "こくせき",
+      "こうふく",
+      "こくふく"
+    ],
+    "answer": 4,
+    "explanation": "Khắc phục\nanh ấy đã khắc phục khó khăn lớn và lại tham gia chạy marathon."
+  },
+  {
+    "wordId": "b061aee3-c79d-48cb-ab84-eda356589b9c",
+    "type": "m1",
+    "stem": "彼の温かい言葉に<u>感激</u>して、思わず涙がこぼれた。",
+    "options": [
+      "かんげい",
+      "かんかく",
+      "かんげき",
+      "かんけつ"
+    ],
+    "answer": 3,
+    "explanation": "Cảm kích, xúc động\ntôi xúc động trước những lời ấm áp của anh ấy đến mức bất giác rơi nước mắt."
+  },
+  {
+    "wordId": "00cbcf91-9088-413d-9d26-3e6909f163c7",
+    "type": "m1",
+    "stem": "失敗を<u>覚悟</u>の上で、新しい事業に挑戦することにした。",
+    "options": [
+      "かくご",
+      "かくじ",
+      "かくど",
+      "かくほ"
+    ],
+    "answer": 1,
+    "explanation": "Sự sẵn sàng đón nhận, chuẩn bị tinh thần\ntôi đã quyết định thử sức với công việc kinh doanh mới, chấp nhận sẵn tinh thần thất bại."
+  },
+  {
+    "wordId": "9355d84d-4bc3-4cb7-b3f6-77f31608a139",
+    "type": "m1",
+    "stem": "このカメラには、専用の三脚が<u>付属</u>している。",
+    "options": [
+      "ふそく",
+      "ふしょく",
+      "ふくそう",
+      "ふぞく"
+    ],
+    "answer": 4,
+    "explanation": "Đi kèm, phụ kèm; trực thuộc\nchiếc máy ảnh này đi kèm một chân máy chuyên dụng."
+  },
+  {
+    "wordId": "d18a0879-a812-4902-8b18-25c3b7823deb",
+    "type": "m1",
+    "stem": "アンケートの結果を<u>分析</u>して、報告書にまとめた。",
+    "options": [
+      "ぶんしょう",
+      "ぶんせつ",
+      "ぶんそう",
+      "ぶんせき"
+    ],
+    "answer": 4,
+    "explanation": "Phân tích\ntôi đã phân tích kết quả khảo sát và tổng hợp vào báo cáo."
+  },
+  {
+    "wordId": "f85b4a18-cf66-4567-80ed-e62a2c6a5e94",
+    "type": "m1",
+    "stem": "二人の意見が<u>一致</u>して、計画はすぐに決まった。",
+    "options": [
+      "いっかん",
+      "いっしゅう",
+      "いっち",
+      "いっしん"
+    ],
+    "answer": 3,
+    "explanation": "Nhất trí, thống nhất; trùng khớp\nhai người nhất trí ý kiến nên kế hoạch được quyết định ngay."
+  },
+  {
+    "wordId": "df6441c2-70a7-4c70-9424-83f0e345fbb6",
+    "type": "m1",
+    "stem": "政府は被災地への経済的な<u>援助</u>を決定した。",
+    "options": [
+      "えんじょ",
+      "えんじょう",
+      "えんしょ",
+      "えんぎ"
+    ],
+    "answer": 1,
+    "explanation": "Viện trợ, giúp đỡ\nchính phủ đã quyết định viện trợ kinh tế cho vùng bị thiên tai."
+  },
+  {
+    "wordId": "7c36a797-5e68-44c1-a669-df25fa1f9ef2",
+    "type": "m1",
+    "stem": "少子化の影響で、学校の規模が<u>縮小</u>されつつある。",
+    "options": [
+      "しゅくしょう",
+      "しゅくしゃ",
+      "しゅくじつ",
+      "しゅくはく"
+    ],
+    "answer": 1,
+    "explanation": "Thu nhỏ, thu hẹp\ndo ảnh hưởng của tình trạng ít con, quy mô các trường học đang dần bị thu hẹp."
+  },
+  {
+    "wordId": "427b9819-0426-4bff-a373-b865dff8244d",
+    "type": "m1",
+    "stem": "地震の直後から、<u>救援</u>物資が次々と被災地に届けられた。",
+    "options": [
+      "きゅうさい",
+      "きゅうしゅう",
+      "きゅうえん",
+      "きゅうかん"
+    ],
+    "answer": 3,
+    "explanation": "Cứu viện\nngay sau trận động đất, hàng cứu trợ liên tục được chuyển đến vùng bị thiên tai."
+  },
+  {
+    "wordId": "0bff4fcb-b960-4ef6-bfe6-741f35e18ac0",
+    "type": "m1",
+    "stem": "ロケットは予定どおり午前九時に<u>発射</u>された。",
+    "options": [
+      "はっしん",
+      "はっしゃ",
+      "はっそう",
+      "はっしょう"
+    ],
+    "answer": 2,
+    "explanation": "Phóng; phát súng\ntên lửa đã được phóng đúng như dự định vào chín giờ sáng."
+  }
+]

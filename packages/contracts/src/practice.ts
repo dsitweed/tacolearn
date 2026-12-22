@@ -23,6 +23,7 @@ export type ExamChoice = z.infer<typeof examChoiceSchema>;
 export const examsListQuerySchema = z
   .object({
     level: jlptLevelSchema.optional(),
+    section: questionSectionSchema.optional(),
   })
   .strict();
 export type ExamsListQuery = z.infer<typeof examsListQuerySchema>;
@@ -37,6 +38,7 @@ export const examSummaryViewSchema = z.object({
   month: z.number().int().nullable(),
   durationMinutes: z.number().int().nullable(),
   totalQuestions: z.number().int().nonnegative(),
+  sections: z.array(questionSectionSchema),
   isPublished: z.boolean(),
   createdById: z.string().nullable(),
   createdAt: isoDateTimeSchema,

@@ -1,0 +1,509 @@
+[
+  {
+    "wordId": "90ed1fca-8bad-4c3e-a325-e110900d1687",
+    "type": "m1",
+    "stem": "長引いていた賃金交渉がようやく<u>妥結</u>した。",
+    "options": [
+      "しけつ",
+      "だけつ",
+      "たいけつ",
+      "きけつ"
+    ],
+    "answer": 2,
+    "explanation": "Đạt thỏa thuận (sau đàm phán), ngã ngũ\nCuộc đàm phán lương kéo dài cuối cùng đã đạt thỏa thuận."
+  },
+  {
+    "wordId": "a7a1a698-b0bb-4923-94e2-22d363c567ce",
+    "type": "m1",
+    "stem": "明治以降、多くの旧家が<u>没落</u>していった。",
+    "options": [
+      "ぼつらく",
+      "ぼうらく",
+      "ぼつにゅう",
+      "ぼつご"
+    ],
+    "answer": 1,
+    "explanation": "Sa sút, suy tàn, lụn bại\nTừ thời Minh Trị trở đi, nhiều gia tộc cũ đã sa sút."
+  },
+  {
+    "wordId": "b576b63e-4b0a-4a5f-8a8d-c3c1d1b221f1",
+    "type": "m1",
+    "stem": "彼女は全国大会で金メダルを<u>獲得</u>した。",
+    "options": [
+      "えとく",
+      "かくとく",
+      "しゅとく",
+      "かいとく"
+    ],
+    "answer": 2,
+    "explanation": "Giành được\nCô ấy đã giành huy chương vàng tại giải toàn quốc."
+  },
+  {
+    "wordId": "39f3e941-fe99-4771-b4ad-4024ee67c333",
+    "type": "m1",
+    "stem": "その広告は商品の効果を<u>誇張</u>した表現が目立つ。",
+    "options": [
+      "こうちょう",
+      "ごちょう",
+      "こしょう",
+      "こちょう"
+    ],
+    "answer": 4,
+    "explanation": "Cường điệu\nQuảng cáo đó nổi bật với cách diễn đạt cường điệu hiệu quả của sản phẩm."
+  },
+  {
+    "wordId": "06a76a30-703f-4353-9440-109804f2c975",
+    "type": "m1",
+    "stem": "図書館で借りた本を期限までに<u>返却</u>しなければならない。",
+    "options": [
+      "へんきゃく",
+      "へんきょく",
+      "へんかく",
+      "へんこう"
+    ],
+    "answer": 1,
+    "explanation": "Trả lại\nSách mượn ở thư viện phải được trả lại trước hạn."
+  },
+  {
+    "wordId": "43621523-93d3-4b64-bd06-7b5c74ca2fb2",
+    "type": "m1",
+    "stem": "空港で危険物が見つかり、荷物ごと<u>没収</u>された。",
+    "options": [
+      "ぼしゅう",
+      "ほうしゅう",
+      "ぼっぱつ",
+      "ぼっしゅう"
+    ],
+    "answer": 4,
+    "explanation": "Tịch thu\nBị phát hiện vật nguy hiểm ở sân bay, cả hành lý bị tịch thu."
+  },
+  {
+    "wordId": "76d84807-ce67-4126-8676-e23e0e9cc89f",
+    "type": "m1",
+    "stem": "彼は新しい分野に果敢に<u>挑戦</u>し続けている。",
+    "options": [
+      "ちょうせん",
+      "ちょうせい",
+      "ちょうせつ",
+      "ちょうさ"
+    ],
+    "answer": 1,
+    "explanation": "Thử thách\nAnh ấy vẫn tiếp tục mạnh dạn thử thách ở lĩnh vực mới."
+  },
+  {
+    "wordId": "ffb76030-0f99-4355-97b8-ae082bf533c9",
+    "type": "m1",
+    "stem": "この傘は晴雨<u>兼用</u>なので便利だ。",
+    "options": [
+      "けいよう",
+      "こうよう",
+      "けんよう",
+      "せんよう"
+    ],
+    "answer": 3,
+    "explanation": "Kiêm dụng, nhiều mục đích\nChiếc ô này dùng được cả nắng lẫn mưa nên rất tiện."
+  },
+  {
+    "wordId": "6ec31f36-8412-4229-9012-c15311e413cc",
+    "type": "m1",
+    "stem": "上司に資料の数字の誤りを<u>指摘</u>された。",
+    "options": [
+      "してい",
+      "しじ",
+      "しせき",
+      "してき"
+    ],
+    "answer": 4,
+    "explanation": "Chỉ ra\nTôi bị cấp trên chỉ ra lỗi số liệu trong tài liệu."
+  },
+  {
+    "wordId": "8728f977-1c5d-41d2-af4e-71845dab291c",
+    "type": "m1",
+    "stem": "彼の主張が誤りであることは<u>明白</u>だ。",
+    "options": [
+      "めいかく",
+      "めいぶん",
+      "めいはく",
+      "めいさく"
+    ],
+    "answer": 3,
+    "explanation": "Rõ ràng, hiển nhiên\nViệc lập luận của anh ta sai là điều hiển nhiên."
+  },
+  {
+    "wordId": "9d66adae-48b7-4781-9f14-c53c951dc00e",
+    "type": "m1",
+    "stem": "彼は長年の思いを彼女に<u>告白</u>した。",
+    "options": [
+      "こくはつ",
+      "こくはく",
+      "こうはく",
+      "こくじ"
+    ],
+    "answer": 2,
+    "explanation": "Thổ lộ\nAnh ấy đã thổ lộ với cô ấy tình cảm bấy lâu nay."
+  },
+  {
+    "wordId": "c74f9dbf-e437-4233-b938-e9bab9cf035a",
+    "type": "m1",
+    "stem": "しつこい保険の<u>勧誘</u>の電話に困っている。",
+    "options": [
+      "かんよう",
+      "かんりょう",
+      "こうゆう",
+      "かんゆう"
+    ],
+    "answer": 4,
+    "explanation": "Mời chào, lôi kéo (gia nhập, mua hàng)\nTôi khổ sở vì những cuộc gọi mời chào bảo hiểm dai dẳng."
+  },
+  {
+    "wordId": "a0db39dc-dec6-4b61-b272-3c2c24bca5d4",
+    "type": "m1",
+    "stem": "その価格は品質を考えれば<u>妥当</u>だと思う。",
+    "options": [
+      "ふとう",
+      "せいとう",
+      "だとう",
+      "こうとう"
+    ],
+    "answer": 3,
+    "explanation": "Hợp lý, đúng đắn\nXét về chất lượng, tôi nghĩ mức giá đó là hợp lý."
+  },
+  {
+    "wordId": "00dd819a-075c-47cd-b557-33a4dbf6bd5e",
+    "type": "m1",
+    "stem": "ガスが不完全<u>燃焼</u>を起こすと、一酸化炭素が発生する。",
+    "options": [
+      "ねんしょ",
+      "ねんしょう",
+      "ねんしゅう",
+      "ねんじゅう"
+    ],
+    "answer": 2,
+    "explanation": "Sự cháy, đốt cháy\nKhi gas cháy không hoàn toàn sẽ sinh ra khí cacbon monoxit."
+  },
+  {
+    "wordId": "fcdf2af7-462f-457f-bdf5-737bb15667a5",
+    "type": "m1",
+    "stem": "嵐のため、漁船が海上で<u>沈没</u>した。",
+    "options": [
+      "ちんれつ",
+      "ちんぼつ",
+      "ちんじょう",
+      "ちんたい"
+    ],
+    "answer": 2,
+    "explanation": "Chìm xuống\nDo bão, chiếc tàu cá đã bị chìm giữa biển."
+  },
+  {
+    "wordId": "04aab5e5-331f-477e-b0dd-5f79f71acc58",
+    "type": "m1",
+    "stem": "厳しく問い詰められて、男はついに犯行を<u>白状</u>した。",
+    "options": [
+      "はくじょう",
+      "はくしょ",
+      "はくぶつ",
+      "はくしゅ"
+    ],
+    "answer": 1,
+    "explanation": "Thú nhận\nBị truy vấn gắt gao, người đàn ông cuối cùng đã thú nhận hành vi phạm tội."
+  },
+  {
+    "wordId": "bc2cc902-a187-46e0-b4e4-406526e0e4e2",
+    "type": "m1",
+    "stem": "今回の事故は過去の<u>類似</u>の事例と原因が同じだった。",
+    "options": [
+      "るいけい",
+      "ていじ",
+      "るいじ",
+      "りじ"
+    ],
+    "answer": 3,
+    "explanation": "Tương tự, giống nhau\nVụ tai nạn lần này có nguyên nhân giống với các trường hợp tương tự trước đây."
+  },
+  {
+    "wordId": "a4f67f25-cce4-4d46-a3ff-8eadf17b7aa6",
+    "type": "m1",
+    "stem": "暗い道で人影を見たのは目の<u>錯覚</u>だった。",
+    "options": [
+      "さっかく",
+      "さっか",
+      "ざっか",
+      "さつがい"
+    ],
+    "answer": 1,
+    "explanation": "Ảo giác, nhầm tưởng\nBóng người tôi thấy trên con đường tối chỉ là ảo giác của mắt."
+  },
+  {
+    "wordId": "b7d05ee6-f430-419e-b4cb-c4664edd8d16",
+    "type": "m1",
+    "stem": "この地域には<u>兼業</u>で農業を営む人が多い。",
+    "options": [
+      "げんぎょう",
+      "けんぎょう",
+      "けんきょ",
+      "せんぎょう"
+    ],
+    "answer": 2,
+    "explanation": "Kiêm nhiệm, nghề thứ hai\nỞ vùng này có nhiều người làm nông nghiệp như một nghề kiêm nhiệm."
+  },
+  {
+    "wordId": "5bdf7cf7-7388-4119-b8fd-a54bf84b4059",
+    "type": "m1",
+    "stem": "委員会は不公平な制度を<u>排除</u>する方針を示した。",
+    "options": [
+      "はいしゃ",
+      "はいち",
+      "はいじょ",
+      "はいしゅつ"
+    ],
+    "answer": 3,
+    "explanation": "Bài trừ, loại trừ\nỦy ban đưa ra chủ trương loại bỏ chế độ không công bằng."
+  },
+  {
+    "wordId": "032bf7fe-9142-44f6-a256-aa614057220e",
+    "type": "m1",
+    "stem": "卒業生が母校の図書館に多くの本を<u>寄贈</u>した。",
+    "options": [
+      "きそう",
+      "ぎぞう",
+      "きしょう",
+      "きぞう"
+    ],
+    "answer": 4,
+    "explanation": "Cho, biếu tặng\nCựu học sinh đã biếu tặng nhiều sách cho thư viện trường cũ."
+  },
+  {
+    "wordId": "0b26487a-a96a-4dc4-92af-54d1471777cc",
+    "type": "m1",
+    "stem": "彼は品質に関しては一切<u>妥協</u>しない人だ。",
+    "options": [
+      "だきょう",
+      "だきゅう",
+      "ききょう",
+      "かきょう"
+    ],
+    "answer": 1,
+    "explanation": "Thỏa hiệp\nAnh ấy là người tuyệt đối không thỏa hiệp về chất lượng."
+  },
+  {
+    "wordId": "2e74e448-f4f9-4c60-8261-e84174742b5f",
+    "type": "m1",
+    "stem": "条件に<u>該当</u>する方は、窓口で申請してください。",
+    "options": [
+      "がいとう",
+      "がいどう",
+      "かいとう",
+      "せいとう"
+    ],
+    "answer": 1,
+    "explanation": "Thuộc diện, tương ứng, đáp ứng (điều kiện)\nNhững người thuộc diện điều kiện hãy đăng ký tại quầy."
+  },
+  {
+    "wordId": "b4a7c578-d703-4fe9-9297-2cd7d51d29e7",
+    "type": "m1",
+    "stem": "災害に備えて、非常食を<u>携帯</u>しておくと安心だ。",
+    "options": [
+      "けいだい",
+      "こうたい",
+      "せいたい",
+      "けいたい"
+    ],
+    "answer": 4,
+    "explanation": "Mang theo bên người; điện thoại di động\nMang theo lương thực khẩn cấp để phòng thiên tai sẽ yên tâm hơn."
+  },
+  {
+    "wordId": "2be9d3b2-80fd-4fca-b67e-ef107ee6b364",
+    "type": "m1",
+    "stem": "長距離の運転は、二人で<u>交代</u>しながら行った。",
+    "options": [
+      "こうてい",
+      "こうはい",
+      "こうだい",
+      "こうたい"
+    ],
+    "answer": 4,
+    "explanation": "Thay phiên, thay ca, đổi người\nChúng tôi lái xe đường dài bằng cách thay phiên nhau."
+  },
+  {
+    "wordId": "c175f836-69f1-4ef2-bf17-12bed494a0ec",
+    "type": "m1",
+    "stem": "子どもが割った窓ガラスを<u>弁償</u>した。",
+    "options": [
+      "べんきょう",
+      "へんじょう",
+      "ほしょう",
+      "べんしょう"
+    ],
+    "answer": 4,
+    "explanation": "Bồi thường\nTôi đã bồi thường tấm kính cửa sổ do đứa trẻ làm vỡ."
+  },
+  {
+    "wordId": "0be2aba2-2e92-4073-82ec-6c20d04ef491",
+    "type": "m1",
+    "stem": "大雨に備えて、道路の<u>排水</u>設備が整えられた。",
+    "options": [
+      "はいしん",
+      "はいせん",
+      "はいぶん",
+      "はいすい"
+    ],
+    "answer": 4,
+    "explanation": "Tiêu nước, thoát nước\nHệ thống thoát nước của đường đã được hoàn thiện để phòng mưa lớn."
+  },
+  {
+    "wordId": "e727a8c6-839d-4cff-9b25-22a1f10ecbcb",
+    "type": "m1",
+    "stem": "質問に対して、彼はしばらく<u>沈黙</u>していた。",
+    "options": [
+      "ちんぼつ",
+      "ちんたい",
+      "ちんもく",
+      "ちんつう"
+    ],
+    "answer": 3,
+    "explanation": "Im lặng\nTrước câu hỏi, anh ấy im lặng một lúc."
+  },
+  {
+    "wordId": "115ed431-0a05-46e9-a7b8-bafb3881ed9a",
+    "type": "m1",
+    "stem": "事故の被害者には十分な<u>補償</u>が行われるべきだ。",
+    "options": [
+      "ほしょう",
+      "ほじょう",
+      "ほうしょう",
+      "ほうじょう"
+    ],
+    "answer": 1,
+    "explanation": "Đền bù, bồi thường\nNạn nhân của vụ tai nạn cần được đền bù thỏa đáng."
+  },
+  {
+    "wordId": "e945019b-8dab-46da-ae29-f0c1e9ff47d1",
+    "type": "m1",
+    "stem": "政府は企業に対して業務の改善を<u>勧告</u>した。",
+    "options": [
+      "かんこう",
+      "げんこく",
+      "かんこく",
+      "こうこく"
+    ],
+    "answer": 3,
+    "explanation": "Khuyến cáo\nChính phủ đã khuyến cáo các doanh nghiệp cải thiện hoạt động."
+  },
+  {
+    "wordId": "21db7e35-823b-481c-b5da-350bac7409ac",
+    "type": "m1",
+    "stem": "わが社は海外の大手メーカーと<u>提携</u>することになった。",
+    "options": [
+      "ていけい",
+      "ていけつ",
+      "ていきょう",
+      "ていせい"
+    ],
+    "answer": 1,
+    "explanation": "Liên kết\nCông ty chúng tôi quyết định liên kết với một nhà sản xuất lớn ở nước ngoài."
+  },
+  {
+    "wordId": "46951505-ceb7-4919-977a-4badfe7c3e58",
+    "type": "m1",
+    "stem": "相手は私たちの要求をきっぱりと<u>拒絶</u>した。",
+    "options": [
+      "きぜつ",
+      "きょぜつ",
+      "こうぜつ",
+      "きょうぜつ"
+    ],
+    "answer": 2,
+    "explanation": "Cự tuyệt, từ chối, bác bỏ\nĐối phương đã dứt khoát cự tuyệt yêu cầu của chúng tôi."
+  },
+  {
+    "wordId": "f28d5b89-82ea-4414-b2bf-0007503f16ea",
+    "type": "m1",
+    "stem": "交渉を進めるには、お互いに<u>譲歩</u>する姿勢が必要だ。",
+    "options": [
+      "じょうほう",
+      "じょうほ",
+      "じょうぶ",
+      "ほじょ"
+    ],
+    "answer": 2,
+    "explanation": "Nhượng bộ\nĐể đàm phán tiến triển, cả hai bên cần có thái độ nhượng bộ."
+  },
+  {
+    "wordId": "7df60c97-55fd-4f4a-84ac-d164370e65ca",
+    "type": "m1",
+    "stem": "何度も試行<u>錯誤</u>を重ねて、ようやく新製品が完成した。",
+    "options": [
+      "さくじょ",
+      "さくご",
+      "さっそく",
+      "さくせい"
+    ],
+    "answer": 2,
+    "explanation": "Sai lầm\nTrải qua nhiều lần thử và sai, cuối cùng sản phẩm mới đã hoàn thành."
+  },
+  {
+    "wordId": "b31129d6-ec78-49d0-9185-f8794fd99378",
+    "type": "m1",
+    "stem": "この辞書は十年ぶりに<u>改訂</u>されることになった。",
+    "options": [
+      "かいじょう",
+      "かいちょう",
+      "かいてい",
+      "かいせい"
+    ],
+    "answer": 3,
+    "explanation": "Hiệu đính, sửa đổi (sách, văn bản để tái bản)\nCuốn từ điển này sẽ được hiệu đính sau mười năm."
+  },
+  {
+    "wordId": "9bb129b9-6abe-4521-b078-309b75d237d7",
+    "type": "m1",
+    "stem": "記事の誤りに気づき、すぐに<u>訂正</u>を出した。",
+    "options": [
+      "ていさい",
+      "ていせい",
+      "ていせつ",
+      "しせい"
+    ],
+    "answer": 2,
+    "explanation": "Sửa chữa, đính chính\nPhát hiện lỗi trong bài báo, họ đã lập tức đăng đính chính."
+  },
+  {
+    "wordId": "95602c42-50f0-4d56-96d3-6e6d505e1f93",
+    "type": "m1",
+    "stem": "学んだ理論を現場で<u>実践</u>することが大切だ。",
+    "options": [
+      "じっせき",
+      "じっさい",
+      "じっせん",
+      "じっけん"
+    ],
+    "answer": 3,
+    "explanation": "Thực hành\nĐiều quan trọng là thực hành lý thuyết đã học tại hiện trường."
+  },
+  {
+    "wordId": "19dfd496-92e3-43f9-a18c-1e5c76bf4119",
+    "type": "m1",
+    "stem": "会社は労働組合の提案を<u>拒否</u>した。",
+    "options": [
+      "きょか",
+      "きよ",
+      "きょひ",
+      "きひ"
+    ],
+    "answer": 3,
+    "explanation": "Từ chối\nCông ty đã từ chối đề xuất của công đoàn."
+  },
+  {
+    "wordId": "3481accb-4067-4cf2-8836-19231ac25b0d",
+    "type": "m1",
+    "stem": "原油価格の上昇で、航空会社の<u>燃料</u>費が増えている。",
+    "options": [
+      "ねんりょう",
+      "ねんりん",
+      "ねんりき",
+      "ねんまつ"
+    ],
+    "answer": 1,
+    "explanation": "Nhiên liệu\nDo giá dầu thô tăng, chi phí nhiên liệu của các hãng hàng không đang tăng."
+  }
+]

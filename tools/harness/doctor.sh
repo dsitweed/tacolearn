@@ -40,14 +40,19 @@ case "$DB_NAME" in
   *) fail "DATABASE_URL must name a tacolearn_e2e database: $DB_NAME" ;;
 esac
 
-for app in packages/contracts backend frontend; do
+if [[ -f "$ROOT/pnpm-lock.yaml" && -d "$ROOT/node_modules/.pnpm" ]]; then
+  ok "workspace dependencies"
+else
+  fail "workspace dependencies are missing (run pnpm install)"
+fi
+for app in packages/contracts apps/backend apps/frontend; do
   if [[ -d "$ROOT/$app/node_modules" ]]; then
-    ok "$app dependencies"
+    ok "$app node_modules"
   else
-    fail "$app dependencies are missing (run tools/harness/init.sh)"
+    fail "$app node_modules is missing (run pnpm install at the repo root)"
   fi
 done
-for app in backend frontend; do
+for app in apps/backend apps/frontend; do
   if [[ -f "$ROOT/$app/.env" ]]; then
     ok "$app .env present"
   else
@@ -61,15 +66,15 @@ else
   fail "contracts dist is missing (run tools/harness/init.sh)"
 fi
 
-if [[ -f "$ROOT/backend/src/generated/prisma/client.ts" ]]; then
+if [[ -f "$ROOT/apps/backend/src/generated/prisma/client.ts" ]]; then
   ok "generated Prisma client"
 else
   fail "generated Prisma client is missing (run tools/harness/init.sh)"
 fi
 
-if [[ -x "$ROOT/frontend/node_modules/.bin/playwright" ]]; then
+if [[ -x "$ROOT/apps/frontend/node_modules/.bin/playwright" ]]; then
   ok "frontend Playwright"
-  if (cd "$ROOT/frontend" && node -e 'const { chromium } = require("@playwright/test"); process.exit(require("node:fs").existsSync(chromium.executablePath()) ? 0 : 1)'); then
+  if (cd "$ROOT/apps/frontend" && node -e 'const { chromium } = require("@playwright/test"); process.exit(require("node:fs").existsSync(chromium.executablePath()) ? 0 : 1)'); then
     ok "Playwright chromium browser"
   else
     fail "Playwright chromium browser is missing (run tools/harness/init.sh)"

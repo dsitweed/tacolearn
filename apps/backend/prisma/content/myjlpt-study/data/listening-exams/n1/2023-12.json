@@ -1,0 +1,3561 @@
+{
+  "id": "n1-2023-12",
+  "level": "N1",
+  "năm": "2023-12",
+  "title": "聴解 2023-12",
+  "source": "14. N1 12-2023(script).pdf",
+  "audio": {
+    "r2Key": "n1-2023-12.mp3",
+    "durationSec": 2632,
+    "mondaiStart": {
+      "1": 23,
+      "2": 488,
+      "3": 1270,
+      "4": 1863,
+      "5": 2248
+    }
+  },
+  "mondai": [
+    {
+      "no": 1,
+      "title": "課題理解",
+      "titleVi": "Hiểu nhiệm vụ: nghe xong phải nắm việc cần làm tiếp theo",
+      "items": [
+        {
+          "no": 1,
+          "situation": {
+            "jp": "時計の会社の営業部で上司と男の人が話しています。",
+            "vi": "Tại phòng kinh doanh của một công ty đồng hồ, cấp trên và một người nam đang nói chuyện.",
+            "cuts": [
+              [
+                24,
+                30.84,
+                35.66
+              ]
+            ]
+          },
+          "lines": [
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "田中さん、今山下食品さんから電話があったんだけどね、山下食品の創立記念パーティーで配布する置時計100個、納品日を早めてもらえないかって。",
+              "vi": "Anh Tanaka, vừa nãy bên Yamashita Foods gọi điện, hỏi xem có thể giao sớm 100 chiếc đồng hồ để bàn phát ở tiệc kỷ niệm thành lập của họ được không.",
+              "cuts": [
+                [
+                  69,
+                  42.94,
+                  54.43
+                ]
+              ]
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "納期が来週の火曜日のものですよね？",
+              "vi": "Lô có hạn giao là thứ Ba tuần sau đúng không ạ?",
+              "cuts": [
+                [
+                  17,
+                  54.85,
+                  57.49
+                ]
+              ]
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "うん、契約書に書かれてる納期は先方も承知してるけど、何か事情があるみたいで。",
+              "vi": "Ừ, hạn giao ghi trong hợp đồng thì bên họ cũng biết rồi, nhưng hình như có việc gì đó.",
+              "cuts": [
+                [
+                  38,
+                  57.49,
+                  64.05
+                ]
+              ]
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "そうなんですね。製品は予定通り来週の火曜日にうちの工場から直接先方に納品する手筈になってますが・・・。",
+              "vi": "Ra vậy ạ. Hàng thì theo kế hoạch là thứ Ba tuần sau giao thẳng từ nhà máy bên mình sang chỗ họ…",
+              "cuts": [
+                [
+                  8,
+                  64.07,
+                  65.46
+                ],
+                [
+                  43,
+                  65.69,
+                  72.12
+                ]
+              ]
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "そう。じゃ、工場に納期の前倒しを頼んでみて。工場は2,3日余裕をもって仕上げているはずだから。今週中には届けられると思うんだ。納品の日程を確認した上で、山下食品さんと話したほうがいいから。",
+              "vi": "Vậy à. Thế anh thử đề nghị nhà máy đẩy hạn giao lên sớm xem. Nhà máy chắc chắn làm xong dư ra hai ba ngày mà. Tôi nghĩ trong tuần này là giao được. Xác nhận lịch giao hàng xong rồi hẵng nói chuyện với Yamashita Foods thì hơn.",
+              "cuts": [
+                [
+                  22,
+                  72.12,
+                  76.59
+                ],
+                [
+                  25,
+                  76.83,
+                  80.12
+                ],
+                [
+                  16,
+                  80.76,
+                  83.31
+                ],
+                [
+                  31,
+                  84.09,
+                  88.45
+                ]
+              ]
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "わかりました。",
+              "vi": "Tôi rõ rồi ạ.",
+              "cuts": [
+                [
+                  7,
+                  88.81,
+                  89.75
+                ]
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "jp": "男の人はこの後まず、何をしなければなりませんか。",
+              "vi": "Sau đây người nam trước tiên phải làm gì?",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "けいやくしょを、かくにんする",
+                  "vi": "Kiểm tra hợp đồng"
+                },
+                {
+                  "no": 2,
+                  "jp": "山下食品に納品に行く",
+                  "vi": "Đi giao hàng cho Yamashita Foods"
+                },
+                {
+                  "no": 3,
+                  "jp": "工場に納品日の変更を依頼する",
+                  "vi": "Đề nghị nhà máy đổi ngày giao hàng"
+                },
+                {
+                  "no": 4,
+                  "jp": "山下食品と打ち合わせをする",
+                  "vi": "Họp bàn với Yamashita Foods"
+                }
+              ],
+              "answer": 3,
+              "cuts": [
+                [
+                  24,
+                  36.49,
+                  41.33
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "no": 2,
+          "situation": {
+            "jp": "市役所で、女の職員と男の職員が市の広報誌について話しています。",
+            "vi": "Tại toà thị chính, một nữ nhân viên và một nam nhân viên đang nói chuyện về tạp chí thông tin của thành phố.",
+            "cuts": [
+              [
+                31,
+                114.02,
+                120.49
+              ]
+            ]
+          },
+          "lines": [
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "佐藤さん、来月号の広報誌の表紙の案に目を通しました。",
+              "vi": "Anh Sato, tôi đã xem qua phương án bìa cho số tháng sau của tạp chí thông tin rồi.",
+              "cuts": [
+                [
+                  26,
+                  128.59,
+                  133.29
+                ]
+              ]
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "はい。",
+              "vi": "Vâng.",
+              "cuts": [
+                [
+                  3,
+                  133.65,
+                  134.1
+                ]
+              ]
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "来月号の特集は光市で見られるいろいろな野鳥の紹介ということで一羽の鳥がアップで写っている写真を1枚、大きく載せるんですね。",
+              "vi": "Chuyên đề số tháng sau là giới thiệu các loài chim hoang dã có thể thấy ở thành phố Hikari, nên anh định đăng to một tấm ảnh cận cảnh một con chim đúng không.",
+              "cuts": [
+                [
+                  61,
+                  134.35,
+                  145.01
+                ]
+              ]
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "ええ、光市でもこんなに美しい鳥が見られるという意外性をアピールできると思って。",
+              "vi": "Vâng, tôi nghĩ như vậy sẽ làm nổi bật được cái bất ngờ là ở Hikari cũng ngắm được loài chim đẹp đến thế.",
+              "cuts": [
+                [
+                  39,
+                  146.02,
+                  150.94
+                ]
+              ]
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "私は野鳥の写真を何枚か載せるのかと思ったんですけど、これも迫力があって悪くないですね。",
+              "vi": "Tôi cứ tưởng là sẽ đăng vài tấm ảnh chim, nhưng thế này cũng có sức hút, không tệ đâu.",
+              "cuts": [
+                [
+                  43,
+                  151.33,
+                  158.8
+                ]
+              ]
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "ありがとうございます。あ、この鳥の簡単な説明は表紙の下の方に入れますか？",
+              "vi": "Cảm ơn chị. À, phần chú thích ngắn về con chim này thì đưa xuống phía dưới bìa ạ?",
+              "cuts": [
+                [
+                  11,
+                  158.84,
+                  160.16
+                ],
+                [
+                  25,
+                  160.58,
+                  164.92
+                ]
+              ]
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "うーん、それは特集ページに入れてください。で、表紙の「光市の美しい野鳥」っていう見出しですけど・・・。",
+              "vi": "Ừm, cái đó anh đưa vào trang chuyên đề. Còn cái tít trên bìa 「光市の美しい野鳥」 thì…",
+              "cuts": [
+                [
+                  21,
+                  164.92,
+                  168.34
+                ],
+                [
+                  30,
+                  168.71,
+                  173.29
+                ]
+              ]
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "はい。",
+              "vi": "Vâng.",
+              "cuts": [
+                [
+                  3,
+                  173.29,
+                  174.07
+                ]
+              ]
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "「光市の野鳥を探そう」のような表現の方が目を引くんじゃないでしょうか。今月から目次を表紙の隅に入れたんですね。これはいいと思いますよ。",
+              "vi": "Cách diễn đạt kiểu 「光市の野鳥を探そう」 chẳng phải bắt mắt hơn sao? Từ tháng này anh đưa mục lục vào góc bìa nhỉ. Cái đó thì tôi thấy hay đấy.",
+              "cuts": [
+                [
+                  35,
+                  174.17,
+                  179.48
+                ],
+                [
+                  20,
+                  180.1,
+                  183.29
+                ],
+                [
+                  12,
+                  183.63,
+                  185.05
+                ]
+              ]
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "はい、ではご指摘の点を修正します。",
+              "vi": "Vâng, vậy tôi sẽ sửa những điểm chị đã chỉ ra.",
+              "cuts": [
+                [
+                  17,
+                  185.05,
+                  188.53
+                ]
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "jp": "男の職員は来月号の表紙をどのように修正しますか。",
+              "vi": "Nam nhân viên sẽ sửa bìa số tháng sau như thế nào?",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "のせる写真を増やす",
+                  "vi": "Tăng số ảnh đăng"
+                },
+                {
+                  "no": 2,
+                  "jp": "鳥の説明を加える",
+                  "vi": "Thêm phần chú thích về chim"
+                },
+                {
+                  "no": 3,
+                  "jp": "見出しの表現を変える",
+                  "vi": "Đổi cách diễn đạt của tít"
+                },
+                {
+                  "no": 4,
+                  "jp": "目次を入れる",
+                  "vi": "Đưa mục lục vào"
+                }
+              ],
+              "answer": 3,
+              "cuts": [
+                [
+                  24,
+                  121.38,
+                  126.97
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "no": 3,
+          "situation": {
+            "jp": "ITの会社で男の人と女の人が話しています。",
+            "vi": "Tại một công ty IT, một người nam và một người nữ đang nói chuyện.",
+            "cuts": [
+              [
+                21,
+                213.51,
+                217.91
+              ]
+            ]
+          },
+          "lines": [
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "鈴木さん、今私が担当しているソフト開発のプロジェクトでアルバイトを雇おうと思ってるんだ。誰かいい人知らない？鈴木さん、去年大学院出たばかりだよね？",
+              "vi": "Chị Suzuki, tôi đang tính thuê người làm thêm cho dự án phát triển phần mềm mà tôi phụ trách. Chị có biết ai được không? Chị Suzuki năm ngoái mới ra trường cao học đúng không?",
+              "cuts": [
+                [
+                  44,
+                  225.61,
+                  232.31
+                ],
+                [
+                  10,
+                  232.97,
+                  234.35
+                ],
+                [
+                  19,
+                  234.85,
+                  237.54
+                ]
+              ]
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "えっと、大学時代の同級生でバイトを探している人がいますけど、連絡してみましょうか。",
+              "vi": "À, có một bạn cùng khoá hồi đại học đang tìm việc làm thêm, để em thử liên lạc nhé?",
+              "cuts": [
+                [
+                  41,
+                  238.07,
+                  245.14
+                ]
+              ]
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "その人、専門も鈴木さんと同じ？専門的な知識がある人がいいんだけど、大学院の後輩で目ぼしい人いないかな？",
+              "vi": "Người đó chuyên ngành cũng giống chị à? Tôi muốn người có kiến thức chuyên môn cơ. Trong đám đàn em ở cao học có ai đáng chú ý không?",
+              "cuts": [
+                [
+                  15,
+                  245.43,
+                  248.02
+                ],
+                [
+                  36,
+                  248.87,
+                  254.32
+                ]
+              ]
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "ああ、1人いるので聞いてみます。ただ、できるかどうかは・・・。あの、大学の学生課に求人を出すこともできますが・・・。",
+              "vi": "À, có một bạn nên để em hỏi thử. Nhưng bạn ấy có nhận hay không thì… À, mình cũng có thể đăng tin tuyển ở phòng công tác sinh viên của trường…",
+              "cuts": [
+                [
+                  16,
+                  254.66,
+                  257.15
+                ],
+                [
+                  15,
+                  257.6,
+                  259.51
+                ],
+                [
+                  27,
+                  260.43,
+                  264.68
+                ]
+              ]
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "以前、大学の学生課に求人を出したことあるんだけど、応募が殺到して選考に手間取っちゃったんだよ。それに、知り合いからの紹介の方が心強いしね。もしその人に引き受けてもらえないようだったら、知り合いの大学の先生に私が頼んでみるから。",
+              "vi": "Trước đây tôi từng đăng tin ở phòng công tác sinh viên rồi, hồ sơ đổ về ào ào, xét chọn mất bao nhiêu công. Với lại người quen giới thiệu thì vẫn yên tâm hơn. Nếu bạn kia không nhận thì tôi sẽ thử nhờ một thầy quen ở trường đại học.",
+              "cuts": [
+                [
+                  47,
+                  265.12,
+                  272.49
+                ],
+                [
+                  22,
+                  273.03,
+                  276.53
+                ],
+                [
+                  44,
+                  277.21,
+                  283.42
+                ]
+              ]
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "わかりました。",
+              "vi": "Em rõ rồi ạ.",
+              "cuts": [
+                [
+                  7,
+                  283.73,
+                  284.8
+                ]
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "jp": "女の人はアルバイトの人を探すために何をしますか。",
+              "vi": "Người nữ sẽ làm gì để tìm người làm thêm?",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "大学時代の同級生に声をかける",
+                  "vi": "Hỏi bạn cùng khoá hồi đại học"
+                },
+                {
+                  "no": 2,
+                  "jp": "大学院のこうはいに連絡を取る",
+                  "vi": "Liên lạc với đàn em ở cao học"
+                },
+                {
+                  "no": 3,
+                  "jp": "大学の学生課に求人を出す",
+                  "vi": "Đăng tin tuyển ở phòng công tác sinh viên"
+                },
+                {
+                  "no": 4,
+                  "jp": "大学の先生に紹介を頼む",
+                  "vi": "Nhờ thầy ở trường giới thiệu"
+                }
+              ],
+              "answer": 2,
+              "cuts": [
+                [
+                  24,
+                  219.21,
+                  223.98
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "no": 4,
+          "situation": {
+            "jp": "観光ボランティアガイドの養成講座で講師が話しています。",
+            "vi": "Tại lớp đào tạo hướng dẫn viên du lịch tình nguyện, giảng viên đang nói chuyện.",
+            "cuts": [
+              [
+                27,
+                309.14,
+                313.52
+              ]
+            ]
+          },
+          "lines": [
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "皆さん、今日は山田町を歩いて案内するボランティアガイドの実地研修です。先週の講座では観光スポットの解説の要点を確認し、解説の練習をしました。本日はお渡しした地図を見ながら実際に歩いてみます。歩くルートは地図に記入してあります。途中、信号のない交差点や交通量の多い区域、過去に事故が起きたところを通ります。留意すべき場所をお伝えしますから書き込んでください。地図上では休憩できる場所が2ヵ所ありますが、2時間ほどで終わる見込みですので休憩を挟まずに行きます。",
+              "vi": "Thưa các bạn, hôm nay là buổi thực địa của khoá hướng dẫn viên tình nguyện dẫn khách đi bộ quanh thị trấn Yamada. Buổi học tuần trước chúng ta đã rà lại các ý chính khi thuyết minh về điểm tham quan và tập thuyết minh. Hôm nay chúng ta sẽ vừa xem tấm bản đồ đã phát vừa đi bộ thực tế. Tuyến đi bộ đã được ghi sẵn trên bản đồ. Dọc đường chúng ta sẽ đi qua những ngã tư không có đèn tín hiệu, những khu đông xe cộ và những nơi từng xảy ra tai nạn. Tôi sẽ nói cho các bạn những chỗ cần lưu ý, các bạn hãy ghi vào bản đồ. Trên bản đồ có hai chỗ có thể nghỉ chân, nhưng dự kiến khoảng hai tiếng là xong nên chúng ta sẽ đi luôn, không nghỉ giữa chừng.",
+              "cuts": [
+                [
+                  35,
+                  321.54,
+                  328.25
+                ],
+                [
+                  35,
+                  328.6,
+                  335.71
+                ],
+                [
+                  25,
+                  336.2,
+                  340.98
+                ],
+                [
+                  18,
+                  341.62,
+                  344.56
+                ],
+                [
+                  39,
+                  344.93,
+                  352.5
+                ],
+                [
+                  26,
+                  352.91,
+                  356.89
+                ],
+                [
+                  50,
+                  357.29,
+                  366.05
+                ]
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "jp": "受講生は今日の研修で地図に何を書かなければなりませんか。",
+              "vi": "Trong buổi thực địa hôm nay, học viên phải ghi gì vào bản đồ?",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "観光スポットの解説の要点",
+                  "vi": "Các ý chính khi thuyết minh về điểm tham quan"
+                },
+                {
+                  "no": 2,
+                  "jp": "案内する道順",
+                  "vi": "Lộ trình dẫn khách"
+                },
+                {
+                  "no": 3,
+                  "jp": "交通安全上、気を付ける場所",
+                  "vi": "Những chỗ cần chú ý về an toàn giao thông"
+                },
+                {
+                  "no": 4,
+                  "jp": "きゅうけいできる場所",
+                  "vi": "Những chỗ có thể nghỉ chân"
+                }
+              ],
+              "answer": 3,
+              "cuts": [
+                [
+                  28,
+                  314.39,
+                  319.93
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "no": 5,
+          "situation": {
+            "jp": "電話で地域の生活支援センターの人と男の学生が話しています。",
+            "vi": "Nhân viên trung tâm hỗ trợ đời sống của địa phương và một nam sinh viên đang nói chuyện qua điện thoại.",
+            "cuts": [
+              [
+                29,
+                391.37,
+                397.47
+              ]
+            ]
+          },
+          "lines": [
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "はい、みどり市生活支援センターです。",
+              "vi": "Vâng, Trung tâm hỗ trợ đời sống thành phố Midori xin nghe.",
+              "cuts": [
+                [
+                  18,
+                  409.69,
+                  412.7
+                ]
+              ]
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "私、みどり大学の中山と申します。大学のサークルのイベントでお菓子が大量に余ったのでそちらにお送りして寄付したいんですが・・・。",
+              "vi": "Tôi là Nakayama, sinh viên Đại học Midori. Sự kiện của câu lạc bộ trường tôi còn dư rất nhiều bánh kẹo nên tôi muốn gửi tới quyên góp cho bên chị…",
+              "cuts": [
+                [
+                  16,
+                  412.99,
+                  415.91
+                ],
+                [
+                  47,
+                  416.31,
+                  422.81
+                ]
+              ]
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "ありがとうございます。食品の場合、賞味期限が残り3ヵ月以上の物のみをお受けしております。それから、運搬中に中の物が潰れてしまわないよう、隙間なく詰めてお送りいただけますでしょうか。",
+              "vi": "Cảm ơn bạn. Với thực phẩm thì chúng tôi chỉ nhận những món còn hạn sử dụng từ ba tháng trở lên. Ngoài ra, bạn xếp thật khít không để hở, sao cho đồ bên trong không bị bẹp trong lúc vận chuyển, rồi gửi giúp bên tôi nhé.",
+              "cuts": [
+                [
+                  11,
+                  422.83,
+                  424.32
+                ],
+                [
+                  33,
+                  424.85,
+                  430.87
+                ],
+                [
+                  46,
+                  431.41,
+                  439.3
+                ]
+              ]
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "あ、はい。賞味期限は確認済みですし、元々イベントの時運んだままの状態で、新聞紙を詰めてあるので、それは大丈夫です。あの、寄付するものの一覧表をこちらで作って同封したほうがいいですか？",
+              "vi": "À vâng. Hạn sử dụng thì tôi đã kiểm rồi, với lại vẫn để nguyên như lúc chở đi sự kiện, có chèn giấy báo nên chỗ đó không sao. À, tôi có nên tự lập một bảng danh mục những thứ quyên góp rồi gửi kèm không ạ?",
+              "cuts": [
+                [
+                  5,
+                  439.43,
+                  439.87
+                ],
+                [
+                  52,
+                  439.87,
+                  448.61
+                ],
+                [
+                  34,
+                  449.13,
+                  454.68
+                ]
+              ]
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "当センターのホームページに寄付申込フォームがありますので、物品の項目に食品とだけ入力していただければ結構です。リストはこちらで作成します。",
+              "vi": "Trên trang web của trung tâm có mẫu đăng ký quyên góp, bạn chỉ cần điền “thực phẩm” vào mục hiện vật là được ạ. Danh mục thì bên tôi sẽ lập.",
+              "cuts": [
+                [
+                  55,
+                  455.15,
+                  464.48
+                ],
+                [
+                  14,
+                  464.48,
+                  467.04
+                ]
+              ]
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "あ、そうなんですね。わかりました。",
+              "vi": "À, ra vậy. Tôi rõ rồi ạ.",
+              "cuts": [
+                [
+                  10,
+                  467.08,
+                  468.48
+                ],
+                [
+                  7,
+                  468.89,
+                  469.81
+                ]
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "jp": "男の学生はこれからまず、何をしますか。",
+              "vi": "Sau đây nam sinh viên trước tiên sẽ làm gì?",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "食品の賞味期限を確かめる",
+                  "vi": "Kiểm tra hạn sử dụng của thực phẩm"
+                },
+                {
+                  "no": 2,
+                  "jp": "箱の隙間に新聞紙を詰める",
+                  "vi": "Chèn giấy báo vào khe hở trong thùng"
+                },
+                {
+                  "no": 3,
+                  "jp": "寄付するものの一覧を作成する",
+                  "vi": "Lập danh mục những thứ quyên góp"
+                },
+                {
+                  "no": 4,
+                  "jp": "申し込みフォームに入力する",
+                  "vi": "Điền vào mẫu đăng ký"
+                }
+              ],
+              "answer": 4,
+              "cuts": [
+                [
+                  19,
+                  398.56,
+                  403
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "ポイント理解",
+      "titleVi": "Hiểu trọng điểm: nghe để nắm đúng điểm được hỏi",
+      "items": [
+        {
+          "no": 1,
+          "situation": {
+            "jp": "テレビでレポーターの女の人が味噌を作る会社の社長にインタビューしています。",
+            "vi": "Trên truyền hình, nữ phóng viên đang phỏng vấn giám đốc một công ty làm miso.",
+            "cuts": [
+              [
+                37,
+                525.96,
+                532.48
+              ]
+            ]
+          },
+          "lines": [
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "こちら山川味噌さんでは新しい味噌づくりを始められたと伺いました。",
+              "vi": "Tôi nghe nói bên Yamakawa Miso đây đã bắt đầu một cách làm miso mới.",
+              "cuts": [
+                [
+                  32,
+                  564.23,
+                  569.81
+                ]
+              ]
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "味噌は原料を蒸して潰した後、桶に入れて発酵・熟成させて作るんです。昔から原料は地元でとれた大豆と米を厳選して使っています。",
+              "vi": "Miso thì sau khi hấp và nghiền nguyên liệu, ta cho vào thùng gỗ để lên men và ủ chín. Từ xưa chúng tôi vẫn tuyển chọn kỹ đậu nành và gạo thu hoạch ở địa phương làm nguyên liệu.",
+              "cuts": [
+                [
+                  33,
+                  570.47,
+                  577.07
+                ],
+                [
+                  28,
+                  577.7,
+                  582.86
+                ]
+              ]
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "そうなんですか。",
+              "vi": "Vậy ạ.",
+              "cuts": [
+                [
+                  8,
+                  582.91,
+                  584.02
+                ]
+              ]
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "熟成には10年かける会社もあるんですけど、うちも発酵・熟成の過程で他社との差別化を図ろうと考えまして。",
+              "vi": "Có công ty ủ chín tới mười năm, còn chúng tôi thì nghĩ sẽ tạo khác biệt với các hãng khác ngay ở khâu lên men và ủ chín.",
+              "cuts": [
+                [
+                  51,
+                  584.54,
+                  593.14
+                ]
+              ]
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "ええ。",
+              "vi": "Vâng.",
+              "cuts": [
+                [
+                  3,
+                  593.54,
+                  594.04
+                ]
+              ]
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "チーズと同じカビを使って熟成させる方法を知って、試したんですが、上手くいかなくて・・・。あれこれ模索していた時、地元の大学から桶にスピーカーを入れて24時間音楽を聴かせる方法を提案され、取り組んでみたんです。",
+              "vi": "Tôi biết được cách ủ chín bằng loại mốc giống làm phô mai nên đã thử, nhưng không suôn sẻ… Đang mò mẫm đủ kiểu thì trường đại học ở địa phương gợi ý cách đặt loa vào trong thùng cho nghe nhạc suốt 24 tiếng, thế là chúng tôi bắt tay làm thử.",
+              "cuts": [
+                [
+                  44,
+                  594.56,
+                  600.4
+                ],
+                [
+                  60,
+                  600.98,
+                  610.98
+                ]
+              ]
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "面白そうですね。",
+              "vi": "Nghe thú vị nhỉ.",
+              "cuts": [
+                [
+                  8,
+                  611.1,
+                  612.87
+                ]
+              ]
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "発酵・熟成が2倍の速度で進むんですよ。本来のものより甘みが出て好評です。",
+              "vi": "Quá trình lên men và ủ chín diễn ra nhanh gấp đôi đấy. Vị ngọt cũng bật lên hơn loại thường nên được khen lắm.",
+              "cuts": [
+                [
+                  19,
+                  613.1,
+                  616.59
+                ],
+                [
+                  17,
+                  617.19,
+                  620.08
+                ]
+              ]
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "そうなんですね。",
+              "vi": "Ra là vậy.",
+              "cuts": [
+                [
+                  8,
+                  620.22,
+                  621.74
+                ]
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "jp": "社長はこの会社で新しく始めた味噌の作り方の特徴は何だと言っていますか。",
+              "vi": "Giám đốc nói đặc trưng của cách làm miso mà công ty này mới bắt đầu là gì?",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "地元で取れる大豆と米を使う点",
+                  "vi": "Ở chỗ dùng đậu nành và gạo thu hoạch tại địa phương"
+                },
+                {
+                  "no": 2,
+                  "jp": "10年かけてじっくり作る点",
+                  "vi": "Ở chỗ làm kỹ trong mười năm"
+                },
+                {
+                  "no": 3,
+                  "jp": "チーズと同じかびを使ってじゅくせいさせる点",
+                  "vi": "Ở chỗ ủ chín bằng loại mốc giống làm phô mai"
+                },
+                {
+                  "no": 4,
+                  "jp": "はっこうさせるときに音楽を流す点",
+                  "vi": "Ở chỗ mở nhạc trong lúc lên men"
+                }
+              ],
+              "answer": 4,
+              "cuts": [
+                [
+                  35,
+                  627.38,
+                  634.36
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "no": 2,
+          "situation": {
+            "jp": "市民講座で男の人があるボランティア活動について話しています。",
+            "vi": "Tại lớp học cộng đồng, một người nam đang nói về một hoạt động tình nguyện.",
+            "cuts": [
+              [
+                30,
+                648.44,
+                654.28
+              ]
+            ]
+          },
+          "lines": [
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "今日は私が参加している「おもちゃドクター」というボランティア活動について紹介します。これは壊れたおもちゃを無料で修理するボランティアです。退職後の趣味としてやっている人が多く、現役の時の職業は様々ですが、技術職だった人が大半を占めます。修理したおもちゃを手渡す時、子供のうれしそうな顔が見られるのはいいものだと皆さんおっしゃいます。何に魅力を感じるかは人それぞれですが、私の場合、見たこともないようなおもちゃが持ち込まれるとわくわくします。そのおもちゃの仕組みを想像し、直し方をあれこれ考える過程に何といっても惹かれるんですよね。世の中の役に立てる活動ですから興味のある方はぜひご参加ください。",
+              "vi": "Hôm nay tôi xin giới thiệu về hoạt động tình nguyện mang tên “Bác sĩ đồ chơi” mà tôi đang tham gia. Đây là hoạt động sửa miễn phí những món đồ chơi bị hỏng. Nhiều người làm việc này như một thú vui sau khi nghỉ hưu, nghề nghiệp thời còn đi làm thì đủ cả, nhưng phần lớn là dân kỹ thuật. Mọi người đều bảo rằng được nhìn gương mặt hớn hở của bọn trẻ lúc trao lại món đồ chơi đã sửa xong là điều thật dễ chịu. Mỗi người thấy cuốn hút ở một chỗ khác nhau, còn tôi thì cứ có ai mang đến món đồ chơi chưa từng thấy bao giờ là tôi lại háo hức. Nói gì thì nói, tôi bị hút vào cái quá trình hình dung xem món đồ chơi đó hoạt động ra sao rồi nghĩ đủ cách để sửa nó. Đây là hoạt động có ích cho xã hội nên ai quan tâm xin hãy tham gia.",
+              "cuts": [
+                [
+                  42,
+                  685.7,
+                  691.47
+                ],
+                [
+                  27,
+                  692.26,
+                  696.08
+                ],
+                [
+                  49,
+                  697,
+                  705.21
+                ],
+                [
+                  48,
+                  705.93,
+                  712.76
+                ],
+                [
+                  54,
+                  713.43,
+                  721.8
+                ],
+                [
+                  45,
+                  722.68,
+                  729.68
+                ],
+                [
+                  32,
+                  730.58,
+                  735.76
+                ]
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "jp": "男の人はこの活動のどんなところに最も魅力を感じると言っていますか。",
+              "vi": "Người nam nói mình thấy cuốn hút nhất ở điểm nào của hoạt động này?",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "いろいろな職業の人に出会えること",
+                  "vi": "Được gặp gỡ người làm đủ ngành nghề"
+                },
+                {
+                  "no": 2,
+                  "jp": "子供と交流ができること",
+                  "vi": "Được giao lưu với trẻ em"
+                },
+                {
+                  "no": 3,
+                  "jp": "めずらしいおもちゃの修理の方法を考えること",
+                  "vi": "Được nghĩ cách sửa những món đồ chơi hiếm gặp"
+                },
+                {
+                  "no": 4,
+                  "jp": "人の役に立てること",
+                  "vi": "Giúp ích được cho người khác"
+                }
+              ],
+              "answer": 3,
+              "cuts": [
+                [
+                  33,
+                  741.41,
+                  748.02
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "no": 3,
+          "situation": {
+            "jp": "スーパーで女の店長と男の店員が話しています。",
+            "vi": "Tại siêu thị, nữ cửa hàng trưởng và nam nhân viên đang nói chuyện.",
+            "cuts": [
+              [
+                22,
+                762.02,
+                766.64
+              ]
+            ]
+          },
+          "lines": [
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "森さん、来週の本社会議に新しいサービスの案を持っていくので、意見、聞かせてください。今好評の電話で注文を受けて配達するサービスも森さんの案でしたからね。",
+              "vi": "Anh Mori, tuần sau tôi sẽ mang phương án dịch vụ mới lên cuộc họp ở trụ sở, nên anh cho tôi nghe ý kiến với. Dịch vụ nhận đặt hàng qua điện thoại rồi giao tận nhà đang được khen bây giờ cũng là ý của anh mà.",
+              "cuts": [
+                [
+                  42,
+                  796.67,
+                  803.94
+                ],
+                [
+                  34,
+                  804.28,
+                  810.28
+                ]
+              ]
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "はい。",
+              "vi": "Vâng.",
+              "cuts": [
+                [
+                  3,
+                  810.75,
+                  811.3
+                ]
+              ]
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "今回は2つの案を考えました。1つはスローレジの設置、もう1つはオンラインであらかじめ商品を購入してもらい、店頭で渡すサービスなんですが、どうでしょうか？",
+              "vi": "Lần này tôi nghĩ ra hai phương án. Một là lắp quầy thanh toán chậm, hai là dịch vụ để khách mua hàng trước trên mạng rồi tới cửa hàng nhận. Anh thấy sao?",
+              "cuts": [
+                [
+                  14,
+                  811.4,
+                  814.28
+                ],
+                [
+                  62,
+                  814.5,
+                  825.12
+                ]
+              ]
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "あの、スローレジというのは？",
+              "vi": "À, quầy thanh toán chậm là sao ạ?",
+              "cuts": [
+                [
+                  14,
+                  825.23,
+                  827.92
+                ]
+              ]
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "急かされずに自分のペースで会計を済ませたい人専用のレジです。支払いの時に後ろの人が気になって焦ってしまうというお客様の声があったので。",
+              "vi": "Là quầy dành riêng cho những người muốn thanh toán theo nhịp của mình mà không bị hối. Vì có khách phản ánh là lúc trả tiền cứ để ý người phía sau nên đâm cuống.",
+              "cuts": [
+                [
+                  30,
+                  828.04,
+                  833.43
+                ],
+                [
+                  37,
+                  833.77,
+                  839.35
+                ]
+              ]
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "それは喜ばれそうですね。荷物が多かったりすると時間がかかることがありますからね。それから、商品の店頭受け取りですが、商品を準備する人員の増員とか、大丈夫でしょうか？",
+              "vi": "Cái đó chắc khách thích đấy. Đồ nhiều thì cũng có lúc mất thời gian mà. Còn khoản nhận hàng tại cửa hàng, thì việc tăng người để chuẩn bị hàng có ổn không ạ?",
+              "cuts": [
+                [
+                  12,
+                  839.41,
+                  841.55
+                ],
+                [
+                  28,
+                  841.79,
+                  846.08
+                ],
+                [
+                  42,
+                  846.49,
+                  854.11
+                ]
+              ]
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "そうなんですよね。予算の問題もありますし、今回は見送ることにしたいと思います。",
+              "vi": "Đúng là vậy. Còn vướng cả chuyện ngân sách nữa, nên lần này tôi định gác lại.",
+              "cuts": [
+                [
+                  9,
+                  854.45,
+                  856.2
+                ],
+                [
+                  30,
+                  856.54,
+                  861.78
+                ]
+              ]
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "店長、あの、以前お話ししたセルフレジの追加は難しいでしょうか？",
+              "vi": "Chị ơi, à, còn chuyện lắp thêm quầy tự thanh toán mà tôi có nói lần trước thì khó ạ?",
+              "cuts": [
+                [
+                  31,
+                  862.55,
+                  869.25
+                ]
+              ]
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "あぁ、そちらは各店舗からの要望が多いですから、別途、検討することになっています。",
+              "vi": "À, cái đó thì các cửa hàng đề xuất nhiều nên đã được đưa vào diện xem xét riêng rồi.",
+              "cuts": [
+                [
+                  40,
+                  869.27,
+                  875.94
+                ]
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "jp": "店長は来週の会議でどんな提案をすることにしましたか。",
+              "vi": "Cửa hàng trưởng quyết định sẽ đề xuất gì trong cuộc họp tuần sau?",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "宅配サービスの導入",
+                  "vi": "Áp dụng dịch vụ giao hàng tận nhà"
+                },
+                {
+                  "no": 2,
+                  "jp": "ゆっくり会計できるレジの設置",
+                  "vi": "Lắp quầy thanh toán cho phép trả tiền thong thả"
+                },
+                {
+                  "no": 3,
+                  "jp": "注文を受けた商品を店頭で渡すサービスの導入",
+                  "vi": "Áp dụng dịch vụ trao hàng đã đặt ngay tại cửa hàng"
+                },
+                {
+                  "no": 4,
+                  "jp": "セルフレジの台数を増やすこと",
+                  "vi": "Tăng số quầy tự thanh toán"
+                }
+              ],
+              "answer": 2,
+              "cuts": [
+                [
+                  26,
+                  881.56,
+                  886.98
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "no": 4,
+          "situation": {
+            "jp": "テレビでアナウンサーの男の人と絵画コンクールの審査員が話しています。",
+            "vi": "Trên truyền hình, nam phát thanh viên và một giám khảo cuộc thi hội hoạ đang nói chuyện.",
+            "cuts": [
+              [
+                34,
+                900.96,
+                907.05
+              ]
+            ]
+          },
+          "lines": [
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "今日は全国児童絵画コンクールの受賞作品について、審査委員長の中山さんに伺います。中山さん、今年は「水がある風景」がテーマで約6千点の応募があったとのことですが、応募作品にはどんなものが多かったんでしょうか？",
+              "vi": "Hôm nay chúng tôi hỏi chuyện bà Nakayama, chủ tịch hội đồng giám khảo, về các tác phẩm đoạt giải cuộc thi hội hoạ thiếu nhi toàn quốc. Thưa bà Nakayama, năm nay chủ đề là “Phong cảnh có nước” và có khoảng sáu nghìn bài dự thi, vậy các tác phẩm gửi về nhiều nhất là loại nào ạ?",
+              "cuts": [
+                [
+                  40,
+                  938.83,
+                  946.28
+                ],
+                [
+                  63,
+                  946.78,
+                  957.4
+                ]
+              ]
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "海水浴やキャンプなどの様子を描いた作品が多かったですね。入賞作品も約半分がこの題材です。",
+              "vi": "Nhiều nhất là những bức vẽ cảnh đi tắm biển hay cắm trại. Trong số tác phẩm đoạt giải thì cũng khoảng một nửa là đề tài này.",
+              "cuts": [
+                [
+                  28,
+                  957.8,
+                  962.4
+                ],
+                [
+                  16,
+                  962.74,
+                  966.18
+                ]
+              ]
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "そうなんですか。",
+              "vi": "Vậy ạ.",
+              "cuts": [
+                [
+                  8,
+                  966.18,
+                  966.99
+                ]
+              ]
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "どの作品も人物の表情がいきいきとしていました。砂浜の貝などを緻密、かつ丁寧に描いたものも目を引きました。人物ではなくヨットや船などの風景画もありました。最優秀作品も船を描いたものなんですよ。",
+              "vi": "Bức nào cũng vẽ nét mặt con người rất sống động. Những bức tả vỏ sò trên bãi cát thật tỉ mỉ, kỹ lưỡng cũng bắt mắt. Cũng có những bức phong cảnh vẽ thuyền buồm hay tàu bè thay vì con người. Tác phẩm xuất sắc nhất cũng là một bức vẽ tàu đấy.",
+              "cuts": [
+                [
+                  23,
+                  966.99,
+                  972.17
+                ],
+                [
+                  29,
+                  972.48,
+                  978.4
+                ],
+                [
+                  24,
+                  978.93,
+                  983.22
+                ],
+                [
+                  19,
+                  983.72,
+                  987.05
+                ]
+              ]
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "そうですか。",
+              "vi": "Vậy ạ.",
+              "cuts": [
+                [
+                  6,
+                  987.05,
+                  987.83
+                ]
+              ]
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "港に泊まる2隻の船、そして後方に広がる水平線と鳥の配置、その描き方には奥行きや広がりがあります。その点が高く認められました。特別賞は水辺の木にとまっている鳥を描いた作品です。鳥の羽の鮮やかな色彩の表現と緻密な描写が評価されました。",
+              "vi": "Hai con tàu đậu trong cảng, rồi cách bố trí đường chân trời trải rộng phía sau cùng đàn chim: lối vẽ ấy tạo được chiều sâu và độ mở. Chính điểm đó được đánh giá cao. Còn giải đặc biệt là bức vẽ con chim đậu trên cây bên mép nước. Cách thể hiện màu sắc rực rỡ của bộ lông chim và nét tả tỉ mỉ đã được ghi nhận.",
+              "cuts": [
+                [
+                  48,
+                  987.83,
+                  999.13
+                ],
+                [
+                  14,
+                  999.55,
+                  1001.88
+                ],
+                [
+                  25,
+                  1002.44,
+                  1007.42
+                ],
+                [
+                  28,
+                  1007.87,
+                  1013.94
+                ]
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "jp": "審査員は最優秀作品が特に評価された点は何だと言っていますか。",
+              "vi": "Giám khảo nói điểm được đánh giá cao nhất ở tác phẩm xuất sắc nhất là gì?",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "人物の表情が生き生きとえがかれている点",
+                  "vi": "Ở chỗ nét mặt nhân vật được vẽ sống động"
+                },
+                {
+                  "no": 2,
+                  "jp": "細部でていねいに書かれている点",
+                  "vi": "Ở chỗ được vẽ tỉ mỉ tới từng chi tiết"
+                },
+                {
+                  "no": 3,
+                  "jp": "風景におくゆきや広がりが感じられる点",
+                  "vi": "Ở chỗ phong cảnh cho cảm giác có chiều sâu và độ mở"
+                },
+                {
+                  "no": 4,
+                  "jp": "鮮やかな色使いで表現されている点",
+                  "vi": "Ở chỗ được thể hiện bằng màu sắc rực rỡ"
+                }
+              ],
+              "answer": 3,
+              "cuts": [
+                [
+                  30,
+                  1019.56,
+                  1026.45
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "no": 5,
+          "situation": {
+            "jp": "喫茶店で女の人と店長が話しています。",
+            "vi": "Tại quán cà phê, một người nữ và cửa hàng trưởng đang nói chuyện.",
+            "cuts": [
+              [
+                18,
+                1040.36,
+                1044.39
+              ]
+            ]
+          },
+          "lines": [
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "店長、今日のコーヒーもおいしいですね。あの、コーヒーって抽出した後のカスがたくさん出るでしょう？使用済みのコーヒーの粉ってどうしてますか？",
+              "vi": "Anh chủ ơi, cà phê hôm nay cũng ngon quá. À mà, cà phê pha xong thì ra nhiều bã lắm đúng không? Bã cà phê đã dùng rồi thì anh xử lý sao ạ?",
+              "cuts": [
+                [
+                  19,
+                  1078.3,
+                  1081.25
+                ],
+                [
+                  29,
+                  1082.04,
+                  1087.36
+                ],
+                [
+                  21,
+                  1087.49,
+                  1090.75
+                ]
+              ]
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "うちはカスを乾燥させて、農家さんに提供しています。畑の肥料にしてもらってるんですよ。乾燥したカスには土壌を改良する成分が含まれていて野菜が元気に育つそうなんです。",
+              "vi": "Quán tôi phơi khô bã rồi đưa cho các nhà nông. Họ dùng làm phân bón cho ruộng. Nghe nói bã đã phơi khô có thành phần cải tạo đất nên rau lớn khoẻ lắm.",
+              "cuts": [
+                [
+                  25,
+                  1091.09,
+                  1094.93
+                ],
+                [
+                  17,
+                  1095.22,
+                  1097.38
+                ],
+                [
+                  39,
+                  1097.74,
+                  1103.99
+                ]
+              ]
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "へぇー、そういえば市役所の花壇では雑草が生えないように使用済みの粉を撒いてるって聞いたな。",
+              "vi": "Ồ, mà nhắc mới nhớ, tôi nghe nói ở bồn hoa toà thị chính người ta rắc bã đã dùng để cỏ dại khỏi mọc đấy.",
+              "cuts": [
+                [
+                  45,
+                  1104.2,
+                  1112.57
+                ]
+              ]
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "そうみたいですね。この地域の酪農家さんでは、牛のエサに入れて牛の体内のメタンガスを減らして、二酸化炭素を削減する取り組みも行われてるみたいですよ。それにコーヒーの粉は牛小屋の臭い消しにも効果があるんだとか。",
+              "vi": "Hình như đúng vậy. Ở vùng này các hộ nuôi bò sữa còn trộn vào thức ăn cho bò để giảm khí mê tan trong bụng bò, cắt giảm khí CO2 nữa đấy. Với lại nghe nói bã cà phê còn khử mùi chuồng bò hiệu quả.",
+              "cuts": [
+                [
+                  9,
+                  1112.62,
+                  1113.73
+                ],
+                [
+                  64,
+                  1114.56,
+                  1124.26
+                ],
+                [
+                  30,
+                  1124.72,
+                  1129.79
+                ]
+              ]
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "そうなんだ。いろいろ有効活用されてるんですね。",
+              "vi": "Vậy à. Hoá ra được tận dụng đủ kiểu nhỉ.",
+              "cuts": [
+                [
+                  6,
+                  1129.84,
+                  1130.82
+                ],
+                [
+                  17,
+                  1131.41,
+                  1134.14
+                ]
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "jp": "店長は自分の店で使用したコーヒーの粉が何に使われていると言っていますか。",
+              "vi": "Cửa hàng trưởng nói bã cà phê đã dùng ở quán mình được dùng vào việc gì?",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "畑のひりょうにすること",
+                  "vi": "Dùng làm phân bón cho ruộng"
+                },
+                {
+                  "no": 2,
+                  "jp": "かだんに生える雑草を防ぐこと",
+                  "vi": "Ngăn cỏ dại mọc ở bồn hoa"
+                },
+                {
+                  "no": 3,
+                  "jp": "牛のえさを作ること",
+                  "vi": "Làm thức ăn cho bò"
+                },
+                {
+                  "no": 4,
+                  "jp": "牛の小屋のにおいを消すこと",
+                  "vi": "Khử mùi chuồng bò"
+                }
+              ],
+              "answer": 1,
+              "cuts": [
+                [
+                  36,
+                  1141.76,
+                  1148.91
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "no": 6,
+          "situation": {
+            "jp": "講演会で評論家が日本の映画制作について話しています。",
+            "vi": "Tại buổi diễn thuyết, một nhà phê bình đang nói về việc làm phim ở Nhật.",
+            "cuts": [
+              [
+                26,
+                1162.88,
+                1168.63
+              ]
+            ]
+          },
+          "lines": [
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "最近は漫画が原作の映画が多く制作されています。漫画を原作にすれば原案がある分、製作費が抑えられるんじゃないかとか、短期間で制作できるんじゃないかという人がいます。しかし、著作権料などが嵩みますし、実際にはそんなに簡単じゃないんです。漫画原作の映画の最たる強みは原作のファンが確実に映画館に足を運ぶことが見込めることでしょう。時間をかけて一から話を書き、オリジナル作品を作っても当たるかどうかわかりませんが、漫画にはある程度の数のファンがいますから、リスクが抑えられるんです。他にも原作漫画を知らない人が映画を見たことで原作のファンになることが期待できるのも利点でしょうね。",
+              "vi": "Gần đây có rất nhiều phim được làm từ nguyên tác truyện tranh. Có người cho rằng lấy truyện tranh làm nguyên tác thì đã có sẵn ý tưởng nên chắc chi phí sản xuất giảm, hoặc làm được trong thời gian ngắn. Nhưng tiền bản quyền và các khoản khác lại đội lên, trên thực tế không đơn giản như vậy đâu. Thế mạnh lớn nhất của phim chuyển thể từ truyện tranh có lẽ là chắc chắn trông đợi được lượng fan của nguyên tác kéo tới rạp. Bỏ công viết câu chuyện từ con số không, làm ra tác phẩm gốc thì chưa biết có ăn khách hay không, còn truyện tranh thì đã có sẵn một lượng fan nhất định nên rủi ro được giảm bớt. Ngoài ra, việc có thể trông đợi những người chưa biết truyện tranh gốc xem phim rồi thành fan của nguyên tác cũng là một cái lợi.",
+              "cuts": [
+                [
+                  23,
+                  1200.41,
+                  1204.63
+                ],
+                [
+                  58,
+                  1205.51,
+                  1214.35
+                ],
+                [
+                  35,
+                  1215.03,
+                  1220.51
+                ],
+                [
+                  46,
+                  1220.87,
+                  1228.49
+                ],
+                [
+                  75,
+                  1229.45,
+                  1240.74
+                ],
+                [
+                  49,
+                  1240.74,
+                  1249.46
+                ]
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "jp": "評論家は漫画を原作にした映画を制作する一番の利点は何だと言っていますか。",
+              "vi": "Nhà phê bình nói cái lợi lớn nhất khi làm phim từ nguyên tác truyện tranh là gì?",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "製作費がおさえられること",
+                  "vi": "Giảm được chi phí sản xuất"
+                },
+                {
+                  "no": 2,
+                  "jp": "作品を作る時間が節約できること",
+                  "vi": "Tiết kiệm được thời gian làm tác phẩm"
+                },
+                {
+                  "no": 3,
+                  "jp": "一定の観客数が期待できること",
+                  "vi": "Trông đợi được một lượng khán giả nhất định"
+                },
+                {
+                  "no": 4,
+                  "jp": "原作まんがのファンが新たにかくとくできること",
+                  "vi": "Có thêm được fan mới cho truyện tranh gốc"
+                }
+              ],
+              "answer": 3,
+              "cuts": [
+                [
+                  36,
+                  1255.11,
+                  1262.42
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "概要理解",
+      "titleVi": "Hiểu khái quát: nắm chủ đề và ý đồ của cả bài nói",
+      "items": [
+        {
+          "no": 1,
+          "situation": {
+            "jp": "ラジオで男の人が話しています。",
+            "vi": "Trên radio, một người nam đang nói chuyện.",
+            "cuts": [
+              [
+                15,
+                1351.66,
+                1354.83
+              ]
+            ]
+          },
+          "lines": [
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "レストランではよくBGMがかかっていますよね。BGMは店の雰囲気を演出するという役割を果たしているだけじゃないんです。ある実験では異なるジャンルのBGMが流れる部屋で客に様々な料理を食べてもらったところ、スパイスの効いた料理はジャズよりロックの方が辛く感じる。テンポが速い音楽の中で食べると酸味を強く感じるなど、BGMによって料理の味の感じ方が変わるという結果が出ました。また、和食の場合、ジャズを流すとおいしく感じられるという報告もあるそうです。レストランに行った時、どんな曲がかかっているのか気にかけてみるのも面白いかもしれませんね。",
+              "vi": "Ở nhà hàng thì thường có nhạc nền phải không ạ. Nhạc nền không chỉ làm mỗi cái việc tạo bầu không khí cho quán đâu. Trong một thí nghiệm, người ta cho khách ăn nhiều món khác nhau trong những căn phòng phát nhạc nền thuộc các thể loại khác nhau, thì món nhiều gia vị khi nghe rock lại thấy cay hơn so với khi nghe jazz. Ăn trong tiếng nhạc tiết tấu nhanh thì thấy vị chua đậm hơn. Kết quả cho thấy cảm nhận về vị của món ăn thay đổi theo nhạc nền. Ngoài ra nghe nói cũng có báo cáo rằng với món Nhật thì bật nhạc jazz sẽ thấy ngon hơn. Lần tới đi nhà hàng, thử để ý xem đang bật bản nhạc nào có khi cũng thú vị đấy.",
+              "cuts": [
+                [
+                  23,
+                  1356.55,
+                  1359.91
+                ],
+                [
+                  36,
+                  1360.55,
+                  1366.12
+                ],
+                [
+                  71,
+                  1366.8,
+                  1378.9
+                ],
+                [
+                  56,
+                  1379.74,
+                  1389.37
+                ],
+                [
+                  38,
+                  1390.19,
+                  1396.07
+                ],
+                [
+                  45,
+                  1396.86,
+                  1403.3
+                ]
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "jp": "男の人は何について話していますか。",
+              "vi": "Người nam đang nói về điều gì?",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "音楽が味覚に与える影響",
+                  "vi": "Ảnh hưởng của âm nhạc lên vị giác",
+                  "cuts": [
+                    [
+                      11,
+                      1415.59,
+                      1418.6
+                    ]
+                  ]
+                },
+                {
+                  "no": 2,
+                  "jp": "料理をおいしく感じる音楽の音量",
+                  "vi": "Âm lượng nhạc khiến món ăn thấy ngon",
+                  "cuts": [
+                    [
+                      15,
+                      1422.51,
+                      1425.79
+                    ]
+                  ]
+                },
+                {
+                  "no": 3,
+                  "jp": "どんな料理にも合う音楽",
+                  "vi": "Loại nhạc hợp với mọi món ăn",
+                  "cuts": [
+                    [
+                      11,
+                      1429.81,
+                      1432.15
+                    ]
+                  ]
+                },
+                {
+                  "no": 4,
+                  "jp": "レストランで客に好まれる音楽",
+                  "vi": "Loại nhạc được khách ưa thích ở nhà hàng",
+                  "cuts": [
+                    [
+                      14,
+                      1436.15,
+                      1439.04
+                    ]
+                  ]
+                }
+              ],
+              "answer": 1,
+              "cuts": [
+                [
+                  17,
+                  1408.93,
+                  1412.62
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "no": 2,
+          "situation": {
+            "jp": "テレビでアナウンサーの女の人と専門家がアリについて話しています。",
+            "vi": "Trên truyền hình, nữ phát thanh viên và một chuyên gia đang nói chuyện về loài kiến.",
+            "cuts": [
+              [
+                32,
+                1448.9,
+                1455.01
+              ]
+            ]
+          },
+          "lines": [
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "今日は私たちの身近にいる昆虫、アリについてお話を伺います。",
+              "vi": "Hôm nay chúng ta cùng nghe về loài côn trùng rất gần gũi với chúng ta: con kiến.",
+              "cuts": [
+                [
+                  29,
+                  1456.7,
+                  1462.26
+                ]
+              ]
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "えー、アリの巣の中には大量のアリが住んでいます。アリというと朝から晩までせっせと働く、働きアリをイメージされる方が多いと思いますが、実はアリがみんな働き者というわけではないんです。",
+              "vi": "À, trong tổ kiến có rất nhiều kiến sinh sống. Nhắc đến kiến thì chắc nhiều người hình dung ra những con kiến thợ cần mẫn làm việc từ sáng đến tối, nhưng thật ra không phải con kiến nào cũng chăm chỉ đâu.",
+              "cuts": [
+                [
+                  24,
+                  1462.78,
+                  1467.24
+                ],
+                [
+                  66,
+                  1467.89,
+                  1479.34
+                ]
+              ]
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "とおっしゃいますと？",
+              "vi": "Ý ông là sao ạ?",
+              "cuts": [
+                [
+                  10,
+                  1479.54,
+                  1481.1
+                ]
+              ]
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "本来は巣の中で集団で子供を育て、エサを運んだり、敵の侵入に備えたりしているんですが、それは多くの働きアリのことで、中には働かずにエサだけ食べているアリもいるんです。",
+              "vi": "Vốn dĩ trong tổ chúng sống thành đàn, cùng nuôi con, tha mồi, đề phòng kẻ thù xâm nhập, nhưng đó là nói về số đông kiến thợ, còn trong đó cũng có những con chẳng làm gì mà chỉ ăn.",
+              "cuts": [
+                [
+                  82,
+                  1481.58,
+                  1496.66
+                ]
+              ]
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "はぁ、そんなアリもいるんですか。",
+              "vi": "Ồ, cũng có loại kiến như thế cơ ạ.",
+              "cuts": [
+                [
+                  16,
+                  1496.97,
+                  1500.06
+                ]
+              ]
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "ええ、ところがですね、アリの巣から働きアリを除去すると、怠けていたアリが働きアリになって働き出すんです。彼らがいるおかげで働いているアリが大量に死ぬようなことが起こっても、アリの巣の機能が停止せずにいられるんです。",
+              "vi": "Vâng, nhưng mà thế này, nếu ta lấy bớt kiến thợ ra khỏi tổ thì những con vốn lười biếng sẽ thành kiến thợ và bắt đầu làm việc. Nhờ có chúng mà dù xảy ra chuyện kiến đang làm việc chết hàng loạt, tổ kiến vẫn không bị ngưng hoạt động.",
+              "cuts": [
+                [
+                  52,
+                  1501.24,
+                  1509.76
+                ],
+                [
+                  55,
+                  1510.69,
+                  1519.08
+                ]
+              ]
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "なるほど。",
+              "vi": "Ra là vậy.",
+              "cuts": [
+                [
+                  5,
+                  1519.38,
+                  1520.7
+                ]
+              ]
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "働かないアリがいるのにも意味があるんですね。",
+              "vi": "Việc có những con kiến không làm việc cũng có ý nghĩa của nó đấy.",
+              "cuts": [
+                [
+                  22,
+                  1521.01,
+                  1524.07
+                ]
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "jp": "専門家は何について話していますか。",
+              "vi": "Chuyên gia đang nói về điều gì?",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "アリが働かなくなるタイミング",
+                  "vi": "Thời điểm kiến ngừng làm việc",
+                  "cuts": [
+                    [
+                      14,
+                      1536.1,
+                      1538.74
+                    ]
+                  ]
+                },
+                {
+                  "no": 2,
+                  "jp": "働くアリの割合が増える理由",
+                  "vi": "Lý do tỉ lệ kiến làm việc tăng lên",
+                  "cuts": [
+                    [
+                      13,
+                      1542.66,
+                      1545.64
+                    ]
+                  ]
+                },
+                {
+                  "no": 3,
+                  "jp": "アリが巣の機能を維持する仕組み",
+                  "vi": "Cơ chế giúp kiến duy trì hoạt động của tổ",
+                  "cuts": [
+                    [
+                      15,
+                      1549.67,
+                      1552.63
+                    ]
+                  ]
+                },
+                {
+                  "no": 4,
+                  "jp": "働くアリと働かないアリの強さの違い",
+                  "vi": "Khác biệt về sức mạnh giữa kiến làm việc và kiến không làm việc",
+                  "cuts": [
+                    [
+                      17,
+                      1556.65,
+                      1560.5
+                    ]
+                  ]
+                }
+              ],
+              "answer": 3,
+              "cuts": [
+                [
+                  17,
+                  1529.7,
+                  1533.14
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "no": 3,
+          "situation": {
+            "jp": "テレビでレポーターが話しています。",
+            "vi": "Trên truyền hình, một phóng viên đang nói chuyện.",
+            "cuts": [
+              [
+                17,
+                1570.4,
+                1573.47
+              ]
+            ]
+          },
+          "lines": [
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "私は今、文房具の展示会会場に来ています。会場の特設コーナーに並んでいる色とりどりの紙、触った感じ、ザラっとしていて独特の風合いがあるんです。この紙、原料は何だと思いますか？野菜をすり潰してその繊維で作られたものなんです。野菜は規格外などの理由で約20%が廃棄処分となるそうです。そこで桜市で食品廃棄の削減に取り組むNGOと製紙会社、地元の農家さんがこれを何とか使えないかということで共同で商品化されたそうです。当初はいろいろとうまくいかないこともあったそうですが、試行錯誤を重ね、今回の商品化に至ったということです。",
+              "vi": "Bây giờ tôi đang có mặt tại hội chợ triển lãm văn phòng phẩm. Những tờ giấy đủ màu bày ở gian đặc biệt của hội chợ này, sờ vào thấy nhám nhám, có chất rất riêng. Quý vị đoán xem giấy này làm từ nguyên liệu gì? Nó được làm từ sợi của rau củ đem nghiền nát đấy. Nghe nói khoảng 20% rau củ bị đem bỏ vì những lý do như không đạt quy cách. Vì vậy một tổ chức phi chính phủ hoạt động giảm lãng phí thực phẩm ở thành phố Sakura đã cùng với công ty giấy và các nhà nông địa phương tìm cách tận dụng chỗ đó, rồi cùng nhau biến nó thành sản phẩm. Nghe nói ban đầu cũng có nhiều chỗ không suôn sẻ, nhưng qua bao lần mày mò thử nghiệm thì đã ra được sản phẩm lần này.",
+              "cuts": [
+                [
+                  20,
+                  1575.14,
+                  1578.83
+                ],
+                [
+                  50,
+                  1579.63,
+                  1588.1
+                ],
+                [
+                  16,
+                  1588.87,
+                  1591.65
+                ],
+                [
+                  24,
+                  1592.91,
+                  1596.74
+                ],
+                [
+                  29,
+                  1597.96,
+                  1603.29
+                ],
+                [
+                  66,
+                  1603.88,
+                  1615.91
+                ],
+                [
+                  53,
+                  1616.83,
+                  1624.34
+                ]
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "jp": "レポーターは何について話していますか。",
+              "vi": "Phóng viên đang nói về điều gì?",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "原料によって紙の色が異なる理由",
+                  "vi": "Lý do màu giấy khác nhau tuỳ nguyên liệu",
+                  "cuts": [
+                    [
+                      15,
+                      1636.51,
+                      1639.97
+                    ]
+                  ]
+                },
+                {
+                  "no": 2,
+                  "jp": "紙をリサイクルする方法",
+                  "vi": "Cách tái chế giấy",
+                  "cuts": [
+                    [
+                      11,
+                      1643.87,
+                      1646.24
+                    ]
+                  ]
+                },
+                {
+                  "no": 3,
+                  "jp": "廃棄野菜を利用した紙作り",
+                  "vi": "Việc làm giấy từ rau củ bị bỏ đi",
+                  "cuts": [
+                    [
+                      12,
+                      1650.28,
+                      1652.97
+                    ]
+                  ]
+                },
+                {
+                  "no": 4,
+                  "jp": "野菜が規格外となる基準",
+                  "vi": "Tiêu chuẩn để rau củ bị coi là không đạt quy cách",
+                  "cuts": [
+                    [
+                      11,
+                      1656.99,
+                      1659.59
+                    ]
+                  ]
+                }
+              ],
+              "answer": 3,
+              "cuts": [
+                [
+                  19,
+                  1629.97,
+                  1633.56
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "no": 4,
+          "situation": {
+            "jp": "講演会で宇宙科学の専門家が話しています。",
+            "vi": "Tại buổi diễn thuyết, một chuyên gia khoa học vũ trụ đang nói chuyện.",
+            "cuts": [
+              [
+                20,
+                1669.54,
+                1673.82
+              ]
+            ]
+          },
+          "lines": [
+            {
+              "speaker": "",
+              "speakerVi": "",
+              "jp": "現在、気象衛星や通信衛星など、たくさんの人工衛星が地球の周りをまわっていますが、役目を終えた人工衛星やロケットの機体の一部なども地球の周りをたくさん漂っています。これらが人工衛星に衝突する事故も起きていて、人類の宇宙での活動に支障をきたすことが今後ますます危惧されます。宇宙というと人工衛星やロケットの打ち上げが注目されがちですが、地球の周りにあるこれらのものをいかに除去するか、ということも近年の課題となっています。",
+              "vi": "Hiện nay có rất nhiều vệ tinh nhân tạo như vệ tinh khí tượng hay vệ tinh viễn thông đang bay quanh Trái Đất, nhưng những vệ tinh đã hết nhiệm vụ hay các mảnh thân tên lửa cũng đang trôi nổi rất nhiều quanh Trái Đất. Chúng đã gây ra cả những vụ va chạm với vệ tinh nhân tạo, và người ta ngày càng lo ngại rằng về sau chúng sẽ cản trở hoạt động của loài người trong vũ trụ. Nhắc đến vũ trụ thì người ta hay chú ý tới vệ tinh nhân tạo hay các vụ phóng tên lửa, nhưng làm sao dọn sạch những thứ đang nằm quanh Trái Đất ấy cũng là một bài toán của những năm gần đây.",
+              "cuts": [
+                [
+                  81,
+                  1675.51,
+                  1691.47
+                ],
+                [
+                  54,
+                  1692.47,
+                  1702.84
+                ],
+                [
+                  74,
+                  1703.88,
+                  1717.66
+                ]
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "jp": "専門家は何について話していますか。",
+              "vi": "Chuyên gia đang nói về điều gì?",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "人工衛星の役割",
+                  "vi": "Vai trò của vệ tinh nhân tạo",
+                  "cuts": [
+                    [
+                      7,
+                      1729.73,
+                      1731.91
+                    ]
+                  ]
+                },
+                {
+                  "no": 2,
+                  "jp": "宇宙で起きる事故の頻度",
+                  "vi": "Tần suất các tai nạn xảy ra trong vũ trụ",
+                  "cuts": [
+                    [
+                      11,
+                      1735.83,
+                      1738.23
+                    ]
+                  ]
+                },
+                {
+                  "no": 3,
+                  "jp": "ロケット開発技術の進歩",
+                  "vi": "Tiến bộ của công nghệ phát triển tên lửa",
+                  "cuts": [
+                    [
+                      11,
+                      1742.25,
+                      1744.86
+                    ]
+                  ]
+                },
+                {
+                  "no": 4,
+                  "jp": "宇宙に漂う不要な物体への懸念",
+                  "vi": "Nỗi lo về những vật thể thừa trôi nổi trong vũ trụ",
+                  "cuts": [
+                    [
+                      14,
+                      1748.86,
+                      1752.24
+                    ]
+                  ]
+                }
+              ],
+              "answer": 4,
+              "cuts": [
+                [
+                  17,
+                  1723.31,
+                  1726.77
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "no": 5,
+          "situation": {
+            "jp": "テレビのニュース番組でアナウンサーが話しています。",
+            "vi": "Trong chương trình thời sự trên truyền hình, phát thanh viên đang nói.",
+            "cuts": [
+              [
+                25,
+                1760.57,
+                1766.24
+              ]
+            ]
+          },
+          "lines": [
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "過疎化による児童数の減少で3年前に閉校した青井村の小学校の校舎が先月、宿泊施設としてよみがえりました。建物を改修して温泉施設も造り、人気となっています。かつての教室には畳が入れられ、研修や会議に使用できる部屋も備えられています。運営を担う村は、「宿泊だけでなく村にある滝や渓谷へハイキングに来た人の休憩場所など、多様な目的で利用してほしい、地元住民と外部から訪れた人との交流拠点としての役割も期待している」と話しています。また、村では都会からの移住者を受け入れる政策も進める予定で、この施設の利用を通して移住希望者が増えればと願っているとのことです。",
+              "vi": "Toà nhà trường tiểu học của làng Aoi, ngôi trường đã đóng cửa ba năm trước vì số học sinh giảm do làng thưa dân, tháng trước đã hồi sinh thành một cơ sở lưu trú. Người ta cải tạo toà nhà, làm thêm cả khu suối nước nóng, và nó đang rất được ưa chuộng. Các phòng học ngày trước nay được trải chiếu tatami, lại có cả những phòng dùng được cho tập huấn và hội họp. Phía làng, bên đứng ra vận hành, cho biết: “Chúng tôi mong nơi đây được dùng cho nhiều mục đích chứ không chỉ lưu trú, chẳng hạn làm chỗ nghỉ chân cho người đi bộ dã ngoại tới thác và hẻm núi trong làng; chúng tôi cũng kỳ vọng nó đóng vai trò làm điểm giao lưu giữa người dân địa phương và khách từ nơi khác đến.” Ngoài ra, làng còn dự định thúc đẩy chính sách đón người từ thành phố về định cư, và mong rằng qua việc sử dụng cơ sở này, số người muốn chuyển về sinh sống sẽ tăng lên.",
+              "cuts": [
+                [
+                  51,
+                  1767.93,
+                  1777.58
+                ],
+                [
+                  25,
+                  1778.58,
+                  1782.87
+                ],
+                [
+                  38,
+                  1782.87,
+                  1790.84
+                ],
+                [
+                  97,
+                  1791.59,
+                  1810.19
+                ],
+                [
+                  64,
+                  1810.92,
+                  1822.09
+                ]
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "jp": "アナウンサーはこの村の何について話していますか。",
+              "vi": "Phát thanh viên đang nói về điều gì của ngôi làng này?",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "小学校の新しい校舎の建設",
+                  "vi": "Việc xây toà nhà mới cho trường tiểu học",
+                  "cuts": [
+                    [
+                      12,
+                      1835.41,
+                      1838.53
+                    ]
+                  ]
+                },
+                {
+                  "no": 2,
+                  "jp": "廃止された学校の校舎の活用",
+                  "vi": "Việc tận dụng toà nhà của ngôi trường đã đóng cửa",
+                  "cuts": [
+                    [
+                      13,
+                      1842.42,
+                      1845.44
+                    ]
+                  ]
+                },
+                {
+                  "no": 3,
+                  "jp": "住民と観光客の交流イベント",
+                  "vi": "Sự kiện giao lưu giữa người dân và khách du lịch",
+                  "cuts": [
+                    [
+                      13,
+                      1849.45,
+                      1852.3
+                    ]
+                  ]
+                },
+                {
+                  "no": 4,
+                  "jp": "移住の希望者が増えた理由",
+                  "vi": "Lý do số người muốn chuyển về sinh sống tăng lên",
+                  "cuts": [
+                    [
+                      12,
+                      1856.51,
+                      1858.98
+                    ]
+                  ]
+                }
+              ],
+              "answer": 2,
+              "cuts": [
+                [
+                  24,
+                  1828.01,
+                  1832.41
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "title": "即時応答",
+      "titleVi": "Đáp lời tức thì: chọn câu đáp phù hợp nhất",
+      "items": [
+        {
+          "no": 1,
+          "lines": [
+            {
+              "speaker": "",
+              "speakerVi": "",
+              "jp": "先月バイトで入った小野さん、うちのチームに馴染んでますね。",
+              "vi": "Bạn Ono vào làm thêm từ tháng trước ấy, hoà vào nhóm mình rồi nhỉ.",
+              "cuts": [
+                [
+                  29,
+                  1897.53,
+                  1901.67
+                ]
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "jp": "",
+              "vi": "",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "まだ入ったばかりですから仕方ないですよ",
+                  "vi": "Mới vào mà, đành chịu thôi",
+                  "cuts": [
+                    [
+                      19,
+                      1904.67,
+                      1907.81
+                    ]
+                  ]
+                },
+                {
+                  "no": 2,
+                  "jp": "いつの間にか溶け込んでますね",
+                  "vi": "Không biết từ lúc nào đã hoà nhập luôn rồi nhỉ",
+                  "cuts": [
+                    [
+                      14,
+                      1910.73,
+                      1912.95
+                    ]
+                  ]
+                },
+                {
+                  "no": 3,
+                  "jp": "チームの雰囲気が合わないんでしょうか",
+                  "vi": "Hay là không hợp không khí của nhóm mình nhỉ",
+                  "cuts": [
+                    [
+                      18,
+                      1915.99,
+                      1918.69
+                    ]
+                  ]
+                }
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "no": 2,
+          "lines": [
+            {
+              "speaker": "",
+              "speakerVi": "",
+              "jp": "昨日見たミュージカル、最後のダンスシーンが見られただけでも見に行った甲斐があったね。",
+              "vi": "Vở nhạc kịch xem hôm qua ấy, chỉ riêng được xem cảnh nhảy cuối cùng thôi cũng đáng công đi xem rồi nhỉ.",
+              "cuts": [
+                [
+                  42,
+                  1928.5,
+                  1934.5
+                ]
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "jp": "",
+              "vi": "",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "最後のシーンだけがイマイチだったんだね",
+                  "vi": "Vậy là chỉ mỗi cảnh cuối là chưa tới hả",
+                  "cuts": [
+                    [
+                      19,
+                      1937.47,
+                      1940.3
+                    ]
+                  ]
+                },
+                {
+                  "no": 2,
+                  "jp": "ダンスシーンが良ければもっと良かったってことか",
+                  "vi": "Ý là cảnh nhảy mà hay nữa thì còn tuyệt hơn hả",
+                  "cuts": [
+                    [
+                      23,
+                      1943.21,
+                      1946.55
+                    ]
+                  ]
+                },
+                {
+                  "no": 3,
+                  "jp": "あのシーン最高に盛り上がったよね",
+                  "vi": "Cảnh đó bùng nổ nhất luôn ấy nhỉ",
+                  "cuts": [
+                    [
+                      16,
+                      1949.58,
+                      1952.28
+                    ]
+                  ]
+                }
+              ],
+              "answer": 3
+            }
+          ]
+        },
+        {
+          "no": 3,
+          "lines": [
+            {
+              "speaker": "",
+              "speakerVi": "",
+              "jp": "うちの会社、アオバ電機と合併するか否かで役員が揉めてるみたいだね。",
+              "vi": "Công ty mình hình như ban lãnh đạo đang cãi nhau chuyện có sáp nhập với Aoba Denki hay không đấy.",
+              "cuts": [
+                [
+                  33,
+                  1962.26,
+                  1967.46
+                ]
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "jp": "",
+              "vi": "",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "うーん、決まるまでは落ち着かないね",
+                  "vi": "Ừm, chưa ngã ngũ thì còn chưa yên tâm được nhỉ",
+                  "cuts": [
+                    [
+                      17,
+                      1970.48,
+                      1973.76
+                    ]
+                  ]
+                },
+                {
+                  "no": 2,
+                  "jp": "ああ、合併はしないんだね",
+                  "vi": "À, vậy là không sáp nhập hả",
+                  "cuts": [
+                    [
+                      12,
+                      1976.68,
+                      1979.27
+                    ]
+                  ]
+                },
+                {
+                  "no": 3,
+                  "jp": "え、合併決まったんだ",
+                  "vi": "Ơ, quyết sáp nhập rồi à",
+                  "cuts": [
+                    [
+                      10,
+                      1982.3,
+                      1984.61
+                    ]
+                  ]
+                }
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "no": 4,
+          "lines": [
+            {
+              "speaker": "",
+              "speakerVi": "",
+              "jp": "知ってた？このお寺、釘は一切使われてないんだって。",
+              "vi": "Cậu biết chưa? Ngôi chùa này nghe nói không dùng một cái đinh nào đấy.",
+              "cuts": [
+                [
+                  5,
+                  1994.54,
+                  1994.99
+                ],
+                [
+                  20,
+                  1994.99,
+                  1999.12
+                ]
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "jp": "",
+              "vi": "",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "え、釘のほかに何を使ってるの？",
+                  "vi": "Ơ, ngoài đinh ra thì dùng gì?",
+                  "cuts": [
+                    [
+                      15,
+                      2002.35,
+                      2005.44
+                    ]
+                  ]
+                },
+                {
+                  "no": 2,
+                  "jp": "ああ、たくさん使ったんだね",
+                  "vi": "À, dùng nhiều lắm hả",
+                  "cuts": [
+                    [
+                      13,
+                      2008.35,
+                      2010.73
+                    ]
+                  ]
+                },
+                {
+                  "no": 3,
+                  "jp": "へぇー、一本も使わずに？",
+                  "vi": "Ồ, không dùng một cái nào luôn á?",
+                  "cuts": [
+                    [
+                      12,
+                      2013.77,
+                      2016.09
+                    ]
+                  ]
+                }
+              ],
+              "answer": 3
+            }
+          ]
+        },
+        {
+          "no": 5,
+          "lines": [
+            {
+              "speaker": "",
+              "speakerVi": "",
+              "jp": "駅前にできたラーメン屋に行ったけど、1時間並んでまで食べるほどじゃなかったよ。",
+              "vi": "Tớ có ghé quán ramen mới mở trước ga, nhưng không đến mức phải xếp hàng một tiếng để ăn đâu.",
+              "cuts": [
+                [
+                  39,
+                  2025.98,
+                  2031.88
+                ]
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "jp": "",
+              "vi": "",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "並んだ甲斐があったね",
+                  "vi": "Vậy là xếp hàng cũng đáng nhỉ",
+                  "cuts": [
+                    [
+                      10,
+                      2034.86,
+                      2036.62
+                    ]
+                  ]
+                },
+                {
+                  "no": 2,
+                  "jp": "結局食べられなかったんだ",
+                  "vi": "Cuối cùng không ăn được hả",
+                  "cuts": [
+                    [
+                      12,
+                      2039.53,
+                      2041.6
+                    ]
+                  ]
+                },
+                {
+                  "no": 3,
+                  "jp": "期待外れだったんだね",
+                  "vi": "Không được như mong đợi hả",
+                  "cuts": [
+                    [
+                      10,
+                      2044.63,
+                      2046.49
+                    ]
+                  ]
+                }
+              ],
+              "answer": 3
+            }
+          ]
+        },
+        {
+          "no": 6,
+          "lines": [
+            {
+              "speaker": "",
+              "speakerVi": "",
+              "jp": "昨日カラオケで森さんが歌うのを聞いたんですが、プロ顔負けでしたよ。",
+              "vi": "Hôm qua đi karaoke tôi có nghe anh Mori hát, dân chuyên nghiệp cũng phải chào thua ấy.",
+              "cuts": [
+                [
+                  33,
+                  2056.44,
+                  2061.56
+                ]
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "jp": "",
+              "vi": "",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "へぇー、そんなに上手なんですか？",
+                  "vi": "Ồ, hát hay đến thế cơ ạ?",
+                  "cuts": [
+                    [
+                      16,
+                      2064.61,
+                      2067.13
+                    ]
+                  ]
+                },
+                {
+                  "no": 2,
+                  "jp": "プロと比べられないのは当然ですよ",
+                  "vi": "Không so được với dân chuyên nghiệp là đương nhiên mà",
+                  "cuts": [
+                    [
+                      16,
+                      2070.42,
+                      2073.42
+                    ]
+                  ]
+                },
+                {
+                  "no": 3,
+                  "jp": "え？森さんってプロを目指してたんですか？",
+                  "vi": "Hả? Anh Mori từng muốn theo nghiệp chuyên nghiệp ạ?",
+                  "cuts": [
+                    [
+                      20,
+                      2076.47,
+                      2079.68
+                    ]
+                  ]
+                }
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "no": 7,
+          "lines": [
+            {
+              "speaker": "",
+              "speakerVi": "",
+              "jp": "ミドリ電機に新事業の提案書を持ってったけど、目を通そうともしてくれなくて・・・。",
+              "vi": "Tôi mang bản đề xuất dự án mới sang Midori Denki, mà họ chẳng buồn liếc qua lấy một cái…",
+              "cuts": [
+                [
+                  40,
+                  2089.86,
+                  2095.5
+                ]
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "jp": "",
+              "vi": "",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "一応、目を通してはくれたんだ",
+                  "vi": "Vậy là họ cũng có xem qua hả",
+                  "cuts": [
+                    [
+                      14,
+                      2098.81,
+                      2101.19
+                    ]
+                  ]
+                },
+                {
+                  "no": 2,
+                  "jp": "ええ、まったく読んでもらえなかったんだ",
+                  "vi": "Ồ, vậy là chẳng được họ đọc cho tí nào hả",
+                  "cuts": [
+                    [
+                      19,
+                      2104.12,
+                      2106.71
+                    ]
+                  ]
+                },
+                {
+                  "no": 3,
+                  "jp": "そうか、受け入れてくれたんだね",
+                  "vi": "Vậy à, họ chấp nhận rồi hả",
+                  "cuts": [
+                    [
+                      15,
+                      2109.76,
+                      2112.14
+                    ]
+                  ]
+                }
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "no": 8,
+          "lines": [
+            {
+              "speaker": "",
+              "speakerVi": "",
+              "jp": "今日の美術展、すごい人だったね。前もってチケット買っておかなかったら、入れなかったよね。",
+              "vi": "Triển lãm mỹ thuật hôm nay đông kinh khủng nhỉ. Không mua vé trước thì chắc không vào được rồi.",
+              "cuts": [
+                [
+                  16,
+                  2122.03,
+                  2124.86
+                ],
+                [
+                  28,
+                  2125.16,
+                  2129.22
+                ]
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "jp": "",
+              "vi": "",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "事前に買っておいてよかった",
+                  "vi": "May mà mua sẵn từ trước",
+                  "cuts": [
+                    [
+                      13,
+                      2132.18,
+                      2134.32
+                    ]
+                  ]
+                },
+                {
+                  "no": 2,
+                  "jp": "早めに買っておくべきだったね",
+                  "vi": "Đáng lẽ nên mua sớm nhỉ",
+                  "cuts": [
+                    [
+                      14,
+                      2137.25,
+                      2139.36
+                    ]
+                  ]
+                },
+                {
+                  "no": 3,
+                  "jp": "事前に買う必要はなかったね",
+                  "vi": "Chẳng cần mua trước nhỉ",
+                  "cuts": [
+                    [
+                      13,
+                      2142.39,
+                      2144.62
+                    ]
+                  ]
+                }
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "no": 9,
+          "lines": [
+            {
+              "speaker": "",
+              "speakerVi": "",
+              "jp": "今の村田監督の映画、僕たちファンの期待を裏切らない出来だったね。",
+              "vi": "Phim của đạo diễn Murata vừa xem xong ấy, chất lượng đúng là không phụ lòng mong đợi của fan tụi mình nhỉ.",
+              "cuts": [
+                [
+                  32,
+                  2154.68,
+                  2159.56
+                ]
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "jp": "",
+              "vi": "",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "やっぱり村田監督だよね",
+                  "vi": "Đúng là đạo diễn Murata có khác nhỉ",
+                  "cuts": [
+                    [
+                      11,
+                      2162.57,
+                      2164.93
+                    ]
+                  ]
+                },
+                {
+                  "no": 2,
+                  "jp": "え、どこか気に入らないところあったの？",
+                  "vi": "Ơ, có chỗ nào cậu không ưng à?",
+                  "cuts": [
+                    [
+                      19,
+                      2167.85,
+                      2171.24
+                    ]
+                  ]
+                },
+                {
+                  "no": 3,
+                  "jp": "そんなにがっかりしないでよ",
+                  "vi": "Đừng thất vọng thế chứ",
+                  "cuts": [
+                    [
+                      13,
+                      2174.3,
+                      2176.48
+                    ]
+                  ]
+                }
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "no": 10,
+          "lines": [
+            {
+              "speaker": "",
+              "speakerVi": "",
+              "jp": "演劇の舞台裏を扱った番組を見たんだけど、製作スタッフあっての舞台なんだと思ったよ",
+              "vi": "Tớ xem một chương trình nói về hậu trường sân khấu kịch, và thấy rằng có đội ngũ sản xuất thì mới có vở diễn.",
+              "cuts": [
+                [
+                  40,
+                  2186.52,
+                  2192.91
+                ]
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "jp": "",
+              "vi": "",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "確かに、スタッフよりも俳優次第だよね",
+                  "vi": "Đúng là so với ê kíp thì vẫn tuỳ diễn viên nhỉ",
+                  "cuts": [
+                    [
+                      18,
+                      2195.89,
+                      2199.25
+                    ]
+                  ]
+                },
+                {
+                  "no": 2,
+                  "jp": "裏で支える人の力が大切なんだね",
+                  "vi": "Sức của những người chống đỡ phía sau mới là quan trọng nhỉ",
+                  "cuts": [
+                    [
+                      15,
+                      2202.16,
+                      2205.3
+                    ]
+                  ]
+                },
+                {
+                  "no": 3,
+                  "jp": "スタッフだけじゃ舞台を作れないもんね",
+                  "vi": "Chỉ mỗi ê kíp thì đâu dựng nổi vở diễn nhỉ",
+                  "cuts": [
+                    [
+                      18,
+                      2208.35,
+                      2211.27
+                    ]
+                  ]
+                }
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "no": 11,
+          "lines": [
+            {
+              "speaker": "",
+              "speakerVi": "",
+              "jp": "うちの会社、最近経理のソフトウェアを変えたんだけど、使い方がややこしくて先が思いやられるよ。",
+              "vi": "Công ty tớ dạo này đổi phần mềm kế toán, mà cách dùng rối rắm quá, nghĩ tới sau này mà ngán.",
+              "cuts": [
+                [
+                  46,
+                  2221.52,
+                  2229.21
+                ]
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "jp": "",
+              "vi": "",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "それは期待できるね",
+                  "vi": "Vậy thì đáng mong chờ nhỉ",
+                  "cuts": [
+                    [
+                      9,
+                      2232.24,
+                      2233.98
+                    ]
+                  ]
+                },
+                {
+                  "no": 2,
+                  "jp": "そのうち慣れるんじゃない？",
+                  "vi": "Rồi cũng quen thôi mà?",
+                  "cuts": [
+                    [
+                      13,
+                      2236.91,
+                      2238.63
+                    ]
+                  ]
+                },
+                {
+                  "no": 3,
+                  "jp": "え？ソフトウェア使うのやめちゃったんだ",
+                  "vi": "Hả? Vậy là bỏ không dùng phần mềm đó nữa hả",
+                  "cuts": [
+                    [
+                      19,
+                      2241.66,
+                      2244.54
+                    ]
+                  ]
+                }
+              ],
+              "answer": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "title": "統合理解",
+      "titleVi": "Hiểu tổng hợp: nghe đoạn dài rồi so sánh, chọn lựa",
+      "items": [
+        {
+          "no": 1,
+          "situation": {
+            "jp": "市役所で係の人3人が市で開く文化講座について話しています。",
+            "vi": "Tại toà thị chính, ba người phụ trách đang nói chuyện về lớp học văn hoá do thành phố mở.",
+            "cuts": [
+              [
+                29,
+                2295.27,
+                2301.73
+              ]
+            ]
+          },
+          "lines": [
+            {
+              "speaker": "男1",
+              "speakerVi": "Nam 1",
+              "jp": "市の文化講座だけど、来年度は新しいクラスを一つ開設するんだったよね？どうなってる？",
+              "vi": "Về lớp học văn hoá của thành phố, năm tới mình sẽ mở thêm một lớp mới đúng không? Tiến độ thế nào rồi?",
+              "cuts": [
+                [
+                  34,
+                  2303.43,
+                  2309.36
+                ],
+                [
+                  7,
+                  2309.82,
+                  2310.82
+                ]
+              ]
+            },
+            {
+              "speaker": "男2",
+              "speakerVi": "Nam 2",
+              "jp": "はい。私は参加者が楽しみながら知的好奇心を満たせるものがいいと考えています。例えば、今年度高齢者に人気の「古代史を学ぶ」のようなものですね。今度は近代史に焦点を当てて、「近代史を学ぶ」はいかがでしょうか？",
+              "vi": "Vâng. Em nghĩ nên là lớp mà người tham gia vừa thấy vui vừa thoả mãn được sự tò mò tri thức. Ví dụ như lớp “Học lịch sử cổ đại” được người cao tuổi ưa chuộng trong năm nay ấy ạ. Lần này mình lấy tiêu điểm là lịch sử cận đại, mở lớp “Học lịch sử cận đại” thì thế nào ạ?",
+              "cuts": [
+                [
+                  38,
+                  2311.81,
+                  2317.08
+                ],
+                [
+                  32,
+                  2317.28,
+                  2323.01
+                ],
+                [
+                  32,
+                  2323.48,
+                  2328.86
+                ]
+              ]
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "それだと、また高齢者の方中心になってしまいませんか？私は、今度はもっと幅広い世代に来ていただきたいと思って「町の産業を知ろう」という講座を考えてみました。子供と親がいろいろな職業を疑似体験して、身近なことから地元の産業について一緒に学んでいくものです。",
+              "vi": "Vậy thì lại thành ra chủ yếu là người cao tuổi mất à? Em thì muốn lần này thu hút được nhiều lứa tuổi hơn nên đã nghĩ ra lớp “Tìm hiểu ngành nghề của thị trấn”. Con cái và cha mẹ cùng trải nghiệm thử nhiều nghề khác nhau, rồi cùng học về các ngành nghề ở địa phương từ những chuyện gần gũi.",
+              "cuts": [
+                [
+                  26,
+                  2328.93,
+                  2333.31
+                ],
+                [
+                  51,
+                  2333.66,
+                  2342.24
+                ],
+                [
+                  49,
+                  2342.68,
+                  2351.09
+                ]
+              ]
+            },
+            {
+              "speaker": "男1",
+              "speakerVi": "Nam 1",
+              "jp": "なるほど、それなら多くの人に来てもらえそうでいいね。",
+              "vi": "Ra vậy, thế thì có vẻ kéo được nhiều người đến, hay đấy.",
+              "cuts": [
+                [
+                  26,
+                  2351.09,
+                  2355.65
+                ]
+              ]
+            },
+            {
+              "speaker": "男2",
+              "speakerVi": "Nam 2",
+              "jp": "でも、子供とその親だったら、そんなに幅広い年代ってわけじゃないですよね？もし2年続けて歴史的なものをするのがよくないなら、「身近な社会問題を考えよう」というのはどうですか？身の回りで実際に起こっているけれど、普段あまり気づかないような問題についてディスカッションするんです。",
+              "vi": "Nhưng con cái với cha mẹ chúng thì cũng đâu phải là trải rộng nhiều lứa tuổi lắm đúng không ạ? Nếu hai năm liền làm chủ đề lịch sử là không nên thì lớp “Cùng nghĩ về những vấn đề xã hội quanh ta” thì sao ạ? Mình sẽ thảo luận về những vấn đề đang thực sự xảy ra quanh mình nhưng thường ngày ít ai để ý.",
+              "cuts": [
+                [
+                  36,
+                  2355.8,
+                  2361.36
+                ],
+                [
+                  50,
+                  2361.63,
+                  2369.57
+                ],
+                [
+                  51,
+                  2369.84,
+                  2376.23
+                ]
+              ]
+            },
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "うーん、そういうテーマに関心があっても、ディスカッションとなると人は集まらないと思いますけど・・・。さっきの私の案なら子供に付き添いながら意外と知らなかったことをさりげなく学べていいと思います。",
+              "vi": "Ừm, dù người ta có quan tâm chủ đề đó thì hễ nói đến thảo luận là em nghĩ sẽ không tụ được người đâu… Còn phương án của em vừa nãy thì phụ huynh vừa đi kèm con vừa nhẹ nhàng học được những điều hoá ra mình chưa biết, em thấy hay.",
+              "cuts": [
+                [
+                  50,
+                  2376.41,
+                  2384.53
+                ],
+                [
+                  47,
+                  2384.92,
+                  2391.9
+                ]
+              ]
+            },
+            {
+              "speaker": "男1",
+              "speakerVi": "Nam 1",
+              "jp": "確かに。別に親子じゃなくて、高齢の方がお孫さんを連れてきてもいいわけだしね。よし、それでいこう。",
+              "vi": "Đúng thật. Mà cũng đâu nhất thiết phải là bố mẹ với con, người cao tuổi dẫn cháu tới cũng được mà. Được, chốt cái đó đi.",
+              "cuts": [
+                [
+                  38,
+                  2392,
+                  2398.55
+                ],
+                [
+                  10,
+                  2399.05,
+                  2400.68
+                ]
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "jp": "来年度はどの講座を開くことになりましたか。",
+              "vi": "Năm tới họ quyết định mở lớp nào?",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "古代史を学ぶ",
+                  "vi": "Học lịch sử cổ đại",
+                  "cuts": [
+                    [
+                      6,
+                      2413.21,
+                      2414.77
+                    ]
+                  ]
+                },
+                {
+                  "no": 2,
+                  "jp": "近代史を学ぶ",
+                  "vi": "Học lịch sử cận đại",
+                  "cuts": [
+                    [
+                      6,
+                      2418.7,
+                      2420.34
+                    ]
+                  ]
+                },
+                {
+                  "no": 3,
+                  "jp": "町の産業を知ろう",
+                  "vi": "Tìm hiểu ngành nghề của thị trấn",
+                  "cuts": [
+                    [
+                      8,
+                      2424.4,
+                      2426.45
+                    ]
+                  ]
+                },
+                {
+                  "no": 4,
+                  "jp": "身近な社会問題を考えよう",
+                  "vi": "Cùng nghĩ về những vấn đề xã hội quanh ta",
+                  "cuts": [
+                    [
+                      12,
+                      2430.53,
+                      2433.38
+                    ]
+                  ]
+                }
+              ],
+              "answer": 3,
+              "cuts": [
+                [
+                  21,
+                  2406.32,
+                  2410.23
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "no": 2,
+          "situation": {
+            "jp": "ラジオで梨の生産者が話しています。それを聞いて夫婦が話しています。",
+            "vi": "Trên radio, một người trồng lê đang nói chuyện. Nghe xong, hai vợ chồng nói chuyện với nhau.",
+            "cuts": [
+              [
+                17,
+                2465.77,
+                2469.44
+              ],
+              [
+                16,
+                2470.26,
+                2473.17
+              ]
+            ]
+          },
+          "lines": [
+            {
+              "speaker": "女",
+              "speakerVi": "Nữ",
+              "jp": "山川市は梨の栽培が盛んでいろいろな品種を育てています。まず「光」という品種は7月から収穫され始め、8月に最盛期を迎えます。甘みが強いのが特徴です。続いて、「月」は9月に入ると店頭に並び始めます。みずみずしさが人気でさっぱりとした味わいです。えー、「星空」はかなり大きめの梨で、10月から11月まで出荷されます。味はもちろん、見栄えの良さから贈答品としてもよく利用されています。そして、「朝日」ですが、11月の終わりから収穫される品種です。保存がきき、お正月にも楽しめるというので人気が出てきました。どの品種も山川市農業組合のホームページから通販でご予約いただけますのでぜひご利用ください。",
+              "vi": "Thành phố Yamakawa trồng lê rất mạnh và nuôi nhiều giống khác nhau. Trước hết, giống “Hikari” bắt đầu thu hoạch từ tháng 7 và vào chính vụ trong tháng 8. Đặc trưng là vị ngọt đậm. Tiếp theo, giống “Tsuki” bắt đầu lên kệ khi sang tháng 9. Vị thanh mát, mọng nước nên rất được ưa chuộng. À, “Hoshizora” là giống lê khá to, được xuất bán từ tháng 10 đến tháng 11. Không chỉ ngon mà nhờ mẫu mã đẹp nên cũng hay được dùng làm quà biếu. Còn “Asahi” là giống thu hoạch từ cuối tháng 11. Nhờ để được lâu, ăn tới tận Tết nên ngày càng được ưa chuộng. Giống nào quý vị cũng có thể đặt mua qua trang web của Hợp tác xã nông nghiệp thành phố Yamakawa, xin quý vị hãy sử dụng.",
+              "cuts": [
+                [
+                  27,
+                  2474.86,
+                  2480.37
+                ],
+                [
+                  34,
+                  2480.59,
+                  2487.97
+                ],
+                [
+                  12,
+                  2488.16,
+                  2490.38
+                ],
+                [
+                  24,
+                  2490.66,
+                  2495.64
+                ],
+                [
+                  23,
+                  2495.79,
+                  2499.58
+                ],
+                [
+                  35,
+                  2499.8,
+                  2506.56
+                ],
+                [
+                  33,
+                  2507.01,
+                  2512.53
+                ],
+                [
+                  31,
+                  2512.62,
+                  2517.95
+                ],
+                [
+                  30,
+                  2518.12,
+                  2523.34
+                ],
+                [
+                  45,
+                  2523.61,
+                  2532.3
+                ]
+              ]
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "へぇー、梨ってけっこう長期間楽しめるんだね。お互い好きなの一つずつ選んで予約しようよ。",
+              "vi": "Ồ, hoá ra lê ăn được trong khoảng thời gian khá dài nhỉ. Mỗi người chọn một loại mình thích rồi đặt đi em.",
+              "cuts": [
+                [
+                  22,
+                  2533.96,
+                  2538.13
+                ],
+                [
+                  21,
+                  2538.35,
+                  2541.36
+                ]
+              ]
+            },
+            {
+              "speaker": "女2",
+              "speakerVi": "Nữ 2",
+              "jp": "いいね。果物を暑い季節に冷やして食べるの最高だよね。",
+              "vi": "Hay đó. Mùa nóng mà ướp lạnh trái cây ăn thì đúng là nhất nhỉ.",
+              "cuts": [
+                [
+                  26,
+                  2541.36,
+                  2547.05
+                ]
+              ]
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "それなら「みずみずしい」って言うのがいいんじゃない？水分が多そうで喉を潤してくれそうだよ。",
+              "vi": "Vậy thì cái loại họ bảo “mọng nước” chẳng phải hợp sao? Nghe có vẻ nhiều nước, làm mát cả cổ họng.",
+              "cuts": [
+                [
+                  26,
+                  2547.09,
+                  2550.73
+                ],
+                [
+                  19,
+                  2550.99,
+                  2554.39
+                ]
+              ]
+            },
+            {
+              "speaker": "女2",
+              "speakerVi": "Nữ 2",
+              "jp": "さっぱりした味っていう梨？うーん、私は甘みが強いって言ってたのがいいな。一つはそれにしようよ。",
+              "vi": "Cái quả lê vị thanh ấy hả? Ừm, em thì thích loại họ bảo ngọt đậm cơ. Một quả cứ chọn loại đó đi.",
+              "cuts": [
+                [
+                  13,
+                  2554.67,
+                  2557.03
+                ],
+                [
+                  23,
+                  2557.5,
+                  2562.35
+                ],
+                [
+                  11,
+                  2562.5,
+                  2564.1
+                ]
+              ]
+            },
+            {
+              "speaker": "男",
+              "speakerVi": "Nam",
+              "jp": "そっか、いいよ。僕はお正月に食べられるっていうのもいいけど。うーん、でも見た目にも立派っていうのがやっぱりいいな。贈り物にするようなものを自分で注文するって何だか贅沢でいいよね。",
+              "vi": "Vậy à, được thôi. Anh thì thấy loại ăn được vào dịp Tết cũng hay. Ừm, nhưng mà loại nhìn cũng bề thế thì vẫn thích hơn. Tự mình đặt cái thứ người ta hay dùng làm quà biếu, nghe cứ sang sang, thích thật.",
+              "cuts": [
+                [
+                  8,
+                  2564.1,
+                  2565.92
+                ],
+                [
+                  22,
+                  2566.28,
+                  2570.44
+                ],
+                [
+                  27,
+                  2570.91,
+                  2575.54
+                ],
+                [
+                  32,
+                  2576.01,
+                  2580.87
+                ]
+              ]
+            },
+            {
+              "speaker": "女2",
+              "speakerVi": "Nữ 2",
+              "jp": "あ、そうだね。待ち遠しいなぁ。",
+              "vi": "À, đúng nhỉ. Mong quá đi mất.",
+              "cuts": [
+                [
+                  7,
+                  2580.87,
+                  2582.73
+                ],
+                [
+                  8,
+                  2582.95,
+                  2584.07
+                ]
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "label": "質問1",
+              "jp": "女の人はどの梨を選びましたか。",
+              "vi": "Người nữ đã chọn loại lê nào?",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "ひかり",
+                  "vi": "Hikari"
+                },
+                {
+                  "no": 2,
+                  "jp": "つき",
+                  "vi": "Tsuki"
+                },
+                {
+                  "no": 3,
+                  "jp": "ほしぞら",
+                  "vi": "Hoshizora"
+                },
+                {
+                  "no": 4,
+                  "jp": "あさひ",
+                  "vi": "Asahi"
+                }
+              ],
+              "answer": 1,
+              "cuts": [
+                [
+                  15,
+                  2590.08,
+                  2595.92
+                ]
+              ]
+            },
+            {
+              "label": "質問2",
+              "jp": "男の人はどの梨を選びましたか。",
+              "vi": "Người nam đã chọn loại lê nào?",
+              "options": [
+                {
+                  "no": 1,
+                  "jp": "ひかり",
+                  "vi": "Hikari"
+                },
+                {
+                  "no": 2,
+                  "jp": "つき",
+                  "vi": "Tsuki"
+                },
+                {
+                  "no": 3,
+                  "jp": "ほしぞら",
+                  "vi": "Hoshizora"
+                },
+                {
+                  "no": 4,
+                  "jp": "あさひ",
+                  "vi": "Asahi"
+                }
+              ],
+              "answer": 3,
+              "cuts": [
+                [
+                  15,
+                  2596.42,
+                  2615.16
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

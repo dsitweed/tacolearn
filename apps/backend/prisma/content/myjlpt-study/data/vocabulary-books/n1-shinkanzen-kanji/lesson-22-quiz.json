@@ -1,0 +1,769 @@
+[
+  {
+    "wordId": "7cdeea9d-915e-4fa6-a805-8d69f4077d5a",
+    "type": "m1",
+    "stem": "英語の説明は<u>括弧</u>の中に書いてある。",
+    "options": [
+      "かこ",
+      "かっこ",
+      "かっこう",
+      "がっこう"
+    ],
+    "answer": 2,
+    "explanation": "Dấu ngoặc\nPhần giải thích bằng tiếng Anh được viết trong dấu ngoặc."
+  },
+  {
+    "wordId": "eb691c5f-bd41-4db9-aa65-cb7b82e07ebc",
+    "type": "m1",
+    "stem": "来月<u>上旬</u>に海外出張が決まった。",
+    "options": [
+      "しょうじゅん",
+      "じょうしゅう",
+      "じょうじゅん",
+      "じょうじゅつ"
+    ],
+    "answer": 3,
+    "explanation": "Thượng tuần tháng\nĐã quyết định chuyến công tác nước ngoài vào thượng tuần tháng sau."
+  },
+  {
+    "wordId": "e84414f0-b787-475d-a5da-b49d0046a9e4",
+    "type": "m1",
+    "stem": "要点を<u>箇条書き</u>にして報告書にまとめた。",
+    "options": [
+      "かしょうがき",
+      "かじょうがき",
+      "かじょがき",
+      "かしょがき"
+    ],
+    "answer": 2,
+    "explanation": "Viết thành từng mục, gạch đầu dòng\nTôi đã tóm tắt các điểm chính thành từng mục trong báo cáo."
+  },
+  {
+    "wordId": "9d70bebe-d202-4018-a591-fcc72af44dfc",
+    "type": "m1",
+    "stem": "締め切りは六月<u>中旬</u>だ。",
+    "options": [
+      "ちゅうじゅん",
+      "ちゅうしゅん",
+      "ちゅうじつ",
+      "ちゅうしゅう"
+    ],
+    "answer": 1,
+    "explanation": "Trung tuần tháng\nHạn chót là trung tuần tháng Sáu."
+  },
+  {
+    "wordId": "642ebf36-625c-46fe-a98e-fb199bc4e75a",
+    "type": "m1",
+    "stem": "気温が<u>零</u>度を下回った。",
+    "options": [
+      "らい",
+      "れん",
+      "りん",
+      "れい"
+    ],
+    "answer": 4,
+    "explanation": "Số không\nNhiệt độ đã xuống dưới 0 độ."
+  },
+  {
+    "wordId": "6dd2180d-6ae4-4fb6-b532-791ae4fb56d9",
+    "type": "m1",
+    "stem": "これが<u>唯一</u>の解決策だ。",
+    "options": [
+      "ゆいしょ",
+      "ゆいいつ",
+      "ゆいごん",
+      "ゆいのう"
+    ],
+    "answer": 2,
+    "explanation": "Duy nhất\nĐây là giải pháp duy nhất."
+  },
+  {
+    "wordId": "c2452d23-087d-444d-8783-793c23de65c0",
+    "type": "m1",
+    "stem": "契約書には重要な<u>事項</u>が記載されている。",
+    "options": [
+      "しこう",
+      "じこう",
+      "じっこう",
+      "じごう"
+    ],
+    "answer": 2,
+    "explanation": "Điều khoản, các mục, vấn đề\nTrong hợp đồng có ghi các điều khoản quan trọng."
+  },
+  {
+    "wordId": "e0317aa8-649c-4f4a-bf05-7b515ce10782",
+    "type": "m1",
+    "stem": "この雑誌は<u>隔週</u>で発行されている。",
+    "options": [
+      "がくしゅう",
+      "かくしゅ",
+      "かくしゅう",
+      "かいしゅう"
+    ],
+    "answer": 3,
+    "explanation": "Cách tuần\nTạp chí này được phát hành cách tuần."
+  },
+  {
+    "wordId": "86dec09f-ae23-40c2-868d-811136782d77",
+    "type": "m1",
+    "stem": "父は先月<u>還暦</u>を迎えた。",
+    "options": [
+      "かんれい",
+      "かんれき",
+      "かんれん",
+      "かんりょう"
+    ],
+    "answer": 2,
+    "explanation": "Sinh nhật lần thứ 60\nTháng trước bố tôi đã đón sinh nhật lần thứ 60."
+  },
+  {
+    "wordId": "7329ca60-451c-403a-b111-21dca58b2f50",
+    "type": "m1",
+    "stem": "家を出た<u>途端</u>に雨が降り出した。",
+    "options": [
+      "とうだん",
+      "とたん",
+      "ふたん",
+      "ひたん"
+    ],
+    "answer": 2,
+    "explanation": "Ngay khi, vừa lúc\nVừa bước ra khỏi nhà thì trời đổ mưa."
+  },
+  {
+    "wordId": "0bee8731-7266-4e4b-abc4-8414a0c444eb",
+    "type": "m1",
+    "stem": "<u>西暦</u>二〇三〇年に開催される予定だ。",
+    "options": [
+      "せいれつ",
+      "せいりゃく",
+      "せいれき",
+      "せいり"
+    ],
+    "answer": 3,
+    "explanation": "Dương lịch\nDự kiến được tổ chức vào năm 2030 dương lịch."
+  },
+  {
+    "wordId": "2d151bbe-d32b-4fef-8e99-6d05b295dfd5",
+    "type": "m1",
+    "stem": "テストで<u>零点</u>を取ってしまった。",
+    "options": [
+      "れいてん",
+      "れいだい",
+      "らいてん",
+      "ていてん"
+    ],
+    "answer": 1,
+    "explanation": "Điểm không\nTôi lỡ bị điểm không trong bài kiểm tra."
+  },
+  {
+    "wordId": "7955bf6f-5222-4724-9b45-248a950ccb8d",
+    "type": "m1",
+    "stem": "鉄道<u>網</u>が全国に広がっている。",
+    "options": [
+      "もう",
+      "もん",
+      "ぼう",
+      "もく"
+    ],
+    "answer": 1,
+    "explanation": "Lưới, võng, mạng lưới\nMạng lưới đường sắt trải rộng khắp cả nước."
+  },
+  {
+    "wordId": "675941ff-a908-4672-b51e-21dbd621af80",
+    "type": "m1",
+    "stem": "この島は<u>亜</u>熱帯気候に属している。",
+    "options": [
+      "あ",
+      "あく",
+      "あん",
+      "あい"
+    ],
+    "answer": 1,
+    "explanation": "Cận ~\nHòn đảo này thuộc khí hậu cận nhiệt đới."
+  },
+  {
+    "wordId": "d620fba6-42bf-4faa-8ee1-ffab22755db7",
+    "type": "m1",
+    "stem": "駅から会社までの<u>距離</u>は約二キロだ。",
+    "options": [
+      "きょり",
+      "きょうり",
+      "きょか",
+      "きょうみ"
+    ],
+    "answer": 1,
+    "explanation": "Khoảng cách, cự ly\nKhoảng cách từ ga đến công ty là khoảng hai ki-lô-mét."
+  },
+  {
+    "wordId": "29956b8b-a721-435e-b22e-e9ebffed2e8c",
+    "type": "m1",
+    "stem": "料金は三回に<u>分割</u>して払える。",
+    "options": [
+      "ぶんがく",
+      "ぶんかい",
+      "ぶんかつ",
+      "ぶんたん"
+    ],
+    "answer": 3,
+    "explanation": "Chia ra, phân chia; (trả) góp, chia nhiều lần\nPhí có thể trả chia làm ba lần."
+  },
+  {
+    "wordId": "74ebc906-cd06-49de-87e4-54665e3b78c2",
+    "type": "m1",
+    "stem": "二つの色の違いは<u>微妙</u>で見分けにくい。",
+    "options": [
+      "びみ",
+      "びみょう",
+      "びょうどう",
+      "びょうき"
+    ],
+    "answer": 2,
+    "explanation": "Tinh tế, khác biệt nhỏ; tế nhị, khó nói\nSự khác biệt giữa hai màu rất tinh tế nên khó phân biệt."
+  },
+  {
+    "wordId": "68ae4b23-dcaa-4536-b9d0-d64867f2950c",
+    "type": "m1",
+    "stem": "この円の<u>直径</u>は十センチだ。",
+    "options": [
+      "ちょくせつ",
+      "ちょっけい",
+      "ちょっかく",
+      "ちょっかん"
+    ],
+    "answer": 2,
+    "explanation": "Đường kính\nĐường kính của hình tròn này là 10 cm."
+  },
+  {
+    "wordId": "b5c450e7-6d05-4ea6-89b5-2dfcdda5b6ff",
+    "type": "m1",
+    "stem": "公園に<u>隣接</u>して図書館が建っている。",
+    "options": [
+      "りんせき",
+      "りんせつ",
+      "りんじ",
+      "りんかい"
+    ],
+    "answer": 2,
+    "explanation": "Giáp ranh\nThư viện nằm giáp ranh với công viên."
+  },
+  {
+    "wordId": "b5103947-9315-4fd3-b837-d26ba029d6d2",
+    "type": "m1",
+    "stem": "代金は<u>一括</u>で支払うことにした。",
+    "options": [
+      "いっかつ",
+      "いっかく",
+      "いちがつ",
+      "いっかい"
+    ],
+    "answer": 1,
+    "explanation": "Gộp lại một lần, trọn gói\nTôi quyết định trả tiền một lần trọn gói."
+  },
+  {
+    "wordId": "6c02d336-6e7c-4c45-8b68-74e84b2c1efd",
+    "type": "m1",
+    "stem": "社会の<u>規範</u>を守ることが大切だ。",
+    "options": [
+      "きばん",
+      "きほん",
+      "きかん",
+      "きはん"
+    ],
+    "answer": 4,
+    "explanation": "Quy phạm\nViệc tuân thủ quy phạm của xã hội là quan trọng."
+  },
+  {
+    "wordId": "27d1fada-d054-4aa5-88ec-ae6e1fe817d5",
+    "type": "m1",
+    "stem": "壁に<u>垂直</u>に棒を立てた。",
+    "options": [
+      "すいじゅん",
+      "すいちょく",
+      "すいちゅう",
+      "すいとう"
+    ],
+    "answer": 2,
+    "explanation": "Thẳng đứng, thẳng góc, trực giao\nTôi dựng cây gậy thẳng góc với bức tường."
+  },
+  {
+    "wordId": "6a1f1d42-e3dc-4cd8-829f-d65e032b0977",
+    "type": "m1",
+    "stem": "車は<u>斜面</u>をゆっくり下っていった。",
+    "options": [
+      "しゃかい",
+      "しゃめん",
+      "しゃめい",
+      "しゃせん"
+    ],
+    "answer": 2,
+    "explanation": "Mặt nghiêng\nChiếc xe chậm rãi đi xuống mặt dốc."
+  },
+  {
+    "wordId": "4663afd1-1546-4893-b637-22e13d5ea075",
+    "type": "m1",
+    "stem": "木を二メートルの<u>間隔</u>で植える。",
+    "options": [
+      "かんがく",
+      "げんかく",
+      "かんかつ",
+      "かんかく"
+    ],
+    "answer": 4,
+    "explanation": "Khoảng cách (thời gian, không gian), quãng cách\nTrồng cây cách nhau khoảng hai mét."
+  },
+  {
+    "wordId": "69e34f49-781d-4b0a-9840-17a6d0914431",
+    "type": "m1",
+    "stem": "水から<u>微量</u>の鉛が検出された。",
+    "options": [
+      "ひりょう",
+      "みりょう",
+      "びりょう",
+      "びりょく"
+    ],
+    "answer": 3,
+    "explanation": "Vi lượng\nNgười ta phát hiện một lượng chì vi lượng trong nước."
+  },
+  {
+    "wordId": "429a740e-8a04-4531-9cbf-8ee647a783e3",
+    "type": "m1",
+    "stem": "質問<u>項目</u>が多すぎてアンケートに時間がかかった。",
+    "options": [
+      "こうもく",
+      "こうぼく",
+      "こうもん",
+      "こうよう"
+    ],
+    "answer": 1,
+    "explanation": "Hạng mục, điều khoản\nCó quá nhiều hạng mục câu hỏi nên bản khảo sát mất nhiều thời gian."
+  },
+  {
+    "wordId": "97ccfc6b-6162-44fb-a610-6ed460e3853f",
+    "type": "m1",
+    "stem": "<u>近隣</u>の住民に工事の説明を行った。",
+    "options": [
+      "きんりょく",
+      "きんにく",
+      "きんりん",
+      "きんろう"
+    ],
+    "answer": 3,
+    "explanation": "Lân cận, hàng xóm\nĐã giải thích về công trình cho cư dân lân cận."
+  },
+  {
+    "wordId": "17639108-ce9c-4771-be98-d5e17c036246",
+    "type": "m1",
+    "stem": "先輩の<u>模範</u>となる行動を心がけた。",
+    "options": [
+      "もはん",
+      "もほう",
+      "もよう",
+      "もはや"
+    ],
+    "answer": 1,
+    "explanation": "Gương mẫu, hình mẫu\nTôi cố gắng hành động để làm gương cho đàn em."
+  },
+  {
+    "wordId": "5bd97b37-cd0d-4786-b8c2-9ec300ce07ad",
+    "type": "m1",
+    "stem": "港には漁船が三<u>隻</u>並んでいた。",
+    "options": [
+      "せき",
+      "しゃく",
+      "せつ",
+      "せん"
+    ],
+    "answer": 1,
+    "explanation": "(đơn vị đếm) ~ tàu\nỞ cảng có ba chiếc tàu cá xếp thành hàng."
+  },
+  {
+    "wordId": "d96f41d5-de79-4883-8f04-aac1eceae567",
+    "type": "m1",
+    "stem": "ドアが開いた<u>瞬間</u>、冷たい風が入ってきた。",
+    "options": [
+      "しゅうかん",
+      "じゅんかん",
+      "しゅんぶん",
+      "しゅんかん"
+    ],
+    "answer": 4,
+    "explanation": "Khoảnh khắc, giây phút, trong chớp mắt\nKhoảnh khắc cửa mở ra, gió lạnh ùa vào."
+  },
+  {
+    "wordId": "2d60e968-2ccc-4618-8435-b861d2de3c6e",
+    "type": "m1",
+    "stem": "湯のみが<u>対</u>になって箱に入っている。",
+    "options": [
+      "つう",
+      "つぎ",
+      "つい",
+      "すい"
+    ],
+    "answer": 3,
+    "explanation": "Cặp, đôi\nHai chiếc chén trà được đựng trong hộp thành một cặp."
+  },
+  {
+    "wordId": "adfb2547-4b99-46a0-85b5-86af40cfe19a",
+    "type": "m1",
+    "stem": "新製品は十月<u>下旬</u>に発売される予定だ。",
+    "options": [
+      "げしゅく",
+      "げじゅん",
+      "げじょ",
+      "げこう"
+    ],
+    "answer": 2,
+    "explanation": "Hạ tuần tháng\nSản phẩm mới dự kiến được bán vào hạ tuần tháng Mười."
+  },
+  {
+    "wordId": "b514352b-3d89-4de7-97f2-e102c9820382",
+    "type": "m1",
+    "stem": "彼女は穏やかな<u>微笑</u>を浮かべた。",
+    "options": [
+      "ひしょう",
+      "びしょく",
+      "ひっしょう",
+      "びしょう"
+    ],
+    "answer": 4,
+    "explanation": "Mỉm cười (vi tiếu)\nCô ấy nở một nụ cười mỉm dịu dàng."
+  },
+  {
+    "wordId": "68ecfd9c-604d-4421-9dfd-b977f83d1152",
+    "type": "m1",
+    "stem": "二本の道路が<u>並行</u>して走っている。",
+    "options": [
+      "へいこう",
+      "へいき",
+      "へいかい",
+      "へいわ"
+    ],
+    "answer": 1,
+    "explanation": "Song song\nHai con đường chạy song song với nhau."
+  },
+  {
+    "wordId": "225868a7-c5ef-4e0a-9f81-7a6dfdaa59b6",
+    "type": "m1",
+    "stem": "輸出と輸入の<u>均衡</u>を保つ必要がある。",
+    "options": [
+      "ぎんこう",
+      "きんこ",
+      "きんこう",
+      "きんこつ"
+    ],
+    "answer": 3,
+    "explanation": "Cân bằng\nCần giữ cân bằng giữa xuất khẩu và nhập khẩu."
+  },
+  {
+    "wordId": "c6617ea3-2040-44a6-a7c9-069d8907cd0e",
+    "type": "m1",
+    "stem": "<u>一瞬</u>の判断が勝敗を分けた。",
+    "options": [
+      "いっしゅん",
+      "いっしょ",
+      "いっしゅう",
+      "いっしょう"
+    ],
+    "answer": 1,
+    "explanation": "Khoảnh khắc, trong nháy mắt\nPhán đoán trong chớp mắt đã quyết định thắng thua."
+  },
+  {
+    "wordId": "f6973491-82d7-4465-aa93-82dfed6a5430",
+    "type": "m1",
+    "stem": "<u>隣人</u>とは良好な関係を保っている。",
+    "options": [
+      "りんじん",
+      "りんじ",
+      "りんかい",
+      "しんじん"
+    ],
+    "answer": 1,
+    "explanation": "Láng giềng\nTôi giữ quan hệ tốt với hàng xóm."
+  },
+  {
+    "wordId": "039804c0-b966-423f-9415-4d40759132ba",
+    "type": "m1",
+    "stem": "彼の意見は<u>極端</u>すぎて賛同を得られない。",
+    "options": [
+      "きょくせん",
+      "きょくげん",
+      "きょくめん",
+      "きょくたん"
+    ],
+    "answer": 4,
+    "explanation": "Cực đoan, thái quá\nÝ kiến của anh ấy quá cực đoan nên không nhận được sự đồng tình."
+  },
+  {
+    "wordId": "3931a1f6-8b5e-4994-92cd-7ccc21960a00",
+    "type": "m1",
+    "stem": "該当する<u>欄</u>に名前を記入してください。",
+    "options": [
+      "りん",
+      "ろん",
+      "らく",
+      "らん"
+    ],
+    "answer": 4,
+    "explanation": "Ô, cột (để điền); mục (trên báo)\nVui lòng điền tên vào ô tương ứng."
+  },
+  {
+    "wordId": "1b5e2f71-0459-4f9a-bdfc-d0177769c4c4",
+    "type": "m1",
+    "stem": "労働環境の<u>是正</u>を会社に求めた。",
+    "options": [
+      "ぜんせい",
+      "じせい",
+      "ぜいせい",
+      "ぜせい"
+    ],
+    "answer": 4,
+    "explanation": "Sửa cho đúng, khắc phục\nTôi yêu cầu công ty khắc phục môi trường làm việc."
+  },
+  {
+    "wordId": "749da1d1-2626-4d8b-aaf9-4f7a795ce432",
+    "type": "m1",
+    "stem": "家具を買う前に部屋の<u>寸法</u>を測った。",
+    "options": [
+      "すんぜん",
+      "すんげき",
+      "すんぽう",
+      "すんてつ"
+    ],
+    "answer": 3,
+    "explanation": "Kích cỡ, số đo\nTrước khi mua đồ nội thất, tôi đã đo kích thước căn phòng."
+  },
+  {
+    "wordId": "9d000cd1-1b49-4ae1-97b7-4ccf1b689055",
+    "type": "m1",
+    "stem": "針の<u>先端</u>は非常に鋭い。",
+    "options": [
+      "せんたん",
+      "せんだん",
+      "せんたく",
+      "ぜんたい"
+    ],
+    "answer": 1,
+    "explanation": "Đầu mút, mũi nhọn; tiên phong, đi đầu\nĐầu mũi kim rất nhọn."
+  },
+  {
+    "wordId": "ce05bfb1-a3b5-4708-8c43-019cf49e0290",
+    "type": "m1",
+    "stem": "経験の<u>有無</u>は問わない。",
+    "options": [
+      "うぶ",
+      "うみ",
+      "うむ",
+      "うま"
+    ],
+    "answer": 3,
+    "explanation": "Có/không\nCó kinh nghiệm hay không đều không quan trọng."
+  },
+  {
+    "wordId": "1fdd9da2-e6e1-4fc5-a526-6f7f55485bed",
+    "type": "m1",
+    "stem": "首都<u>圏</u>に住む人が増えている。",
+    "options": [
+      "げん",
+      "かん",
+      "えん",
+      "けん"
+    ],
+    "answer": 4,
+    "explanation": "Phạm vi, khu vực ~\nSố người sống ở vùng thủ đô đang tăng lên."
+  },
+  {
+    "wordId": "028e60c9-35ea-467f-8fe2-17ceb6291302",
+    "type": "m1",
+    "stem": "回答には五つの<u>選択肢</u>が用意されている。",
+    "options": [
+      "せんたくじ",
+      "せんだくし",
+      "ぜんたくし",
+      "せんたくし"
+    ],
+    "answer": 4,
+    "explanation": "Phương án lựa chọn\nCâu trả lời được chuẩn bị sẵn năm phương án lựa chọn."
+  },
+  {
+    "wordId": "eefc9454-4e36-4fe1-98e7-c5b7d5bc3da8",
+    "type": "m1",
+    "stem": "台風の<u>半径</u>百キロ以内は暴風域だ。",
+    "options": [
+      "はんげき",
+      "はんせい",
+      "はんけい",
+      "はんてい"
+    ],
+    "answer": 3,
+    "explanation": "Bán kính\nTrong bán kính 100 km của cơn bão là vùng gió dữ."
+  },
+  {
+    "wordId": "fede4054-031c-4d2b-a4df-625ddc3a327f",
+    "type": "m1",
+    "stem": "この詩を数<u>遍</u>読んで暗記した。",
+    "options": [
+      "べん",
+      "はん",
+      "へん",
+      "けん"
+    ],
+    "answer": 3,
+    "explanation": "~ lần (đếm số lần)\nTôi đọc bài thơ này vài lần rồi học thuộc."
+  },
+  {
+    "wordId": "bf2a471e-92d3-4a09-a0c2-793efa003623",
+    "type": "m1",
+    "stem": "電池を<u>並列</u>につないで電流を測る。",
+    "options": [
+      "へいせつ",
+      "へいれつ",
+      "へいたい",
+      "へいほう"
+    ],
+    "answer": 2,
+    "explanation": "Song song, sóng đôi\nMắc pin song song rồi đo dòng điện."
+  },
+  {
+    "wordId": "7971c9a2-d771-4d3e-8efc-d7f2fa9f8b83",
+    "type": "m1",
+    "stem": "二十一<u>世紀</u>に入って技術が急速に進んだ。",
+    "options": [
+      "せいぎ",
+      "せっき",
+      "せいかい",
+      "せいき"
+    ],
+    "answer": 4,
+    "explanation": "Thế kỷ\nBước sang thế kỷ 21, công nghệ tiến bộ nhanh chóng."
+  },
+  {
+    "wordId": "410be2f4-36fe-410e-b5a8-f3221733cc21",
+    "type": "m1",
+    "stem": "試験の<u>範囲</u>は第五章までだ。",
+    "options": [
+      "はんえい",
+      "はんたい",
+      "はんい",
+      "はんにん"
+    ],
+    "answer": 3,
+    "explanation": "Phạm vi\nPhạm vi thi đến hết chương 5."
+  },
+  {
+    "wordId": "6a75b518-1c63-4860-ac28-0907c0a79c30",
+    "type": "m1",
+    "stem": "工事は三<u>箇月</u>で完了する見込みだ。",
+    "options": [
+      "かけつ",
+      "さいげつ",
+      "まんげつ",
+      "かげつ"
+    ],
+    "answer": 4,
+    "explanation": "Tháng (đếm)\nCông trình dự kiến hoàn thành trong ba tháng."
+  },
+  {
+    "wordId": "dc888d49-b425-4644-a7f4-67873e0de9d7",
+    "type": "m1",
+    "stem": "建物の<u>側面</u>に非常階段がある。",
+    "options": [
+      "そうめん",
+      "そくめん",
+      "そくど",
+      "そくしん"
+    ],
+    "answer": 2,
+    "explanation": "Mặt bên; khía cạnh\nCó cầu thang thoát hiểm ở mặt bên của tòa nhà."
+  },
+  {
+    "wordId": "12c1e6b6-b7e8-4df9-9815-e381029b240a",
+    "type": "m1",
+    "stem": "<u>普遍</u>的な価値を持つ作品だ。",
+    "options": [
+      "ふべん",
+      "ふへい",
+      "ふえん",
+      "ふへん"
+    ],
+    "answer": 4,
+    "explanation": "Phổ quát, mang tính chung cho mọi thứ\nĐây là tác phẩm có giá trị phổ quát."
+  },
+  {
+    "wordId": "6c2ede75-1316-4331-81ae-a9b8256f7bcb",
+    "type": "m1",
+    "stem": "<u>緯度</u>が高い地域ほど冬の日照時間が短い。",
+    "options": [
+      "いどう",
+      "いど",
+      "えど",
+      "いんど"
+    ],
+    "answer": 2,
+    "explanation": "Vĩ độ\nVùng có vĩ độ càng cao thì thời gian chiếu sáng mùa đông càng ngắn."
+  },
+  {
+    "wordId": "4629fabc-9f15-4477-8b98-0e6863d18a7d",
+    "type": "m1",
+    "stem": "設備の故障した<u>箇所</u>を特定した。",
+    "options": [
+      "かしょ",
+      "かしょう",
+      "こしょう",
+      "かいしょ"
+    ],
+    "answer": 1,
+    "explanation": "Chỗ, nơi, điểm\nĐã xác định được chỗ hỏng của thiết bị."
+  },
+  {
+    "wordId": "9893b370-ce06-4c29-836b-36791b5b5a74",
+    "type": "m1",
+    "stem": "事故の<u>経緯</u>を詳しく説明してください。",
+    "options": [
+      "けいえい",
+      "けいき",
+      "けいい",
+      "けつい"
+    ],
+    "answer": 3,
+    "explanation": "Diễn biến, đầu đuôi sự việc\nXin hãy giải thích chi tiết diễn biến của vụ tai nạn."
+  },
+  {
+    "wordId": "9023f3df-b980-4890-b78d-d461e9182977",
+    "type": "m1",
+    "stem": "桜は四月<u>初旬</u>に満開になる。",
+    "options": [
+      "しょしゅん",
+      "しょしゅう",
+      "しょじょ",
+      "しょじゅん"
+    ],
+    "answer": 4,
+    "explanation": "Đầu tháng (10 ngày đầu tháng)\nHoa anh đào nở rộ vào đầu tháng Tư."
+  },
+  {
+    "wordId": "991eeb2b-43f9-4e83-9d8d-40607627d89f",
+    "type": "m1",
+    "stem": "地球は<u>軸</u>を中心に自転している。",
+    "options": [
+      "じく",
+      "しく",
+      "じき",
+      "じゅく"
+    ],
+    "answer": 1,
+    "explanation": "Trục\nTrái Đất tự quay quanh trục của nó."
+  },
+  {
+    "wordId": "29150949-44e8-4fb2-9391-1dccfe9b1bc1",
+    "type": "m1",
+    "stem": "この坂は<u>傾斜</u>が急で自転車では登れない。",
+    "options": [
+      "けいさつ",
+      "けいじ",
+      "けいしゃ",
+      "けいさん"
+    ],
+    "answer": 3,
+    "explanation": "Độ nghiêng, độ dốc\nCon dốc này rất dốc nên không thể đạp xe lên."
+  }
+]

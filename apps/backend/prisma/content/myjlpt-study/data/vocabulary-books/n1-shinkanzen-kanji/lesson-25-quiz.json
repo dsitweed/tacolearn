@@ -1,0 +1,808 @@
+[
+  {
+    "wordId": "a9d24c56-a4ff-45b5-a54e-f269e4801718",
+    "type": "m1",
+    "stem": "<u>天皇</u>は国の象徴と定められている。",
+    "options": [
+      "てんこう",
+      "てんじょう",
+      "てんぼう",
+      "てんのう"
+    ],
+    "answer": 4,
+    "explanation": "Thiên hoàng\nThiên hoàng được quy định là biểu tượng của quốc gia."
+  },
+  {
+    "wordId": "fab6dbe6-f9b5-4a97-a265-8eddd5daab14",
+    "type": "m1",
+    "stem": "彼は日本サッカー<u>連盟</u>で働いている。",
+    "options": [
+      "れんめい",
+      "れんあい",
+      "れんらく",
+      "れんごう"
+    ],
+    "answer": 1,
+    "explanation": "Liên minh, liên đoàn\nAnh ấy làm việc tại Liên đoàn Bóng đá Nhật Bản."
+  },
+  {
+    "wordId": "b5a2f8a3-0310-44f8-91d2-3bcc9abf60e8",
+    "type": "m1",
+    "stem": "町は高齢者の<u>福祉</u>の充実を目指している。",
+    "options": [
+      "ふくし",
+      "ふくしゅう",
+      "ふくそう",
+      "ふくぶ"
+    ],
+    "answer": 1,
+    "explanation": "Phúc lợi\nThị trấn đặt mục tiêu nâng cao phúc lợi cho người cao tuổi."
+  },
+  {
+    "wordId": "20c4196f-f219-4baa-b2d1-894e1a7477df",
+    "type": "m1",
+    "stem": "この選手の実力はプロに<u>匹敵</u>する。",
+    "options": [
+      "ひっし",
+      "ひっす",
+      "ひってき",
+      "ひっき"
+    ],
+    "answer": 3,
+    "explanation": "Sánh ngang, ngang tầm\nThực lực của cầu thủ này sánh ngang với dân chuyên nghiệp."
+  },
+  {
+    "wordId": "dd4d9faa-0733-48b1-9602-53fe4b2d01cf",
+    "type": "m1",
+    "stem": "その国は五十の州からなる<u>連邦</u>国家だ。",
+    "options": [
+      "れんしゅう",
+      "れんそう",
+      "れんぽう",
+      "れんぞく"
+    ],
+    "answer": 3,
+    "explanation": "Liên bang\nQuốc gia đó là một nhà nước liên bang gồm năm mươi bang."
+  },
+  {
+    "wordId": "8e4b6ab4-717e-432f-821d-9b2339ec41c5",
+    "type": "m1",
+    "stem": "彼は日本の<u>国籍</u>を取得した。",
+    "options": [
+      "こくさい",
+      "こくせき",
+      "こくぜい",
+      "こくしょ"
+    ],
+    "answer": 2,
+    "explanation": "Quốc tịch\nAnh ấy đã nhập quốc tịch Nhật Bản."
+  },
+  {
+    "wordId": "418f4284-9eff-4fd5-9b3a-42cb9254f40f",
+    "type": "m1",
+    "stem": "駅の近くに新しい福祉<u>施設</u>が完成した。",
+    "options": [
+      "しせい",
+      "しけつ",
+      "しせつ",
+      "しせん"
+    ],
+    "answer": 3,
+    "explanation": "Cơ sở vật chất, thiết bị\nMột cơ sở phúc lợi mới đã hoàn thành gần nhà ga."
+  },
+  {
+    "wordId": "16901b5d-691c-4dde-ad20-55e18c011ff0",
+    "type": "m1",
+    "stem": "夜中に泥棒が家に<u>侵入</u>した。",
+    "options": [
+      "しんにゅう",
+      "しんにん",
+      "しんじゅう",
+      "しんちゅう"
+    ],
+    "answer": 1,
+    "explanation": "Sự xâm nhập, đột nhập\nNửa đêm có trộm đột nhập vào nhà."
+  },
+  {
+    "wordId": "b4ee18a2-9b36-440e-8a5b-28bfbfcb7b42",
+    "type": "m1",
+    "stem": "この<u>郡</u>には小さな町が三つある。",
+    "options": [
+      "くん",
+      "ぎん",
+      "ぐう",
+      "ぐん"
+    ],
+    "answer": 4,
+    "explanation": "Quận\nQuận này có ba thị trấn nhỏ."
+  },
+  {
+    "wordId": "c23fe4f3-78a3-4550-8250-db2b8e7dc568",
+    "type": "m1",
+    "stem": "新製品の情報が<u>一挙</u>に公開された。",
+    "options": [
+      "いっこ",
+      "いっきょ",
+      "いっきょう",
+      "いっけん"
+    ],
+    "answer": 2,
+    "explanation": "Một lần, một hành động\nThông tin về sản phẩm mới đã được công bố một lượt."
+  },
+  {
+    "wordId": "6fe3f030-93cc-42a2-b3f4-331da92391fc",
+    "type": "m1",
+    "stem": "記者は工場に<u>潜入</u>して内部の様子を取材した。",
+    "options": [
+      "せんにん",
+      "せんにゅう",
+      "せんぱい",
+      "せんしゅう"
+    ],
+    "answer": 2,
+    "explanation": "Sự thâm nhập, len lỏi\nPhóng viên đã thâm nhập vào nhà máy để đưa tin về tình hình bên trong."
+  },
+  {
+    "wordId": "ac56d172-73e1-4f94-9fa4-dddbe1f7c506",
+    "type": "m1",
+    "stem": "かつて<u>結核</u>は治りにくい病気として恐れられていた。",
+    "options": [
+      "けっかん",
+      "けっこん",
+      "けっかく",
+      "けいかく"
+    ],
+    "answer": 3,
+    "explanation": "Lao, bệnh lao\nNgày xưa bệnh lao bị sợ hãi như một căn bệnh khó chữa."
+  },
+  {
+    "wordId": "38d3f391-d0dc-42c7-a369-098bdabf0742",
+    "type": "m1",
+    "stem": "<u>憲法</u>は国の最高法規である。",
+    "options": [
+      "けんぽう",
+      "けんこう",
+      "けんとう",
+      "けいほう"
+    ],
+    "answer": 1,
+    "explanation": "Hiến pháp\nHiến pháp là luật cao nhất của quốc gia."
+  },
+  {
+    "wordId": "a49ffd77-fc92-482d-a92a-2a9c59f029fa",
+    "type": "m1",
+    "stem": "私は趣味で<u>潜水</u>をしている。",
+    "options": [
+      "せんすい",
+      "せんたく",
+      "せんせい",
+      "せんぷう"
+    ],
+    "answer": 1,
+    "explanation": "Lặn\nTôi lặn biển như một sở thích."
+  },
+  {
+    "wordId": "c5e360b7-5908-47e3-9211-c59fe1a69623",
+    "type": "m1",
+    "stem": "戦争の混乱の中で、店の商品が<u>略奪</u>された。",
+    "options": [
+      "りゃくご",
+      "りゃくず",
+      "りゃくだつ",
+      "りゃくれき"
+    ],
+    "answer": 3,
+    "explanation": "Cướp bóc, cướp đoạt\nTrong cảnh hỗn loạn của chiến tranh, hàng hóa của cửa hàng bị cướp bóc."
+  },
+  {
+    "wordId": "6c078cff-ad88-4edc-a609-88e6de967bd2",
+    "type": "m1",
+    "stem": "東京は日本の政治の<u>中枢</u>である。",
+    "options": [
+      "ちゅうしん",
+      "ちゅうすい",
+      "ちゅうしょう",
+      "ちゅうすう"
+    ],
+    "answer": 4,
+    "explanation": "Đầu não\nTokyo là đầu não chính trị của Nhật Bản."
+  },
+  {
+    "wordId": "67e59d75-6bc8-4e22-b3e9-a47617433846",
+    "type": "m1",
+    "stem": "祖父は戦争中、<u>兵隊</u>として遠い国へ送られた。",
+    "options": [
+      "へいたい",
+      "へいわ",
+      "へいき",
+      "へいてん"
+    ],
+    "answer": 1,
+    "explanation": "Người lính\nÔng tôi thời chiến bị đưa tới nước xa với tư cách là người lính."
+  },
+  {
+    "wordId": "2daee15f-861b-4e4c-a7ba-56a65f231513",
+    "type": "m1",
+    "stem": "ゴールが決まると、観客席から<u>歓声</u>が上がった。",
+    "options": [
+      "かんしょう",
+      "かんせい",
+      "かんぜい",
+      "かんせん"
+    ],
+    "answer": 2,
+    "explanation": "Tiếng reo hò\nKhi bàn thắng được ghi, khán đài vang lên tiếng reo hò."
+  },
+  {
+    "wordId": "2584e254-e029-4ad6-9205-3efb202e524d",
+    "type": "m1",
+    "stem": "試合では<u>敵</u>の動きをよく見ることが大切だ。",
+    "options": [
+      "でき",
+      "てき",
+      "てつ",
+      "てん"
+    ],
+    "answer": 2,
+    "explanation": "Địch, kẻ thù\nTrong trận đấu, quan trọng là quan sát kỹ động tác của đối thủ."
+  },
+  {
+    "wordId": "6425ba07-0dbe-4354-864f-d6b0801360d0",
+    "type": "m1",
+    "stem": "太いベルトで腹部を<u>圧迫</u>されて苦しい。",
+    "options": [
+      "あっしゅく",
+      "あっとう",
+      "あっぱく",
+      "あつりょく"
+    ],
+    "answer": 3,
+    "explanation": "Đè nặng\nTôi khó chịu vì bụng bị thắt chặt bởi chiếc thắt lưng to."
+  },
+  {
+    "wordId": "1b7ee2a0-4bb1-41c4-9d62-a236f65901aa",
+    "type": "m1",
+    "stem": "大臣の会見には多くの報道<u>陣</u>が集まった。",
+    "options": [
+      "しん",
+      "じゅん",
+      "じん",
+      "ちん"
+    ],
+    "answer": 3,
+    "explanation": "Trận địa; đội ngũ, giới\nRất đông giới báo chí đã tập trung tại buổi họp báo của bộ trưởng."
+  },
+  {
+    "wordId": "92c10cf7-63fa-464e-9bed-0af7c911b087",
+    "type": "m1",
+    "stem": "このゴムはとても<u>弾力</u>がある。",
+    "options": [
+      "だんろ",
+      "だんりゅう",
+      "だんじょ",
+      "だんりょく"
+    ],
+    "answer": 4,
+    "explanation": "Lực đàn hồi, sự co dãn\nLoại cao su này có độ đàn hồi rất cao."
+  },
+  {
+    "wordId": "522c3af7-bb07-45ac-b194-d71dc85e00e8",
+    "type": "m1",
+    "stem": "来月、市長を決める<u>選挙</u>が行われる。",
+    "options": [
+      "せんきょう",
+      "せんしゅ",
+      "せんきょ",
+      "せんたく"
+    ],
+    "answer": 3,
+    "explanation": "Bầu cử\nTháng sau sẽ tổ chức bầu cử để chọn thị trưởng."
+  },
+  {
+    "wordId": "c6f5b022-7a87-40df-b8b0-9f6f26948716",
+    "type": "m1",
+    "stem": "工事現場で古い<u>爆弾</u>が見つかった。",
+    "options": [
+      "ばくだん",
+      "ばくだい",
+      "ばくはつ",
+      "ばくふ"
+    ],
+    "answer": 1,
+    "explanation": "Bom, quả bom\nNgười ta tìm thấy một quả bom cũ tại công trường."
+  },
+  {
+    "wordId": "6709d490-5346-48df-a62a-d00dcc5d4304",
+    "type": "m1",
+    "stem": "新しい靴は柔らかくて、手に取った<u>感触</u>がいい。",
+    "options": [
+      "かんそく",
+      "かんしょう",
+      "かんしょく",
+      "かんじょう"
+    ],
+    "answer": 3,
+    "explanation": "Cảm giác khi chạm vào\nĐôi giày mới mềm nên cầm lên cảm giác rất tốt."
+  },
+  {
+    "wordId": "5a7837a3-95b3-46ee-be01-3f62a7e992b5",
+    "type": "m1",
+    "stem": "日曜日に家族そろって<u>投票</u>に行った。",
+    "options": [
+      "とうびょう",
+      "とうしょう",
+      "とうひょう",
+      "とうひ"
+    ],
+    "answer": 3,
+    "explanation": "Bỏ phiếu\nChủ nhật cả nhà tôi cùng đi bỏ phiếu."
+  },
+  {
+    "wordId": "9de78099-4b80-4223-8736-9983e94e5d41",
+    "type": "m1",
+    "stem": "二つの国の間で国境をめぐる<u>紛争</u>が続いている。",
+    "options": [
+      "ふんすう",
+      "ふんそう",
+      "ふんすい",
+      "ふんいき"
+    ],
+    "answer": 2,
+    "explanation": "Tranh chấp\nTranh chấp về biên giới giữa hai nước vẫn đang tiếp diễn."
+  },
+  {
+    "wordId": "7cd4be99-fa21-484b-9c04-22e153bb3623",
+    "type": "m1",
+    "stem": "彼は大学卒業後、<u>官僚</u>の道を選んだ。",
+    "options": [
+      "かんりゅう",
+      "かんれい",
+      "かんりゃく",
+      "かんりょう"
+    ],
+    "answer": 4,
+    "explanation": "Quan chức cao cấp\nSau khi tốt nghiệp đại học, anh ấy chọn con đường làm quan chức."
+  },
+  {
+    "wordId": "7493716d-2fb7-4036-9024-c131c4b8173f",
+    "type": "m1",
+    "stem": "市は住民に節電を<u>要請</u>した。",
+    "options": [
+      "ようせい",
+      "ようしょう",
+      "ようそう",
+      "ようじょう"
+    ],
+    "answer": 1,
+    "explanation": "Thỉnh cầu\nThành phố đã yêu cầu người dân tiết kiệm điện."
+  },
+  {
+    "wordId": "4847aef4-1967-4afa-a33a-0649cb8d4f5c",
+    "type": "m1",
+    "stem": "容疑者は警察に身柄を<u>拘束</u>された。",
+    "options": [
+      "こうぞく",
+      "こうそく",
+      "こうそう",
+      "こうしょく"
+    ],
+    "answer": 2,
+    "explanation": "Giam giữ, trói buộc, ràng buộc\nNghi phạm đã bị cảnh sát giam giữ."
+  },
+  {
+    "wordId": "cfbaf4cb-d700-4bf5-bd9a-157ee740556d",
+    "type": "m1",
+    "stem": "その国では若者が<u>軍隊</u>に入ることが義務づけられている。",
+    "options": [
+      "ぐんじ",
+      "ぐんしゅう",
+      "くんれん",
+      "ぐんたい"
+    ],
+    "answer": 4,
+    "explanation": "Quân đội\nỞ nước đó, thanh niên có nghĩa vụ nhập ngũ vào quân đội."
+  },
+  {
+    "wordId": "8f18f395-6152-41ba-81ef-c7a8518a81b4",
+    "type": "m1",
+    "stem": "新しい<u>内閣</u>が発足し、首相が記者会見を開いた。",
+    "options": [
+      "ないかく",
+      "だいがく",
+      "ないよう",
+      "ないがい"
+    ],
+    "answer": 1,
+    "explanation": "Nội các\nNội các mới đã ra mắt và thủ tướng mở họp báo."
+  },
+  {
+    "wordId": "b27c461a-0798-48e0-a228-21803d5bf655",
+    "type": "m1",
+    "stem": "会社から修理費用の<u>請求</u>書が届いた。",
+    "options": [
+      "しょうきゅう",
+      "せいきょう",
+      "せいきゅう",
+      "せいぎょ"
+    ],
+    "answer": 3,
+    "explanation": "Thỉnh cầu, yêu cầu\nHóa đơn yêu cầu thanh toán phí sửa chữa đã được công ty gửi đến."
+  },
+  {
+    "wordId": "7e6bfc81-d1b7-453f-a98c-a6bf67a8a600",
+    "type": "m1",
+    "stem": "この店では専門<u>書籍</u>を幅広く扱っている。",
+    "options": [
+      "しょさい",
+      "しょせつ",
+      "しょせき",
+      "しょうせつ"
+    ],
+    "answer": 3,
+    "explanation": "Thư tịch, cuốn sách\nCửa hàng này bán rộng rãi các sách chuyên ngành."
+  },
+  {
+    "wordId": "0b452187-9219-4eba-a58f-dbcb08001da8",
+    "type": "m1",
+    "stem": "犯人は電話で金を要求し、<u>脅迫</u>した。",
+    "options": [
+      "きょうはん",
+      "きょうりょく",
+      "きょうふ",
+      "きょうはく"
+    ],
+    "answer": 4,
+    "explanation": "Đe dọa, uy hiếp, cưỡng ép\nTên tội phạm gọi điện đòi tiền và đe dọa."
+  },
+  {
+    "wordId": "cccb914c-e78f-4609-b27c-9578d0a969c8",
+    "type": "m1",
+    "stem": "会社は海外に技術者を<u>派遣</u>することを決めた。",
+    "options": [
+      "はけん",
+      "はっけん",
+      "はいけん",
+      "はんけつ"
+    ],
+    "answer": 1,
+    "explanation": "Phái cử\nCông ty quyết định cử kỹ sư ra nước ngoài."
+  },
+  {
+    "wordId": "a92eb0e3-1627-419a-88e4-82e1b52f8a87",
+    "type": "m1",
+    "stem": "政府は事件について<u>声明</u>を発表した。",
+    "options": [
+      "せいめい",
+      "しょうめい",
+      "せいかい",
+      "せいみつ"
+    ],
+    "answer": 1,
+    "explanation": "Lời tuyên bố, công bố\nChính phủ đã đưa ra lời tuyên bố về vụ việc."
+  },
+  {
+    "wordId": "f0498fc9-3733-48e6-929d-eb2e2c2c04d3",
+    "type": "m1",
+    "stem": "政府は感染拡大を防ぐため、緊急の<u>措置</u>を取った。",
+    "options": [
+      "そち",
+      "そっち",
+      "しょち",
+      "そうち"
+    ],
+    "answer": 1,
+    "explanation": "Biện pháp\nChính phủ đã áp dụng biện pháp khẩn cấp để ngăn dịch lây lan."
+  },
+  {
+    "wordId": "1ff669ab-ea20-488a-8e54-7965c19e21d1",
+    "type": "m1",
+    "stem": "電車の中で財布を<u>紛失</u>してしまった。",
+    "options": [
+      "ふんしつ",
+      "ぶんしょう",
+      "ふんしゅつ",
+      "ふんそう"
+    ],
+    "answer": 1,
+    "explanation": "Việc đánh mất\nTôi đã làm mất ví trên tàu điện."
+  },
+  {
+    "wordId": "5661bf12-5fa2-4c62-bf3a-b497530df4c2",
+    "type": "m1",
+    "stem": "問題の<u>核</u>となる部分を先に説明します。",
+    "options": [
+      "がく",
+      "かく",
+      "かい",
+      "こく"
+    ],
+    "answer": 2,
+    "explanation": "Hạt nhân, cốt lõi\nTôi sẽ giải thích trước phần cốt lõi của vấn đề."
+  },
+  {
+    "wordId": "f19369f2-fe85-4feb-b20d-8d2584dee742",
+    "type": "m1",
+    "stem": "彼は総務課で<u>庶務</u>を担当している。",
+    "options": [
+      "しょうむ",
+      "しょむ",
+      "じむ",
+      "こうむ"
+    ],
+    "answer": 2,
+    "explanation": "Công việc hành chính chung, tổng vụ\nAnh ấy phụ trách công việc hành chính chung ở phòng tổng vụ."
+  },
+  {
+    "wordId": "90225cba-3c1b-4b7e-b4c2-d697bd7e9073",
+    "type": "m1",
+    "stem": "その法律は来年四月から<u>施行</u>される。",
+    "options": [
+      "じこう",
+      "しこう",
+      "しっこう",
+      "しこく"
+    ],
+    "answer": 2,
+    "explanation": "Thực hiện, thi hành\nLuật đó sẽ được thi hành từ tháng Tư năm sau."
+  },
+  {
+    "wordId": "24422470-fb97-495f-9abc-7ef93cef8066",
+    "type": "m1",
+    "stem": "戦争が終わり、<u>捕虜</u>が故郷に戻ってきた。",
+    "options": [
+      "ほりゅう",
+      "ほりょ",
+      "ほうりょう",
+      "ほうしゅう"
+    ],
+    "answer": 2,
+    "explanation": "Tù binh\nChiến tranh kết thúc, các tù binh đã trở về quê hương."
+  },
+  {
+    "wordId": "2986fd4b-d147-45a7-ad2a-d428278c691f",
+    "type": "m1",
+    "stem": "会社は社員の<u>厚生</u>に力を入れている。",
+    "options": [
+      "こうしょう",
+      "こうせい",
+      "こうせき",
+      "こうざい"
+    ],
+    "answer": 2,
+    "explanation": "Phúc lợi\nCông ty chú trọng đến phúc lợi của nhân viên."
+  },
+  {
+    "wordId": "71706ff8-2182-4e2b-ae82-16fc533da0fa",
+    "type": "m1",
+    "stem": "来月から全社で在宅勤務を<u>実施</u>する。",
+    "options": [
+      "じっしゅう",
+      "じっしつ",
+      "じっさい",
+      "じっし"
+    ],
+    "answer": 4,
+    "explanation": "Thực hiện, thực thi\nTừ tháng sau toàn công ty sẽ thực hiện làm việc tại nhà."
+  },
+  {
+    "wordId": "fb17474a-f6be-4921-acb5-93792365987d",
+    "type": "m1",
+    "stem": "両国は軍事<u>同盟</u>を結んだ。",
+    "options": [
+      "どうみゃく",
+      "どうよう",
+      "どうせい",
+      "どうめい"
+    ],
+    "answer": 4,
+    "explanation": "Đồng minh\nHai nước đã ký kết liên minh quân sự."
+  },
+  {
+    "wordId": "3ff8a135-2ba9-4b55-8940-c6747606bff4",
+    "type": "m1",
+    "stem": "開票の結果、無効な<u>票</u>が多かった。",
+    "options": [
+      "びょう",
+      "ひょう",
+      "しょう",
+      "ちょう"
+    ],
+    "answer": 2,
+    "explanation": "Phiếu\nKết quả kiểm phiếu cho thấy có nhiều phiếu không hợp lệ."
+  },
+  {
+    "wordId": "8c4fa4fd-c2e6-4a77-9824-95e8226c83c8",
+    "type": "m1",
+    "stem": "その国は隣国への<u>侵略</u>を始めた。",
+    "options": [
+      "しんりょく",
+      "しんりゃく",
+      "しんらい",
+      "しんりん"
+    ],
+    "answer": 2,
+    "explanation": "Sự xâm lược\nNước đó đã bắt đầu cuộc xâm lược nước láng giềng."
+  },
+  {
+    "wordId": "d336cfac-49ec-41b8-814c-a48a4644583b",
+    "type": "m1",
+    "stem": "彼は新しい事業を軌道に乗せるため、<u>奮闘</u>している。",
+    "options": [
+      "ふんとう",
+      "ふんまつ",
+      "ふんすい",
+      "ふんそう"
+    ],
+    "answer": 1,
+    "explanation": "Phấn đấu ráng sức\nAnh ấy đang phấn đấu hết sức để đưa việc kinh doanh mới vào quỹ đạo."
+  },
+  {
+    "wordId": "bf4b5d8b-e59f-46ac-ace9-f415ff68eae3",
+    "type": "m1",
+    "stem": "彼らは宗教を理由に<u>迫害</u>を受けた。",
+    "options": [
+      "はくがく",
+      "はくがい",
+      "はくぶつ",
+      "はくしゅ"
+    ],
+    "answer": 2,
+    "explanation": "Ngược đãi, bức hại\nHọ đã bị bức hại vì lý do tôn giáo."
+  },
+  {
+    "wordId": "3b7f07fa-5c61-4660-8408-8be9850192f3",
+    "type": "m1",
+    "stem": "電車の中で他の乗客と<u>接触</u>しないよう気をつけた。",
+    "options": [
+      "せっしゅ",
+      "せっそく",
+      "せっしょう",
+      "せっしょく"
+    ],
+    "answer": 4,
+    "explanation": "Tiếp xúc, chạm vào\nTôi đã chú ý để không tiếp xúc với hành khách khác trên tàu."
+  },
+  {
+    "wordId": "5c2d8be3-4adb-43ef-afc6-d9938020e445",
+    "type": "m1",
+    "stem": "<u>過疎</u>が進む山間部では、学校の統廃合が続いている。",
+    "options": [
+      "かそう",
+      "かそ",
+      "かそく",
+      "かしょ"
+    ],
+    "answer": 2,
+    "explanation": "Thưa dân\nỞ vùng núi ngày càng thưa dân, việc sáp nhập trường học vẫn tiếp diễn."
+  },
+  {
+    "wordId": "2d0389ba-8534-4abb-a53a-e7262be3107b",
+    "type": "m1",
+    "stem": "仕事帰りに<u>同僚</u>と食事をした。",
+    "options": [
+      "どうりょう",
+      "どうりょく",
+      "どうろ",
+      "どうよう"
+    ],
+    "answer": 1,
+    "explanation": "Đồng nghiệp\nTan làm tôi đã đi ăn cùng đồng nghiệp."
+  },
+  {
+    "wordId": "33249314-feae-4be9-87e4-547eb7add309",
+    "type": "m1",
+    "stem": "観光客が<u>皇居</u>の周りを散歩している。",
+    "options": [
+      "こうきょう",
+      "こうぎ",
+      "こうきょ",
+      "こうきゅう"
+    ],
+    "answer": 3,
+    "explanation": "Hoàng cung\nKhách du lịch đang đi dạo quanh Hoàng cung."
+  },
+  {
+    "wordId": "87188cf6-8aa8-46be-be64-f352e16be2ff",
+    "type": "m1",
+    "stem": "港に外国の<u>軍艦</u>が入ってきた。",
+    "options": [
+      "ぐんじん",
+      "ぐんぶ",
+      "ぐんたい",
+      "ぐんかん"
+    ],
+    "answer": 4,
+    "explanation": "Tàu chiến, quân hạm\nTàu chiến nước ngoài đã vào cảng."
+  },
+  {
+    "wordId": "5e4c9a46-fe90-4289-b391-f085f119e885",
+    "type": "m1",
+    "stem": "両軍の<u>戦闘</u>は三日間続いた。",
+    "options": [
+      "せんどう",
+      "せんたん",
+      "せんぱつ",
+      "せんとう"
+    ],
+    "answer": 4,
+    "explanation": "Chiến đấu, cuộc chiến\nCuộc chiến giữa hai quân kéo dài ba ngày."
+  },
+  {
+    "wordId": "ce999f2b-3b1c-4059-b2ac-13792018d814",
+    "type": "m1",
+    "stem": "彼は十年かけてついにエベレストを<u>征服</u>した。",
+    "options": [
+      "せいふ",
+      "せいほう",
+      "せいぶつ",
+      "せいふく"
+    ],
+    "answer": 4,
+    "explanation": "Chinh phục\nAnh ấy mất mười năm và cuối cùng đã chinh phục được đỉnh Everest."
+  },
+  {
+    "wordId": "a25949b0-c3ae-458c-a86a-0270242bb985",
+    "type": "m1",
+    "stem": "税金の<u>申告</u>は三月十五日までに行う。",
+    "options": [
+      "しんこう",
+      "しんごう",
+      "しんこく",
+      "しんこん"
+    ],
+    "answer": 3,
+    "explanation": "Khai báo\nViệc khai báo thuế phải thực hiện trước ngày 15 tháng Ba."
+  },
+  {
+    "wordId": "ea6106f4-187f-4fe1-886e-a2f62524f252",
+    "type": "m1",
+    "stem": "結婚すると<u>戸籍</u>に記録される。",
+    "options": [
+      "こうせき",
+      "こしつ",
+      "こせい",
+      "こせき"
+    ],
+    "answer": 4,
+    "explanation": "Hộ tịch\nKhi kết hôn, thông tin sẽ được ghi vào hộ tịch."
+  },
+  {
+    "wordId": "ac586e16-c8e7-46d0-85b9-f5f4071657a9",
+    "type": "m1",
+    "stem": "物価の上昇は<u>庶民</u>の生活を直撃している。",
+    "options": [
+      "しょみん",
+      "しょうにん",
+      "かみん",
+      "しょくみん"
+    ],
+    "answer": 1,
+    "explanation": "Thường dân\nGiá cả tăng đang ảnh hưởng trực tiếp đến cuộc sống của thường dân."
+  },
+  {
+    "wordId": "4c34200e-d1a1-47eb-b6b8-3aa70c9d5b15",
+    "type": "m1",
+    "stem": "救助<u>隊</u>が被災地に向かった。",
+    "options": [
+      "だい",
+      "てい",
+      "たい",
+      "らい"
+    ],
+    "answer": 3,
+    "explanation": "Đội, nhóm\nĐội cứu hộ đã lên đường tới vùng bị thiên tai."
+  },
+  {
+    "wordId": "f77f7157-f63f-495c-9e22-0c3378739634",
+    "type": "m1",
+    "stem": "ビザの<u>申請</u>には多くの書類が必要だ。",
+    "options": [
+      "しんせつ",
+      "しんさい",
+      "しんさつ",
+      "しんせい"
+    ],
+    "answer": 4,
+    "explanation": "Xin, nộp đơn xin\nViệc nộp đơn xin visa cần nhiều giấy tờ."
+  }
+]

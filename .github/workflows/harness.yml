@@ -30,7 +30,7 @@ jobs:
       - name: Boot deterministic harness
         run: tools/harness/init.sh --with-db
       - name: Install Playwright browsers
-        run: pnpm --dir frontend exec playwright install --with-deps chromium
+        run: pnpm --filter ./apps/frontend exec playwright install --with-deps chromium
       - name: Run harness gate
         run: tools/harness/verify.sh full
       - name: Stop Postgres

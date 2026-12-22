@@ -5,9 +5,9 @@ Bản đo thực thi, không phải kế hoạch. Số liệu lấy từ các l�
 
 ## 1. Bối cảnh repo
 
-- Ba package độc lập, mỗi package một `pnpm-lock.yaml`: `packages/contracts/`
-  (zod + type dùng chung), `backend/` (NestJS 11), `frontend/` (Next.js 16 App
-  Router, `[locale]`). Không có package.json/workspace ở root.
+- Một pnpm workspace ở root với `packages/contracts/` (zod + type dùng chung),
+  `backend/` (NestJS 11), `frontend/` (Next.js 16 App Router, `[locale]`); một
+  `pnpm-lock.yaml` duy nhất.
 - DB: PostgreSQL; dev đang trỏ Supabase trong `backend/.env`; harness dùng
   `postgres:15-alpine` qua `tools/e2e/docker-compose.yml` (tmpfs, port 54339).
 - Prisma 7 generator `prisma-client` xuất `backend/src/generated/prisma`
@@ -38,7 +38,7 @@ Bản đo thực thi, không phải kế hoạch. Số liệu lấy từ các l�
   Playwright browser, state files.
 - `tools/harness/init.sh --with-db` — compose Postgres, cài contracts + 2 app,
   build contracts, `prisma generate`, migrate, seed, rồi
-  `pnpm run openapi:generate`.
+  `pnpm openapi:generate`.
 - `tools/harness/verify.sh` — `checks | unit | typecheck | lint | backend | frontend | full`;
   build contracts một lần trước mọi mode trừ `checks`.
 - `backend/src/openapi.ts` + `pnpm run openapi:generate` — dựng Nest app, sinh
@@ -97,7 +97,7 @@ Sửa lỗi harness phát hiện (đều là lỗi thật, không phải nới g
 1. `tools/harness/doctor.sh` → `init.sh --with-db`.
 2. Chọn một task trong `feature_list.json`; không còn task harness nào mở.
 3. Sửa payload API? Sửa `packages/contracts/src` trước, build contracts, rồi
-   `cd backend && pnpm run openapi:generate`.
+   `pnpm openapi:generate`.
 4. Viết/sửa test cùng lúc; chạy spec vừa chạm (`pnpm exec jest <file>`).
 5. Khi xong: `tools/harness/verify.sh full` — mọi mode đều thuộc gate.
 6. Ghi evidence thật vào task + `HANDOFF.md`.

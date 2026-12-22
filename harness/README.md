@@ -39,11 +39,11 @@ duy nhất là lần chạy GitHub Actions remote đầu tiên (H-09).
 
 ## Luật
 
-- Ba package độc lập (`packages/contracts/`, `backend/`, `frontend/`), ba lockfile; không có workspace root.
+- Một pnpm workspace ở root (`packages/contracts/`, `backend/`, `frontend/`), một `pnpm-lock.yaml`; chạy `pnpm install` từ root, filter package khi cần.
 - Harness chỉ nói chuyện với Postgres local `tacolearn_e2e*`; mọi script từ chối
   URL remote. `backend/.env` trỏ Supabase chỉ dùng cho dev thủ công.
 - `backend/src/generated/**` là artifact sinh ra; sửa Prisma schema rồi generate,
   không sửa tay. API contract nằm ở `packages/contracts/src`; sau khi sửa phải
-  build contracts và chạy `backend pnpm run openapi:generate`.
+  build contracts và chạy `pnpm openapi:generate`.
 - Task state nằm trong `feature_list.json`; khi context bị cắt, đọc
   `HANDOFF.md` + `git status` trước khi làm tiếp.

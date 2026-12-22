@@ -22,7 +22,7 @@
 
 Bằng chứng:
 
-- `backend/Dockerfile` và `frontend/Dockerfile.prod` đều `COPY pnpm-workspace.yaml package.json pnpm-lock.yaml ./` và `COPY shared/` — repo **không có** `pnpm-workspace.yaml` hay `shared/` (hai app độc lập).
+- Hai Dockerfile đã theo workspace root (ADR-0002) và `packages/contracts`, nhưng backend vẫn kết thúc bằng `start:dev`; frontend vẫn giả định `.next/standalone` trong khi `next.config` chưa bật `output: "standalone"`.
 - `docker-compose.yml` mount `./backend/database/init.sql` — file không tồn tại.
 - Compose map backend `3005:3000` nhưng backend mặc định `APP_PORT=3005` (trong container cũng 3005) → sai cổng.
 - Service `redis` + volume `redis_data` không được code dùng (không có Redis client); service `frontend` không có trong compose.

@@ -1,0 +1,2056 @@
+[
+  {
+    "wordId": "10a1284a-41b0-4226-be2b-57797b701654",
+    "type": "m1",
+    "stem": "その歌手は人気の<u>絶頂</u>で、突然引退を発表した。",
+    "options": [
+      "ぜっちょう",
+      "ぜっしょう",
+      "ぜつちょう",
+      "ぜっちょ"
+    ],
+    "answer": 1,
+    "explanation": "Đỉnh cao, cực điểm (danh tiếng, hạnh phúc, sự nghiệp)\nCa sĩ đó đột ngột tuyên bố giải nghệ khi đang ở đỉnh cao danh tiếng."
+  },
+  {
+    "wordId": "0f1d89b1-cde9-4453-8aff-18fb1bddf1ca",
+    "type": "m1",
+    "stem": "彼は、その事故の<u>唯一</u>の目撃者だった。",
+    "options": [
+      "ゆいいち",
+      "ゆいいつ",
+      "ゆういつ",
+      "ゆういち"
+    ],
+    "answer": 2,
+    "explanation": "Duy nhất, chỉ có một\nAnh ấy là nhân chứng duy nhất của vụ tai nạn đó."
+  },
+  {
+    "wordId": "0396629b-de93-4223-a24e-b926b0c9881e",
+    "type": "m1",
+    "stem": "彼は、この研究会の<u>発起人</u>の一人だ。",
+    "options": [
+      "ほっきにん",
+      "はっきにん",
+      "ほうきにん",
+      "ほっきじん"
+    ],
+    "answer": 1,
+    "explanation": "Người khởi xướng, người đứng ra sáng lập\nAnh ấy là một trong những người khởi xướng nhóm nghiên cứu này."
+  },
+  {
+    "wordId": "bc540592-cbdb-4140-ab19-829550a44a70",
+    "type": "m2",
+    "stem": "健康のために、一日に（　　）する塩分の量を減らしている。",
+    "options": [
+      "摂取",
+      "採取",
+      "徴収",
+      "搾取"
+    ],
+    "answer": 1,
+    "explanation": "Vì sức khỏe, tôi đang giảm lượng muối nạp vào cơ thể mỗi ngày.\n  A. せっしゅ： nạp vào cơ thể, hấp thụ (栄養, 塩分を摂取する) ✅\n  B. さいしゅ： lấy mẫu, thu thập (血液, 指紋を採取する)\n  C. ちょうしゅう： thu (thuế, phí)\n  D. さくしゅ： bóc lột"
+  },
+  {
+    "wordId": "ba00a0b1-f578-4017-ac42-69519ea4fdf7",
+    "type": "m2",
+    "stem": "三月期の（　　）で、同社は過去最高の利益を計上した。",
+    "options": [
+      "精算",
+      "予算",
+      "決算",
+      "清算"
+    ],
+    "answer": 3,
+    "explanation": "Trong kỳ quyết toán tháng Ba, công ty đó đã ghi nhận lợi nhuận cao nhất từ trước đến nay.\n  A. せいさん： tính lại, bù trừ chênh lệch (tiền vé, chi phí)\n  B. よさん： ngân sách, dự toán\n  C. けっさん： quyết toán (sổ sách cuối kỳ của doanh nghiệp) ✅\n  D. せいさん： thanh toán hết, thanh lý (nợ nần, quan hệ)"
+  },
+  {
+    "wordId": "8969c7dc-17a6-4177-8a75-3ee07a7d7017",
+    "type": "m2",
+    "stem": "この推理小説は、物語の（　　）が最後の一ページまで読めないことで評判だ。",
+    "options": [
+      "終点",
+      "末路",
+      "期末",
+      "結末"
+    ],
+    "answer": 4,
+    "explanation": "Cuốn tiểu thuyết trinh thám này nổi tiếng vì đến tận trang cuối vẫn không đoán được kết cục của câu chuyện.\n  A. しゅうてん： ga cuối, điểm cuối (tuyến xe)\n  B. まつろ： bước đường cùng, kết cục bi thảm (của một người)\n  C. きまつ： cuối kỳ (học kỳ, kỳ kế toán)\n  D. けつまつ： kết cục, phần kết (câu chuyện, sự việc) ✅"
+  },
+  {
+    "wordId": "f69414ff-e6f8-4115-896c-7046d79f81ad",
+    "type": "m2",
+    "stem": "十年にわたって連載された長編漫画が、今週号でついに（　　）した。",
+    "options": [
+      "完備",
+      "完結",
+      "完売",
+      "完封"
+    ],
+    "answer": 2,
+    "explanation": "Bộ truyện tranh dài kỳ đăng suốt mười năm cuối cùng đã kết thúc ở số tuần này.\n  A. かんび： trang bị đầy đủ (thiết bị)\n  B. かんけつ： kết thúc trọn vẹn (truyện, loạt bài) ✅\n  C. かんばい： bán hết sạch\n  D. かんぷう： phong tỏa hoàn toàn, thắng mà không để đối thủ ghi điểm"
+  },
+  {
+    "wordId": "312a2f96-2193-4576-8142-e6f44fe658da",
+    "type": "m2",
+    "stem": "長年の取引を通じて、両社は互いの信頼関係を（　　）してきた。",
+    "options": [
+      "確定",
+      "設置",
+      "確立",
+      "成立"
+    ],
+    "answer": 3,
+    "explanation": "Qua nhiều năm giao dịch, hai công ty đã xây dựng được mối quan hệ tin cậy lẫn nhau.\n  A. かくてい： xác định, chốt (ngày, kết quả)\n  B. せっち： lắp đặt, thiết lập (thiết bị, cơ quan)\n  C. かくりつ： xác lập, xây dựng vững chắc (chế độ, uy tín, quan hệ) ✅\n  D. せいりつ： được hình thành, được thông qua (dùng 〜が成立する)"
+  },
+  {
+    "wordId": "fc1866aa-6ebc-42a6-979c-3415566e71c0",
+    "type": "m2",
+    "stem": "参加者の名前と連絡先を（　　）表にまとめて、全員に配った。",
+    "options": [
+      "一括",
+      "一連",
+      "一覧",
+      "一同"
+    ],
+    "answer": 3,
+    "explanation": "Tôi tổng hợp tên và cách liên lạc của người tham gia thành bảng danh sách rồi phát cho mọi người.\n  A. いっかつ： gộp lại làm một lần (一括払い)\n  B. いちれん： một chuỗi, một loạt (一連の〜)\n  C. いちらん： danh sách xem qua một lượt (一覧表) ✅\n  D. いちどう： tất cả mọi người trong nhóm"
+  },
+  {
+    "wordId": "f47ede8c-3bd7-47c3-8b4c-f32714ffd8ba",
+    "type": "m2",
+    "stem": "留学生活は大変だったが、毎日がとても（　　）していた。",
+    "options": [
+      "充満",
+      "結実",
+      "充実",
+      "満喫"
+    ],
+    "answer": 3,
+    "explanation": "Cuộc sống du học vất vả nhưng ngày nào cũng rất trọn vẹn, ý nghĩa.\n  A. じゅうまん： tràn ngập (khí, mùi trong phòng)\n  B. けつじつ： kết trái, có kết quả\n  C. じゅうじつ： trọn vẹn, đầy đủ, có ý nghĩa (毎日が充実する) ✅\n  D. まんきつ： tận hưởng trọn vẹn (〜を満喫する)"
+  },
+  {
+    "wordId": "aa201eab-b1f1-4b0c-981a-72bdf9bf82da",
+    "type": "m2",
+    "stem": "決勝戦では、昨年の優勝チームと初出場のチームが（　　）することになった。",
+    "options": [
+      "対決",
+      "対面",
+      "対立",
+      "対応"
+    ],
+    "answer": 1,
+    "explanation": "Ở trận chung kết, đội vô địch năm ngoái và đội lần đầu góp mặt sẽ đối đầu nhau.\n  A. たいけつ： đối đầu, so tài phân thắng bại ✅\n  B. たいめん： gặp mặt trực tiếp\n  C. たいりつ： đối lập, mâu thuẫn (ý kiến, lập trường)\n  D. たいおう： ứng phó, xử lý"
+  },
+  {
+    "wordId": "d871abad-1b77-4efc-a3f3-34e725795187",
+    "type": "m2",
+    "stem": "新人の頃の彼は、ミスを（　　）しては先輩に叱られていた。",
+    "options": [
+      "連行",
+      "連発",
+      "連載",
+      "連呼"
+    ],
+    "answer": 2,
+    "explanation": "Hồi mới vào nghề, anh ấy liên tục mắc lỗi và hay bị đàn anh mắng.\n  A. れんこう： áp giải, dẫn đi (nghi phạm)\n  B. れんぱつ： liên tiếp xảy ra, làm liên tục (lỗi, câu đùa, phát súng) ✅\n  C. れんさい： đăng nhiều kỳ (truyện, bài báo)\n  D. れんこ： hô đi hô lại (tên, khẩu hiệu)"
+  },
+  {
+    "wordId": "4f5b6333-32fb-495a-a722-e8e30569c14f",
+    "type": "m2",
+    "stem": "急いで駅に向かったが（　　）遅く、最終電車は出てしまった。",
+    "options": [
+      "一足",
+      "一息",
+      "一筋",
+      "一目"
+    ],
+    "answer": 1,
+    "explanation": "Tôi vội vã ra ga nhưng chậm mất một bước, chuyến tàu cuối đã chạy mất.\n  A. ひとあし： một bước (一足遅く, 一足先に) ✅\n  B. ひといき： một hơi, nghỉ một chút (一息つく)\n  C. ひとすじ： một lòng một dạ; một dòng, một tia\n  D. ひとめ： nhìn qua một cái (一目で, 一目見る)"
+  },
+  {
+    "wordId": "659d8f89-d11f-4b6a-a328-70c4587f0b9e",
+    "type": "m2",
+    "stem": "舞台に立った彼女の迫力に、観客は（　　）された。",
+    "options": [
+      "圧倒",
+      "圧迫",
+      "圧勝",
+      "制圧"
+    ],
+    "answer": 1,
+    "explanation": "Khán giả bị choáng ngợp trước sức cuốn hút của cô ấy khi đứng trên sân khấu.\n  A. あっとう： áp đảo, làm choáng ngợp (圧倒される) ✅\n  B. あっぱく： đè ép, chèn ép (胸を圧迫する, 家計を圧迫する)\n  C. あっしょう： thắng áp đảo\n  D. せいあつ： trấn áp, khống chế bằng sức mạnh"
+  },
+  {
+    "wordId": "d0fa29fb-aeb0-4151-828b-f5a943b9ab19",
+    "type": "m2",
+    "stem": "地震や停電などの（　　）な事態に備えて、対応マニュアルを作成した。",
+    "options": [
+      "衝動的",
+      "突発的",
+      "積極的",
+      "意図的"
+    ],
+    "answer": 2,
+    "explanation": "Để phòng các tình huống bất ngờ như động đất, mất điện, chúng tôi đã soạn sổ tay ứng phó.\n  A. しょうどうてき： bốc đồng (hành động của người)\n  B. とっぱつてき： đột phát, xảy ra bất ngờ (事故, 事態) ✅\n  C. せっきょくてき： tích cực, chủ động\n  D. いとてき： có chủ ý, cố tình"
+  },
+  {
+    "wordId": "a149b463-0c2f-45ed-bcb7-0307b312473c",
+    "type": "m2",
+    "stem": "国は、小学生の睡眠時間についての（　　）調査を初めて行った。",
+    "options": [
+      "実戦",
+      "実態",
+      "実話",
+      "実益"
+    ],
+    "answer": 2,
+    "explanation": "Nhà nước lần đầu tiến hành điều tra thực trạng thời gian ngủ của học sinh tiểu học.\n  A. じっせん： thực chiến\n  B. じったい： thực trạng (実態調査, 実態を把握する) ✅\n  C. じつわ： chuyện có thật\n  D. じつえき： lợi ích thực tế"
+  },
+  {
+    "wordId": "6e4c2503-faac-432c-9cdf-cb7b34d0a219",
+    "type": "m2",
+    "stem": "食生活と健康の間には（　　）な関係がある。",
+    "options": [
+      "精密",
+      "密閉",
+      "綿密",
+      "密接"
+    ],
+    "answer": 4,
+    "explanation": "Giữa thói quen ăn uống và sức khỏe có mối quan hệ mật thiết.\n  A. せいみつ： chính xác, tinh vi (máy móc, kiểm tra)\n  B. みっぺい： đóng kín, bịt kín (hộp, phòng)\n  C. めんみつ： kỹ lưỡng, chu đáo (kế hoạch, điều tra)\n  D. みっせつ： mật thiết, khăng khít (quan hệ giữa hai sự việc) ✅"
+  },
+  {
+    "wordId": "3eaa18ad-8401-42bc-8d3b-6dbe34314ec5",
+    "type": "m2",
+    "stem": "緊張のあまり、本番では実力を十分に（　　）できなかった。",
+    "options": [
+      "発揮",
+      "発散",
+      "発信",
+      "発覚"
+    ],
+    "answer": 1,
+    "explanation": "Vì quá căng thẳng nên lúc thi thật tôi đã không phát huy hết thực lực.\n  A. はっき： phát huy (実力, 能力を発揮する) ✅\n  B. はっさん： giải tỏa (ストレスを発散する)\n  C. はっしん： phát đi (thông tin)\n  D. はっかく： bị lộ (bí mật, sai phạm)"
+  },
+  {
+    "wordId": "7c888884-d22b-4729-9f99-ae5118018379",
+    "type": "m2",
+    "stem": "高齢化に伴い、国の（　　）に占める社会保障費の割合は年々大きくなっている。",
+    "options": [
+      "歳入",
+      "歳月",
+      "歳出",
+      "収支"
+    ],
+    "answer": 3,
+    "explanation": "Cùng với già hóa dân số, tỷ lệ chi phí an sinh xã hội trong tổng chi ngân sách quốc gia mỗi năm một lớn.\n  A. さいにゅう： khoản thu ngân sách trong năm\n  B. さいげつ： năm tháng\n  C. さいしゅつ： khoản chi ngân sách trong năm (của nhà nước, địa phương) ✅\n  D. しゅうし： thu chi"
+  },
+  {
+    "wordId": "db4ca485-555d-4bc3-b572-270c9ccdde40",
+    "type": "m2",
+    "stem": "この湖には、昔、竜が住んでいたという（　　）が残っている。",
+    "options": [
+      "学説",
+      "伝説",
+      "演説",
+      "解説"
+    ],
+    "answer": 2,
+    "explanation": "Ở hồ này còn lưu truyền truyền thuyết rằng xưa kia có rồng sinh sống.\n  A. がくせつ： học thuyết\n  B. でんせつ： truyền thuyết lưu truyền từ xưa ✅\n  C. えんぜつ： bài diễn thuyết\n  D. かいせつ： lời giải thích, bình luận"
+  },
+  {
+    "wordId": "43dd78cb-f096-431a-9174-b0176323ea01",
+    "type": "m2",
+    "stem": "その偉大な発明家には、子どもの頃の（　　）が数多く残されている。",
+    "options": [
+      "寓話",
+      "神話",
+      "民話",
+      "逸話"
+    ],
+    "answer": 4,
+    "explanation": "Về nhà phát minh vĩ đại ấy, còn lưu lại rất nhiều giai thoại thời thơ ấu.\n  A. ぐうわ： truyện ngụ ngôn\n  B. しんわ： thần thoại\n  C. みんわ： truyện dân gian\n  D. いつわ： giai thoại, câu chuyện thú vị ít người biết về một nhân vật ✅"
+  },
+  {
+    "wordId": "6c39bf4c-7e72-4f75-a043-5f991b478837",
+    "type": "m3",
+    "stem": "作業の進み具合を<u>逐一</u>上司に報告するよう求められた。",
+    "options": [
+      "ひとつひとつ",
+      "まとめて",
+      "すぐに",
+      "正式に"
+    ],
+    "answer": 1,
+    "explanation": "Tôi được yêu cầu báo cáo cặn kẽ từng việc về tiến độ công việc cho cấp trên.\n逐一（ちくいち） ≒ ひとつひとつ = lần lượt từng việc, không bỏ sót.\n  A. ひとつひとつ： từng cái một, không sót ✅\n  B. まとめて： gộp lại một lần\n  C. すぐに： ngay lập tức\n  D. せいしきに： chính thức"
+  },
+  {
+    "wordId": "cf4b292e-07e5-46bb-a209-2e4e336c75df",
+    "type": "m3",
+    "stem": "この政策は、現場の実態調査に<u>立脚して</u>いる。",
+    "options": [
+      "基づいて",
+      "反して",
+      "先立って",
+      "限って"
+    ],
+    "answer": 1,
+    "explanation": "Chính sách này dựa trên kết quả khảo sát thực tế tại cơ sở.\n立脚（りっきゃく）して ≒ 基づいて（もとづいて） = lấy điều gì làm nền tảng, căn cứ.\n  A. もとづいて： dựa trên, căn cứ vào ✅\n  B. はんして： trái với\n  C. さきだって： đi trước, trước khi\n  D. かぎって： chỉ riêng, giới hạn ở"
+  },
+  {
+    "wordId": "f01c6b5c-bebc-4230-ba46-62a9ed20e404",
+    "type": "m3",
+    "stem": "工場の閉鎖で、多くの人が<u>失業した</u>。",
+    "options": [
+      "職を失った",
+      "給料が減った",
+      "引退した",
+      "転勤した"
+    ],
+    "answer": 1,
+    "explanation": "Vì nhà máy đóng cửa, rất nhiều người đã mất việc.\n失業（しつぎょう）した ≒ 職（しょく）を失った（うしなった） = mất việc làm.\n  A. しょくをうしなった： mất việc ✅\n  B. きゅうりょうがへった： lương bị giảm\n  C. いんたいした： nghỉ hưu, giải nghệ\n  D. てんきんした： chuyển nơi công tác"
+  },
+  {
+    "wordId": "0ce4d423-0c09-4b30-9575-71fdcb6481d0",
+    "type": "m3",
+    "stem": "この大学は、優れた研究者を数多く<u>輩出して</u>きた。",
+    "options": [
+      "世に送り出して",
+      "外部から招いて",
+      "海外へ派遣して",
+      "厳しく指導して"
+    ],
+    "answer": 1,
+    "explanation": "Trường đại học này đã đào tạo ra rất nhiều nhà nghiên cứu xuất sắc.\n輩出（はいしゅつ）して ≒ 世に送り出して（よにおくりだして） = liên tục cho ra đời nhiều nhân tài.\n  A. よにおくりだして： đưa ra xã hội, cho ra đời ✅\n  B. がいぶからまねいて： mời từ bên ngoài về\n  C. かいがいへはけんして： cử ra nước ngoài\n  D. きびしくしどうして： hướng dẫn nghiêm khắc"
+  },
+  {
+    "wordId": "16496b8c-4eb6-4606-bb19-02a2446f9883",
+    "type": "m3",
+    "stem": "喉が渇いていた彼は、グラスの水を<u>一息に</u>飲み干した。",
+    "options": [
+      "少しずつ",
+      "思わず",
+      "黙って",
+      "一気に"
+    ],
+    "answer": 4,
+    "explanation": "Đang khát nên anh ấy uống cạn cốc nước một hơi.\n一息に（ひといきに） ≒ 一気に（いっきに） = làm một mạch, không ngừng nghỉ.\n  A. すこしずつ： từng chút một\n  B. おもわず： bất giác, buột (làm gì)\n  C. だまって： lặng im, không nói gì\n  D. いっきに： một mạch, một hơi ✅"
+  },
+  {
+    "wordId": "871d16fc-b52f-48eb-8cc5-11541d9ce9d1",
+    "type": "m3",
+    "stem": "人手不足は、地方の病院にとって<u>切実な</u>問題だ。",
+    "options": [
+      "意外な",
+      "昔からの",
+      "差し迫った",
+      "ささいな"
+    ],
+    "answer": 3,
+    "explanation": "Thiếu nhân lực là vấn đề cấp bách đối với các bệnh viện ở địa phương.\n切実な（せつじつな） ≒ 差し迫った（さしせまった） = cấp bách, đang đè nặng lên bản thân.\n  A. いがいな： bất ngờ\n  B. むかしからの： có từ lâu\n  C. さしせまった： cấp bách, cận kề ✅\n  D. ささいな： nhỏ nhặt"
+  },
+  {
+    "wordId": "d519fd9d-faac-4d50-82f1-f9ff72838485",
+    "type": "m3",
+    "stem": "最近、この辺りでクマが<u>出没して</u>いるので注意してください。",
+    "options": [
+      "子どもを産んで",
+      "冬眠から覚めて",
+      "時々姿を見せて",
+      "群れで移動して"
+    ],
+    "answer": 3,
+    "explanation": "Gần đây gấu thường xuất hiện quanh khu vực này nên mọi người hãy cẩn thận.\n出没（しゅつぼつ）して ≒ 時々姿を見せて（ときどきすがたをみせて） = lúc ẩn lúc hiện, hay xuất hiện ở một nơi.\n  A. こどもをうんで： sinh con\n  B. とうみんからさめて： tỉnh dậy sau ngủ đông\n  C. ときどきすがたをみせて： thỉnh thoảng lộ diện ✅\n  D. むれでいどうして： di chuyển theo đàn"
+  },
+  {
+    "wordId": "5e0bab1a-64ff-4900-b58e-535459de08d9",
+    "type": "m4",
+    "stem": "判決",
+    "options": [
+      "どちらの案を採用するか、最後は部長が<u>判決</u>を下すことになった。",
+      "裁判所は被告に懲役三年の<u>判決</u>を言い渡した。",
+      "先月受けた健康診断の<u>判決</u>が届き、特に問題はなかった。",
+      "彼はこの絵が本物かどうか、専門家に<u>判決</u>してもらった。"
+    ],
+    "answer": 2,
+    "explanation": "はんけつ： bản án, phán quyết của tòa án\nB. Tòa án đã tuyên bị cáo mức án ba năm tù giam.\n(1→判断 chọn phương án nào thì cuối cùng sẽ do trưởng phòng quyết; 3→結果 kết quả đợt khám sức khỏe tháng trước đã gửi về, không có vấn đề gì; 4→鑑定 anh ấy nhờ chuyên gia giám định xem bức tranh có phải thật không)"
+  },
+  {
+    "wordId": "0344fc39-02ba-461c-aaa8-2511cacf82a9",
+    "type": "m4",
+    "stem": "発熱",
+    "options": [
+      "予算をめぐって、会議は<u>発熱</u>した議論になった。",
+      "子どもが急に<u>発熱</u>したため、仕事を早退した。",
+      "彼は最近、釣りにすっかり<u>発熱</u>している。",
+      "寒いので、ストーブで部屋を<u>発熱</u>しておいた。"
+    ],
+    "answer": 2,
+    "explanation": "はつねつ： phát sốt (cơ thể); tỏa nhiệt (máy móc)\nB. Vì con đột nhiên phát sốt nên tôi đã xin về sớm.\n(1→白熱 cuộc tranh luận trở nên sôi nổi; 3→熱中 anh ấy mê mẩn câu cá; 4→暖めて sưởi ấm căn phòng)"
+  },
+  {
+    "wordId": "e68ade80-0e97-425e-a82c-e8e7a24e36c2",
+    "type": "m4",
+    "stem": "一面",
+    "options": [
+      "このサービスの利用料金は、全国<u>一面</u>で月千円だ。",
+      "朝起きて窓を開けると、外は<u>一面</u>の銀世界だった。",
+      "内見した部屋を<u>一面</u>で気に入り、その日に契約した。",
+      "式典の最後に、家族<u>一面</u>で記念写真を撮った。"
+    ],
+    "answer": 2,
+    "explanation": "いちめん： khắp cả bề mặt (một màu); trang nhất báo; một mặt, một khía cạnh\nB. Sáng dậy mở cửa sổ, bên ngoài là cả một vùng tuyết trắng xóa.\n(1→一律 phí dịch vụ đồng giá toàn quốc; 3→一目 vừa nhìn đã thích căn phòng; 4→一同 cả gia đình chụp ảnh kỷ niệm)"
+  },
+  {
+    "wordId": "6ef8abf3-6fde-4be9-90db-70ac02228f04",
+    "type": "m4",
+    "stem": "逸品",
+    "options": [
+      "この店に並ぶ器は、どれも職人が手作りした<u>逸品</u>ばかりだ。",
+      "入社二年目の彼は、営業部でも期待の<u>逸品</u>だ。",
+      "祖父から、若い頃の面白い<u>逸品</u>をたくさん聞いた。",
+      "この店のスタッフは、接客の態度も<u>逸品</u>だと評判だ。"
+    ],
+    "answer": 1,
+    "explanation": "いっぴん： tuyệt phẩm, món đồ (sản phẩm, tác phẩm) chất lượng hảo hạng\nA. Đồ gốm bày ở cửa hàng này toàn là tuyệt phẩm do nghệ nhân làm thủ công.\n(2→逸材 anh ấy là nhân tài được kỳ vọng; 3→逸話 nghe ông kể nhiều giai thoại thú vị; 4→抜群 thái độ phục vụ cũng xuất sắc)"
+  },
+  {
+    "wordId": "28e21d9d-1d35-4341-b9c4-9c2ddb6a53a3",
+    "type": "m4",
+    "stem": "突撃",
+    "options": [
+      "ハンドル操作を誤った車が、電柱に<u>突撃</u>した。",
+      "彼は三度目の挑戦で、ついに難関の試験を<u>突撃</u>した。",
+      "映画の最後の場面で、騎馬隊が城へ一斉に<u>突撃</u>する。",
+      "来月から、大阪支社へ<u>突撃</u>することになった。"
+    ],
+    "answer": 3,
+    "explanation": "とつげき： xông thẳng vào tấn công (quân lính, đội ngũ lao vào đối phương)\nC. Ở cảnh cuối bộ phim, đội kỵ binh đồng loạt xông thẳng vào tòa thành.\n(1→衝突 xe đâm vào cột điện; 2→突破 vượt qua kỳ thi khó; 4→転勤 tháng sau chuyển công tác sang chi nhánh Osaka)"
+  },
+  {
+    "wordId": "968d4bc6-1b6f-46f6-8d93-54056b9f62ca",
+    "type": "m4",
+    "stem": "成立",
+    "options": [
+      "彼は長年の努力の末、念願だった店を<u>成立</u>した。",
+      "子どもたちは立派に<u>成立</u>して、それぞれ家庭を持った。",
+      "与野党の協議がまとまり、予算案は今月中に<u>成立</u>する見通しだ。",
+      "工事は予定より早く<u>成立</u>し、新しい橋が開通した。"
+    ],
+    "answer": 3,
+    "explanation": "せいりつ： được hình thành, được thông qua (luật, ngân sách, hợp đồng, quan hệ)\nC. Đảng cầm quyền và các đảng đối lập đã thống nhất, dự toán ngân sách dự kiến sẽ được thông qua trong tháng này.\n(1→開いた sau bao năm nỗ lực, anh ấy đã mở được cửa hàng hằng mơ ước; 2→成長 bọn trẻ đã trưởng thành, đứa nào cũng có gia đình riêng; 4→完成 công trình hoàn thành sớm hơn dự kiến, cây cầu mới đã thông xe)"
+  },
+  {
+    "wordId": "e148ff02-55f8-4758-a07e-8dae6733b282",
+    "type": "m4",
+    "stem": "過密",
+    "options": [
+      "会議が続く<u>過密</u>な日程で、昼食をとる時間もない。",
+      "この地域は人口が<u>過密</u>に減っており、空き家が増えている。",
+      "彼は仕事に<u>過密</u>で、家族と過ごす時間がほとんどない。",
+      "二人は幼なじみで、昔からとても<u>過密</u>な関係にある。"
+    ],
+    "answer": 1,
+    "explanation": "かみつ： quá dày đặc, quá tải (dân số, giao thông, lịch trình)\nA. Lịch kín mít với các cuộc họp liên tiếp khiến tôi không có cả thời gian ăn trưa.\n(2→急速に dân số vùng này giảm nhanh nên nhà bỏ trống ngày càng nhiều; 3→夢中 anh ấy mải mê công việc nên hầu như không có thời gian bên gia đình; 4→親密 hai người là bạn từ nhỏ, từ xưa đã rất thân thiết)"
+  },
+  {
+    "wordId": "6233ad10-bfa8-42f9-93f1-71610a525f57",
+    "type": "m4",
+    "stem": "一筋",
+    "options": [
+      "このスープは、最後に塩を<u>一筋</u>加えるだけで味が引き締まる。",
+      "長い話し合いの末、全員の意見がようやく<u>一筋</u>にまとまった。",
+      "遅刻しそうになり、駅の階段を<u>一筋</u>で駆け上がった。",
+      "祖父は四十年間、パン作り<u>一筋</u>に生きてきた。"
+    ],
+    "answer": 4,
+    "explanation": "ひとすじ： một lòng một dạ dồn vào một việc (〜一筋); một dòng, một tia (một vệt mảnh và dài)\nD. Suốt bốn mươi năm, ông tôi đã sống một lòng một dạ với nghề làm bánh mì.\n(1→ひとつまみ chỉ cần thêm một nhúm muối; 2→一つ ý kiến mọi người cuối cùng cũng thống nhất làm một; 3→一気 chạy một mạch lên cầu thang)"
+  },
+  {
+    "wordId": "830f585e-8898-4cce-93fa-f86f0f2342e7",
+    "type": "m4",
+    "stem": "一円",
+    "options": [
+      "創立記念日には、社員<u>一円</u>が拍手で社長を出迎えた。",
+      "若者の意見だからといって、<u>一円</u>に否定することはできない。",
+      "今回明らかになった不正は、問題の<u>一円</u>にすぎないだろう。",
+      "台風の接近に伴い、九州<u>一円</u>に大雨警報が出された。"
+    ],
+    "answer": 4,
+    "explanation": "いちえん： khắp cả một vùng rộng (đứng sau địa danh: 関東一円, 九州一円)\nD. Do bão đến gần, cảnh báo mưa lớn đã được ban bố trên khắp vùng Kyushu.\n(1→一同 toàn thể nhân viên vỗ tay đón giám đốc; 2→一概 không thể gạt bỏ một cách vơ đũa cả nắm; 3→一端 sai phạm lộ ra chỉ là một phần của vấn đề)"
+  },
+  {
+    "wordId": "1f636c6f-2f70-4d42-a129-82ac0e991131",
+    "type": "m4",
+    "stem": "圧迫",
+    "options": [
+      "大会では予選から全勝し、他校を<u>圧迫</u>して優勝した。",
+      "警察は、駅前で起きた暴動を一時間で<u>圧迫</u>した。",
+      "客の理不尽な要求にも、怒りを<u>圧迫</u>して笑顔で対応した。",
+      "食料品の値上がりが、家計を大きく<u>圧迫</u>している。"
+    ],
+    "answer": 4,
+    "explanation": "あっぱく： đè ép (ngực, mạch máu); chèn ép, làm eo hẹp (家計, 財政, 経営を圧迫する)\nD. Giá thực phẩm tăng đang chèn ép nặng nề ngân sách gia đình.\n(1→圧倒 áp đảo các trường khác để vô địch; 2→鎮圧 dẹp yên bạo động; 3→抑えて kìm cơn giận lại)"
+  },
+  {
+    "wordId": "9f34f7e4-277b-477f-a9f5-057fcedcef4f",
+    "type": "m4",
+    "stem": "結実",
+    "options": [
+      "長年の地道な研究が<u>結実</u>し、新薬の開発に成功した。",
+      "冷凍庫に入れておいたペットボトルの水が<u>結実</u>した。",
+      "何時間も話し合い、ようやく全員の意見が<u>結実</u>した。",
+      "健康のため、毎朝のジョギングを一日も休まず<u>結実</u>している。"
+    ],
+    "answer": 1,
+    "explanation": "けつじつ： kết trái; nỗ lực lâu dài mang lại kết quả (努力, 研究が結実する)\nA. Công trình nghiên cứu bền bỉ nhiều năm đã đơm hoa kết trái, phát triển thành công thuốc mới.\n(2→凍結 nước trong chai bị đông đá; 3→一致 ý kiến mọi người cuối cùng cũng thống nhất; 4→継続 duy trì chạy bộ mỗi sáng không nghỉ ngày nào)"
+  },
+  {
+    "wordId": "4a9128c2-749d-437c-8d85-ce3775cfb7d4",
+    "type": "m4",
+    "stem": "断絶",
+    "options": [
+      "遺産をめぐる争いから、兄弟は関係を<u>断絶</u>した。",
+      "工事のため、この先の道路は<u>断絶</u>となっております。",
+      "彼女は医者に止められて、甘いものを<u>断絶</u>している。",
+      "会議は長引いたが、議長の判断で一時<u>断絶</u>された。"
+    ],
+    "answer": 1,
+    "explanation": "だんぜつ： cắt đứt, đoạn tuyệt (quan hệ, giao lưu, dòng dõi)\nA. Vì tranh chấp chuyện thừa kế, hai anh em đã cắt đứt quan hệ.\n(2→通行止め do thi công, đoạn đường phía trước bị cấm lưu thông; 3→控えて theo lời bác sĩ, cô ấy đang kiêng đồ ngọt; 4→中断 cuộc họp kéo dài nhưng theo quyết định của chủ tọa đã tạm ngừng một lúc)"
+  },
+  {
+    "wordId": "32935d47-66f2-462c-855d-bea6786202eb",
+    "type": "m1",
+    "stem": "政府が国債を<u>乱発</u>すれば、財政への信頼は失われかねない。",
+    "options": [
+      "らんばつ",
+      "らんぴつ",
+      "らんぱつ",
+      "らんはつ"
+    ],
+    "answer": 3,
+    "explanation": "Phát hành, cấp bừa bãi, ồ ạt (tiền, giấy tờ, lời hứa)\nNếu chính phủ phát hành trái phiếu tràn lan thì lòng tin vào nền tài chính có thể sẽ mất."
+  },
+  {
+    "wordId": "c8d3127d-529a-450a-9f0d-18b79e4aaa2f",
+    "type": "m1",
+    "stem": "両家の顔合わせを兼ねて、来月<u>結納</u>を交わすことになった。",
+    "options": [
+      "けんのう",
+      "ゆいのう",
+      "ゆうのう",
+      "けつのう"
+    ],
+    "answer": 2,
+    "explanation": "Lễ ăn hỏi, sính lễ (lễ vật hai nhà trao nhau khi đính hôn)\nTháng sau hai nhà sẽ trao sính lễ, kết hợp luôn buổi ra mắt giữa hai gia đình."
+  },
+  {
+    "wordId": "86783681-fce7-43db-b85a-070c602610f0",
+    "type": "m1",
+    "stem": "白いドレスの彼女は、会場の中で<u>一際</u>目立っていた。",
+    "options": [
+      "ひとぎわ",
+      "ひっきわ",
+      "ひときわ",
+      "いっさい"
+    ],
+    "answer": 3,
+    "explanation": "Nổi bật hẳn lên, hơn hẳn những cái khác\nTrong chiếc váy trắng, cô ấy nổi bật hẳn lên giữa hội trường."
+  },
+  {
+    "wordId": "f06b192a-dbc8-4e4b-b050-eb18acb51f97",
+    "type": "m2",
+    "stem": "味方の守備のミスから（　　）を重ね、チームは逆転負けを喫した。",
+    "options": [
+      "失格",
+      "失言",
+      "失点",
+      "失速"
+    ],
+    "answer": 3,
+    "explanation": "Liên tục bị ghi điểm do lỗi phòng ngự của đội nhà, cả đội đã bị lội ngược dòng và thua trận.\n  A. しっかく： mất tư cách, bị loại\n  B. しつげん： lỡ lời\n  C. しってん： mất điểm, bị ghi điểm ✅\n  D. しっそく： giảm tốc, mất đà"
+  },
+  {
+    "wordId": "78ceef2d-8e9f-409f-9c12-7dc214a2dfd6",
+    "type": "m2",
+    "stem": "彼は十年に一人の（　　）と言われ、入団当初から注目を集めた。",
+    "options": [
+      "逸材",
+      "逸品",
+      "逸話",
+      "名作"
+    ],
+    "answer": 1,
+    "explanation": "Anh ấy được gọi là nhân tài mười năm mới có một, và đã gây chú ý ngay từ khi gia nhập đội.\n  A. いつざい： người tài xuất chúng ✅\n  B. いっぴん： tuyệt phẩm, món đồ xuất sắc (đồ vật)\n  C. いつわ： giai thoại\n  D. めいさく： kiệt tác (tác phẩm)"
+  },
+  {
+    "wordId": "0ecea3a6-74ef-45e4-9893-4a20c13db91d",
+    "type": "m2",
+    "stem": "見た目の美しさよりも、暮らしに役立つ（　　）を重んじて、庭に野菜を植えた。",
+    "options": [
+      "実情",
+      "実益",
+      "実態",
+      "実話"
+    ],
+    "answer": 2,
+    "explanation": "Coi trọng lợi ích thiết thực cho cuộc sống hơn vẻ đẹp bề ngoài, tôi đã trồng rau trong vườn.\n  A. じつじょう： tình hình thực tế\n  B. じつえき： lợi ích thực tế, thiết thực ✅\n  C. じったい： thực trạng\n  D. じつわ： chuyện có thật"
+  },
+  {
+    "wordId": "8525d774-9f58-403d-8fb7-671bb460965f",
+    "type": "m2",
+    "stem": "業界団体から（　　）をかけられ、法案の内容が一部変更された。",
+    "options": [
+      "迫力",
+      "圧力",
+      "威力",
+      "重力"
+    ],
+    "answer": 2,
+    "explanation": "Do bị các hiệp hội ngành gây sức ép, nội dung dự luật đã bị sửa một phần.\n  A. はくりょく： sức cuốn hút mạnh mẽ (迫力がある)\n  B. あつりょく： áp lực, sức ép (圧力をかける) ✅\n  C. いりょく： uy lực, sức công phá (威力を発揮する)\n  D. じゅうりょく： trọng lực"
+  },
+  {
+    "wordId": "811c0212-bd1b-4ee6-84f4-a375e346f76d",
+    "type": "m2",
+    "stem": "会議が始まるまで、同僚と週末の過ごし方について（　　）をしていた。",
+    "options": [
+      "対談",
+      "雑談",
+      "談判",
+      "雑用"
+    ],
+    "answer": 2,
+    "explanation": "Trong lúc chờ cuộc họp bắt đầu, tôi tán gẫu với đồng nghiệp về chuyện cuối tuần mọi người thường làm gì.\n  A. たいだん： cuộc đối thoại, trò chuyện (đăng báo, lên sóng)\n  B. ざつだん： chuyện phiếm, tán gẫu ✅\n  C. だんぱん： đàm phán, thương lượng để đòi hỏi\n  D. ざつよう： việc vặt"
+  },
+  {
+    "wordId": "8dd9c8e6-36b9-420b-b4a6-3669d1e8d1fd",
+    "type": "m2",
+    "stem": "その会社は住所が登録されているだけで、（　　）のない幽霊会社だった。",
+    "options": [
+      "実話",
+      "実感",
+      "実体",
+      "実戦"
+    ],
+    "answer": 3,
+    "explanation": "Công ty đó chỉ có địa chỉ đăng ký, là công ty ma không có thực thể.\n  A. じつわ： chuyện có thật\n  B. じっかん： cảm nhận thực sự\n  C. じったい： thực thể, cái tồn tại thực sự (実体がない) ✅\n  D. じっせん： thực chiến, trận đấu thật"
+  },
+  {
+    "wordId": "eadb5ab6-3057-4c45-b63b-946cd2a7a861",
+    "type": "m2",
+    "stem": "仕事と子育てを（　　）させるには、職場の理解が欠かせない。",
+    "options": [
+      "両立",
+      "併用",
+      "兼用",
+      "対立"
+    ],
+    "answer": 1,
+    "explanation": "Để cân bằng được cả công việc lẫn việc nuôi con, sự thông cảm của nơi làm việc là không thể thiếu.\n  A. りょうりつ： làm tốt cả hai việc cùng lúc ✅\n  B. へいよう： dùng kết hợp (thuốc, phương pháp)\n  C. けんよう： dùng chung một vật cho hai mục đích\n  D. たいりつ： đối lập, đối đầu"
+  },
+  {
+    "wordId": "fddf92ab-6aa9-4295-a065-fd4964c0e37e",
+    "type": "m2",
+    "stem": "事業に失敗し全財産を失ったが、彼は（　　）せずに再起を目指した。",
+    "options": [
+      "拒絶",
+      "絶滅",
+      "絶望",
+      "失脚"
+    ],
+    "answer": 3,
+    "explanation": "Kinh doanh thất bại, mất hết tài sản nhưng anh ấy không tuyệt vọng mà quyết tâm làm lại từ đầu.\n  A. きょぜつ： cự tuyệt, khước từ\n  B. ぜつめつ： tuyệt chủng\n  C. ぜつぼう： tuyệt vọng, mất hết hy vọng ✅\n  D. しっきゃく： mất chức, mất địa vị"
+  },
+  {
+    "wordId": "c5d6dcb9-dd05-401f-8934-bf40d5cfda0f",
+    "type": "m2",
+    "stem": "このままのペースで進めば、期限までに完成するのはほぼ（　　）だ。",
+    "options": [
+      "堅実",
+      "誠実",
+      "切実",
+      "確実"
+    ],
+    "answer": 4,
+    "explanation": "Nếu cứ tiến hành với tốc độ này thì gần như chắc chắn sẽ xong trước hạn.\n  A. けんじつ： vững vàng, chắc chắn, không mạo hiểm (cách làm, lối sống)\n  B. せいじつ： thành thật, chân thành (con người)\n  C. せつじつ： bức thiết, cấp bách (vấn đề, mong muốn)\n  D. かくじつ： chắc chắn sẽ xảy ra, không sai ✅"
+  },
+  {
+    "wordId": "ef34fd7b-b4b7-42b8-8ce6-99462dd8cc40",
+    "type": "m2",
+    "stem": "手術から三年がたったが、がんの（　　）を防ぐため、定期的な検査を続けている。",
+    "options": [
+      "再起",
+      "再来",
+      "再発",
+      "再会"
+    ],
+    "answer": 3,
+    "explanation": "Đã ba năm kể từ ca phẫu thuật nhưng tôi vẫn đi khám định kỳ để phòng ung thư tái phát.\n  A. さいき： gượng dậy, trở lại sau thất bại hay bệnh tật (chủ thể là người)\n  B. さいらい： sự trở lại, tái hiện (thời đại, nhân vật)\n  C. さいはつ： tái phát (bệnh, sự cố) ✅\n  D. さいかい： gặp lại"
+  },
+  {
+    "wordId": "c167dd23-cfdc-4318-b66a-51fb8d960b87",
+    "type": "m2",
+    "stem": "スマートフォンの（　　）によって、人々の情報の集め方は大きく変わった。",
+    "options": [
+      "出没",
+      "出現",
+      "出世",
+      "出演"
+    ],
+    "answer": 2,
+    "explanation": "Nhờ sự xuất hiện của điện thoại thông minh, cách con người thu thập thông tin đã thay đổi rất nhiều.\n  A. しゅつぼつ： thường xuyên lúc ẩn lúc hiện (thú hoang, kẻ gian)\n  B. しゅつげん： xuất hiện (cái mới chưa từng có) ✅\n  C. しゅっせ： thăng tiến, thành đạt\n  D. しゅつえん： lên sóng, tham gia diễn"
+  },
+  {
+    "wordId": "98c1912a-f01c-4abc-aa29-08ead2621786",
+    "type": "m2",
+    "stem": "大学と企業が共同で、新しい薬の（　　）を進めている。",
+    "options": [
+      "開拓",
+      "発展",
+      "発育",
+      "開発"
+    ],
+    "answer": 4,
+    "explanation": "Trường đại học và doanh nghiệp đang cùng nhau tiến hành phát triển thuốc mới.\n  A. かいたく： khai hoang, khai phá (đất, thị trường)\n  B. はってん： phát triển, đi lên (kinh tế, đô thị)\n  C. はついく： lớn lên (cơ thể)\n  D. かいはつ： phát triển, nghiên cứu tạo ra (sản phẩm, kỹ thuật) ✅"
+  },
+  {
+    "wordId": "a259fcc9-c247-4295-b87c-cc444ee087bb",
+    "type": "m2",
+    "stem": "この売り場の商品は、すべて三百円（　　）です。",
+    "options": [
+      "均等",
+      "均一",
+      "平等",
+      "一様"
+    ],
+    "answer": 2,
+    "explanation": "Hàng ở quầy này đồng giá ba trăm yên.\n  A. きんとう： chia đều, ngang nhau (均等に分ける)\n  B. きんいつ： đồng đều một mức (giá: 300円均一) ✅\n  C. びょうどう： bình đẳng (quyền lợi, đối xử)\n  D. いちよう： đồng đều, giống nhau (一様に)"
+  },
+  {
+    "wordId": "c94f3ce5-d762-4d4e-87e7-4a6edf9e764e",
+    "type": "m2",
+    "stem": "人間ドックで異常が見つかり、病院で（　　）検査を受けることになった。",
+    "options": [
+      "綿密",
+      "細密",
+      "精密",
+      "緊密"
+    ],
+    "answer": 3,
+    "explanation": "Phát hiện bất thường khi khám sức khỏe tổng quát nên tôi phải đến bệnh viện làm xét nghiệm chuyên sâu.\n  A. めんみつ： kỹ lưỡng, chu đáo (kế hoạch, điều tra)\n  B. さいみつ： tỉ mỉ đến từng nét nhỏ (tranh vẽ)\n  C. せいみつ： chính xác, chi tiết (máy móc, kiểm tra; 精密検査) ✅\n  D. きんみつ： khăng khít, chặt chẽ (quan hệ, phối hợp)"
+  },
+  {
+    "wordId": "0235c0a7-60cb-4eb9-be9e-da40dfd0ba60",
+    "type": "m2",
+    "stem": "彼の技術には、ベテランの職人たちも（　　）置いている。",
+    "options": [
+      "一目",
+      "一役",
+      "一線",
+      "一石"
+    ],
+    "answer": 1,
+    "explanation": "Ngay cả những người thợ lành nghề lâu năm cũng phải nể trọng kỹ thuật của anh ấy.\n  A. いちもく： (一目置く) nể trọng, công nhận người kia hơn mình ✅\n  B. ひとやく： (一役買う) nhận một phần việc, góp sức\n  C. いっせん： (一線を画す) vạch rõ ranh giới\n  D. いっせき： (一石を投じる) gây ra một làn sóng, đặt vấn đề"
+  },
+  {
+    "wordId": "4aac0fdd-c567-4a3d-8a9d-e77eaebcff79",
+    "type": "m2",
+    "stem": "上司の（　　）な態度に、部下たちは何も言えなくなった。",
+    "options": [
+      "圧倒的",
+      "威圧的",
+      "献身的",
+      "協調的"
+    ],
+    "answer": 2,
+    "explanation": "Trước thái độ hống hách của cấp trên, cấp dưới không ai dám nói gì.\n  A. あっとうてき： áp đảo, vượt trội hẳn (圧倒的な差, 圧倒的な勝利)\n  B. いあつてき： hống hách, áp đảo làm người khác sợ ✅\n  C. けんしんてき： tận tụy, hết lòng vì người khác\n  D. きょうちょうてき： biết hợp tác, hòa hợp"
+  },
+  {
+    "wordId": "e646cd97-9908-419c-8319-1b438c994e9f",
+    "type": "m2",
+    "stem": "この小説の主人公には、（　　）の人物のモデルがいるそうだ。",
+    "options": [
+      "実体",
+      "実情",
+      "実績",
+      "実在"
+    ],
+    "answer": 4,
+    "explanation": "Nghe nói nhân vật chính của tiểu thuyết này có nguyên mẫu là người có thật.\n  A. じったい： thực thể, bản chất thật\n  B. じつじょう： tình hình thực tế\n  C. じっせき： thành tích thực tế\n  D. じつざい： có thật, tồn tại trong thực tế (実在の人物) ✅"
+  },
+  {
+    "wordId": "26f9cc04-80c1-4091-96b0-efcfd6af3b1d",
+    "type": "m2",
+    "stem": "大臣は記者会見での（　　）を謝罪し、発言を撤回した。",
+    "options": [
+      "失言",
+      "失笑",
+      "失意",
+      "失踪"
+    ],
+    "answer": 1,
+    "explanation": "Bộ trưởng đã xin lỗi về lời lỡ miệng tại buổi họp báo và rút lại phát ngôn.\n  A. しつげん： lỡ lời, phát ngôn không phù hợp ✅\n  B. しっしょう： bật cười (vì thấy lố, nực cười)\n  C. しつい： thất vọng, chán nản\n  D. しっそう： mất tích, bỏ đi không dấu vết"
+  },
+  {
+    "wordId": "95d792cb-9aed-494b-8fc6-b4d36da5ad08",
+    "type": "m3",
+    "stem": "睡眠不足も、成績が下がった<u>一因</u>だと考えられる。",
+    "options": [
+      "唯一の原因",
+      "原因の一つ",
+      "当然の結果",
+      "意外な影響"
+    ],
+    "answer": 2,
+    "explanation": "Người ta cho rằng thiếu ngủ cũng là một nguyên nhân khiến thành tích đi xuống.\n一因（いちいん） ≒ 原因の一つ（げんいんのひとつ） = một trong số các nguyên nhân.\n  A. ゆいいつのげんいん： nguyên nhân duy nhất\n  B. げんいんのひとつ： một trong các nguyên nhân ✅\n  C. とうぜんのけっか： kết quả đương nhiên\n  D. いがいなえいきょう： ảnh hưởng bất ngờ"
+  },
+  {
+    "wordId": "d9554940-28a9-43c3-b234-32deb43b5887",
+    "type": "m3",
+    "stem": "この作品は、彼の長年の努力の<u>結晶</u>だ。",
+    "options": [
+      "代償",
+      "成果",
+      "発端",
+      "口実"
+    ],
+    "answer": 2,
+    "explanation": "Tác phẩm này là kết tinh của bao năm nỗ lực của anh ấy.\n結晶（けっしょう） ≒ 成果（せいか） = thành quả đúc kết từ công sức bỏ ra.\n  A. だいしょう： cái giá phải trả\n  B. せいか： thành quả ✅\n  C. ほったん： khởi đầu, đầu mối (sự việc)\n  D. こうじつ： cái cớ"
+  },
+  {
+    "wordId": "18191452-4da3-40a7-9cf5-fd988fc65893",
+    "type": "m3",
+    "stem": "静まり返った会場に、<u>突如</u>大きな音が響いた。",
+    "options": [
+      "次第に",
+      "再び",
+      "一斉に",
+      "突然"
+    ],
+    "answer": 4,
+    "explanation": "Trong hội trường im phăng phắc, đột nhiên vang lên một tiếng động lớn.\n突如（とつじょ） ≒ 突然（とつぜん） = bất thình lình, không báo trước.\n  A. しだいに： dần dần\n  B. ふたたび： lại một lần nữa\n  C. いっせいに： đồng loạt\n  D. とつぜん： đột nhiên ✅"
+  },
+  {
+    "wordId": "2afc3b3c-9b6d-4733-9979-53aaa91e4b12",
+    "type": "m3",
+    "stem": "ボールが頭に当たり、彼はその場で<u>気絶した</u>。",
+    "options": [
+      "気を取り直した",
+      "気が動転した",
+      "気を失った",
+      "気を落とした"
+    ],
+    "answer": 3,
+    "explanation": "Bị bóng đập vào đầu, anh ấy ngất ngay tại chỗ.\n気絶（きぜつ）した ≒ 気（き）を失った（うしなった） = ngất đi, mất ý thức.\n  A. きをとりなおした： lấy lại tinh thần\n  B. きがどうてんした： hoảng hốt, cuống lên\n  C. きをうしなった： bất tỉnh ✅\n  D. きをおとした： chán nản, thất vọng"
+  },
+  {
+    "wordId": "48ac0d7d-89b7-4969-9fca-94112c6842e0",
+    "type": "m3",
+    "stem": "チームが<u>団結すれば</u>、どんな強い相手にも負けないはずだ。",
+    "options": [
+      "人数を増やせば",
+      "作戦を変えれば",
+      "互いに競い合えば",
+      "一つにまとまれば"
+    ],
+    "answer": 4,
+    "explanation": "Nếu cả đội đoàn kết thì chắc chắn sẽ không thua bất kỳ đối thủ mạnh nào.\n団結（だんけつ）すれば ≒ 一つにまとまれば（ひとつにまとまれば） = nhiều người cùng chung sức thành một khối.\n  A. にんずうをふやせば： nếu tăng số người\n  B. さくせんをかえれば： nếu đổi chiến thuật\n  C. たがいにきそいあえば： nếu cạnh tranh lẫn nhau\n  D. ひとつにまとまれば： nếu gắn kết thành một khối ✅"
+  },
+  {
+    "wordId": "3f1d5273-e075-4183-893c-ddbd3d859f46",
+    "type": "m3",
+    "stem": "人混みの中でも、母の姿は<u>一目</u>でわかった。",
+    "options": [
+      "ちょっと見ただけで",
+      "時間をかけて",
+      "何度も見て",
+      "近づいてみて"
+    ],
+    "answer": 1,
+    "explanation": "Dù giữa đám đông, tôi vẫn nhận ra mẹ chỉ trong một cái nhìn.\n一目で（ひとめで） ≒ ちょっと見ただけで（ちょっとみただけで） = chỉ cần nhìn qua là biết.\n  A. ちょっとみただけで： chỉ nhìn qua một chút ✅\n  B. じかんをかけて： mất nhiều thời gian\n  C. なんどもみて： nhìn đi nhìn lại nhiều lần\n  D. ちかづいてみて： lại gần xem thử"
+  },
+  {
+    "wordId": "307cfd19-667f-41d5-98e6-f2be4a1c2ac2",
+    "type": "m3",
+    "stem": "出発前に、登山のルートを<u>綿密に</u>調べておいた。",
+    "options": [
+      "大まかに",
+      "改めて",
+      "念入りに",
+      "ひそかに"
+    ],
+    "answer": 3,
+    "explanation": "Trước khi xuất phát, tôi đã tìm hiểu kỹ lưỡng tuyến đường leo núi.\n綿密（めんみつ）に ≒ 念入りに（ねんいりに） = cẩn thận, chu đáo đến từng chi tiết.\n  A. おおまかに： đại khái, sơ qua\n  B. あらためて： lại một lần nữa\n  C. ねんいりに： kỹ càng, cẩn thận ✅\n  D. ひそかに： lén lút, âm thầm"
+  },
+  {
+    "wordId": "d241a1a6-df6f-4150-bc7e-32f48b792cdd",
+    "type": "m4",
+    "stem": "結束",
+    "options": [
+      "この薬を塗ると、傷口が早く<u>結束</u>すると言われている。",
+      "来年の春に、あの二人はいよいよ<u>結束</u>することになった。",
+      "長い議論の末、会議は予定より一時間遅れて<u>結束</u>した。",
+      "災害を乗り越えるため、住民たちは<u>結束</u>して町の復興に取り組んだ。"
+    ],
+    "answer": 4,
+    "explanation": "けっそく： đoàn kết, gắn bó thành một khối (người trong tập thể); buộc thành bó\nD. Để vượt qua thiên tai, người dân đã đoàn kết cùng nhau tái thiết thị trấn.\n(1→ふさがる người ta nói bôi thuốc này thì vết thương mau lành miệng; 2→結婚 mùa xuân năm sau, hai người ấy rốt cuộc sẽ kết hôn; 3→終了 sau cuộc tranh luận dài, cuộc họp kết thúc muộn hơn dự kiến một tiếng)"
+  },
+  {
+    "wordId": "16d43f2e-1075-4723-8e0c-da71b7be5424",
+    "type": "m4",
+    "stem": "密着",
+    "options": [
+      "テレビ局が救急病院の医師たちに<u>密着</u>して取材した。",
+      "彼の不用意な発言は、すぐに大きな問題に<u>密着</u>した。",
+      "延期されていた会議の日程が、ようやく来週に<u>密着</u>した。",
+      "祖母の病気は、医師の治療で快方に<u>密着</u>している。"
+    ],
+    "answer": 1,
+    "explanation": "みっちゃく： bám sát, dính chặt (phóng viên theo sát nhân vật, gắn bó với địa phương)\nA. Đài truyền hình đã theo sát các bác sĩ của một bệnh viện cấp cứu để làm phóng sự.\n(2→発展 phát ngôn thiếu suy nghĩ của anh ấy lập tức biến thành vấn đề lớn; 3→決まった lịch cuộc họp bị hoãn cuối cùng đã được chốt vào tuần sau; 4→向かって bệnh của bà tôi đang chuyển biến tốt nhờ bác sĩ điều trị)"
+  },
+  {
+    "wordId": "e4e44283-0a23-4c13-9375-b2621b830e24",
+    "type": "m4",
+    "stem": "衝突",
+    "options": [
+      "その知らせは、国民に大きな<u>衝突</u>を与えた。",
+      "新しい方針をめぐって、経営陣の意見が激しく<u>衝突</u>した。",
+      "会議の途中で、新人が<u>衝突</u>に手を挙げて質問した。",
+      "相手チームの守りを<u>衝突</u>して、決勝点を挙げた。"
+    ],
+    "answer": 2,
+    "explanation": "しょうとつ： va chạm (xe cộ, vật thể); xung đột (ý kiến, lợi ích)\nB. Xoay quanh phương châm mới, ý kiến trong ban lãnh đạo đã xung đột gay gắt.\n(1→衝撃 tin ấy gây cú sốc lớn cho người dân; 3→突然 đột nhiên giơ tay hỏi; 4→突破 xuyên thủng hàng phòng ngự)"
+  },
+  {
+    "wordId": "2378f6da-5e0f-4e09-9207-83211952c053",
+    "type": "m4",
+    "stem": "堅実",
+    "options": [
+      "被害者たちの<u>堅実</u>な訴えに、多くの人が胸を打たれた。",
+      "彼は派手な投資を避け、<u>堅実</u>に資産を増やしてきた。",
+      "彼は誰に対しても<u>堅実</u>で、決してうそをつかない。",
+      "この橋は、地震にも耐えられる<u>堅実</u>な鉄骨で造られている。"
+    ],
+    "answer": 2,
+    "explanation": "けんじつ： vững vàng, chắc chắn, không mạo hiểm (cách làm ăn, lối sống, tính cách)\nB. Anh ấy tránh đầu tư phô trương và đã tăng tài sản một cách vững vàng.\n(1→切実 lời kêu cứu khẩn thiết của nạn nhân; 3→誠実 anh ấy thành thật với mọi người; 4→頑丈 khung thép chắc chắn)"
+  },
+  {
+    "wordId": "220c78de-5cc5-44ba-bafa-7afae76fca33",
+    "type": "m4",
+    "stem": "出演",
+    "options": [
+      "話題の新しいスマートフォンが、来月ついに<u>出演</u>する。",
+      "人気俳優が<u>出演</u>するドラマは、初回から高い視聴率を記録した。",
+      "その歌手は、地元のホールで初めてのコンサートを<u>出演</u>した。",
+      "山道を歩いていると、突然目の前に鹿が<u>出演</u>した。"
+    ],
+    "answer": 2,
+    "explanation": "しゅつえん： xuất hiện, tham gia diễn (phim, chương trình, sân khấu)\nB. Bộ phim truyền hình có diễn viên nổi tiếng tham gia đã đạt tỷ suất người xem cao ngay từ tập đầu.\n(1→発売 chiếc điện thoại mới đang gây chú ý, tháng sau cuối cùng cũng được bán ra; 3→開いた ca sĩ đó lần đầu tổ chức buổi hòa nhạc tại hội trường ở quê nhà; 4→現れた đang đi đường núi thì bỗng nhiên một con hươu xuất hiện trước mặt)"
+  },
+  {
+    "wordId": "adeeb49b-5558-4896-900e-5d8f1162c687",
+    "type": "m4",
+    "stem": "実証",
+    "options": [
+      "新しい治療法の効果が、臨床試験で<u>実証</u>された。",
+      "彼はこの五年間、営業で多くの<u>実証</u>を上げてきた。",
+      "警察は現在、事故が起きた<u>実証</u>を詳しく調べている。",
+      "健康のため、毎朝のジョギングを三年間<u>実証</u>している。"
+    ],
+    "answer": 1,
+    "explanation": "じっしょう： chứng minh bằng dữ liệu, thí nghiệm, sự thật (効果, 仮説を実証する)\nA. Hiệu quả của phương pháp điều trị mới đã được chứng minh qua thử nghiệm lâm sàng.\n(2→実績 đạt được nhiều thành tích kinh doanh; 3→原因 đang điều tra nguyên nhân vụ tai nạn; 4→続けて duy trì chạy bộ mỗi sáng)"
+  },
+  {
+    "wordId": "e1126de1-25e9-476d-852a-3af2630a1e47",
+    "type": "m4",
+    "stem": "解説",
+    "options": [
+      "事故の原因を<u>解説</u>するため、調査委員会が設けられた。",
+      "引っ越しが決まったので、携帯電話の契約を<u>解説</u>した。",
+      "テレビで元選手が試合の流れをわかりやすく<u>解説</u>した。",
+      "彼は友人の誤解を<u>解説</u>し、ようやく仲直りできた。"
+    ],
+    "answer": 3,
+    "explanation": "かいせつ： giải thích, bình luận cho người khác hiểu rõ (ニュース, 試合, 作品を解説する)\nC. Trên tivi, một cựu cầu thủ đã bình luận diễn biến trận đấu rất dễ hiểu.\n(1→解明 làm sáng tỏ nguyên nhân; 2→解約 hủy hợp đồng điện thoại; 4→解いて gỡ bỏ hiểu lầm)"
+  },
+  {
+    "wordId": "2ce4cfdd-6ae9-4bba-a81f-0a38417f127d",
+    "type": "m4",
+    "stem": "発芽",
+    "options": [
+      "生後六か月になり、赤ちゃんの下の歯が<u>発芽</u>した。",
+      "この地方では、昔から米の<u>発芽</u>が盛んだ。",
+      "暖かくなり、庭の球根が例年より早く<u>発芽</u>した。",
+      "親として、子どもの<u>発芽</u>を温かく見守りたい。"
+    ],
+    "answer": 3,
+    "explanation": "はつが： nảy mầm (hạt giống, củ)\nC. Trời ấm lên, củ giống trong vườn đã nảy mầm sớm hơn mọi năm.\n(1→生えた răng em bé mọc; 2→栽培 trồng lúa phát triển; 4→成長 dõi theo sự trưởng thành của con)"
+  },
+  {
+    "wordId": "13dada2e-412b-4030-8b19-b1bdbedabe3e",
+    "type": "m4",
+    "stem": "絶妙",
+    "options": [
+      "被災地の復興には、国による<u>絶妙</u>な支援が欠かせない。",
+      "このホテルの部屋からは、海が見える<u>絶妙</u>が楽しめる。",
+      "この選手は今がまさに人気の<u>絶妙</u>で、多くのCMに出ている。",
+      "司会者の<u>絶妙</u>な話術で、会場の緊張が一気にほぐれた。"
+    ],
+    "answer": 4,
+    "explanation": "ぜつみょう： tuyệt diệu, khéo léo vừa đến mức hoàn hảo (thời điểm, cân bằng, kỹ thuật)\nD. Nhờ tài ăn nói tuyệt khéo của người dẫn chương trình, không khí căng thẳng trong hội trường lập tức dịu đi.\n(1→手厚い để tái thiết vùng thiên tai, sự hỗ trợ chu đáo của nhà nước là không thể thiếu; 2→絶景 từ phòng khách sạn này có thể ngắm cảnh biển tuyệt đẹp; 3→絶頂 vận động viên này đang ở đỉnh cao danh tiếng, xuất hiện trong nhiều quảng cáo)"
+  },
+  {
+    "wordId": "3a09e815-9a36-46fc-929a-91fe1fc4d6aa",
+    "type": "m4",
+    "stem": "紛失",
+    "options": [
+      "社員が顧客情報入りのパソコンを<u>紛失</u>した。",
+      "長引く不況で、多くの企業が将来への自信を<u>紛失</u>している。",
+      "この村では、伝統的な祭りがすでに<u>紛失</u>してしまった。",
+      "交通事故で頭を打ち、彼は一時的に意識を<u>紛失</u>した。"
+    ],
+    "answer": 1,
+    "explanation": "ふんしつ： làm mất, đánh mất (đồ vật, giấy tờ)\nA. Một nhân viên đã làm mất máy tính có chứa thông tin khách hàng.\n(2→喪失 kinh tế suy thoái kéo dài khiến nhiều doanh nghiệp mất niềm tin vào tương lai; 3→途絶えて ở làng này lễ hội truyền thống đã mai một mất rồi; 4→失った bị đập đầu trong tai nạn giao thông, anh ấy tạm thời mất ý thức)"
+  },
+  {
+    "wordId": "dcdb457f-bca3-4872-8439-00a6d542a092",
+    "type": "m4",
+    "stem": "実話",
+    "options": [
+      "子どもの頃からの夢だった海外留学が、ついに<u>実話</u>になった。",
+      "上司には言いにくいが、<u>実話</u>を言えば、この計画には反対だ。",
+      "この薬の効果は、まだ臨床試験で<u>実話</u>されていない。",
+      "この映画は、ある登山家の<u>実話</u>をもとに作られた。"
+    ],
+    "answer": 4,
+    "explanation": "じつわ： câu chuyện có thật (〜の実話をもとにした映画, 小説)\nD. Bộ phim này được làm dựa trên câu chuyện có thật của một nhà leo núi.\n(1→現実 giấc mơ du học đã thành hiện thực; 2→本音 nói thật lòng thì tôi phản đối; 3→実証 hiệu quả thuốc chưa được chứng minh)"
+  },
+  {
+    "wordId": "dcfea785-5598-4b58-a889-2e5893a8aa70",
+    "type": "m4",
+    "stem": "密輸",
+    "options": [
+      "社長の辞任は、まだ社員には<u>密輸</u>にされている。",
+      "彼女は部長の不正を、匿名で警察に<u>密輸</u>した。",
+      "象牙を海外へ<u>密輸</u>しようとした男が、空港で逮捕された。",
+      "この商品は工場から各地の店へ、毎日トラックで<u>密輸</u>されている。"
+    ],
+    "answer": 3,
+    "explanation": "みつゆ： buôn lậu, đưa hàng qua biên giới trái phép (né hải quan)\nC. Người đàn ông định buôn lậu ngà voi ra nước ngoài đã bị bắt ở sân bay.\n(1→内密 việc giám đốc từ chức vẫn đang được giữ kín với nhân viên; 2→密告 cô ấy đã nặc danh tố giác sai phạm của trưởng phòng với cảnh sát; 4→輸送 mặt hàng này mỗi ngày được chở bằng xe tải từ nhà máy đến các cửa hàng)"
+  },
+  {
+    "wordId": "a22f4cac-bcc0-4d1f-86cc-bbd4e72b1387",
+    "type": "m1",
+    "stem": "教育が<u>画一</u>的になると、子どもの個性が育ちにくい。",
+    "options": [
+      "かくいつ",
+      "かくいち",
+      "がくいつ",
+      "がくいち"
+    ],
+    "answer": 1,
+    "explanation": "Rập khuôn, đồng loạt một kiểu (không có sự khác biệt)\nNếu giáo dục trở nên rập khuôn một kiểu thì cá tính của trẻ khó phát triển."
+  },
+  {
+    "wordId": "9e98707f-afda-49d5-9adf-6a616b301e01",
+    "type": "m1",
+    "stem": "この旅館は、県内<u>随一</u>の眺めを誇っている。",
+    "options": [
+      "ずいいつ",
+      "すいいち",
+      "すいいつ",
+      "ずいいち"
+    ],
+    "answer": 4,
+    "explanation": "Số một, đứng đầu (trong một phạm vi)\nLữ quán này tự hào có cảnh đẹp nhất trong tỉnh."
+  },
+  {
+    "wordId": "07c01166-9fe9-401c-8185-9fc656e8e6fb",
+    "type": "m2",
+    "stem": "この時期の子どもは（　　）が早く、すぐに服が小さくなってしまう。",
+    "options": [
+      "発芽",
+      "発熱",
+      "発生",
+      "発育"
+    ],
+    "answer": 4,
+    "explanation": "Trẻ ở giai đoạn này lớn nhanh, quần áo chẳng mấy chốc đã chật.\n  A. はつが： nảy mầm\n  B. はつねつ： phát sốt\n  C. はっせい： phát sinh, xảy ra\n  D. はついく： phát triển, lớn lên (cơ thể người, động vật) ✅"
+  },
+  {
+    "wordId": "4c2b6e57-5924-4a70-83b8-011b99ba2e12",
+    "type": "m2",
+    "stem": "長い間（　　）してきた感情が、彼の一言で一気にあふれ出した。",
+    "options": [
+      "圧迫",
+      "制圧",
+      "圧縮",
+      "抑圧"
+    ],
+    "answer": 4,
+    "explanation": "Cảm xúc bị kìm nén bấy lâu bỗng trào ra hết chỉ vì một câu nói của anh ấy.\n  A. あっぱく： đè ép, chèn ép (ngực, ngân sách)\n  B. せいあつ： trấn áp, khống chế bằng sức mạnh\n  C. あっしゅく： nén lại (dữ liệu, không khí)\n  D. よくあつ： kìm nén (cảm xúc, dục vọng); áp bức ✅"
+  },
+  {
+    "wordId": "3ba722f8-4913-4cb6-9cdf-0eb3a962e98e",
+    "type": "m2",
+    "stem": "SNS上の誹謗中傷に対応するため、（　　）による規制を検討すべきだという意見がある。",
+    "options": [
+      "立法",
+      "立証",
+      "立案",
+      "立件"
+    ],
+    "answer": 1,
+    "explanation": "Để đối phó với nạn bôi nhọ trên mạng xã hội, có ý kiến cho rằng nên xem xét quản lý bằng con đường lập pháp.\n  A. りっぽう： lập pháp, làm luật ✅\n  B. りっしょう： chứng minh bằng chứng cứ\n  C. りつあん： lập kế hoạch, soạn thảo phương án\n  D. りっけん： lập hồ sơ khởi tố (vụ án)"
+  },
+  {
+    "wordId": "f1da7d1b-c125-4e67-97ac-69271ff7c515",
+    "type": "m2",
+    "stem": "練習ではいい動きをするのに、（　　）になると緊張して力を出せない。",
+    "options": [
+      "実感",
+      "実情",
+      "実戦",
+      "実在"
+    ],
+    "answer": 3,
+    "explanation": "Lúc tập thì chơi tốt vậy mà vào trận đấu thật là căng thẳng, không phát huy được sức.\n  A. じっかん： cảm nhận thực sự\n  B. じつじょう： tình hình thực tế\n  C. じっせん： thực chiến, trận đấu thật (đối lập với tập luyện) ✅\n  D. じつざい： tồn tại thực"
+  },
+  {
+    "wordId": "212d8dcf-5e88-4022-97a1-484888635823",
+    "type": "m2",
+    "stem": "この町では、地元の魅力をSNSで国内外に（　　）している。",
+    "options": [
+      "発覚",
+      "発生",
+      "発信",
+      "発送"
+    ],
+    "answer": 3,
+    "explanation": "Thị trấn này đang giới thiệu sức hút của địa phương ra trong và ngoài nước qua mạng xã hội.\n  A. はっかく： bị lộ (bí mật, sai phạm)\n  B. はっせい： phát sinh, xảy ra\n  C. はっしん： phát đi, truyền bá (thông tin, tín hiệu) ✅\n  D. はっそう： gửi đi (hàng hóa, bưu phẩm)"
+  },
+  {
+    "wordId": "c0bf0d0f-230a-4736-b3ad-203153c94190",
+    "type": "m2",
+    "stem": "何度も（　　）を重ねた結果、ようやく親が留学を認めてくれた。",
+    "options": [
+      "説教",
+      "説得",
+      "演説",
+      "解説"
+    ],
+    "answer": 2,
+    "explanation": "Sau nhiều lần thuyết phục, cuối cùng bố mẹ cũng đồng ý cho tôi đi du học.\n  A. せっきょう： lên lớp, mắng dạy (người trên với người dưới)\n  B. せっとく： thuyết phục người khác đồng ý ✅\n  C. えんぜつ： diễn thuyết trước đám đông\n  D. かいせつ： giải thích, bình luận"
+  },
+  {
+    "wordId": "dd1c3cc6-fbe6-493e-a548-45ce6d839857",
+    "type": "m2",
+    "stem": "火災に気づいた住民たちは、非常階段を使って建物から（　　）した。",
+    "options": [
+      "脱退",
+      "脱皮",
+      "脱落",
+      "脱出"
+    ],
+    "answer": 4,
+    "explanation": "Phát hiện hỏa hoạn, cư dân đã dùng cầu thang thoát hiểm để thoát ra khỏi tòa nhà.\n  A. だったい： rút khỏi (tổ chức, liên minh)\n  B. だっぴ： lột xác\n  C. だつらく： rớt lại, bị loại giữa chừng\n  D. だっしゅつ： thoát ra, thoát khỏi (nơi nguy hiểm, tình trạng xấu) ✅"
+  },
+  {
+    "wordId": "243df0a3-4c8e-4175-82c6-d99fa28f7cc3",
+    "type": "m2",
+    "stem": "大雨で道路が寸断され、山間部の集落が（　　）している。",
+    "options": [
+      "孤独",
+      "孤立",
+      "独立",
+      "自立"
+    ],
+    "answer": 2,
+    "explanation": "Do mưa lớn, đường bị chia cắt nhiều đoạn nên các làng ở vùng núi đang bị cô lập.\n  A. こどく： cô độc, cô đơn (cảm giác của con người)\n  B. こりつ： bị cô lập, tách biệt khỏi xung quanh ✅\n  C. どくりつ： độc lập, tự đứng riêng\n  D. じりつ： tự lập, tự lo cho bản thân"
+  },
+  {
+    "wordId": "53604aad-9c65-4021-96ee-db468a9827ef",
+    "type": "m2",
+    "stem": "新しいアプリの利用者は、配信開始から一か月で百万人を（　　）した。",
+    "options": [
+      "突入",
+      "突撃",
+      "打破",
+      "突破"
+    ],
+    "answer": 4,
+    "explanation": "Số người dùng ứng dụng mới đã vượt mốc một triệu người chỉ sau một tháng phát hành.\n  A. とつにゅう： lao vào, bước vào (〜に突入する)\n  B. とつげき： xông vào tấn công\n  C. だは： đánh đổ, phá bỏ (現状, 慣習を打破する)\n  D. とっぱ： vượt qua (mốc số lượng, cửa ải khó) ✅"
+  },
+  {
+    "wordId": "bb2175b1-e4eb-4d7d-bfd0-c5cbb120e204",
+    "type": "m2",
+    "stem": "山で遭難者が出たとの通報を受け、救助隊が（　　）した。",
+    "options": [
+      "出動",
+      "出向",
+      "出張",
+      "出社"
+    ],
+    "answer": 1,
+    "explanation": "Nhận được tin báo có người gặp nạn trên núi, đội cứu hộ đã lên đường làm nhiệm vụ.\n  A. しゅつどう： xuất quân, lên đường làm nhiệm vụ (cứu hộ, cứu hỏa, cảnh sát) ✅\n  B. しゅっこう： được biệt phái sang đơn vị khác làm việc\n  C. しゅっちょう： đi công tác\n  D. しゅっしゃ： đến công ty làm việc"
+  },
+  {
+    "wordId": "dd9a71b3-a32f-4eec-b982-62a527ba8383",
+    "type": "m2",
+    "stem": "事故の後遺症で記憶を（　　）し、家族の顔さえ分からなくなった。",
+    "options": [
+      "紛失",
+      "遺失",
+      "損失",
+      "喪失"
+    ],
+    "answer": 4,
+    "explanation": "Vì di chứng của tai nạn mà mất trí nhớ, đến cả mặt người thân cũng không nhận ra nữa.\n  A. ふんしつ： làm mất (đồ vật)\n  B. いしつ： đánh rơi, để thất lạc (đồ, dùng trong 遺失物)\n  C. そんしつ： tổn thất, thiệt hại (tiền, lợi ích)\n  D. そうしつ： đánh mất (trí nhớ, tự tin, tư cách) ✅"
+  },
+  {
+    "wordId": "e382c280-dc90-4a58-ab70-7d0c55bad573",
+    "type": "m2",
+    "stem": "長引いていた労使交渉は、賃上げ率三パーセントで双方が合意し、ようやく（　　）した。",
+    "options": [
+      "決行",
+      "決裂",
+      "決算",
+      "決着"
+    ],
+    "answer": 4,
+    "explanation": "Cuộc đàm phán giữa chủ và người lao động kéo dài bấy lâu, cuối cùng đã ngã ngũ khi hai bên thống nhất mức tăng lương 3%.\n  A. けっこう： vẫn tiến hành dù có trở ngại\n  B. けつれつ： (đàm phán) đổ vỡ, không đạt được thỏa thuận\n  C. けっさん： quyết toán\n  D. けっちゃく： ngã ngũ, được dàn xếp xong ✅"
+  },
+  {
+    "wordId": "612fbcec-541e-4dd8-af12-92f2a096f16d",
+    "type": "m2",
+    "stem": "作成した資料をプリンターで（　　）し、会議の参加者に配った。",
+    "options": [
+      "入力",
+      "出力",
+      "出品",
+      "出題"
+    ],
+    "answer": 2,
+    "explanation": "Tôi in tài liệu đã soạn ra máy in rồi phát cho những người dự họp.\n  A. にゅうりょく： nhập dữ liệu\n  B. しゅつりょく： xuất ra (in ra, hiển thị dữ liệu từ máy) ✅\n  C. しゅっぴん： đưa hàng, tác phẩm ra triển lãm, đấu giá\n  D. しゅつだい： ra đề"
+  },
+  {
+    "wordId": "6c03c96a-c9ba-43e4-b16c-be37b73466f2",
+    "type": "m2",
+    "stem": "選挙が近づき、駅前では候補者が熱心に（　　）をしていた。",
+    "options": [
+      "演説",
+      "説教",
+      "解説",
+      "学説"
+    ],
+    "answer": 1,
+    "explanation": "Bầu cử đến gần, trước nhà ga các ứng cử viên đang hăng say diễn thuyết.\n  A. えんぜつ： diễn thuyết, phát biểu trước đám đông ✅\n  B. せっきょう： lên lớp, mắng dạy\n  C. かいせつ： giải thích, bình luận\n  D. がくせつ： học thuyết"
+  },
+  {
+    "wordId": "907aed86-7f46-4044-bbb5-ad8b971890dc",
+    "type": "m2",
+    "stem": "引退した実業家が、若手研究者を支援する財団を（　　）した。",
+    "options": [
+      "設置",
+      "設計",
+      "設定",
+      "設立"
+    ],
+    "answer": 4,
+    "explanation": "Một doanh nhân đã nghỉ hưu đã lập ra quỹ hỗ trợ các nhà nghiên cứu trẻ.\n  A. せっち： lắp đặt (thiết bị); đặt ra (cơ quan trực thuộc)\n  B. せっけい： thiết kế\n  C. せってい： cài đặt, thiết lập (điều kiện, giá trị)\n  D. せつりつ： thành lập (công ty, trường, quỹ, tổ chức) ✅"
+  },
+  {
+    "wordId": "2c561053-284c-4ce4-bb4c-6159e112d0a0",
+    "type": "m2",
+    "stem": "（　　）に言うと、彼は正社員ではなく契約社員だ。",
+    "options": [
+      "厳密",
+      "精密",
+      "綿密",
+      "緻密"
+    ],
+    "answer": 1,
+    "explanation": "Nói cho chính xác thì anh ấy không phải nhân viên chính thức mà là nhân viên hợp đồng.\n  A. げんみつ： chặt chẽ, chính xác (định nghĩa, cách nói; 厳密に言えば) ✅\n  B. せいみつ： tinh vi, chính xác cao (máy móc, đo đạc)\n  C. めんみつ： kỹ lưỡng, chu đáo (kế hoạch, điều tra)\n  D. ちみつ： tỉ mỉ, chặt chẽ (suy luận, cấu trúc)"
+  },
+  {
+    "wordId": "b240c539-0282-44cd-b265-115b13958ae1",
+    "type": "m2",
+    "stem": "昨夜遅く、県の北部を震源とする地震が（　　）した。",
+    "options": [
+      "発足",
+      "発病",
+      "発生",
+      "発育"
+    ],
+    "answer": 3,
+    "explanation": "Khuya hôm qua đã xảy ra một trận động đất có tâm chấn ở phía bắc tỉnh.\n  A. ほっそく： bắt đầu hoạt động (tổ chức)\n  B. はつびょう： phát bệnh\n  C. はっせい： xảy ra, phát sinh (地震, 事故, 問題) ✅\n  D. はついく： phát triển (cơ thể)"
+  },
+  {
+    "wordId": "b69a70d4-041f-4c46-ac50-a13e6e5141e0",
+    "type": "m2",
+    "stem": "スピードを出しすぎた車が、カーブでガードレールに（　　）した。",
+    "options": [
+      "激励",
+      "激突",
+      "激増",
+      "突破"
+    ],
+    "answer": 2,
+    "explanation": "Chiếc xe chạy quá tốc độ đã đâm mạnh vào lan can bảo hộ ở khúc cua.\n  A. げきれい： động viên, khích lệ\n  B. げきとつ： va chạm mạnh, đâm sầm vào ✅\n  C. げきぞう： tăng vọt\n  D. とっぱ： vượt qua"
+  },
+  {
+    "wordId": "295bb9a4-6869-4eef-960f-3b7acfc723fe",
+    "type": "m3",
+    "stem": "課長は会議の準備などの<u>雑務</u>に追われ、本来の仕事が進まない。",
+    "options": [
+      "急ぎの仕事",
+      "専門的な仕事",
+      "責任の重い仕事",
+      "こまごまとした仕事"
+    ],
+    "answer": 4,
+    "explanation": "Trưởng phòng bị cuốn vào những việc lặt vặt như chuẩn bị cuộc họp nên công việc chính không tiến triển.\n雑務（ざつむ） ≒ こまごまとした仕事（しごと） = những việc vặt, không phải nhiệm vụ chính.\n  A. いそぎのしごと： việc gấp\n  B. せんもんてきなしごと： việc mang tính chuyên môn\n  C. せきにんのおもいしごと： việc có trách nhiệm nặng\n  D. こまごまとしたしごと： những việc lặt vặt ✅"
+  },
+  {
+    "wordId": "69b80984-5893-417f-9247-a0e3e674597a",
+    "type": "m3",
+    "stem": "彼は会社を辞めて、故郷で農業を始めることを<u>決意した</u>。",
+    "options": [
+      "迷っていた",
+      "打ち明けた",
+      "心に決めた",
+      "ためらった"
+    ],
+    "answer": 3,
+    "explanation": "Anh ấy đã quyết tâm nghỉ việc ở công ty để về quê làm nông.\n決意（けつい）した ≒ 心に決めた（こころにきめた） = hạ quyết tâm làm việc gì.\n  A. まよっていた： đã phân vân\n  B. うちあけた： đã thổ lộ\n  C. こころにきめた： đã quyết trong lòng ✅\n  D. ためらった： đã do dự"
+  },
+  {
+    "wordId": "18c7abf8-d415-4c9b-b393-ffdcf956d443",
+    "type": "m3",
+    "stem": "申し訳ございません。お約束の時間を<u>失念して</u>おりました。",
+    "options": [
+      "勘違いして",
+      "うっかり忘れて",
+      "間違えて伝えて",
+      "何度も確認して"
+    ],
+    "answer": 2,
+    "explanation": "Tôi thành thật xin lỗi. Tôi đã sơ ý quên mất giờ hẹn.\n失念（しつねん）して ≒ うっかり忘れて（わすれて） = lỡ quên mất (cách nói trang trọng).\n  A. かんちがいして： hiểu lầm, nhầm tưởng\n  B. うっかりわすれて： lỡ quên mất ✅\n  C. まちがえてつたえて： báo nhầm\n  D. なんどもかくにんして： kiểm tra nhiều lần"
+  },
+  {
+    "wordId": "77f6ad08-09c8-4f0c-8ea7-67a3f5d2f051",
+    "type": "m3",
+    "stem": "この大学は来年、<u>創立</u>百周年を迎える。",
+    "options": [
+      "統合",
+      "創設",
+      "移転",
+      "改名"
+    ],
+    "answer": 2,
+    "explanation": "Trường đại học này năm sau sẽ kỷ niệm 100 năm thành lập.\n創立（そうりつ） ≒ 創設（そうせつ） = lập ra lần đầu (trường học, công ty, tổ chức).\n  A. とうごう： sáp nhập, hợp nhất\n  B. そうせつ： sáng lập, lập mới ✅\n  C. いてん： di dời\n  D. かいめい： đổi tên"
+  },
+  {
+    "wordId": "635e2b68-8ee0-41d7-ac10-e957114a0a6e",
+    "type": "m3",
+    "stem": "社員<u>一同</u>、心より御礼申し上げます。",
+    "options": [
+      "代表",
+      "有志",
+      "全員",
+      "一部"
+    ],
+    "answer": 3,
+    "explanation": "Toàn thể nhân viên chúng tôi xin chân thành cảm ơn.\n一同（いちどう） ≒ 全員（ぜんいん） = tất cả mọi người trong nhóm.\n  A. だいひょう： người đại diện\n  B. ゆうし： những người tự nguyện\n  C. ぜんいん： tất cả mọi người ✅\n  D. いちぶ： một bộ phận, một số"
+  },
+  {
+    "wordId": "bf31f0c4-23a3-41bd-a109-50b1672d5dcf",
+    "type": "m3",
+    "stem": "スマートフォンで買い物をするなど、<u>一昔前</u>には考えられなかった。",
+    "options": [
+      "十年ほど前",
+      "数か月前",
+      "百年ほど前",
+      "一年ほど前"
+    ],
+    "answer": 1,
+    "explanation": "Chuyện mua sắm bằng điện thoại thông minh là điều mà khoảng mười năm trước không ai nghĩ tới.\n一昔前（ひとむかしまえ） ≒ 十年ほど前（じゅうねんほどまえ） = thời đã qua, chừng một thập kỷ trước.\n  A. じゅうねんほどまえ： khoảng mười năm trước ✅\n  B. すうかげつまえ： vài tháng trước\n  C. ひゃくねんほどまえ： khoảng một trăm năm trước\n  D. いちねんほどまえ： khoảng một năm trước"
+  },
+  {
+    "wordId": "9e857b5c-6225-48f6-ba18-7ab0bae79fe0",
+    "type": "m3",
+    "stem": "社長は記者会見で、品質管理の大切さを<u>力説した</u>。",
+    "options": [
+      "簡単に説明した",
+      "初めて認めた",
+      "何度も確認した",
+      "強く主張した"
+    ],
+    "answer": 4,
+    "explanation": "Tại buổi họp báo, giám đốc đã nhấn mạnh tầm quan trọng của việc quản lý chất lượng.\n力説した（りきせつした） ≒ 強く主張した（つよくしゅちょうした） = nói mạnh mẽ, nhấn mạnh.\n  A. かんたんにせつめいした： giải thích qua loa\n  B. はじめてみとめた： lần đầu thừa nhận\n  C. なんどもかくにんした： xác nhận nhiều lần\n  D. つよくしゅちょうした： khẳng định mạnh mẽ ✅"
+  },
+  {
+    "wordId": "cfb4a0ae-cd84-4b0b-afee-97045c892683",
+    "type": "m4",
+    "stem": "逸脱",
+    "options": [
+      "火事に気づき、窓から建物の外へ<u>逸脱</u>した。",
+      "彼の行為は、本来の職務から大きく<u>逸脱</u>していた。",
+      "仕事が忙しくなり、先月テニス部から<u>逸脱</u>した。",
+      "長年愛用していた腕時計を、旅行中に<u>逸脱</u>してしまった。"
+    ],
+    "answer": 2,
+    "explanation": "いつだつ： đi chệch khỏi quy tắc, mục đích, khuôn khổ vốn có (〜から逸脱する)\nB. Hành vi của anh ta đã đi chệch rất xa khỏi chức trách vốn có.\n(1→脱出 thoát ra khỏi tòa nhà; 3→退部 rời câu lạc bộ quần vợt; 4→紛失 đánh mất đồng hồ)"
+  },
+  {
+    "wordId": "3a0fa295-6bf0-4723-b66f-18e020cb11d4",
+    "type": "m4",
+    "stem": "損失",
+    "options": [
+      "祖父の<u>損失</u>から、早いものでもう十年がたった。",
+      "彼女は試験に落ちて、すっかり自信を<u>損失</u>した。",
+      "電車の中に、お気に入りの傘を<u>損失</u>してしまった。",
+      "工場の火災で、会社は数十億円の<u>損失</u>を出した。"
+    ],
+    "answer": 4,
+    "explanation": "そんしつ： tổn thất, thiệt hại (tiền bạc, lợi ích bị mất)\nD. Vì vụ hỏa hoạn ở nhà máy, công ty đã chịu thiệt hại vài tỷ yên.\n(1→死 thấm thoắt đã mười năm kể từ ngày ông tôi mất; 2→失った thi trượt, cô ấy mất hết tự tin; 3→置き忘れて tôi lỡ để quên chiếc ô yêu thích trên tàu điện)"
+  },
+  {
+    "wordId": "351daff7-f1be-4ff5-bd6e-3427f810c83c",
+    "type": "m4",
+    "stem": "絶景",
+    "options": [
+      "彼のプレゼンは<u>絶景</u>で、会場から大きな拍手が起こった。",
+      "今日は天気もよく、洗濯物を干すには<u>絶景</u>の日だ。",
+      "山頂からは、雲海が広がる<u>絶景</u>を楽しむことができた。",
+      "この本は人気があったが、今では<u>絶景</u>になっていて手に入らない。"
+    ],
+    "answer": 3,
+    "explanation": "ぜっけい： cảnh đẹp tuyệt vời (phong cảnh thiên nhiên)\nC. Từ đỉnh núi, chúng tôi được ngắm cảnh tuyệt đẹp của biển mây trải rộng.\n(1→見事 bài thuyết trình của anh ấy rất xuất sắc, cả hội trường vỗ tay vang dội; 2→絶好 hôm nay trời đẹp, là ngày lý tưởng để phơi đồ; 4→絶版 cuốn sách này từng được ưa chuộng nhưng nay đã ngừng xuất bản, không mua được)"
+  },
+  {
+    "wordId": "6b63d7db-fa8d-4d23-87fa-cc498b3b788e",
+    "type": "m4",
+    "stem": "退出",
+    "options": [
+      "彼は六十五歳で会社を<u>退出</u>し、今は田舎で暮らしている。",
+      "熱が<u>退出</u>するまでは、学校を休むようにと言われた。",
+      "面接が終わると、受験者は一礼して部屋から<u>退出</u>した。",
+      "ごみの量を<u>退出</u>するため、市は分別を徹底している。"
+    ],
+    "answer": 3,
+    "explanation": "たいしゅつ： rời khỏi, lui ra (phòng, nơi trang trọng)\nC. Phỏng vấn xong, thí sinh cúi chào rồi rời khỏi phòng.\n(1→退職 anh ấy nghỉ việc ở công ty năm 65 tuổi, giờ sống ở quê; 2→下がる tôi được dặn nghỉ học cho đến khi hạ sốt; 4→減らす để giảm lượng rác, thành phố triệt để phân loại rác)"
+  },
+  {
+    "wordId": "84d11109-0957-4235-8825-93d08759d3b0",
+    "type": "m4",
+    "stem": "混雑",
+    "options": [
+      "この問題は原因が<u>混雑</u>に絡み合っていて、簡単には解決できない。",
+      "彼の部屋は物が<u>混雑</u>に置かれていて、足の踏み場もない。",
+      "突然の知らせに頭が<u>混雑</u>して、何も考えられなかった。",
+      "年末の空港は帰省客で<u>混雑</u>し、手続きに一時間以上かかった。"
+    ],
+    "answer": 4,
+    "explanation": "こんざつ： đông đúc, chen chúc (người, xe ở một nơi)\nD. Sân bay dịp cuối năm chật kín người về quê, làm thủ tục mất hơn một tiếng.\n(1→複雑 vấn đề này nhiều nguyên nhân đan xen phức tạp, không dễ giải quyết; 2→乱雑 phòng anh ấy đồ đạc để bừa bộn, không có chỗ đặt chân; 3→混乱 tin đột ngột khiến đầu óc rối loạn, không nghĩ được gì)"
+  },
+  {
+    "wordId": "ecf1db41-76c1-4900-b3fe-9917038e471e",
+    "type": "m4",
+    "stem": "発言",
+    "options": [
+      "来週、ホテルで新製品の<u>発言</u>が行われる。",
+      "この単語は、日本人でも<u>発言</u>が難しいそうだ。",
+      "今日の会議で、新人の彼女が初めて<u>発言</u>した。",
+      "口では言えないので、手紙で感謝の気持ちを<u>発言</u>した。"
+    ],
+    "answer": 3,
+    "explanation": "はつげん： phát biểu, nêu ý kiến (trong cuộc họp, trước công chúng)\nC. Trong cuộc họp hôm nay, cô nhân viên mới lần đầu phát biểu ý kiến.\n(1→発表 buổi giới thiệu sản phẩm mới; 2→発音 từ này khó phát âm; 4→伝えた bày tỏ lòng biết ơn qua thư)"
+  },
+  {
+    "wordId": "4438ed87-3fce-40a2-aae8-229ac874aed7",
+    "type": "m4",
+    "stem": "学説",
+    "options": [
+      "彼は四年間で卒業に必要な<u>学説</u>をすべて取った。",
+      "姉は高校時代の<u>学説</u>が優秀で、奨学金をもらっていた。",
+      "恐竜の絶滅の原因には、いくつかの<u>学説</u>がある。",
+      "式典で、市長が十分ほど<u>学説</u>を行った。"
+    ],
+    "answer": 3,
+    "explanation": "がくせつ： học thuyết, lý thuyết do giới học giả đưa ra\nC. Về nguyên nhân khủng long tuyệt chủng, có một vài học thuyết khác nhau.\n(1→単位 lấy đủ tín chỉ để tốt nghiệp; 2→成績 thành tích học tập xuất sắc; 4→演説 thị trưởng diễn thuyết)"
+  },
+  {
+    "wordId": "b6185ed6-5f6f-4d53-a70c-092c5fb46818",
+    "type": "m4",
+    "stem": "起立",
+    "options": [
+      "彼は三十歳で会社を<u>起立</u>し、今では社員百人を抱える。",
+      "毎朝六時に<u>起立</u>して、近所を一時間ほど散歩している。",
+      "その選手は大けがから見事に<u>起立</u>し、再び優勝を果たした。",
+      "式の始まりに、司会者の合図で全員が<u>起立</u>した。"
+    ],
+    "answer": 4,
+    "explanation": "きりつ： đứng dậy (theo hiệu lệnh, trong nghi thức)\nD. Khi bắt đầu buổi lễ, theo hiệu lệnh của người dẫn chương trình, tất cả mọi người đứng dậy.\n(1→設立 anh ấy lập công ty năm 30 tuổi, nay đã có trăm nhân viên; 2→起床 mỗi sáng tôi dậy lúc 6 giờ rồi đi dạo quanh nhà khoảng một tiếng; 3→再起 vận động viên đó đã vực dậy ngoạn mục sau chấn thương nặng và lại giành chức vô địch)"
+  },
+  {
+    "wordId": "c11e6f2f-52b4-4387-952f-772b6c24a493",
+    "type": "m4",
+    "stem": "緻密",
+    "options": [
+      "遠くに住む祖父母とは、今も<u>緻密</u>に連絡を取り合っている。",
+      "彼女の<u>緻密</u>な分析によって、売り上げ低下の原因が明らかになった。",
+      "新しい店長は客に対して<u>緻密</u>で、いつも笑顔で接している。",
+      "彼は<u>緻密</u>な体つきで、重い荷物も軽々と運んでしまう。"
+    ],
+    "answer": 2,
+    "explanation": "ちみつ： tỉ mỉ, chặt chẽ đến từng chi tiết (phân tích, kế hoạch, cấu tạo)\nB. Nhờ phân tích tỉ mỉ của cô ấy mà nguyên nhân doanh số giảm đã được làm rõ.\n(1→こまめに đến giờ tôi vẫn thường xuyên liên lạc với ông bà sống ở xa; 3→丁寧 cửa hàng trưởng mới cư xử lịch sự với khách, lúc nào cũng tươi cười; 4→頑丈 anh ấy có thân hình rắn chắc, khiêng đồ nặng cũng nhẹ tênh)"
+  },
+  {
+    "wordId": "2a94caa0-4160-4ea6-84e7-a05265816fbd",
+    "type": "m4",
+    "stem": "決裂",
+    "options": [
+      "条件が折り合わず、両社の合併交渉は<u>決裂</u>した。",
+      "地震で道路が大きく<u>決裂</u>し、車が通れなくなった。",
+      "試験に落ちた彼は、<u>決裂</u>した表情でうつむいていた。",
+      "台風の接近に伴い、週末のイベントは<u>決裂</u>されることになった。"
+    ],
+    "answer": 1,
+    "explanation": "けつれつ： (đàm phán, hội nghị) đổ vỡ, không đi đến thỏa thuận\nA. Do không thống nhất được điều kiện, cuộc đàm phán sáp nhập giữa hai công ty đã đổ vỡ.\n(2→ひび割れ do động đất, mặt đường nứt toác, xe không qua được; 3→落胆 thi trượt, anh ấy cúi gằm mặt đầy thất vọng; 4→中止 do bão đang đến gần, sự kiện cuối tuần sẽ bị hủy)"
+  },
+  {
+    "wordId": "07194a9a-a349-4a7a-bf5b-99ec8693abad",
+    "type": "m4",
+    "stem": "失神",
+    "options": [
+      "試合に負けた選手たちは、<u>失神</u>した様子で控室に戻った。",
+      "念願の店を開いたが、客が集まらず一年で<u>失神</u>してしまった。",
+      "炎天下で長時間待たされた観客の一人が、<u>失神</u>して倒れた。",
+      "彼は取引先との約束の時間をすっかり<u>失神</u>していた。"
+    ],
+    "answer": 3,
+    "explanation": "しっしん： ngất xỉu, bất tỉnh (mất ý thức tạm thời)\nC. Một khán giả bị bắt chờ lâu dưới trời nắng gắt đã ngất xỉu.\n(1→落胆 thua trận, các cầu thủ quay về phòng chờ với vẻ thất vọng; 2→閉店 mở được cửa hàng mơ ước nhưng không có khách nên chỉ sau một năm đã phải đóng cửa; 4→失念 anh ấy quên bẵng giờ hẹn với đối tác)"
+  },
+  {
+    "wordId": "dd1d61e1-41c9-4648-b36f-bfd185b4c32d",
+    "type": "m4",
+    "stem": "結論",
+    "options": [
+      "この映画の<u>結論</u>は、主人公が故郷に帰る場面で終わる。",
+      "議論を重ねた結果、計画は延期するという<u>結論</u>に達した。",
+      "長い交渉の末、両社の契約がようやく<u>結論</u>した。",
+      "式典の<u>結論</u>に、校長が短いあいさつをした。"
+    ],
+    "answer": 2,
+    "explanation": "けつろん： kết luận (rút ra sau khi bàn bạc, suy xét)\nB. Sau nhiều lần thảo luận, chúng tôi đã đi đến kết luận là hoãn kế hoạch.\n(1→結末 bộ phim kết thúc ở cảnh nhân vật chính trở về quê; 3→成立 sau cuộc đàm phán dài, hợp đồng giữa hai công ty cuối cùng cũng được ký kết; 4→最後 cuối buổi lễ, thầy hiệu trưởng phát biểu ngắn)"
+  },
+  {
+    "wordId": "5fbcaae9-a40e-48b6-8211-7b050bcaa02c",
+    "type": "m1",
+    "stem": "この地区は古い木造住宅が<u>密集</u>しており、火災の危険が高い。",
+    "options": [
+      "みつしゅう",
+      "みしゅう",
+      "みっしゅ",
+      "みっしゅう"
+    ],
+    "answer": 4,
+    "explanation": "Tập trung dày đặc, san sát (nhà cửa, người, cây cối)\nKhu này có nhiều nhà gỗ cũ san sát nhau nên nguy cơ hỏa hoạn cao."
+  },
+  {
+    "wordId": "0bab6afc-ffeb-4ee7-912a-43cea05a8b4a",
+    "type": "m1",
+    "stem": "祖父は心臓の<u>発作</u>で倒れ、救急車で運ばれた。",
+    "options": [
+      "はっさ",
+      "ほっさ",
+      "ほうさ",
+      "ほうさく"
+    ],
+    "answer": 2,
+    "explanation": "Cơn phát bệnh, lên cơn đột ngột\nÔng tôi ngã quỵ vì lên cơn đau tim và được xe cấp cứu chở đi."
+  },
+  {
+    "wordId": "b3cae2aa-121e-4b33-a5cf-ad375ea2e74a",
+    "type": "m2",
+    "stem": "書類による（　　）選考を通過した人だけが、面接に進むことができる。",
+    "options": [
+      "一律",
+      "一次",
+      "一斉",
+      "一連"
+    ],
+    "answer": 2,
+    "explanation": "Chỉ những người vượt qua vòng tuyển chọn thứ nhất bằng hồ sơ mới được vào vòng phỏng vấn.\n  A. いちりつ： đồng loạt như nhau, không phân biệt (một mức cho tất cả)\n  B. いちじ： vòng thứ nhất (thi cử, tuyển chọn: 一次試験, 一次選考) ✅\n  C. いっせい： cùng một lúc, đồng loạt (一斉に)\n  D. いちれん： một chuỗi, một loạt (dùng dạng 一連の〜)"
+  },
+  {
+    "wordId": "82a64a58-725a-4666-b7aa-6d0b7399bc91",
+    "type": "m2",
+    "stem": "新製品の企画から発売までの（　　）の作業を、彼女が一人で担当した。",
+    "options": [
+      "一連",
+      "一様",
+      "一同",
+      "一斉"
+    ],
+    "answer": 1,
+    "explanation": "Toàn bộ chuỗi công việc từ lên kế hoạch đến tung ra sản phẩm mới đều do một mình cô ấy phụ trách.\n  A. いちれん： một chuỗi, một loạt việc nối tiếp nhau ✅\n  B. いちよう： đồng đều, giống nhau (一様に, 一様な)\n  C. いちどう： tất cả mọi người trong nhóm\n  D. いっせい： cùng một lúc, đồng loạt (一斉に)"
+  },
+  {
+    "wordId": "70e0fb42-be0e-4339-85c8-4608b54d3301",
+    "type": "m2",
+    "stem": "この工場では、二酸化炭素の（　　）量を減らすための設備を導入した。",
+    "options": [
+      "排水",
+      "産出",
+      "排出",
+      "排除"
+    ],
+    "answer": 3,
+    "explanation": "Nhà máy này đã đưa vào thiết bị để giảm lượng khí CO2 thải ra.\n  A. はいすい： thoát nước, xả nước\n  B. さんしゅつ： sản xuất, khai thác (khoáng sản, tài nguyên)\n  C. はいしゅつ： thải ra, xả ra (khí, chất thải) ✅\n  D. はいじょ： loại bỏ, gạt ra"
+  },
+  {
+    "wordId": "faedb3c3-1323-429f-91ab-b1b6e93766ea",
+    "type": "m2",
+    "stem": "学生時代に愛読した小説は、今では（　　）になっていて、新品では手に入らない。",
+    "options": [
+      "再版",
+      "絶版",
+      "初版",
+      "出版"
+    ],
+    "answer": 2,
+    "explanation": "Cuốn tiểu thuyết tôi say mê hồi sinh viên nay đã ngừng xuất bản, không mua được sách mới nữa.\n  A. さいはん： tái bản\n  B. ぜっぱん： ngừng xuất bản, không in nữa ✅\n  C. しょはん： bản in lần đầu\n  D. しゅっぱん： xuất bản"
+  },
+  {
+    "wordId": "b96f4700-c86a-42f8-9096-4e8cb9090b7a",
+    "type": "m2",
+    "stem": "特殊部隊が建物に突入し、立てこもっていた犯人を数分で（　　）した。",
+    "options": [
+      "圧迫",
+      "抑圧",
+      "威圧",
+      "制圧"
+    ],
+    "answer": 4,
+    "explanation": "Đội đặc nhiệm xông vào tòa nhà và khống chế tên tội phạm cố thủ chỉ trong vài phút.\n  A. あっぱく： đè ép, chèn ép\n  B. よくあつ： kìm nén, áp bức kéo dài (感情, 自由)\n  C. いあつ： dùng uy thế làm người khác sợ\n  D. せいあつ： trấn áp, khống chế bằng sức mạnh ✅"
+  },
+  {
+    "wordId": "e47d83ad-15cb-42f0-ad2d-2942bfdce66c",
+    "type": "m2",
+    "stem": "ワクチンの普及によって、天然痘は地球上から（　　）された。",
+    "options": [
+      "断絶",
+      "根絶",
+      "拒絶",
+      "謝絶"
+    ],
+    "answer": 2,
+    "explanation": "Nhờ vắc-xin được phổ biến, bệnh đậu mùa đã bị diệt trừ tận gốc khỏi Trái Đất.\n  A. だんぜつ： cắt đứt, đoạn tuyệt (quan hệ, dòng dõi)\n  B. こんぜつ： diệt trừ tận gốc ✅\n  C. きょぜつ： cự tuyệt, khước từ\n  D. しゃぜつ： từ chối (gặp mặt, thường trong 面会謝絶)"
+  },
+  {
+    "wordId": "0a14da04-9058-45aa-ac52-1baf403c7b2d",
+    "type": "m2",
+    "stem": "新しい部長は、海外営業で数多くの（　　）を上げてきた人物だ。",
+    "options": [
+      "実戦",
+      "実践",
+      "実績",
+      "実証"
+    ],
+    "answer": 3,
+    "explanation": "Trưởng phòng mới là người đã đạt được rất nhiều thành tích trong mảng kinh doanh ở nước ngoài.\n  A. じっせん： thực chiến, trận đấu thật\n  B. じっせん： thực hành, đưa vào thực tiễn\n  C. じっせき： thành tích thực tế đã đạt (実績を上げる, 実績を積む) ✅\n  D. じっしょう： chứng minh bằng thực tế"
+  },
+  {
+    "wordId": "992594a9-b70b-4b8a-9983-dc62f6a27a2c",
+    "type": "m2",
+    "stem": "本で学んだ節約術を、さっそく家庭で（　　）してみた。",
+    "options": [
+      "実現",
+      "実在",
+      "結実",
+      "実践"
+    ],
+    "answer": 4,
+    "explanation": "Tôi đã thử áp dụng ngay ở nhà mẹo tiết kiệm học được trong sách.\n  A. じつげん： thực hiện được (夢, 計画が実現する)\n  B. じつざい： tồn tại thực\n  C. けつじつ： kết trái, mang lại kết quả\n  D. じっせん： thực hành, đem áp dụng vào thực tế ✅"
+  },
+  {
+    "wordId": "60479028-def0-48fd-8aee-90184ec5581b",
+    "type": "m2",
+    "stem": "元同級生の四人がバンドを（　　）し、地元のライブハウスで演奏を始めた。",
+    "options": [
+      "結成",
+      "結合",
+      "締結",
+      "完結"
+    ],
+    "answer": 1,
+    "explanation": "Bốn người bạn học cũ đã lập ban nhạc và bắt đầu biểu diễn ở một tụ điểm nhạc sống trong vùng.\n  A. けっせい： thành lập (nhóm, đảng, công đoàn) ✅\n  B. けつごう： kết hợp, liên kết (các chất, bộ phận)\n  C. ていけつ： ký kết (hiệp ước, hợp đồng)\n  D. かんけつ： hoàn tất, kết thúc trọn vẹn"
+  },
+  {
+    "wordId": "d60b3fbf-53d0-4f21-8608-1bd3a7e06d90",
+    "type": "m2",
+    "stem": "東京は人口（　　）が高く、住宅の価格も全国で最も高い水準にある。",
+    "options": [
+      "濃度",
+      "純度",
+      "頻度",
+      "密度"
+    ],
+    "answer": 4,
+    "explanation": "Tokyo có mật độ dân số cao, giá nhà ở cũng thuộc mức cao nhất cả nước.\n  A. のうど： nồng độ (chất trong dung dịch, khí)\n  B. じゅんど： độ tinh khiết\n  C. ひんど： tần suất\n  D. みつど： mật độ ✅"
+  },
+  {
+    "wordId": "eec8f8cf-588a-48ef-bae1-74032bc7258e",
+    "type": "m2",
+    "stem": "開発による森林の減少で、この鳥は（　　）の危機にある。",
+    "options": [
+      "撲滅",
+      "破滅",
+      "滅亡",
+      "絶滅"
+    ],
+    "answer": 4,
+    "explanation": "Do rừng bị thu hẹp vì khai thác phát triển, loài chim này đang đứng trước nguy cơ tuyệt chủng.\n  A. ぼくめつ： tiêu diệt triệt để (tội phạm, bệnh dịch)\n  B. はめつ： suy sụp, tan nát (cuộc đời, tài chính)\n  C. めつぼう： diệt vong (quốc gia, nền văn minh)\n  D. ぜつめつ： tuyệt chủng ✅"
+  },
+  {
+    "wordId": "67beea76-37e5-4f5d-a713-0d9dcb62a306",
+    "type": "m2",
+    "stem": "警察は、運転手の前方不注意による（　　）が事故の原因とみている。",
+    "options": [
+      "過剰",
+      "過労",
+      "経過",
+      "過失"
+    ],
+    "answer": 4,
+    "explanation": "Cảnh sát cho rằng nguyên nhân vụ tai nạn là sơ suất của tài xế do không chú ý phía trước.\n  A. かじょう： quá mức, dư thừa\n  B. かろう： làm việc quá sức\n  C. けいか： diễn biến, quá trình (thời gian trôi qua)\n  D. かしつ： sơ suất, lỗi do bất cẩn ✅"
+  },
+  {
+    "wordId": "a2664b2e-2ce4-48a5-94ef-0f456f00639b",
+    "type": "m2",
+    "stem": "相手の守りが崩れた今こそ、逆転の（　　）のチャンスだ。",
+    "options": [
+      "絶好",
+      "絶大",
+      "絶妙",
+      "絶頂"
+    ],
+    "answer": 1,
+    "explanation": "Chính lúc hàng phòng ngự của đối phương đã vỡ là cơ hội tuyệt vời để lội ngược dòng.\n  A. ぜっこう： tuyệt hảo, lý tưởng (cơ hội, thời tiết) ✅\n  B. ぜつだい： cực lớn (ảnh hưởng, sự ủng hộ)\n  C. ぜつみょう： tuyệt diệu, vừa khéo (thời điểm, sự phối hợp)\n  D. ぜっちょう： đỉnh cao, cực điểm"
+  },
+  {
+    "wordId": "f9fc3364-044e-41a7-9fb2-85946cbab2d1",
+    "type": "m2",
+    "stem": "彼女はミスを隠さず、顧客に（　　）に対応したことで信頼を得た。",
+    "options": [
+      "切実",
+      "堅実",
+      "誠実",
+      "充実"
+    ],
+    "answer": 3,
+    "explanation": "Cô ấy không che giấu sai sót mà đối xử thành thật với khách hàng, nhờ vậy đã có được lòng tin.\n  A. せつじつ： bức thiết, cấp bách\n  B. けんじつ： vững vàng, không mạo hiểm\n  C. せいじつ： thành thật, chân thành (với người khác) ✅\n  D. じゅうじつ： đầy đủ, phong phú"
+  },
+  {
+    "wordId": "c58a5e3c-39b1-4b12-9dd9-4c9fb2492164",
+    "type": "m2",
+    "stem": "ウイルスに感染しても、すぐに（　　）するとは限らない。",
+    "options": [
+      "発病",
+      "発育",
+      "発芽",
+      "発足"
+    ],
+    "answer": 1,
+    "explanation": "Dù có nhiễm vi rút thì cũng chưa chắc sẽ phát bệnh ngay.\n  A. はつびょう： phát bệnh, bắt đầu có triệu chứng bệnh ✅\n  B. はついく： phát triển (cơ thể)\n  C. はつが： nảy mầm\n  D. ほっそく： bắt đầu hoạt động (tổ chức)"
+  },
+  {
+    "wordId": "85160772-0f3f-4237-bec4-c06e4ad2acae",
+    "type": "m2",
+    "stem": "工場の閉鎖という厳しい（　　）を迫られ、社長は眠れない夜を過ごした。",
+    "options": [
+      "決算",
+      "決断",
+      "決裂",
+      "判決"
+    ],
+    "answer": 2,
+    "explanation": "Bị buộc phải đưa ra quyết định khó khăn là đóng cửa nhà máy, giám đốc đã trải qua những đêm mất ngủ.\n  A. けっさん： quyết toán\n  B. けつだん： quyết định dứt khoát (trong tình huống khó) ✅\n  C. けつれつ： (đàm phán) đổ vỡ\n  D. はんけつ： phán quyết của tòa án"
+  },
+  {
+    "wordId": "88a4f863-cb81-4975-b301-c98df65b9f50",
+    "type": "m2",
+    "stem": "彼女はチームの（　　）として、三年間このプロジェクトを支えてきた。",
+    "options": [
+      "一員",
+      "一環",
+      "一端",
+      "一同"
+    ],
+    "answer": 1,
+    "explanation": "Với tư cách là một thành viên của nhóm, cô ấy đã gánh vác dự án này suốt ba năm.\n  A. いちいん： một thành viên của tổ chức, nhóm (〜の一員として) ✅\n  B. いっかん： một phần, một mắt xích trong chuỗi hoạt động, chính sách\n  C. いったん： một phần nhỏ, một đầu (責任の一端を担う)\n  D. いちどう： tất cả mọi người trong nhóm (đứng sau danh từ chỉ nhóm)"
+  },
+  {
+    "wordId": "b9b1dd7a-eb81-42c9-8eac-73e9528d93dc",
+    "type": "m2",
+    "stem": "このソフトを使えば、複数の文書を（　　）のファイルにまとめられる。",
+    "options": [
+      "単純",
+      "単身",
+      "単一",
+      "単調"
+    ],
+    "answer": 3,
+    "explanation": "Dùng phần mềm này thì có thể gộp nhiều văn bản thành một tệp duy nhất.\n  A. たんじゅん： đơn giản (単純な)\n  B. たんしん： một mình (単身赴任)\n  C. たんいつ： đơn nhất, chỉ một (単一の〜) ✅\n  D. たんちょう： đơn điệu, nhàm chán (単調な)"
+  },
+  {
+    "wordId": "343f6cf1-4ba9-4d63-949b-d09eeb25bebf",
+    "type": "m2",
+    "stem": "申請の手続きが（　　）で、必要な書類をそろえるだけで一週間かかった。",
+    "options": [
+      "乱雑",
+      "粗雑",
+      "煩雑",
+      "混雑"
+    ],
+    "answer": 3,
+    "explanation": "Thủ tục xin cấp rườm rà, chỉ riêng việc chuẩn bị đủ giấy tờ cần thiết đã mất một tuần.\n  A. らんざつ： bừa bộn, lộn xộn (đồ đạc, chữ viết)\n  B. そざつ： cẩu thả, làm qua loa\n  C. はんざつ： rườm rà, phiền phức (thủ tục, công việc) ✅\n  D. こんざつ： đông đúc, chen chúc"
+  },
+  {
+    "wordId": "1bcca1b8-cbb9-4b46-82e7-6ea11204c3a1",
+    "type": "m3",
+    "stem": "長年の地道な研究が、ついに新薬の開発という形で<u>結実した</u>。",
+    "options": [
+      "実を結んだ",
+      "打ち切られた",
+      "行き詰まった",
+      "見直された"
+    ],
+    "answer": 1,
+    "explanation": "Công trình nghiên cứu bền bỉ suốt nhiều năm cuối cùng đã đơm hoa kết trái với việc phát triển được thuốc mới.\n結実（けつじつ）した ≒ 実を結んだ（みをむすんだ） = nỗ lực mang lại kết quả tốt.\n  A. みをむすんだ： có kết quả, đơm hoa kết trái ✅\n  B. うちきられた： bị cắt ngang, chấm dứt giữa chừng\n  C. いきづまった： bế tắc, đi vào ngõ cụt\n  D. みなおされた： được đánh giá lại"
+  },
+  {
+    "wordId": "cd6dcfd9-e0ba-462b-ad3c-d9508164e9eb",
+    "type": "m3",
+    "stem": "値段が高い店の料理が、<u>一概に</u>おいしいとは言えない。",
+    "options": [
+      "正直に",
+      "一律に",
+      "決して",
+      "公に"
+    ],
+    "answer": 2,
+    "explanation": "Không thể nói rằng món ăn ở quán đắt tiền thì cứ thế là ngon.\n一概に（いちがいに） ≒ 一律に（いちりつに） = gộp tất cả lại như nhau, không xét từng trường hợp.\n  A. しょうじきに： thành thật mà nói\n  B. いちりつに： đồng loạt như nhau, không phân biệt ✅\n  C. けっして： tuyệt đối (không)\n  D. おおやけに： công khai, chính thức"
+  },
+  {
+    "wordId": "e0f09a74-0717-4328-a4ef-13499188f693",
+    "type": "m3",
+    "stem": "机の上に書類が<u>乱雑に</u>積まれている。",
+    "options": [
+      "きちんと",
+      "山のように",
+      "少しずつ",
+      "ごちゃごちゃと"
+    ],
+    "answer": 4,
+    "explanation": "Trên bàn, giấy tờ chất đống bừa bộn.\n乱雑（らんざつ）に ≒ ごちゃごちゃと = lộn xộn, không ngăn nắp.\n  A. きちんと： ngay ngắn, gọn gàng\n  B. やまのように： chất cao như núi\n  C. すこしずつ： từng chút một\n  D. ごちゃごちゃと： lộn xộn, bừa bãi ✅"
+  },
+  {
+    "wordId": "18f21e22-9038-440b-b6fd-e91153aff67c",
+    "type": "m3",
+    "stem": "現地を訪れて初めて、被災地の<u>実情</u>を知った。",
+    "options": [
+      "将来の見通し",
+      "過去の経緯",
+      "実際の様子",
+      "表向きの説明"
+    ],
+    "answer": 3,
+    "explanation": "Phải đến khi tới tận nơi tôi mới biết được tình hình thực tế ở vùng bị thiên tai.\n実情（じつじょう） ≒ 実際の様子（じっさいのようす） = tình hình như nó đang thực sự diễn ra.\n  A. しょうらいのみとおし： triển vọng tương lai\n  B. かこのけいい： diễn biến trong quá khứ\n  C. じっさいのようす： tình trạng thực tế ✅\n  D. おもてむきのせつめい： lời giải thích bề ngoài"
+  },
+  {
+    "wordId": "d3f0e55e-35ed-486a-9dc9-75ce5ae29b56",
+    "type": "m3",
+    "stem": "審査員たちは、<u>一様に</u>彼女の演技を高く評価した。",
+    "options": [
+      "みな同じように",
+      "慎重に",
+      "意外にも",
+      "久しぶりに"
+    ],
+    "answer": 1,
+    "explanation": "Các giám khảo đều đánh giá cao màn trình diễn của cô ấy như nhau.\n一様に（いちように） ≒ みな同じように（みなおなじように） = ai cũng giống nhau, không có khác biệt.\n  A. みなおなじように： tất cả đều như nhau ✅\n  B. しんちょうに： thận trọng\n  C. いがいにも： bất ngờ thay\n  D. ひさしぶりに： lâu lắm rồi mới"
+  },
+  {
+    "wordId": "51d3137b-b778-4547-a101-58c2457f0f69",
+    "type": "m3",
+    "stem": "彼女が書いた広告の文案は、<u>秀逸だった</u>。",
+    "options": [
+      "ほかとは少し違っていた",
+      "ほかより優れていた",
+      "とても分かりやすかった",
+      "思っていたより短かった"
+    ],
+    "answer": 2,
+    "explanation": "Mẫu lời quảng cáo cô ấy viết thật xuất sắc.\n秀逸だった（しゅういつだった） ≒ ほかより優れていた（ほかよりすぐれていた） = vượt trội hơn hẳn những cái khác.\n  A. ほかとはすこしちがっていた： hơi khác so với những cái khác\n  B. ほかよりすぐれていた： vượt trội hơn cái khác ✅\n  C. とてもわかりやすかった： rất dễ hiểu\n  D. おもっていたよりみじかかった： ngắn hơn mình tưởng"
+  },
+  {
+    "wordId": "3e8b4627-f4e5-4a49-8ac6-3d3d34cb7dba",
+    "type": "m3",
+    "stem": "子どもの頃、兄の菓子をこっそり<u>失敬して</u>、ひどく叱られたことがある。",
+    "options": [
+      "落として",
+      "盗んで",
+      "捨てて",
+      "分けて"
+    ],
+    "answer": 2,
+    "explanation": "Hồi nhỏ, tôi từng lén lấy bánh kẹo của anh trai và bị mắng một trận ra trò.\n失敬（しっけい）して ≒ 盗んで（ぬすんで） = lấy đồ của người khác mà không xin phép (cách nói nhẹ nhàng, có phần hài hước).\n  A. おとして： đánh rơi\n  B. ぬすんで： lấy trộm ✅\n  C. すてて： vứt đi\n  D. わけて： chia ra"
+  },
+  {
+    "wordId": "2bff97cc-f555-4b55-b80e-01ced084e399",
+    "type": "m4",
+    "stem": "統一",
+    "options": [
+      "試験の前日は、テレビを消して勉強に気持ちを<u>統一</u>した。",
+      "彼の主張は、最初から最後まで<u>統一</u>して変わらなかった。",
+      "経営難の二つの会社が<u>統一</u>して、新しい会社が誕生した。",
+      "来年度から、社内資料の書式を<u>統一</u>することになった。"
+    ],
+    "answer": 4,
+    "explanation": "とういつ： thống nhất nhiều thứ khác nhau về một mối (書式, 規格, 意見を統一する)\nD. Từ năm tài chính tới, mẫu trình bày tài liệu nội bộ sẽ được thống nhất.\n(1→集中 tập trung vào việc học; 2→一貫 lập trường trước sau như một; 3→合併 hai công ty sáp nhập)"
+  },
+  {
+    "wordId": "94666083-22d2-4942-99d9-b659c399339f",
+    "type": "m4",
+    "stem": "拒絶",
+    "options": [
+      "台風の影響で、その地域との電話が一時<u>拒絶</u>した。",
+      "彼は会社からの不当な要求を、きっぱりと<u>拒絶</u>した。",
+      "試合に負けた悔しさで、彼は涙を<u>拒絶</u>できなかった。",
+      "彼女は両親の強い反対を<u>拒絶</u>して、海外留学を決めた。"
+    ],
+    "answer": 2,
+    "explanation": "きょぜつ： cự tuyệt, khước từ dứt khoát (yêu cầu, đề nghị)\nB. Anh ấy đã dứt khoát cự tuyệt yêu cầu vô lý từ công ty.\n(1→途絶えた do ảnh hưởng của bão, liên lạc điện thoại với khu vực đó tạm thời bị gián đoạn; 3→こらえる vì cay đắng thua trận, anh ấy không kìm được nước mắt; 4→押し切って cô ấy bất chấp sự phản đối kịch liệt của bố mẹ, quyết định đi du học nước ngoài)"
+  },
+  {
+    "wordId": "051f6064-755f-467d-a2b9-7720e8b5cd10",
+    "type": "m4",
+    "stem": "提出",
+    "options": [
+      "レポートは、来週の金曜日までに担当者に<u>提出</u>すること。",
+      "新しい部長は、社員の意見を積極的に<u>提出</u>している。",
+      "彼女はパーティーで、手作りのケーキを客に<u>提出</u>した。",
+      "その会社は来年、東南アジアの市場に<u>提出</u>する計画だ。"
+    ],
+    "answer": 1,
+    "explanation": "ていしゅつ： nộp, đệ trình (hồ sơ, báo cáo, bài tập)\nA. Báo cáo phải nộp cho người phụ trách trước thứ Sáu tuần sau.\n(2→求めて trưởng phòng mới tích cực hỏi ý kiến của nhân viên; 3→振る舞った tại bữa tiệc, cô ấy mời khách bánh tự làm; 4→進出 năm sau công ty đó định thâm nhập thị trường Đông Nam Á)"
+  },
+  {
+    "wordId": "62f4a9f1-0925-4bd7-a38d-351a3984a618",
+    "type": "m4",
+    "stem": "複雑",
+    "options": [
+      "駅前は朝の通勤時間になると、いつも人で<u>複雑</u>する。",
+      "提出の前に、書類の数字を<u>複雑</u>に確認しておいた。",
+      "事件の背景には、さまざまな事情が<u>複雑</u>に絡み合っている。",
+      "この料理は、材料を<u>複雑</u>して焼くだけで簡単に作れる。"
+    ],
+    "answer": 3,
+    "explanation": "ふくざつ： phức tạp, rắc rối (sự việc, cấu trúc, tâm trạng)\nC. Đằng sau vụ việc là nhiều hoàn cảnh khác nhau đan xen phức tạp.\n(1→混雑 khu trước nhà ga lúc nào cũng đông nghịt người vào giờ đi làm buổi sáng; 2→入念に trước khi nộp, tôi đã kiểm tra kỹ các con số trong hồ sơ; 4→混ぜて món này chỉ cần trộn nguyên liệu rồi nướng là làm được dễ dàng)"
+  },
+  {
+    "wordId": "c248f7b7-39ea-4a1e-8a86-4de4020dff2d",
+    "type": "m4",
+    "stem": "圧勝",
+    "options": [
+      "厳しい治療を続け、彼はついに病気に<u>圧勝</u>した。",
+      "決勝戦は五対〇で、地元チームの<u>圧勝</u>に終わった。",
+      "会議で相手の意見を<u>圧勝</u>し、自分の案を通した。",
+      "彼女の力強い歌声は、会場の観客を<u>圧勝</u>した。"
+    ],
+    "answer": 2,
+    "explanation": "あっしょう： thắng áp đảo, thắng đậm (thi đấu, bầu cử)\nB. Trận chung kết kết thúc với chiến thắng áp đảo 5:0 của đội nhà.\n(1→克服 cuối cùng anh ấy đã vượt qua bệnh tật; 3→論破 bác bỏ ý kiến đối phương; 4→圧倒 giọng hát áp đảo khán giả)"
+  },
+  {
+    "wordId": "2b62add8-1875-4b6a-bf28-a08cf998574d",
+    "type": "m4",
+    "stem": "摂理",
+    "options": [
+      "生まれたものがいつか死ぬのは、自然の<u>摂理</u>だ。",
+      "この会社の<u>摂理</u>では、副業は禁止されている。",
+      "彼女は自分の考えを<u>摂理</u>的に説明するのがうまい。",
+      "野菜から十分なビタミンを<u>摂理</u>するよう心がけている。"
+    ],
+    "answer": 1,
+    "explanation": "せつり： quy luật tự nhiên, sự sắp đặt của tạo hóa (自然の摂理)\nA. Vạn vật sinh ra rồi sẽ có ngày chết, đó là quy luật của tự nhiên.\n(2→規則 nội quy công ty cấm làm thêm; 3→論理 trình bày suy nghĩ có logic; 4→摂取 chú ý hấp thụ đủ vitamin)"
+  },
+  {
+    "wordId": "53ea264c-480b-4e10-9c42-cafcc8971989",
+    "type": "m4",
+    "stem": "説教",
+    "options": [
+      "遅刻して帰った息子は、父親に一時間も<u>説教</u>された。",
+      "営業部長は、新製品の特徴を顧客に丁寧に<u>説教</u>した。",
+      "娘の熱心な<u>説教</u>に負けて、両親は留学を許した。",
+      "裁判官は、被告に懲役三年の<u>説教</u>を言い渡した。"
+    ],
+    "answer": 1,
+    "explanation": "せっきょう： lên lớp, mắng dạy dài dòng (người trên với người dưới); thuyết giảng tôn giáo\nA. Cậu con trai về muộn bị bố lên lớp suốt một tiếng đồng hồ.\n(2→説明 giải thích đặc điểm sản phẩm cho khách; 3→説得 bị con thuyết phục; 4→判決 tuyên án ba năm tù)"
+  },
+  {
+    "wordId": "854e49eb-7cec-47e1-9476-a76677770d0c",
+    "type": "m4",
+    "stem": "発足",
+    "options": [
+      "来月、地域の防災を担う委員会が<u>発足</u>する。",
+      "毎朝七時に家を<u>発足</u>し、八時には会社に着く。",
+      "この新製品は、来週から全国で<u>発足</u>される。",
+      "改正された法律が、四月一日から<u>発足</u>される。"
+    ],
+    "answer": 1,
+    "explanation": "ほっそく： (tổ chức, hội, dự án) chính thức thành lập, bắt đầu hoạt động\nA. Tháng tới, ủy ban phụ trách phòng chống thiên tai của khu vực sẽ chính thức ra đời.\n(2→出発 rời nhà lúc bảy giờ; 3→発売 sản phẩm được bán toàn quốc; 4→施行 luật được thi hành)"
+  },
+  {
+    "wordId": "b2108763-d1fe-4ba4-9eb4-60f68514bcf9",
+    "type": "m4",
+    "stem": "失格",
+    "options": [
+      "駅で財布を<u>失格</u>してしまい、交番に届けを出した。",
+      "その選手はスタートの合図より前に飛び出し、<u>失格</u>となった。",
+      "彼は取引先との会議で<u>失格</u>をしてしまい、上司と謝罪に行った。",
+      "大雨で試合が<u>失格</u>になり、チケット代は払い戻された。"
+    ],
+    "answer": 2,
+    "explanation": "しっかく： mất tư cách, bị loại (do vi phạm quy định, không đủ điều kiện)\nB. Vận động viên đó lao ra trước hiệu lệnh xuất phát nên bị truất quyền thi đấu.\n(1→紛失 tôi làm mất ví ở nhà ga nên đã đi báo đồn cảnh sát; 3→失言 anh ấy lỡ lời trong cuộc họp với đối tác nên đã cùng cấp trên đi xin lỗi; 4→中止 trận đấu bị hủy vì mưa lớn, tiền vé đã được hoàn lại)"
+  },
+  {
+    "wordId": "52cdbb08-ad89-40de-b604-c0ec922f7cfd",
+    "type": "m4",
+    "stem": "立証",
+    "options": [
+      "彼は三十歳で新しい会社を<u>立証</u>し、若い社員を集めた。",
+      "弁護士は、被告が現場にいなかったことを<u>立証</u>した。",
+      "旅行の前日に、翌日からの計画を細かく<u>立証</u>した。",
+      "彼女は契約書の内容を一つずつ<u>立証</u>しながら読み進めた。"
+    ],
+    "answer": 2,
+    "explanation": "りっしょう： chứng minh bằng chứng cứ (thường dùng trong tòa án, nghiên cứu)\nB. Luật sư đã chứng minh được rằng bị cáo không có mặt ở hiện trường.\n(1→設立 năm 30 tuổi anh ấy lập công ty mới và tập hợp nhân viên trẻ; 3→立てた hôm trước chuyến đi, tôi lên kế hoạch chi tiết cho những ngày tới; 4→確認 cô ấy vừa đọc vừa kiểm tra từng nội dung trong hợp đồng)"
+  },
+  {
+    "wordId": "a15aa444-ff7f-464c-ba78-012395f0c4c9",
+    "type": "m4",
+    "stem": "摘発",
+    "options": [
+      "彼女は会議で、新しい企画の問題点を次々と<u>摘発</u>した。",
+      "彼は長年隠していた自分の病気を、ついに家族に<u>摘発</u>した。",
+      "警察は、偽ブランド品をネットで販売していた業者を<u>摘発</u>した。",
+      "その小説家は、新人時代に有名な編集者に<u>摘発</u>されて世に出た。"
+    ],
+    "answer": 3,
+    "explanation": "てきはつ： phát hiện và vạch trần hành vi phạm pháp để xử lý (cảnh sát, cơ quan chức năng)\nC. Cảnh sát đã phát hiện và bắt giữ những kẻ bán hàng hiệu nhái trên mạng.\n(1→指摘 cô ấy lần lượt chỉ ra các điểm có vấn đề của kế hoạch mới trong cuộc họp; 2→打ち明けた cuối cùng anh ấy đã thổ lộ với gia đình căn bệnh giấu kín bấy lâu; 4→見いだされて nhà văn đó được một biên tập viên nổi tiếng phát hiện từ thời còn là người mới)"
+  }
+]

@@ -1,0 +1,548 @@
+[
+  {
+    "wordId": "f9406780-2733-4043-ae4a-d8e143f6d8ca",
+    "type": "m1",
+    "stem": "彼は<u>金融</u>機関に勤めて十年になる。",
+    "options": [
+      "きんえん",
+      "きんむ",
+      "きんゆう",
+      "きんよう"
+    ],
+    "answer": 3,
+    "explanation": "Tài chính, tín dụng, tiền tệ\nAnh ấy làm việc ở tổ chức tài chính đã được mười năm."
+  },
+  {
+    "wordId": "ef81a4b0-64c8-4619-94b9-662b33464735",
+    "type": "m1",
+    "stem": "働きに見合った<u>報酬</u>を求めるのは当然だ。",
+    "options": [
+      "ほうこく",
+      "ほうそう",
+      "ほうしゅう",
+      "ほうしゃ"
+    ],
+    "answer": 3,
+    "explanation": "Thù lao\nViệc đòi thù lao tương xứng với công sức là điều đương nhiên."
+  },
+  {
+    "wordId": "c63ddbdc-9a59-4c22-b43b-ab2dc04f60ea",
+    "type": "m1",
+    "stem": "地元の<u>企業</u>が協力して商店街を活性化させた。",
+    "options": [
+      "きぎょう",
+      "きゅうぎょう",
+      "きょうぎょう",
+      "しゅうぎょう"
+    ],
+    "answer": 1,
+    "explanation": "Doanh nghiệp, công ty\nCác doanh nghiệp địa phương hợp sức làm sôi động khu phố mua sắm."
+  },
+  {
+    "wordId": "3ccfbaa6-b79e-46ac-9e4e-f7a8b76046c9",
+    "type": "m1",
+    "stem": "新しいイベントの<u>企画</u>を上司に提出した。",
+    "options": [
+      "きかい",
+      "きかん",
+      "きはく",
+      "きかく"
+    ],
+    "answer": 4,
+    "explanation": "Lập kế hoạch, dự án\nTôi đã nộp bản kế hoạch sự kiện mới cho cấp trên."
+  },
+  {
+    "wordId": "0552fa9e-d50a-4e8a-b08c-6c8dda59e87c",
+    "type": "m1",
+    "stem": "長年の経験が彼の中に豊かな知識として<u>蓄積</u>されている。",
+    "options": [
+      "ちくせき",
+      "ちくさん",
+      "ちくでん",
+      "ちくしょう"
+    ],
+    "answer": 1,
+    "explanation": "Tích tụ\nKinh nghiệm nhiều năm đã tích tụ trong anh ấy thành tri thức phong phú."
+  },
+  {
+    "wordId": "72834d93-0792-4167-9d05-e0f1ce21f12e",
+    "type": "m1",
+    "stem": "新しい取引先と正式に<u>契約</u>を結んだ。",
+    "options": [
+      "けいかく",
+      "けいけん",
+      "けいやく",
+      "けいりゃく"
+    ],
+    "answer": 3,
+    "explanation": "Hợp đồng, giao kèo\nChúng tôi đã chính thức ký hợp đồng với đối tác mới."
+  },
+  {
+    "wordId": "ddaff48d-bf1d-4812-95ba-c22fd263e6a5",
+    "type": "m1",
+    "stem": "この辺りは<u>地盤</u>が弱く、地震の際に液状化しやすい。",
+    "options": [
+      "じめん",
+      "じもと",
+      "じばく",
+      "じばん"
+    ],
+    "answer": 4,
+    "explanation": "Nền đất\nVùng này nền đất yếu nên khi động đất dễ bị hóa lỏng."
+  },
+  {
+    "wordId": "a4bd6fdd-09a1-45b6-8d33-14aeb980ab14",
+    "type": "m1",
+    "stem": "給料日に合わせて<u>預金</u>を引き出した。",
+    "options": [
+      "よさん",
+      "よこく",
+      "よほう",
+      "よきん"
+    ],
+    "answer": 4,
+    "explanation": "Tiền gửi\nTôi đã rút tiền gửi vào đúng ngày lĩnh lương."
+  },
+  {
+    "wordId": "103c01be-d677-43db-97e8-bc0af72bd32f",
+    "type": "m1",
+    "stem": "二つの銀行が<u>合併</u>して新会社が誕生した。",
+    "options": [
+      "がっしょう",
+      "がっしゅく",
+      "がっぺい",
+      "がっさく"
+    ],
+    "answer": 3,
+    "explanation": "Sáp nhập\nHai ngân hàng sáp nhập và công ty mới ra đời."
+  },
+  {
+    "wordId": "dd53a606-aa9b-48b2-91b8-16ebfc4976e1",
+    "type": "m1",
+    "stem": "銀行から事業拡大のための<u>融資</u>を受けた。",
+    "options": [
+      "ゆうし",
+      "ゆうじ",
+      "ゆうしゅう",
+      "ゆうせい"
+    ],
+    "answer": 1,
+    "explanation": "Cho vay vốn, cấp vốn\nTôi đã nhận khoản vay vốn từ ngân hàng để mở rộng kinh doanh."
+  },
+  {
+    "wordId": "a45a937f-90af-4b10-ac5d-2687f991ce58",
+    "type": "m1",
+    "stem": "不況の影響で若者の<u>雇用</u>が減っている。",
+    "options": [
+      "こよう",
+      "こゆう",
+      "こうよう",
+      "ごよう"
+    ],
+    "answer": 1,
+    "explanation": "Thuê mướn, tuyển dụng (lao động); việc làm\nDo ảnh hưởng của suy thoái, việc làm cho giới trẻ đang giảm."
+  },
+  {
+    "wordId": "dcc5cabb-5271-4e87-b950-8cb0f7a66a03",
+    "type": "m1",
+    "stem": "祖父は長年、地方紙を<u>購読</u>している。",
+    "options": [
+      "こうどう",
+      "こうとく",
+      "こうどく",
+      "こどく"
+    ],
+    "answer": 3,
+    "explanation": "Đặt mua (báo, tạp chí)\nÔng tôi đã đặt mua báo địa phương suốt nhiều năm."
+  },
+  {
+    "wordId": "a3201af4-364e-4ea6-94be-8fe797ee5ed9",
+    "type": "m1",
+    "stem": "留学が人生を変える<u>契機</u>となった。",
+    "options": [
+      "けいこう",
+      "けいき",
+      "けんき",
+      "けいかく"
+    ],
+    "answer": 2,
+    "explanation": "Bước ngoặt, cái cớ, dịp (khởi đầu)\nViệc du học đã trở thành bước ngoặt thay đổi cuộc đời."
+  },
+  {
+    "wordId": "45812fd0-cf93-418f-8ecd-acea086f3a0c",
+    "type": "m1",
+    "stem": "新製品を広く<u>宣伝</u>するため、広告費を増やした。",
+    "options": [
+      "せんでん",
+      "せんてい",
+      "せんたく",
+      "せんとう"
+    ],
+    "answer": 1,
+    "explanation": "Quảng cáo, quảng bá; tuyên truyền\nĐể quảng bá rộng rãi sản phẩm mới, họ đã tăng chi phí quảng cáo."
+  },
+  {
+    "wordId": "215ea70e-ed7c-456c-9b3e-b6669d12fa76",
+    "type": "m1",
+    "stem": "サイトの閲覧<u>履歴</u>を消去してから端末を返却した。",
+    "options": [
+      "りれき",
+      "りくつ",
+      "りえき",
+      "りてん"
+    ],
+    "answer": 1,
+    "explanation": "Lý lịch; lịch sử (cuộc gọi, truy cập)\nTôi xóa lịch sử truy cập trang web rồi mới trả lại thiết bị."
+  },
+  {
+    "wordId": "5da7064e-133c-4580-9532-1469ec629e79",
+    "type": "m1",
+    "stem": "首相は改革を進めると<u>宣言</u>した。",
+    "options": [
+      "せんげつ",
+      "せんたく",
+      "せんざい",
+      "せんげん"
+    ],
+    "answer": 4,
+    "explanation": "Tuyên bố, tuyên ngôn\nThủ tướng tuyên bố sẽ thúc đẩy cải cách."
+  },
+  {
+    "wordId": "96e12950-c0c9-466f-8cb3-0f34f3fcc2bd",
+    "type": "m1",
+    "stem": "知人にお金を<u>融通</u>してもらって急場をしのいだ。",
+    "options": [
+      "ゆうどう",
+      "ゆうずう",
+      "ゆうせん",
+      "ゆうとう"
+    ],
+    "answer": 2,
+    "explanation": "Xoay xở, cho vay, ứng tiền; linh hoạt\nNhờ người quen cho ứng tiền, tôi đã vượt qua lúc khó khăn."
+  },
+  {
+    "wordId": "be2e3c43-04ed-4a0b-907f-4fd63b223c27",
+    "type": "m1",
+    "stem": "古代の遺跡から<u>貨幣</u>が出土した。",
+    "options": [
+      "かいへい",
+      "かんぺき",
+      "かへい",
+      "かぜい"
+    ],
+    "answer": 3,
+    "explanation": "Tiền tệ, tiền\nTiền tệ cổ đã được khai quật từ di tích cổ đại."
+  },
+  {
+    "wordId": "7a2ecbba-e888-408c-bff0-55995055f135",
+    "type": "m1",
+    "stem": "今期は新規事業の<u>収益</u>が大幅に伸びた。",
+    "options": [
+      "しゅうえき",
+      "しゅえき",
+      "しゅうかく",
+      "しゅうにゅう"
+    ],
+    "answer": 1,
+    "explanation": "Lợi nhuận\nQuý này lợi nhuận từ dự án mới tăng mạnh."
+  },
+  {
+    "wordId": "5b1f04a1-6a91-485b-889a-8406d8130ea0",
+    "type": "m1",
+    "stem": "安定した経営<u>基盤</u>を築くことが急務だ。",
+    "options": [
+      "きほん",
+      "きかん",
+      "きばん",
+      "きぼう"
+    ],
+    "answer": 3,
+    "explanation": "Nền tảng\nViệc xây dựng nền tảng kinh doanh ổn định là việc cấp bách."
+  },
+  {
+    "wordId": "c9bdce9e-ad9a-4adb-b5d7-d4779f3d61f2",
+    "type": "m1",
+    "stem": "車の代金は<u>月賦</u>で支払うことにした。",
+    "options": [
+      "げっぷ",
+      "げっきゅう",
+      "げっかん",
+      "げっぽう"
+    ],
+    "answer": 1,
+    "explanation": "Trả góp theo tháng\nTôi quyết định trả tiền xe theo hình thức trả góp hàng tháng."
+  },
+  {
+    "wordId": "638af770-50a4-49a3-8333-e4ea2c0cc315",
+    "type": "m1",
+    "stem": "敵軍に首都を<u>占領</u>され、政府は地方に移った。",
+    "options": [
+      "せんりょう",
+      "せんりゃく",
+      "せんりょく",
+      "せんよう"
+    ],
+    "answer": 1,
+    "explanation": "Chiếm đóng, chiếm lĩnh\nThủ đô bị quân địch chiếm đóng, chính phủ chuyển về địa phương."
+  },
+  {
+    "wordId": "c5e1867b-5b40-4f75-8fd0-824cda3e5aa4",
+    "type": "m1",
+    "stem": "商品を<u>倉庫</u>に保管し、注文に応じて出荷する。",
+    "options": [
+      "そうご",
+      "そうこう",
+      "そうさ",
+      "そうこ"
+    ],
+    "answer": 4,
+    "explanation": "Nhà kho\nHàng hóa được cất trong nhà kho và xuất đi theo đơn đặt."
+  },
+  {
+    "wordId": "923f68db-3fed-4639-8935-5620205b2c60",
+    "type": "m1",
+    "stem": "海外旅行用に<u>紙幣</u>を現地の通貨に両替した。",
+    "options": [
+      "しめい",
+      "しへい",
+      "しばい",
+      "しぼう"
+    ],
+    "answer": 2,
+    "explanation": "Tiền giấy\nTôi đã đổi tiền giấy sang tiền địa phương cho chuyến du lịch nước ngoài."
+  },
+  {
+    "wordId": "40ce708b-41b4-4dee-bcc3-91a858931a04",
+    "type": "m1",
+    "stem": "検査の結果、製品に重大な<u>欠陥</u>が見つかった。",
+    "options": [
+      "けっこん",
+      "けっかく",
+      "けっかん",
+      "けつかん"
+    ],
+    "answer": 3,
+    "explanation": "Khiếm khuyết, lỗi (sản phẩm)\nKết quả kiểm tra phát hiện sản phẩm có khiếm khuyết nghiêm trọng."
+  },
+  {
+    "wordId": "882eff34-5d30-4e40-8cc0-53e60262a8c8",
+    "type": "m1",
+    "stem": "二人の証言が<u>合致</u>したため、事実と認められた。",
+    "options": [
+      "がっき",
+      "がっち",
+      "かっち",
+      "がっこう"
+    ],
+    "answer": 2,
+    "explanation": "Trùng khớp\nVì lời khai của hai người trùng khớp nên được công nhận là sự thật."
+  },
+  {
+    "wordId": "f019e108-db0b-4138-97f5-02718b4fc690",
+    "type": "m1",
+    "stem": "この資料は今後の研究に<u>有益</u>な情報を含んでいる。",
+    "options": [
+      "ゆうしゅう",
+      "ゆうえき",
+      "ゆうこう",
+      "ゆえき"
+    ],
+    "answer": 2,
+    "explanation": "Hữu ích\nTài liệu này chứa thông tin hữu ích cho nghiên cứu sau này."
+  },
+  {
+    "wordId": "3cde950d-f449-41a7-ae45-417c7848d27d",
+    "type": "m1",
+    "stem": "友人との<u>金銭</u>のトラブルは避けたい。",
+    "options": [
+      "きんぞく",
+      "きんせん",
+      "きんえん",
+      "きんむ"
+    ],
+    "answer": 2,
+    "explanation": "Tiền bạc\nTôi muốn tránh rắc rối tiền bạc với bạn bè."
+  },
+  {
+    "wordId": "00b04651-e7c5-4a0c-b195-d411bed0aec4",
+    "type": "m1",
+    "stem": "パソコンを<u>購入</u>する前に口コミを調べた。",
+    "options": [
+      "こうゆう",
+      "こうにん",
+      "こうりゅう",
+      "こうにゅう"
+    ],
+    "answer": 4,
+    "explanation": "Mua\nTrước khi mua máy tính, tôi đã tra các đánh giá."
+  },
+  {
+    "wordId": "fc4909c6-2662-4689-be17-1c91911b2b20",
+    "type": "m1",
+    "stem": "災害に備えて<u>必需品</u>を買いそろえた。",
+    "options": [
+      "にちようひん",
+      "ひつじゅひん",
+      "ひっすひん",
+      "ひつじゅうひん"
+    ],
+    "answer": 2,
+    "explanation": "Nhu yếu phẩm\nTôi đã mua sắm đủ nhu yếu phẩm để phòng thiên tai."
+  },
+  {
+    "wordId": "a2012213-3d24-44a0-a253-db9d198c3239",
+    "type": "m1",
+    "stem": "大きな<u>組織</u>では意思決定に時間がかかりがちだ。",
+    "options": [
+      "そしょう",
+      "そしつ",
+      "そしき",
+      "そうしき"
+    ],
+    "answer": 3,
+    "explanation": "Tổ chức\nTrong một tổ chức lớn, việc ra quyết định thường tốn thời gian."
+  },
+  {
+    "wordId": "70ebfa66-1ee7-4744-94fe-49ad144cc3ae",
+    "type": "m1",
+    "stem": "給与から税金が<u>控除</u>される仕組みを説明した。",
+    "options": [
+      "こうしょう",
+      "こうじょ",
+      "こうしょ",
+      "こうざ"
+    ],
+    "answer": 2,
+    "explanation": "Khấu trừ\nTôi đã giải thích cơ chế thuế được khấu trừ từ tiền lương."
+  },
+  {
+    "wordId": "582911ef-d07a-41cb-9ad6-fbd193464abb",
+    "type": "m1",
+    "stem": "宣教師たちは各地で<u>宣教</u>活動を行った。",
+    "options": [
+      "せんきょ",
+      "せんぎょう",
+      "せんきょう",
+      "せんこう"
+    ],
+    "answer": 3,
+    "explanation": "Truyền giáo, truyền đạo\nCác nhà truyền giáo đã hoạt động truyền đạo ở nhiều nơi."
+  },
+  {
+    "wordId": "398dac3c-7806-499e-a25d-a47e7e680904",
+    "type": "m1",
+    "stem": "物価が上がり、家計の<u>倹約</u>を心がけている。",
+    "options": [
+      "けいやく",
+      "けんきょ",
+      "けんぜん",
+      "けんやく"
+    ],
+    "answer": 4,
+    "explanation": "Tiết kiệm, cần kiệm\nVì giá cả tăng, tôi chú ý tiết kiệm chi tiêu gia đình."
+  },
+  {
+    "wordId": "f86a8503-fe3d-4fc6-9a4b-053b06d546f4",
+    "type": "m1",
+    "stem": "老後に備えて毎月少しずつ<u>貯蓄</u>している。",
+    "options": [
+      "ちょきん",
+      "ちょちく",
+      "ちょうこく",
+      "ちょめい"
+    ],
+    "answer": 2,
+    "explanation": "Tiết kiệm (tiền)\nĐể chuẩn bị cho tuổi già, tôi tiết kiệm tiền từng chút mỗi tháng."
+  },
+  {
+    "wordId": "1db2146c-71dd-4a04-82ed-f905b001cc47",
+    "type": "m1",
+    "stem": "一社が市場を<u>独占</u>すると価格が高くなりやすい。",
+    "options": [
+      "どくしん",
+      "どくせん",
+      "どくさい",
+      "どくそう"
+    ],
+    "answer": 2,
+    "explanation": "Độc chiếm\nKhi một công ty độc chiếm thị trường, giá dễ bị đẩy lên cao."
+  },
+  {
+    "wordId": "253ba7dd-2335-4324-adaa-b93255921a8a",
+    "type": "m1",
+    "stem": "消費者の<u>購買</u>意欲が冷え込んでいる。",
+    "options": [
+      "こうばい",
+      "こうはい",
+      "こうばん",
+      "こうぼう"
+    ],
+    "answer": 1,
+    "explanation": "Việc mua vào\nÝ muốn mua sắm của người tiêu dùng đang nguội lạnh."
+  },
+  {
+    "wordId": "b180ad8d-14b9-481a-87cc-33068ebae4fe",
+    "type": "m1",
+    "stem": "無駄な買い物は時間とお金の<u>浪費</u>でしかない。",
+    "options": [
+      "ろうか",
+      "ろうひ",
+      "ろうどう",
+      "ろうご"
+    ],
+    "answer": 2,
+    "explanation": "Lãng phí\nMua sắm vô ích chỉ là lãng phí thời gian và tiền bạc."
+  },
+  {
+    "wordId": "0e9838cd-09f6-43dc-a32f-7c8fea07ad50",
+    "type": "m1",
+    "stem": "会社は多額の<u>負債</u>を抱えて経営が行き詰まった。",
+    "options": [
+      "ふしん",
+      "ふんさい",
+      "ふじん",
+      "ふさい"
+    ],
+    "answer": 4,
+    "explanation": "Khoản nợ\nCông ty gánh khoản nợ lớn nên việc kinh doanh bế tắc."
+  },
+  {
+    "wordId": "7522f75a-d865-4429-87bf-3217b1514e4a",
+    "type": "m1",
+    "stem": "今は仕事が忙しくて、趣味を楽しむ<u>余裕</u>がない。",
+    "options": [
+      "よそう",
+      "よてい",
+      "ゆうよ",
+      "よゆう"
+    ],
+    "answer": 4,
+    "explanation": "Dư dả (thời gian, tiền bạc); thong thả\nBây giờ công việc bận nên tôi không có thời gian rảnh để thưởng thức sở thích."
+  },
+  {
+    "wordId": "36c84bd7-4086-45ec-9d04-f8105cf9518f",
+    "type": "m1",
+    "stem": "夏になると冷房機器の<u>需要</u>が急増する。",
+    "options": [
+      "じゅよう",
+      "しゅよう",
+      "じゅうよう",
+      "じゅみょう"
+    ],
+    "answer": 1,
+    "explanation": "Nhu yếu, nhu cầu\nCứ đến mùa hè, nhu cầu về máy điều hòa tăng vọt."
+  },
+  {
+    "wordId": "0ce8bae1-c493-4093-b577-18143a38d741",
+    "type": "m1",
+    "stem": "企業は<u>利潤</u>を追求するだけでなく社会的責任も負う。",
+    "options": [
+      "りえき",
+      "りそく",
+      "りそう",
+      "りじゅん"
+    ],
+    "answer": 4,
+    "explanation": "Lợi nhuận\nDoanh nghiệp không chỉ theo đuổi lợi nhuận mà còn gánh trách nhiệm xã hội."
+  }
+]

@@ -2,13 +2,13 @@ services:
   backend:
     build:
       context: .
-      dockerfile: ./backend/Dockerfile
+      dockerfile: ./apps/backend/Dockerfile
     volumes:
-      - ./backend/src:/app/backend/src
-      - ./backend/prisma:/app/backend/prisma
-      - ./shared/src:/app/shared/src
+      - ./apps/backend/src:/app/apps/backend/src
+      - ./apps/backend/prisma:/app/apps/backend/prisma
+      - ./packages/contracts/src:/app/packages/contracts/src
     env_file:
-      - ./backend/.env
+      - ./apps/backend/.env
     depends_on:
       - database
     ports:
@@ -28,7 +28,6 @@ services:
       - "5432:5432"
     volumes:
       - postgres_data:/var/lib/postgresql/data
-      - ./backend/database/init.sql:/docker-entrypoint-initdb.d/init.sql
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U tacolearn"]
       interval: 30s

@@ -1,6 +1,6 @@
 {
   "repo": "tacolearn",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-22",
   "features": [
     {
       "id": "H-01",
@@ -166,17 +166,17 @@
       "dependsOn": [
         "H-02"
       ],
-      "acceptance": "Scrapers mirror myjlpt-study JSON and N2/N3 past papers into normalized content dirs; Prisma seed imports the content and creates no demo users/classes",
-      "evidence": "myjlpt scrape 688 JSON files / 27 MB, inventory missing=0; normalized 66 exams, 231 dokkai, 33 listening; seed imported 27,589 MyJLPT rows + 57 papers/4,170 questions; DB totals vocabulary=16442 grammarPoints=97 exams=330 lessons=334 questions=10386; verify backend 3/3, verify frontend 1/1, checks 5/5 (08/12/2026)",
+      "acceptance": "Scrapers mirror myjlpt-study JSON and N2-N5 past papers into normalized content dirs; Prisma seed imports the content and creates no demo users/classes",
+      "evidence": "myjlpt scrape 22/12: 5 vocab textbooks/14,465 entries + 105 quiz lessons/11,827 questions; 66 N1 exam papers + 231 dokkai + 33 listening; 3 grammar books/97 points/995 lesson questions; 7 moji-goi books/115 lessons/6,159 questions + 1,977 cards; 1 reading book/29 lessons/325 questions; jlptpracticetest 83 N2-N5 papers/5,904 questions. Local seed into tacolearn_postgres (127.0.0.1:5432/tacolearn) applied 3 migrations + seed; DB totals vocabulary=16,442 grammarPoints=97 exams=413 lessons=344 questions=28,612 users=0; verify checks 8/8, unit backend 10 suites/34 tests + frontend 4 suites/13 tests, lint exit 0, backend e2e 1 suite/4 tests, frontend e2e 2 passed (22/12/2026)",
       "files": [
-        "backend/scripts/scrape-myjlpt-study.mjs",
-        "backend/scripts/normalize-myjlpt-study.mjs",
-        "backend/scripts/scrape-jlptpracticetest.mjs",
-        "backend/prisma/seeds/import-myjlpt-study.ts",
-        "backend/prisma/seeds/import-jlpt-practice-test.ts",
-        "backend/prisma/seeds/index.ts",
-        "backend/prisma/schema.prisma",
-        "backend/test/app.e2e-spec.ts"
+        "apps/backend/scripts/scrape-myjlpt-study.mjs",
+        "apps/backend/scripts/normalize-myjlpt-study.mjs",
+        "apps/backend/scripts/scrape-jlptpracticetest.mjs",
+        "apps/backend/prisma/seeds/import-myjlpt-study.ts",
+        "apps/backend/prisma/seeds/import-jlpt-practice-test.ts",
+        "apps/backend/prisma/seeds/index.ts",
+        "apps/backend/prisma/schema.prisma",
+        "apps/backend/test/app.e2e-spec.ts"
       ],
       "owner": "agent"
     },
@@ -200,6 +200,46 @@
         "frontend/src/types/api.ts",
         "tools/harness/init.sh",
         "tools/harness/verify.sh"
+      ],
+      "owner": "agent"
+    },
+    {
+      "id": "H-13",
+      "title": "Content library from seeded JLPT books",
+      "status": "DONE",
+      "dependsOn": [
+        "H-11",
+        "H-12"
+      ],
+      "acceptance": "A signed-in member browses seeded books, opens a lesson with vocabulary/grammar/questions, submits a practice attempt with a persisted result, filters a flashcard deck by book or lesson, and records a review",
+      "evidence": "verify typecheck exit 0; frontend lint exit 0; frontend unit 4 suites/13 tests; verify backend 1 suite/4 tests; verify frontend 2 passed (28.4s), including content-library.spec.ts register -> library -> lesson submit -> flashcard review on a throwaway DB; pnpm run build exit 0 with NODE_ENV pinned to production (08/12/2026)",
+      "files": [
+        "packages/contracts/src/content.ts",
+        "apps/backend/src/content",
+        "apps/frontend/src/app/[locale]/dashboard/library",
+        "apps/frontend/src/features/library",
+        "apps/frontend/src/hooks/api/useContent.ts",
+        "apps/frontend/e2e/content-library.spec.ts"
+      ],
+      "owner": "agent"
+    },
+    {
+      "id": "H-14",
+      "title": "Single pnpm workspace root",
+      "status": "DONE",
+      "dependsOn": [
+        "H-01"
+      ],
+      "acceptance": "Root package.json + pnpm-workspace.yaml + one lockfile; contracts via workspace:*; harness, CI, worktree and Dockerfiles install from root; checks reject per-package lockfiles",
+      "evidence": "pnpm install --frozen-lockfile exit 0; verify checks 8/8; typecheck/lint exit 0; unit backend 10/34 + frontend 4/13; backend e2e 1 suite/4 tests; frontend e2e 2 passed; dependency versions preserved from old locks except 6 patch/minor; backend now declares class-validator/class-transformer explicitly",
+      "files": [
+        "package.json",
+        "pnpm-workspace.yaml",
+        "pnpm-lock.yaml",
+        "tools/harness/checks.sh",
+        "tools/harness/init.sh",
+        "tools/harness/verify.sh",
+        "AGENTS.md"
       ],
       "owner": "agent"
     }

@@ -55,6 +55,12 @@ export const Difficulty = {
 export type Difficulty = (typeof Difficulty)[keyof typeof Difficulty];
 export const difficultySchema = z.enum(['EASY', 'MEDIUM', 'HARD']);
 
+export const lessonDifficultySchema = z.enum([
+  'BEGINNER',
+  'INTERMEDIATE',
+  'ADVANCED',
+]);
+
 export const QuestionSource = {
   OFFICIAL_PAST_PAPER: 'OFFICIAL_PAST_PAPER',
   TEXTBOOK: 'TEXTBOOK',
@@ -76,6 +82,36 @@ export const ExamType = {
 } as const;
 export type ExamType = (typeof ExamType)[keyof typeof ExamType];
 export const examTypeSchema = z.enum(['OFFICIAL', 'MOCK']);
+
+export const ContentBookKind = {
+  VOCABULARY: 'VOCABULARY',
+  KANJI: 'KANJI',
+  GRAMMAR: 'GRAMMAR',
+  READING: 'READING',
+  PRACTICE: 'PRACTICE',
+} as const;
+export type ContentBookKind =
+  (typeof ContentBookKind)[keyof typeof ContentBookKind];
+export const contentBookKindSchema = z.enum([
+  'VOCABULARY',
+  'KANJI',
+  'GRAMMAR',
+  'READING',
+  'PRACTICE',
+]);
+
+export const FlashcardContentType = {
+  VOCABULARY: 'VOCABULARY',
+  KANJI: 'KANJI',
+  GRAMMAR: 'GRAMMAR',
+} as const;
+export type FlashcardContentType =
+  (typeof FlashcardContentType)[keyof typeof FlashcardContentType];
+export const flashcardContentTypeSchema = z.enum([
+  'VOCABULARY',
+  'KANJI',
+  'GRAMMAR',
+]);
 
 export const ConfidenceLevel = {
   VERY_LOW: 'VERY_LOW',

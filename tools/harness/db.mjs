@@ -13,7 +13,7 @@ import path from 'node:path';
 const require = createRequire(
   path.join(
     path.dirname(fileURLToPath(import.meta.url)),
-    '../../backend/package.json',
+    '../../apps/backend/package.json',
   ),
 );
 const { Client } = require('pg');

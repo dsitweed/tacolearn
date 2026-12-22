@@ -1,0 +1,457 @@
+[
+  {
+    "wordId": "f421f3b2-acaa-4ca2-9652-42d287748395",
+    "type": "m1",
+    "stem": "あの日の感動は忘れ<u>難い</u>。",
+    "options": [
+      "かたい",
+      "かだい",
+      "あたい",
+      "がたい"
+    ],
+    "answer": 4,
+    "explanation": "Khó ~\nNỗi xúc động ngày hôm đó thật khó quên."
+  },
+  {
+    "wordId": "ac43d562-202f-4eec-a4ee-8f8bb5891ebd",
+    "type": "m1",
+    "stem": "氏名<u>及び</u>住所を記入してください。",
+    "options": [
+      "ゆび",
+      "よろこび",
+      "はこび",
+      "および"
+    ],
+    "answer": 4,
+    "explanation": "Và\nXin hãy điền họ tên và địa chỉ."
+  },
+  {
+    "wordId": "27cac69b-6ffd-422f-8eb4-dbe6ca4869f0",
+    "type": "m1",
+    "stem": "<u>月並みな</u>表現では読者の心に響かない。",
+    "options": [
+      "ひとなみ",
+      "つきなみ",
+      "やまなみ",
+      "あしなみ"
+    ],
+    "answer": 2,
+    "explanation": "Tầm thường, sáo mòn, nhàm\nCách diễn đạt sáo mòn thì không chạm được đến lòng độc giả."
+  },
+  {
+    "wordId": "33ce1502-268e-4177-835c-fcdbdd1306cb",
+    "type": "m1",
+    "stem": "祭りの会場は<u>華やかな</u>装飾で彩られていた。",
+    "options": [
+      "はなやか",
+      "あでやか",
+      "ほがらか",
+      "にぎやか"
+    ],
+    "answer": 1,
+    "explanation": "Lộng lẫy, tươi thắm\nHội trường lễ hội được trang hoàng lộng lẫy."
+  },
+  {
+    "wordId": "b036a97a-769e-4171-8207-7ca2d1abebc2",
+    "type": "m1",
+    "stem": "<u>仮に</u>明日雨が降っても、試合は行われる。",
+    "options": [
+      "かりに",
+      "まさに",
+      "まれに",
+      "たしかに"
+    ],
+    "answer": 1,
+    "explanation": "Giả sử\nGiả sử ngày mai trời mưa thì trận đấu vẫn được tổ chức."
+  },
+  {
+    "wordId": "46511c5b-ef8f-4cf2-88f8-794d87515070",
+    "type": "m1",
+    "stem": "川<u>沿い</u>の道を歩くと気持ちがいい。",
+    "options": [
+      "そい",
+      "ずい",
+      "ぞい",
+      "ごい"
+    ],
+    "answer": 3,
+    "explanation": "Dọc, men theo ~\nĐi bộ trên con đường dọc bờ sông thật dễ chịu."
+  },
+  {
+    "wordId": "0380ec1c-de84-41ee-b35c-14466ecddd6f",
+    "type": "m1",
+    "stem": "この川は流れが<u>緩やかな</u>ので釣りに向いている。",
+    "options": [
+      "ゆたか",
+      "ゆるやか",
+      "しなやか",
+      "おだやか"
+    ],
+    "answer": 2,
+    "explanation": "Thoai thoải; từ từ, chậm rãi; nới lỏng, khoan dung\nDòng sông này chảy chậm nên thích hợp để câu cá."
+  },
+  {
+    "wordId": "487c4236-a113-4c5f-9ae6-3e1029d6626c",
+    "type": "m1",
+    "stem": "道端で震える子犬を見て<u>哀れな</u>気持ちになった。",
+    "options": [
+      "あわれ",
+      "あられ",
+      "たそがれ",
+      "かたわれ"
+    ],
+    "answer": 1,
+    "explanation": "Đáng thương, buồn thảm, bi ai\nNhìn chú cún con run rẩy bên vệ đường, tôi thấy thương xót."
+  },
+  {
+    "wordId": "fd81338f-5a24-48f3-8272-a12a13f5467d",
+    "type": "m1",
+    "stem": "この工事が終わるまでには<u>幾</u>日もかかるだろう。",
+    "options": [
+      "ゆく",
+      "たく",
+      "いく",
+      "ひく"
+    ],
+    "answer": 3,
+    "explanation": "Bao nhiêu ~\nĐể xong công trình này chắc phải mất nhiều ngày."
+  },
+  {
+    "wordId": "fb3d408d-28f8-42d1-bb60-c2aeee5523e0",
+    "type": "m1",
+    "stem": "今年の夏は<u>殊に</u>暑く、体調を崩す人が多い。",
+    "options": [
+      "ついに",
+      "ことに",
+      "まさに",
+      "つねに"
+    ],
+    "answer": 2,
+    "explanation": "Đặc biệt, một cách đặc biệt\nMùa hè năm nay đặc biệt nóng nên nhiều người bị ốm."
+  },
+  {
+    "wordId": "29723516-c6ff-4799-8ba0-a9dee86d346f",
+    "type": "m1",
+    "stem": "今日は風もなく<u>穏やかな</u>天気だ。",
+    "options": [
+      "ささやか",
+      "にぎやか",
+      "しなやか",
+      "おだやか"
+    ],
+    "answer": 4,
+    "explanation": "Êm đềm, ôn hoà, yên ả\nHôm nay không có gió, thời tiết êm đềm."
+  },
+  {
+    "wordId": "272eb0a4-c2e1-4e00-ab16-1c7467b44b69",
+    "type": "m1",
+    "stem": "病気の<u>故</u>に、彼は出席できなかった。",
+    "options": [
+      "ゆえ",
+      "うえ",
+      "ふえ",
+      "すえ"
+    ],
+    "answer": 1,
+    "explanation": "Vì thế, do đó, kết quả là\nVì bị bệnh nên anh ấy không thể tham dự."
+  },
+  {
+    "wordId": "2e3fa3f0-7f6a-489f-a641-c2343982d61d",
+    "type": "m1",
+    "stem": "絹のような<u>滑らかな</u>肌触りの布だ。",
+    "options": [
+      "なだらか",
+      "あきらか",
+      "ささやか",
+      "なめらか"
+    ],
+    "answer": 4,
+    "explanation": "Trơn, nhẵn, mịn màng; trôi chảy, trơn tru\nĐây là loại vải có cảm giác chạm mịn màng như lụa."
+  },
+  {
+    "wordId": "21725297-b5e4-44c2-ab0f-63ead1df0f62",
+    "type": "m1",
+    "stem": "問題が起きた場合は<u>速やかな</u>対応が求められる。",
+    "options": [
+      "にぎやか",
+      "さわやか",
+      "すみやか",
+      "ひそやか"
+    ],
+    "answer": 3,
+    "explanation": "Nhanh chóng, mau lẹ\nKhi có vấn đề xảy ra, cần phải ứng phó nhanh chóng."
+  },
+  {
+    "wordId": "b83ff0a2-19a9-4766-adc5-c4bb1de9d6b8",
+    "type": "m1",
+    "stem": "彼の態度は無責任も<u>甚だ</u>しい。",
+    "options": [
+      "ただ",
+      "まだ",
+      "いまだ",
+      "はなはだ"
+    ],
+    "answer": 4,
+    "explanation": "Rất, lắm, quá chừng, cực kỳ\nThái độ của anh ta vô trách nhiệm đến mức quá đáng."
+  },
+  {
+    "wordId": "0e0beff4-a20c-43c7-85c1-28e80ef9d21b",
+    "type": "m1",
+    "stem": "私は<u>飽くまで</u>自分の意見を貫くつもりだ。",
+    "options": [
+      "いつまで",
+      "どこまで",
+      "あくまで",
+      "ここまで"
+    ],
+    "answer": 3,
+    "explanation": "Đến cùng, triệt để; dù sao cũng chỉ là\nTôi định kiên trì với ý kiến của mình đến cùng."
+  },
+  {
+    "wordId": "d7cb6ffe-b430-4fa4-ae25-a8fdc50761f0",
+    "type": "m1",
+    "stem": "彼女は<u>巧みな</u>話術で聴衆を引きつけた。",
+    "options": [
+      "ゆがみ",
+      "たしなみ",
+      "たくみ",
+      "ひとみ"
+    ],
+    "answer": 3,
+    "explanation": "Khéo, khéo léo, khéo tay\nCô ấy thu hút khán giả bằng tài ăn nói khéo léo."
+  },
+  {
+    "wordId": "bcfb8171-cd4a-48aa-9825-95c7f2899542",
+    "type": "m1",
+    "stem": "この計画は<u>極めて</u>困難な状況にある。",
+    "options": [
+      "すべて",
+      "きわめて",
+      "はじめて",
+      "あえて"
+    ],
+    "answer": 2,
+    "explanation": "Cực kỳ\nKế hoạch này đang ở trong tình trạng cực kỳ khó khăn."
+  },
+  {
+    "wordId": "0dd406a6-3f51-44d3-a3e6-3e36f10e8734",
+    "type": "m1",
+    "stem": "試合に大敗して<u>惨めな</u>思いをした。",
+    "options": [
+      "はじめ",
+      "かなめ",
+      "おとめ",
+      "みじめ"
+    ],
+    "answer": 4,
+    "explanation": "Thảm hại, khổ sở, đáng thương\nThua đậm trận đấu khiến tôi cảm thấy thảm hại."
+  },
+  {
+    "wordId": "cbbf078f-1bc5-4bb8-b530-8b4c7db6ae37",
+    "type": "m1",
+    "stem": "式は<u>厳かな</u>雰囲気の中で執り行われた。",
+    "options": [
+      "にぎやか",
+      "おごそか",
+      "ゆたか",
+      "おろそか"
+    ],
+    "answer": 2,
+    "explanation": "Uy nghiêm, trang trọng, tráng lệ\nBuổi lễ được tiến hành trong bầu không khí trang nghiêm."
+  },
+  {
+    "wordId": "19b3fc28-7ecb-4b96-b51e-833b43f14eb0",
+    "type": "m1",
+    "stem": "会議は<u>和やかな</u>雰囲気で進んだ。",
+    "options": [
+      "にこやか",
+      "まろやか",
+      "おごそか",
+      "なごやか"
+    ],
+    "answer": 4,
+    "explanation": "Hoà nhã, thư thái, êm dịu, thân mật\nCuộc họp diễn ra trong bầu không khí hòa nhã."
+  },
+  {
+    "wordId": "2e9c20d2-ac14-455c-988e-69bf47d500e8",
+    "type": "m1",
+    "stem": "<u>我が</u>国の経済は回復の兆しを見せている。",
+    "options": [
+      "さが",
+      "くが",
+      "たが",
+      "わが"
+    ],
+    "answer": 4,
+    "explanation": "Của tôi, của chúng tôi\nKinh tế nước ta đang có dấu hiệu phục hồi."
+  },
+  {
+    "wordId": "1a4fbefe-d117-468f-91ef-4c40a14645cd",
+    "type": "m1",
+    "stem": "事故の<u>明くる</u>日、運転は再開された。",
+    "options": [
+      "あける",
+      "あくる",
+      "あたる",
+      "かける"
+    ],
+    "answer": 2,
+    "explanation": "~ tiếp theo\nHôm sau vụ tai nạn, việc vận hành đã được nối lại."
+  },
+  {
+    "wordId": "d04dac59-ceb2-49ad-b786-153423f50878",
+    "type": "m1",
+    "stem": "その件は<u>既に</u>解決済みだと聞いている。",
+    "options": [
+      "すぐに",
+      "さらに",
+      "すでに",
+      "ただちに"
+    ],
+    "answer": 3,
+    "explanation": "Đã, đã rồi\nTôi nghe nói chuyện đó đã được giải quyết xong."
+  },
+  {
+    "wordId": "632942f4-de70-49b7-9d18-7d77faf7b095",
+    "type": "m1",
+    "stem": "山奥で<u>清らかな</u>水が湧き出している。",
+    "options": [
+      "あきらか",
+      "なだらか",
+      "きよらか",
+      "ほがらか"
+    ],
+    "answer": 3,
+    "explanation": "Sạch sẽ, trong lành, trong sáng\nNước trong lành tuôn ra từ sâu trong núi."
+  },
+  {
+    "wordId": "2e898c76-39fc-479d-8a5e-6e0c562e472a",
+    "type": "m1",
+    "stem": "夕焼けが海を<u>鮮やかな</u>オレンジ色に染めた。",
+    "options": [
+      "しとやか",
+      "にぎやか",
+      "あざやか",
+      "しなやか"
+    ],
+    "answer": 3,
+    "explanation": "Rực rỡ, chói lọi, nổi bật\nHoàng hôn nhuộm biển thành màu cam rực rỡ."
+  },
+  {
+    "wordId": "5fc1d5c2-7146-4487-a645-2a3769d7a9d9",
+    "type": "m1",
+    "stem": "彼は<u>専ら</u>読書に時間を費やしている。",
+    "options": [
+      "もっぱら",
+      "ひたすら",
+      "いたずら",
+      "ことさら"
+    ],
+    "answer": 1,
+    "explanation": "Chủ yếu, chỉ chuyên, toàn là\nAnh ấy chủ yếu dành thời gian cho việc đọc sách."
+  },
+  {
+    "wordId": "abd5c495-d8d9-44ee-80f9-faea8fae6db3",
+    "type": "m1",
+    "stem": "子どもが<u>健やかな</u>成長を遂げることを願う。",
+    "options": [
+      "さわやか",
+      "すこやか",
+      "しなやか",
+      "あでやか"
+    ],
+    "answer": 2,
+    "explanation": "Khoẻ mạnh, cường tráng, lành mạnh\nTôi mong con cái lớn lên khỏe mạnh."
+  },
+  {
+    "wordId": "6b8cf99c-d3f6-43c4-a56f-ec870d7a4bb5",
+    "type": "m1",
+    "stem": "現金<u>若しくは</u>カードでお支払いください。",
+    "options": [
+      "または",
+      "あるいは",
+      "もしくは",
+      "つまりは"
+    ],
+    "answer": 3,
+    "explanation": "Hoặc là\nXin hãy thanh toán bằng tiền mặt hoặc thẻ."
+  },
+  {
+    "wordId": "024c3e68-46d0-4dcb-b63a-60c45b97e472",
+    "type": "m1",
+    "stem": "彼は<u>細やかな</u>気配りで客をもてなした。",
+    "options": [
+      "こまやか",
+      "にこやか",
+      "あでやか",
+      "なだらか"
+    ],
+    "answer": 1,
+    "explanation": "Tỉ mỉ, ân cần; (tình cảm) đằm thắm, sâu sắc\nAnh ấy tiếp đãi khách bằng sự chu đáo tỉ mỉ."
+  },
+  {
+    "wordId": "6b7b2e87-a34b-433d-a3bf-177edf713e98",
+    "type": "m1",
+    "stem": "彼は<u>愚かな</u>選択をしたと後悔している。",
+    "options": [
+      "おろか",
+      "あきらか",
+      "たしか",
+      "はるか"
+    ],
+    "answer": 1,
+    "explanation": "Ngu ngốc, ngớ ngẩn, dại\nAnh ấy hối hận vì đã đưa ra một lựa chọn ngu ngốc."
+  },
+  {
+    "wordId": "e4bb480d-0a62-426e-9bc0-20c0b90a5f64",
+    "type": "m1",
+    "stem": "この地域では漁業が<u>盛んな</u>ことで知られている。",
+    "options": [
+      "さんかん",
+      "さかん",
+      "しかん",
+      "さいかん"
+    ],
+    "answer": 2,
+    "explanation": "Thịnh vượng, phát triển mạnh; sôi nổi, nhiệt tình\nVùng này nổi tiếng vì nghề đánh cá phát triển mạnh."
+  },
+  {
+    "wordId": "e9ee7208-32cf-4270-9cf9-1f5e35d59b1c",
+    "type": "m1",
+    "stem": "本社<u>並びに</u>支社の社員が参加した。",
+    "options": [
+      "つぎに",
+      "ならびに",
+      "いかに",
+      "さらに"
+    ],
+    "answer": 2,
+    "explanation": "Và, cũng như\nNhân viên của trụ sở chính cũng như các chi nhánh đã tham gia."
+  },
+  {
+    "wordId": "2335ef0c-6db0-465a-9b0c-c2d57eb29d05",
+    "type": "m1",
+    "stem": "彼は<u>朗らかな</u>性格で、誰からも好かれている。",
+    "options": [
+      "ほがらか",
+      "あきらか",
+      "にぎやか",
+      "きよらか"
+    ],
+    "answer": 1,
+    "explanation": "Sáng sủa, vui vẻ, hoan hỉ, phấn khởi\nAnh ấy tính tình vui vẻ nên ai cũng quý mến."
+  },
+  {
+    "wordId": "1b5ac111-2441-4b68-bfbe-88dfa750c0ed",
+    "type": "m1",
+    "stem": "<u>来る</u>五月十日に総会が開かれる。",
+    "options": [
+      "きたる",
+      "かえる",
+      "あたる",
+      "いたる"
+    ],
+    "answer": 1,
+    "explanation": "~ tới, sắp tới (đứng trước ngày tháng)\nĐại hội sẽ được tổ chức vào ngày mồng 10 tháng 5 tới."
+  }
+]

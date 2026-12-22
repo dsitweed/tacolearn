@@ -1,0 +1,1835 @@
+[
+  {
+    "wordId": "64fa6ff7-ff50-4c5f-828e-0c9e271077af",
+    "type": "m1",
+    "stem": "会場までの交通費は、<u>別途</u>支給いたします。",
+    "options": [
+      "べつと",
+      "べっど",
+      "べつど",
+      "べっと"
+    ],
+    "answer": 4,
+    "explanation": "Riêng, tách riêng ra (khoản tiền, thủ tục)\nChi phí đi lại đến hội trường sẽ được chi trả riêng."
+  },
+  {
+    "wordId": "099b6076-a431-4f89-9b0c-c1f21e4444fb",
+    "type": "m1",
+    "stem": "彼の主張は<u>至極</u>もっともで、誰も反論できなかった。",
+    "options": [
+      "しこく",
+      "じごく",
+      "しごく",
+      "しっこく"
+    ],
+    "answer": 3,
+    "explanation": "Vô cùng, hết sức, rất mực\nLập luận của anh ấy vô cùng hợp lý, không ai phản bác được."
+  },
+  {
+    "wordId": "7022b673-383b-4971-ab12-b459a77dacf1",
+    "type": "m1",
+    "stem": "旅行中はずっと雨に降られ、<u>散々</u>な目にあった。",
+    "options": [
+      "さんさん",
+      "さんざん",
+      "ざんざん",
+      "ちりぢり"
+    ],
+    "answer": 2,
+    "explanation": "Tệ hại, thậm tệ, nặng nề (chỉ chuyện xấu)\nSuốt chuyến đi tôi bị mưa liên tục, gặp một phen tệ hại."
+  },
+  {
+    "wordId": "aa01a91a-2c35-4d45-b638-d63ce5124c7d",
+    "type": "m2",
+    "stem": "手帳には、来月までの予定が（　　）書き込まれている。",
+    "options": [
+      "ひっそり",
+      "ほっそり",
+      "ぽっかり",
+      "びっしり"
+    ],
+    "answer": 4,
+    "explanation": "Trong sổ tay, lịch hẹn đến tận tháng sau được ghi kín mít.\n  A. ひっそり： tĩnh mịch, lặng lẽ\n  B. ほっそり： thon thả, mảnh mai\n  C. ぽっかり： (lỗ) toang hoác; bồng bềnh\n  D. びっしり： kín mít, chi chít, dày đặc ✅"
+  },
+  {
+    "wordId": "958710ff-30ca-4822-b4b9-bf61518e190f",
+    "type": "m2",
+    "stem": "初めて訪れた町で、彼は駅の出口を探して（　　）辺りを見回した。",
+    "options": [
+      "じろじろ",
+      "ひそひそ",
+      "きょろきょろ",
+      "ぞろぞろ"
+    ],
+    "answer": 3,
+    "explanation": "Ở thị trấn lần đầu đến, anh ấy dáo dác nhìn quanh tìm lối ra của nhà ga.\n  A. じろじろ： nhìn chằm chằm vào một người\n  B. ひそひそ： thì thầm, nói khẽ\n  C. きょろきょろ： dáo dác nhìn quanh ✅\n  D. ぞろぞろ： lũ lượt nối đuôi nhau (đám đông)"
+  },
+  {
+    "wordId": "7d94ab2e-2f36-463f-ad26-bdf634a52bae",
+    "type": "m2",
+    "stem": "隣の部屋の工事がうるさくて、休日も（　　）寝ていられない。",
+    "options": [
+      "うっかり",
+      "おちおち",
+      "めっきり",
+      "いちいち"
+    ],
+    "answer": 2,
+    "explanation": "Công trình ở phòng bên ồn quá, đến ngày nghỉ tôi cũng không thể yên giấc.\n  A. うっかり： lơ đễnh, sơ ý\n  B. おちおち： (không thể) yên tâm, thảnh thơi (đi với phủ định; sách viết 落ち落ち) ✅\n  C. めっきり： (thay đổi) rõ rệt, hẳn đi\n  D. いちいち： từng cái một, cái gì cũng"
+  },
+  {
+    "wordId": "3b1324a7-7ae2-4585-bafb-1b239c78dd1b",
+    "type": "m2",
+    "stem": "冬眠から覚めたクマが、巣穴から（　　）と出てきた。",
+    "options": [
+      "のそのそ",
+      "じゃんじゃん",
+      "さらさら",
+      "ずけずけ"
+    ],
+    "answer": 1,
+    "explanation": "Con gấu vừa tỉnh dậy sau giấc ngủ đông chậm chạp bò ra khỏi hang.\n  A. のそのそ： chậm chạp, lừ đừ (động tác) ✅\n  B. じゃんじゃん： dồn dập, liên tục\n  C. さらさら： róc rách, suôn mượt\n  D. ずけずけ： nói thẳng không nể nang"
+  },
+  {
+    "wordId": "f8499095-983c-4a44-9f45-3c708563070b",
+    "type": "m2",
+    "stem": "結論の出ない会議が（　　）と三時間も続いた。",
+    "options": [
+      "だらだら",
+      "てきぱき",
+      "こつこつ",
+      "せかせか"
+    ],
+    "answer": 1,
+    "explanation": "Cuộc họp không ra được kết luận cứ kéo dài lê thê đến tận ba tiếng.\n  A. だらだら： lê thê, kéo dài uể oải ✅\n  B. てきぱき： nhanh nhẹn, gọn gàng, dứt khoát (làm việc)\n  C. こつこつ： cần mẫn, chăm chỉ từng chút một (người làm việc)\n  D. せかせか： hấp tấp, vội vã, không yên (cử chỉ của người)"
+  },
+  {
+    "wordId": "15d12aeb-82f2-441d-a8c6-1de779431702",
+    "type": "m2",
+    "stem": "（　　）していると、せっかくのチャンスを逃してしまうよ。",
+    "options": [
+      "ぐらぐら",
+      "ぐずぐず",
+      "つるつる",
+      "ひらひら"
+    ],
+    "answer": 2,
+    "explanation": "Cứ chần chừ thì sẽ để lỡ mất cơ hội hiếm có đấy.\n  A. ぐらぐら： lung lay, chao đảo\n  B. ぐずぐず： chần chừ, lề mề ✅\n  C. つるつる： trơn láng\n  D. ひらひら： bay phấp phới, lả tả"
+  },
+  {
+    "wordId": "2339ac65-9a86-4af6-8ac5-d0ec299e7c2b",
+    "type": "m2",
+    "stem": "新しいコーチの指導を受けてから、彼女の腕は（　　）上がった。",
+    "options": [
+      "ひしひし",
+      "めきめき",
+      "ちらほら",
+      "そわそわ"
+    ],
+    "answer": 2,
+    "explanation": "Từ khi được huấn luyện viên mới chỉ dạy, tay nghề của cô ấy tiến bộ trông thấy.\n  A. ひしひし： (cảm nhận) thấm thía, thấm sâu\n  B. めきめき： (tiến bộ, khá lên) nhanh rõ rệt ✅\n  C. ちらほら： lác đác, rải rác\n  D. そわそわ： bồn chồn, đứng ngồi không yên"
+  },
+  {
+    "wordId": "60232cb8-0e02-434d-af42-df2cc3211b46",
+    "type": "m2",
+    "stem": "窓から入るそよ風に、ろうそくの炎が（　　）と揺れていた。",
+    "options": [
+      "がたがた",
+      "ぶるぶる",
+      "ぐらぐら",
+      "ゆらゆら"
+    ],
+    "answer": 4,
+    "explanation": "Trong làn gió nhẹ lùa vào từ cửa sổ, ngọn nến lay động nhè nhẹ.\n  A. がたがた： lạch cạch, rung lắc mạnh (đồ vật, cửa)\n  B. ぶるぶる： run bần bật (người, cơ thể)\n  C. ぐらぐら： lắc mạnh, chao đảo (nhà cửa, răng lung lay)\n  D. ゆらゆら： đung đưa, lay động nhẹ nhàng (sách viết 揺ら揺ら) ✅"
+  },
+  {
+    "wordId": "6898168e-731f-42e0-8089-4f7d0ad665b3",
+    "type": "m2",
+    "stem": "研究チームは、新薬の実用化を目指して（　　）研究に励んでいる。",
+    "options": [
+      "一躍",
+      "突如",
+      "至極",
+      "日夜"
+    ],
+    "answer": 4,
+    "explanation": "Nhóm nghiên cứu đang ngày đêm miệt mài nghiên cứu nhằm đưa thuốc mới vào sử dụng thực tế.\n  A. いちやく： một bước (nổi tiếng, vươn lên)\n  B. とつじょ： đột nhiên (sự việc xảy ra một lần)\n  C. しごく： vô cùng (đi với tính từ: 当然, もっとも)\n  D. にちや： ngày đêm, không ngơi nghỉ ✅"
+  },
+  {
+    "wordId": "6205d017-0ea0-4a79-be18-9269c47ab746",
+    "type": "m2",
+    "stem": "真冬の川に落ちた子どもは、助け出されたあとも（　　）震えていた。",
+    "options": [
+      "ぐらぐら",
+      "ゆらゆら",
+      "ばたばた",
+      "ぶるぶる"
+    ],
+    "answer": 4,
+    "explanation": "Đứa trẻ rơi xuống sông giữa mùa đông, kể cả sau khi được cứu lên vẫn run lập cập.\n  A. ぐらぐら： lắc lư, chao đảo (vật nặng, nền đất; nước sôi sùng sục)\n  B. ゆらゆら： đung đưa nhẹ nhàng (ngọn lửa, cành cây)\n  C. ばたばた： tất bật, rối rít; tiếng chân chạy, vỗ cánh\n  D. ぶるぶる： run lập cập, run bần bật (vì lạnh, sợ) ✅"
+  },
+  {
+    "wordId": "a8730fda-272f-46bf-86db-88e39cd442dc",
+    "type": "m2",
+    "stem": "社長室に初めて呼ばれた新人は、（　　）ドアをノックした。",
+    "options": [
+      "恐る恐る",
+      "ずけずけ",
+      "まじまじ",
+      "ぬけぬけ"
+    ],
+    "answer": 1,
+    "explanation": "Anh nhân viên mới lần đầu bị gọi lên phòng giám đốc, rụt rè gõ cửa.\n  A. おそるおそる： rụt rè, sợ sệt, dè dặt (làm gì vì sợ) ✅\n  B. ずけずけ： (nói) thẳng thừng, bỗ bã\n  C. まじまじ： (nhìn) chằm chằm\n  D. ぬけぬけ： trơ tráo, mặt dày"
+  },
+  {
+    "wordId": "788c46a2-85eb-4427-96ac-41018f8197ff",
+    "type": "m2",
+    "stem": "新人のころは、確認不足で上司に注意されることが（　　）あった。",
+    "options": [
+      "重々",
+      "延々",
+      "日夜",
+      "多々"
+    ],
+    "answer": 4,
+    "explanation": "Hồi còn là nhân viên mới, tôi nhiều lần bị cấp trên nhắc nhở vì kiểm tra không kỹ.\n  A. じゅうじゅう： rất rõ, thấu đáo (承知する, わかる)\n  B. えんえん： dài dằng dặc (続く)\n  C. にちや： ngày đêm (励む, 努める)\n  D. たた： nhiều, không ít lần (đi với ある) ✅"
+  },
+  {
+    "wordId": "3ac5f611-a12e-48a8-974d-dabb674de977",
+    "type": "m2",
+    "stem": "人気俳優が姿を現すと、会場が（　　）し始めた。",
+    "options": [
+      "しとしと",
+      "ざわざわ",
+      "ぐずぐず",
+      "ねちねち"
+    ],
+    "answer": 2,
+    "explanation": "Khi diễn viên nổi tiếng xuất hiện, cả hội trường bắt đầu xôn xao.\n  A. しとしと： (mưa) lất phất\n  B. ざわざわ： xôn xao, ồn ào (đám đông) ✅\n  C. ぐずぐず： chần chừ, lề mề\n  D. ねちねち： lằng nhằng, dai dẳng"
+  },
+  {
+    "wordId": "dc756ef7-b003-423d-858b-ef5bc640388d",
+    "type": "m2",
+    "stem": "準備不足のせいで、（　　）大きなチャンスを逃してしまった。",
+    "options": [
+      "みるみる",
+      "まじまじ",
+      "みすみす",
+      "しみじみ"
+    ],
+    "answer": 3,
+    "explanation": "Vì chuẩn bị không kỹ nên tôi đã để vuột mất một cơ hội lớn ngay trước mắt.\n  A. みるみる： (biến đổi) nhanh trông thấy\n  B. まじまじ： (nhìn) chằm chằm\n  C. みすみす： biết rõ trước mắt mà vẫn (để mất, bỏ lỡ) (sách viết 見す見す) ✅\n  D. しみじみ： thấm thía, sâu lắng"
+  },
+  {
+    "wordId": "5e78c234-2e88-4382-a03b-68ae24af249a",
+    "type": "m2",
+    "stem": "どんなに精巧に作られていても、偽物は（　　）偽物にすぎない。",
+    "options": [
+      "所詮",
+      "到底",
+      "案の定",
+      "断然"
+    ],
+    "answer": 1,
+    "explanation": "Dù được làm tinh xảo đến đâu, đồ giả rốt cuộc cũng chỉ là đồ giả.\n  A. しょせん： rốt cuộc thì cũng chỉ là (đi với ～にすぎない, ～だ) ✅\n  B. とうてい： không thể nào (đi với phủ định khả năng)\n  C. あんのじょう： quả nhiên, đúng như dự đoán\n  D. だんぜん： hơn hẳn, vượt trội"
+  },
+  {
+    "wordId": "0e1fdde9-2689-4ea4-a5d2-717cc24ebb93",
+    "type": "m2",
+    "stem": "あの人は（　　）穏やかそうに見えるが、実はかなり頑固だ。",
+    "options": [
+      "一斉に",
+      "一見",
+      "一概に",
+      "一向に"
+    ],
+    "answer": 2,
+    "explanation": "Người đó thoạt nhìn có vẻ hiền hòa, nhưng thật ra khá cứng đầu.\n  A. いっせいに： đồng loạt, cùng một lúc\n  B. いっけん： thoạt nhìn, nhìn qua thì (vế sau thường là sự thật trái ngược) ✅\n  C. いちがいに： nhất loạt, vơ đũa cả nắm (đi với phủ định)\n  D. いっこうに： mãi mà không, hoàn toàn không (đi với phủ định)"
+  },
+  {
+    "wordId": "4811831b-86ba-45da-a062-7dbeeff8e74b",
+    "type": "m2",
+    "stem": "道に迷ってしまい、同じ場所を何度も（　　）回ってしまった。",
+    "options": [
+      "すいすい",
+      "ぞろぞろ",
+      "ひらひら",
+      "ぐるぐる"
+    ],
+    "answer": 4,
+    "explanation": "Tôi bị lạc đường nên cứ đi vòng vòng quanh một chỗ mãi.\n  A. すいすい： trôi chảy, nhẹ nhàng thuận lợi\n  B. ぞろぞろ： lũ lượt nối đuôi nhau (đám đông)\n  C. ひらひら： bay phấp phới\n  D. ぐるぐる： vòng vòng, đi vòng quanh mãi ✅"
+  },
+  {
+    "wordId": "d0f6baf1-ad17-4a11-80f0-49a6f31255a7",
+    "type": "m2",
+    "stem": "値段は少し高いが、使いやすさでは新型のほうが（　　）優れている。",
+    "options": [
+      "断固",
+      "断然",
+      "到底",
+      "極力"
+    ],
+    "answer": 2,
+    "explanation": "Giá có hơi cao, nhưng về độ dễ dùng thì mẫu mới tốt hơn hẳn.\n  A. だんこ： kiên quyết (thái độ: 反対する, 拒否する)\n  B. だんぜん： hơn hẳn, vượt trội rõ rệt (so sánh) ✅\n  C. とうてい： không thể nào (đi với phủ định)\n  D. きょくりょく： cố hết sức (đi với hành động có chủ ý: 避ける, 控える)"
+  },
+  {
+    "wordId": "ace0ffb7-232c-45cd-9bff-06c3dfea6aa1",
+    "type": "m2",
+    "stem": "返事を先延ばしにしているうちに、（　　）と一年が過ぎてしまった。",
+    "options": [
+      "すいすい",
+      "じろじろ",
+      "いそいそ",
+      "ずるずる"
+    ],
+    "answer": 4,
+    "explanation": "Cứ trì hoãn câu trả lời, thế rồi dây dưa mãi mà đã một năm trôi qua.\n  A. すいすい： trôi chảy, thuận lợi\n  B. じろじろ： nhìn chằm chằm\n  C. いそいそ： hớn hở\n  D. ずるずる： dây dưa, kéo dài mà không dứt khoát ✅"
+  },
+  {
+    "wordId": "127f8a67-84a2-4a7d-80ab-dd4eb97384ce",
+    "type": "m2",
+    "stem": "会議は予定どおり、十時（　　）に始まった。",
+    "options": [
+      "きっぱり",
+      "くっきり",
+      "こってり",
+      "きっかり"
+    ],
+    "answer": 4,
+    "explanation": "Cuộc họp bắt đầu đúng mười giờ như dự định.\n  A. きっぱり： dứt khoát, thẳng thừng\n  B. くっきり： rõ nét (hình, màu)\n  C. こってり： đậm đà, béo ngậy\n  D. きっかり： đúng chính xác (giờ, số lượng) ✅"
+  },
+  {
+    "wordId": "30ce445b-6044-49e2-b16e-8d4193273530",
+    "type": "m3",
+    "stem": "恩師の思い出を、同級生たちと<u>しんみり</u>語り合った。",
+    "options": [
+      "にぎやかに",
+      "しみじみと",
+      "手短に",
+      "得意げに"
+    ],
+    "answer": 2,
+    "explanation": "Tôi cùng các bạn cùng lớp trầm lắng kể cho nhau nghe những kỷ niệm về thầy cũ.\nしんみり ≒ しみじみと = trầm lắng, bồi hồi xúc động.\n  A. にぎやかに： rôm rả, náo nhiệt\n  B. しみじみと： sâu lắng, bồi hồi ✅\n  C. てみじかに： ngắn gọn\n  D. とくいげに： đắc ý, tự mãn"
+  },
+  {
+    "wordId": "1ae5ce36-7736-4293-bd03-8e3b262f976a",
+    "type": "m3",
+    "stem": "毎日同じ注意を聞かされて、もう<u>うんざりして</u>いる。",
+    "options": [
+      "嫌気がさして",
+      "緊張して",
+      "感心して",
+      "落ち込んで"
+    ],
+    "answer": 1,
+    "explanation": "Ngày nào cũng bị nghe cùng một lời nhắc nhở, tôi chán ngấy lắm rồi.\nうんざりして ≒ 嫌気がさして（いやけがさして） = chán ngấy vì lặp đi lặp lại quá nhiều.\n  A. いやけがさして： chán ngấy, phát ngán ✅\n  B. きんちょうして： căng thẳng\n  C. かんしんして： thán phục\n  D. おちこんで： suy sụp, buồn chán"
+  },
+  {
+    "wordId": "3f7c9a51-2dfe-4de5-892b-9aec17050fb0",
+    "type": "m3",
+    "stem": "新しい監督は、どんな場面でも<u>どっしり</u>構えている。",
+    "options": [
+      "先回りして",
+      "落ち着いて",
+      "用心して",
+      "張り切って"
+    ],
+    "answer": 2,
+    "explanation": "Huấn luyện viên mới trong bất kỳ tình huống nào cũng giữ thái độ điềm tĩnh, vững vàng.\nどっしり ≒ 落ち着いて（おちついて） = điềm tĩnh, vững vàng không dao động.\n  A. さきまわりして： đi trước đón đầu\n  B. おちついて： điềm tĩnh, bình thản ✅\n  C. ようじんして： đề phòng, cảnh giác\n  D. はりきって： hăng hái"
+  },
+  {
+    "wordId": "f181148c-115b-479b-bb3a-4582d20c2d54",
+    "type": "m3",
+    "stem": "資料は会場の入り口に置いてありますので、<u>適宜</u>お取りください。",
+    "options": [
+      "一人一部ずつ",
+      "お早めに",
+      "必要に応じて",
+      "お帰りの際に"
+    ],
+    "answer": 3,
+    "explanation": "Tài liệu được đặt ở lối vào hội trường, xin quý vị tùy nhu cầu mà lấy.\n適宜（てきぎ） ≒ 必要に応じて（ひつようにおうじて） = tùy tình hình, thấy phù hợp thì làm.\n  A. ひとりいちぶずつ： mỗi người một bản\n  B. おはやめに： sớm một chút\n  C. ひつようにおうじて： tùy theo nhu cầu ✅\n  D. おかえりのさいに： khi ra về"
+  },
+  {
+    "wordId": "a2e25254-ed70-4235-beac-3ae26a3cca93",
+    "type": "m3",
+    "stem": "彼女は<u>ほっそり</u>した指で、静かに鍵盤をたたいた。",
+    "options": [
+      "がっしり",
+      "ふっくら",
+      "すらりと",
+      "ごつごつ"
+    ],
+    "answer": 3,
+    "explanation": "Cô ấy gõ nhẹ lên phím đàn bằng những ngón tay thon thả.\nほっそり ≒ すらりと = thon thả, mảnh mai, thanh thoát.\n  A. がっしり： to khỏe, rắn chắc\n  B. ふっくら： đầy đặn, phúng phính\n  C. すらりと： thon dài, mảnh mai ✅\n  D. ごつごつ： xương xẩu, thô ráp"
+  },
+  {
+    "wordId": "650d9345-2156-4b1c-995b-ed82f26ddfeb",
+    "type": "m3",
+    "stem": "決勝戦を前に、選手たちは周囲の期待を<u>ひしひしと</u>感じていた。",
+    "options": [
+      "かすかに",
+      "ときどき",
+      "強く身にしみて",
+      "迷惑そうに"
+    ],
+    "answer": 3,
+    "explanation": "Trước trận chung kết, các cầu thủ cảm nhận rõ rệt sự kỳ vọng của mọi người xung quanh.\nひしひしと ≒ 強く身にしみて（つよくみにしみて） = cảm nhận thấm thía, rõ rệt.\n  A. かすかに： lờ mờ, thoáng qua\n  B. ときどき： thỉnh thoảng\n  C. つよくみにしみて： thấm sâu vào người, rõ rệt ✅\n  D. めいわくそうに： có vẻ phiền phức"
+  },
+  {
+    "wordId": "e67e742e-6722-4055-8b50-9a9268fcebb1",
+    "type": "m3",
+    "stem": "天気予報で午後から雨だと聞いていたが、<u>案の定</u>、昼過ぎから降り出した。",
+    "options": [
+      "思いがけず",
+      "思ったより早く",
+      "予想どおり",
+      "一時的に"
+    ],
+    "answer": 3,
+    "explanation": "Tôi đã nghe dự báo thời tiết nói chiều nay có mưa, và quả nhiên, quá trưa một chút thì trời bắt đầu mưa.\n案の定（あんのじょう） ≒ 予想どおり（よそうどおり） = quả nhiên, đúng như đã đoán trước.\n  A. おもいがけず： không ngờ tới, ngoài dự đoán\n  B. おもったよりはやく： sớm hơn mình nghĩ\n  C. よそうどおり： đúng như dự đoán ✅\n  D. いちじてきに： tạm thời, trong chốc lát"
+  },
+  {
+    "wordId": "6c259b60-1bc8-496b-9a37-5054c29955c1",
+    "type": "m3",
+    "stem": "静かな住宅街に、<u>突如</u>大きな爆発音が響いた。",
+    "options": [
+      "次第に",
+      "何度も",
+      "遠くから",
+      "不意に"
+    ],
+    "answer": 4,
+    "explanation": "Giữa khu dân cư yên tĩnh, bỗng nhiên vang lên một tiếng nổ lớn.\n突如（とつじょ） ≒ 不意に（ふいに） = đột nhiên, xảy ra mà không ai ngờ tới.\n  A. しだいに： dần dần\n  B. なんども： nhiều lần\n  C. とおくから： từ đằng xa\n  D. ふいに： bất thình lình, không báo trước ✅"
+  },
+  {
+    "wordId": "d7c2d2cc-9aed-4534-9ba6-9cb84f105677",
+    "type": "m3",
+    "stem": "電車の中で知らない人に<u>じろじろ</u>見られて、気分が悪かった。",
+    "options": [
+      "一瞬だけ",
+      "心配そうに",
+      "笑いながら",
+      "無遠慮に"
+    ],
+    "answer": 4,
+    "explanation": "Trên tàu bị người lạ nhìn chằm chằm, tôi thấy khó chịu.\nじろじろ ≒ 無遠慮に（ぶえんりょに） = nhìn chằm chằm, soi mói không ngại ngần.\n  A. いっしゅんだけ： chỉ trong chớp mắt\n  B. しんぱいそうに： có vẻ lo lắng\n  C. わらいながら： vừa cười vừa\n  D. ぶえんりょに： sỗ sàng, chẳng ngại ngần gì ✅"
+  },
+  {
+    "wordId": "867ccd94-b1d8-47ed-9aed-7172d7769406",
+    "type": "m3",
+    "stem": "彼は会議中、壁の時計を<u>ちらちら</u>見ていた。",
+    "options": [
+      "じっと",
+      "不満そうに",
+      "ときどきさりげなく",
+      "驚いて"
+    ],
+    "answer": 3,
+    "explanation": "Trong cuộc họp, anh ấy chốc chốc lại liếc nhìn đồng hồ trên tường.\nちらちら ≒ ときどきさりげなく = chốc chốc liếc nhìn trong thoáng chốc.\n  A. じっと： chăm chú không rời mắt\n  B. ふまんそうに： có vẻ bất mãn\n  C. ときどきさりげなく： thỉnh thoảng, kín đáo ✅\n  D. おどろいて： ngạc nhiên"
+  },
+  {
+    "wordId": "5f770b18-75e8-4a1b-9d4c-bd15e00b67f6",
+    "type": "m3",
+    "stem": "部長に頼まれて、彼は<u>しぶしぶ</u>休日出勤を引き受けた。",
+    "options": [
+      "あっさり",
+      "すすんで",
+      "いやいや",
+      "だまって"
+    ],
+    "answer": 3,
+    "explanation": "Được trưởng phòng nhờ, anh ấy miễn cưỡng nhận đi làm ngày nghỉ.\nしぶしぶ ≒ いやいや = miễn cưỡng, trong lòng không muốn nhưng vẫn làm.\n  A. あっさり： dễ dàng, nhanh gọn\n  B. すすんで： tự nguyện, xung phong\n  C. いやいや： miễn cưỡng, không muốn mà vẫn làm ✅\n  D. だまって： im lặng, không nói gì"
+  },
+  {
+    "wordId": "00cef8d7-4dab-46b8-90ac-4af6ee983e91",
+    "type": "m3",
+    "stem": "試合に負けた選手たちは、肩を落として<u>とぼとぼ</u>帰っていった。",
+    "options": [
+      "元気なく",
+      "急いで",
+      "胸を張って",
+      "にぎやかに"
+    ],
+    "answer": 1,
+    "explanation": "Các cầu thủ thua trận buông thõng vai, lê bước thất thểu ra về.\nとぼとぼ ≒ 元気なく（げんきなく） = bước đi thất thểu, rã rời.\n  A. げんきなく： không còn chút sức sống ✅\n  B. いそいで： vội vã\n  C. むねをはって： ưỡn ngực tự hào\n  D. にぎやかに： ồn ào náo nhiệt"
+  },
+  {
+    "wordId": "8d1ac5db-ce6a-46cb-92e3-4fd28a41839a",
+    "type": "m4",
+    "stem": "断固",
+    "options": [
+      "この店のラーメンは、駅前のどの店より<u>断固</u>おいしい。",
+      "祖父は九十歳を過ぎても、<u>断固</u>元気に畑仕事をしている。",
+      "政府は不正な取引に<u>断固</u>とした措置をとると表明した。",
+      "強風に備えて、ベランダの物干しを<u>断固</u>固定した。"
+    ],
+    "answer": 3,
+    "explanation": "だんこ： kiên quyết, cương quyết không lay chuyển (thái độ, ý chí: 反対する, 拒否する, 措置)\nC. Chính phủ tuyên bố sẽ có biện pháp kiên quyết đối với các giao dịch gian lận.\n(1→断然 mì ramen quán này ngon hơn hẳn mọi quán trước ga; 2→いたって ông tôi ngoài chín mươi vẫn rất khỏe, làm ruộng; 4→しっかり cố định chắc chắn sào phơi đồ để phòng gió mạnh)"
+  },
+  {
+    "wordId": "2ebe4e55-4142-41f3-9376-adfc2cae9dc4",
+    "type": "m4",
+    "stem": "ちゃっかり",
+    "options": [
+      "雨続きで、朝から空が<u>ちゃっかり</u>と曇っている。",
+      "父は毎朝、<u>ちゃっかり</u>六時に目を覚ます。",
+      "会費も払わずに、彼は<u>ちゃっかり</u>宴会に来ていた。",
+      "子どもの頃から、母は人の悪口を<u>ちゃっかり</u>言わなかった。"
+    ],
+    "answer": 3,
+    "explanation": "ちゃっかり： khôn lỏi, tranh thủ, thừa nước đục thả câu (giành lợi cho mình một cách tỉnh bơ)\nC. Không đóng hội phí mà anh ta vẫn tỉnh bơ đến dự tiệc.\n(1→どんより trời âm u từ sáng; 2→きっかり thức dậy đúng sáu giờ; 4→決して mẹ không bao giờ nói xấu người khác)"
+  },
+  {
+    "wordId": "5a9ad87d-9e94-4e0f-a759-11d406a96c63",
+    "type": "m4",
+    "stem": "きっちり",
+    "options": [
+      "彼は借りたお金を、約束の日までに<u>きっちり</u>返した。",
+      "今日は空気が澄んで、遠くの山が<u>きっちり</u>見える。",
+      "大好物のケーキを前に、娘は目を<u>きっちり</u>と輝かせた。",
+      "フルマラソンを走り終えた彼は、<u>きっちり</u>と座り込んだ。"
+    ],
+    "answer": 1,
+    "explanation": "きっちり： đúng, đầy đủ, không sai lệch (số tiền, thời hạn); ngay ngắn, gọn gàng\nA. Anh ấy đã trả đủ số tiền vay trước ngày đã hẹn.\n(2→くっきり núi xa hiện rõ; 3→きらきら mắt con gái sáng lấp lánh; 4→ぐったり chạy xong anh ấy ngồi bệt xuống mệt lả)"
+  },
+  {
+    "wordId": "58eafaf3-a4e4-48c6-954a-1415035c1807",
+    "type": "m4",
+    "stem": "どっさり",
+    "options": [
+      "実家から野菜が<u>どっさり</u>送られてきた。",
+      "定年後、両親は田舎で<u>どっさり</u>と暮らしている。",
+      "彼女は学生時代と変わらず、<u>どっさり</u>とした体型だ。",
+      "寝不足で、朝から頭が<u>どっさり</u>している。"
+    ],
+    "answer": 1,
+    "explanation": "どっさり： nhiều ơi là nhiều, cả đống (số lượng lớn)\nA. Nhà ở quê gửi lên cả đống rau.\n(2→のんびり sống thong thả ở quê; 3→ほっそり vóc dáng thon thả; 4→ぼんやり đầu óc lơ mơ)"
+  },
+  {
+    "wordId": "e7620777-ba77-4a19-89a7-98effca57ecd",
+    "type": "m4",
+    "stem": "もたもた",
+    "options": [
+      "古い床が、歩くたびに<u>もたもた</u>と音を立てる。",
+      "彼はどんな仕事も<u>もたもた</u>と片付ける有能な社員だ。",
+      "<u>もたもた</u>していると、終電に乗り遅れてしまうよ。",
+      "朝から何も食べていなくて、お腹が<u>もたもた</u>だ。"
+    ],
+    "answer": 3,
+    "explanation": "もたもた： lề mề, chậm chạp, lóng ngóng (hành động không trôi chảy)\nC. Cứ lề mề thế thì lỡ chuyến tàu cuối đấy.\n(1→ぎしぎし sàn cũ kêu cót két mỗi bước đi; 2→てきぱき nhân viên giỏi xử lý việc gì cũng gọn gàng; 4→ぺこぺこ từ sáng chưa ăn gì nên đói meo)"
+  },
+  {
+    "wordId": "181cd6c3-22a2-41dc-8023-47c72c65ffaa",
+    "type": "m4",
+    "stem": "一切",
+    "options": [
+      "週末の店内は<u>一切</u>混雑していて、席を見つけるのに苦労した。",
+      "資格試験に向けて、毎晩<u>一切</u>努力を重ねている。",
+      "彼の説明に<u>一切</u>納得したので、すぐに契約書に署名した。",
+      "当社は、個人情報を第三者に<u>一切</u>提供しておりません。"
+    ],
+    "answer": 4,
+    "explanation": "いっさい： hoàn toàn không, tuyệt nhiên không (đi với phủ định)\nD. Công ty chúng tôi tuyệt đối không cung cấp thông tin cá nhân cho bên thứ ba.\n(1→大変 cuối tuần trong quán rất đông, khó tìm được chỗ ngồi; 2→地道に hằng đêm chăm chỉ nỗ lực để thi lấy chứng chỉ; 3→十分に hoàn toàn đồng ý với giải thích của anh ấy nên ký hợp đồng ngay)"
+  },
+  {
+    "wordId": "25025fef-70a9-4f0e-9d41-80b1bef5b5b1",
+    "type": "m4",
+    "stem": "ぶらぶら",
+    "options": [
+      "高熱のせいで、立ち上がると頭が<u>ぶらぶら</u>した。",
+      "休日は商店街を<u>ぶらぶら</u>歩いて過ごした。",
+      "鍋の中でカレーが<u>ぶらぶら</u>と煮立っている。",
+      "久しぶりの晴天で、洗濯物が<u>ぶらぶら</u>に乾いた。"
+    ],
+    "answer": 2,
+    "explanation": "ぶらぶら： đi lang thang, dạo chơi không mục đích; ở không, lông bông; lủng lẳng\nB. Ngày nghỉ tôi dạo lang thang ở khu phố mua sắm.\n(1→ふらふら sốt cao nên đứng dậy là choáng váng; 3→ぐつぐつ cà ri sôi lục bục trong nồi; 4→からから quần áo phơi khô cong)"
+  },
+  {
+    "wordId": "dc0cee9a-fd45-4f8e-b515-2a802f25d595",
+    "type": "m4",
+    "stem": "くるくる",
+    "options": [
+      "口の軽い同僚が、私の秘密を<u>くるくる</u>と話してしまった。",
+      "彼女は地図を<u>くるくる</u>と丸めて筒にしまった。",
+      "真夏の工事現場で、額から汗が<u>くるくる</u>流れ落ちた。",
+      "長く掃除をしていない机の上は、ほこりで<u>くるくる</u>していた。"
+    ],
+    "answer": 2,
+    "explanation": "くるくる： quay tròn nhẹ nhàng; cuộn tròn, quấn tròn (vật nhỏ, nhẹ)\nB. Cô ấy cuộn tròn tấm bản đồ rồi cất vào ống.\n(1→ぺらぺら đồng nghiệp lắm mồm đã bô bô kể bí mật của tôi; 3→だらだら giữa công trường mùa hè, mồ hôi chảy ròng ròng trên trán; 4→ざらざら mặt bàn lâu không lau, bụi bám ram ráp)"
+  },
+  {
+    "wordId": "d5a05034-c01e-48ee-ac6a-28dcc8df38e7",
+    "type": "m4",
+    "stem": "こってり",
+    "options": [
+      "遅刻を繰り返した彼は、部長に<u>こってり</u>絞られた。",
+      "汗をかいたので、シャワーを浴びて<u>こってり</u>した。",
+      "体調が悪く、彼は一日中ベッドで<u>こってり</u>していた。",
+      "彼は隣の席の答案を、<u>こってり</u>のぞき見した。"
+    ],
+    "answer": 1,
+    "explanation": "こってり： (vị) đậm, béo ngậy; (bị mắng) nặng nề, một trận ra trò\nA. Đi muộn nhiều lần, anh ấy bị trưởng phòng mắng cho một trận ra trò.\n(2→さっぱり tắm xong thấy sảng khoái; 3→ぐったり nằm mệt lả cả ngày; 4→こっそり lén nhìn bài người bên cạnh)"
+  },
+  {
+    "wordId": "5c5416cb-72e8-4b23-ac15-b5351ec03c28",
+    "type": "m4",
+    "stem": "わざわざ",
+    "options": [
+      "財布を<u>わざわざ</u>電車の中に置き忘れてしまった。",
+      "雨の中、<u>わざわざ</u>来てくれてありがとう。",
+      "十年にわたる研究が、<u>わざわざ</u>実を結んだ。",
+      "寒い中を歩いて、指先が<u>わざわざ</u>してきた。"
+    ],
+    "answer": 2,
+    "explanation": "わざわざ： mất công, cất công (làm việc không bắt buộc, thường vì người khác) (sách viết 態々)\nB. Cảm ơn bạn đã cất công đến giữa trời mưa thế này.\n(1→うっかり sơ ý bỏ quên ví trên tàu; 3→ようやく nghiên cứu mười năm cuối cùng đã có thành quả; 4→じんじん đầu ngón tay tê buốt)"
+  },
+  {
+    "wordId": "15471cae-af3b-4932-af46-af42f359e591",
+    "type": "m4",
+    "stem": "よくよく",
+    "options": [
+      "決勝で敗れ、選手たちは<u>よくよく</u>と肩を落とした。",
+      "<u>よくよく</u>考えてみると、彼の言い分にも一理ある。",
+      "父は毎朝、<u>よくよく</u>六時に家を出る。",
+      "休み時間になると、子どもたちが校庭で<u>よくよく</u>騒いでいる。"
+    ],
+    "answer": 2,
+    "explanation": "よくよく： thật kỹ, kỹ lại (suy nghĩ, xem xét); rất, hết sức\nB. Nghĩ kỹ lại thì lời anh ấy nói cũng có lý.\n(1→がっくり các cầu thủ thất vọng buông thõng vai; 3→きっかり bố đi khỏi nhà đúng sáu giờ; 4→わいわい lũ trẻ ồn ào ở sân trường)"
+  },
+  {
+    "wordId": "920a26f8-d7a8-4aa5-a56d-24041bd96f93",
+    "type": "m4",
+    "stem": "こんもり",
+    "options": [
+      "転校生の彼は、新しいクラスに<u>こんもり</u>となじんだ。",
+      "村の背後には、木々が<u>こんもり</u>と茂った小山がある。",
+      "食パンを<u>こんもり</u>焼いて、バターを塗った。",
+      "恩師の葬儀のあと、皆で<u>こんもり</u>と思い出を語り合った。"
+    ],
+    "answer": 2,
+    "explanation": "こんもり： rậm rạp, um tùm; nhô lên, vun cao (cây cối, đống đất)\nB. Phía sau ngôi làng có một quả đồi nhỏ cây cối um tùm.\n(1→すんなり hòa nhập suôn sẻ; 3→こんがり nướng vàng bánh mì; 4→しんみり trầm lắng kể kỷ niệm)"
+  },
+  {
+    "wordId": "29dc5d32-8016-4918-9f61-cb34cffde60d",
+    "type": "m1",
+    "stem": "新工場の建設については、<u>目下</u>、関係部署で検討を進めております。",
+    "options": [
+      "もくか",
+      "もっか",
+      "もうか",
+      "ぼっか"
+    ],
+    "answer": 2,
+    "explanation": "Hiện tại, ngay lúc này (văn phong trang trọng)\nVề việc xây dựng nhà máy mới, hiện các bộ phận liên quan đang tiến hành xem xét."
+  },
+  {
+    "wordId": "09fe3bb3-ea25-45e9-b425-b951df1d3689",
+    "type": "m1",
+    "stem": "主演俳優の体調不良により、今夜の公演は<u>急遽</u>中止となった。",
+    "options": [
+      "きゅうきょう",
+      "きゅきょ",
+      "きゅうぎょ",
+      "きゅうきょ"
+    ],
+    "answer": 4,
+    "explanation": "Gấp rút, vội vàng, bất ngờ phải thay đổi (kế hoạch)\nDo diễn viên chính bị mệt, buổi diễn tối nay đã bị hủy gấp."
+  },
+  {
+    "wordId": "3a597ae5-a7c2-46f2-a777-dbb4c4533794",
+    "type": "m2",
+    "stem": "番組へのご意見、ご感想を（　　）お寄せください。",
+    "options": [
+      "ちらちら",
+      "どしどし",
+      "じろじろ",
+      "のこのこ"
+    ],
+    "answer": 2,
+    "explanation": "Xin quý vị cứ thoải mái gửi ý kiến, cảm nhận về chương trình.\n  A. ちらちら： chốc chốc, thấp thoáng\n  B. どしどし： thoải mái, liên tục, đừng ngại ✅\n  C. じろじろ： nhìn chằm chằm\n  D. のこのこ： thản nhiên xuất hiện"
+  },
+  {
+    "wordId": "657f044e-8149-4f8f-83eb-84021127e428",
+    "type": "m2",
+    "stem": "渋滞もなく、車は高速道路を（　　）走った。",
+    "options": [
+      "とぼとぼ",
+      "ぐずぐず",
+      "すいすい",
+      "ぞろぞろ"
+    ],
+    "answer": 3,
+    "explanation": "Không hề tắc đường, xe chạy băng băng trên đường cao tốc.\n  A. とぼとぼ： thất thểu, lê bước\n  B. ぐずぐず： chần chừ, lề mề\n  C. すいすい： nhẹ nhàng, trôi chảy không vướng ✅\n  D. ぞろぞろ： lũ lượt nối đuôi"
+  },
+  {
+    "wordId": "35868dfa-bf4d-4e32-a687-e4c4dc3c511d",
+    "type": "m2",
+    "stem": "彼は嘘がばれるのではないかと、一日中（　　）していた。",
+    "options": [
+      "いそいそ",
+      "のびのび",
+      "びくびく",
+      "にやにや"
+    ],
+    "answer": 3,
+    "explanation": "Anh ta nơm nớp lo sợ suốt cả ngày, sợ lời nói dối bị lộ.\n  A. いそいそ： hớn hở\n  B. のびのび： thoải mái tự do\n  C. びくびく： nơm nớp lo sợ ✅\n  D. にやにや： cười tủm tỉm"
+  },
+  {
+    "wordId": "d1b4bfc7-0157-45aa-ab78-285a5f6b7a17",
+    "type": "m2",
+    "stem": "新商品が好評で、注文の電話が（　　）かかってくる。",
+    "options": [
+      "じゃんじゃん",
+      "ずるずる",
+      "ちらちら",
+      "くるくる"
+    ],
+    "answer": 1,
+    "explanation": "Sản phẩm mới được ưa chuộng nên điện thoại đặt hàng gọi tới dồn dập.\n  A. じゃんじゃん： dồn dập, liên tục ✅\n  B. ずるずる： lê thê, kéo dài dây dưa\n  C. ちらちら： chốc chốc, thấp thoáng\n  D. くるくる： quay tròn"
+  },
+  {
+    "wordId": "b2fd739e-fb92-428d-8680-e97c42244def",
+    "type": "m2",
+    "stem": "初出店にしては、売り上げは（　　）の結果だった。",
+    "options": [
+      "まずまず",
+      "まるまる",
+      "ちょくちょく",
+      "みすみす"
+    ],
+    "answer": 1,
+    "explanation": "Với lần đầu mở cửa hàng, doanh thu như vậy là kết quả khá ổn.\n  A. まずまず： tàm tạm, khá ổn (sách viết 先ず先ず) ✅\n  B. まるまる： trọn vẹn, nguyên cả; tròn trịa\n  C. ちょくちょく： thường hay, năng\n  D. みすみす： biết rõ mà vẫn (bỏ lỡ)"
+  },
+  {
+    "wordId": "f0f28422-0492-4ad0-b654-65a704869a24",
+    "type": "m2",
+    "stem": "日本語を学んで十年になるが、敬語は（　　）勉強が必要だ。",
+    "options": [
+      "まだまだ",
+      "まずまず",
+      "まるまる",
+      "はるばる"
+    ],
+    "answer": 1,
+    "explanation": "Tôi học tiếng Nhật đã mười năm, nhưng kính ngữ thì vẫn còn phải học nhiều.\n  A. まだまだ： vẫn còn (chưa đủ), còn nhiều (sách viết 未だ未だ) ✅\n  B. まずまず： tàm tạm, khá ổn\n  C. まるまる： trọn, nguyên cả\n  D. はるばる： lặn lội đường xa"
+  },
+  {
+    "wordId": "2a9cc6d7-457a-44dd-b93d-fed6da876bd3",
+    "type": "m2",
+    "stem": "夕立で雨が（　　）降り、道路はあっという間に水浸しになった。",
+    "options": [
+      "さらさら",
+      "ひらひら",
+      "ざあざあ",
+      "ちらちら"
+    ],
+    "answer": 3,
+    "explanation": "Mưa rào chiều đổ xuống xối xả, đường sá thoáng chốc đã ngập nước.\n  A. さらさら： róc rách, xào xạc (nhẹ)\n  B. ひらひら： bay lả tả\n  C. ざあざあ： (mưa) xối xả, rào rào ✅\n  D. ちらちら： (tuyết) lấm tấm, lác đác"
+  },
+  {
+    "wordId": "d8410c5f-0b23-46a3-9d7e-292fb79f7180",
+    "type": "m2",
+    "stem": "留守中に空き巣に入られ、貴金属が（　　）盗まれていた。",
+    "options": [
+      "げっそり",
+      "ぐっすり",
+      "きっかり",
+      "ごっそり"
+    ],
+    "answer": 4,
+    "explanation": "Nhà bị trộm đột nhập lúc vắng nhà, đồ trang sức quý bị lấy sạch sành sanh.\n  A. げっそり： gầy rộc đi; chán ngán\n  B. ぐっすり： (ngủ) say\n  C. きっかり： đúng chính xác (giờ, số)\n  D. ごっそり： sạch sành sanh, không chừa lại gì ✅"
+  },
+  {
+    "wordId": "32368383-2e0e-4ea6-a7e4-0492d1590fbd",
+    "type": "m2",
+    "stem": "彼は何を思い出したのか、一人で（　　）笑っている。",
+    "options": [
+      "ずけずけ",
+      "ぐずぐず",
+      "ぐんぐん",
+      "にやにや"
+    ],
+    "answer": 4,
+    "explanation": "Không biết anh ta nhớ ra chuyện gì mà cứ cười tủm tỉm một mình.\n  A. ずけずけ： nói thẳng không nể nang\n  B. ぐずぐず： chần chừ, lề mề\n  C. ぐんぐん： vùn vụt\n  D. にやにや： cười tủm tỉm một mình ✅"
+  },
+  {
+    "wordId": "28740b9a-427b-4081-bd0f-868741d3706f",
+    "type": "m2",
+    "stem": "頼りになる新しい店長は、客の注文や苦情を（　　）さばいていく。",
+    "options": [
+      "もたもた",
+      "のらりくらり",
+      "てきぱき",
+      "ちやほや"
+    ],
+    "answer": 3,
+    "explanation": "Cửa hàng trưởng mới rất đáng tin cậy, giải quyết gọn gàng cả đơn đặt hàng lẫn phàn nàn của khách.\n  A. もたもた： lề mề, chậm chạp\n  B. のらりくらり： lấp lửng, né tránh\n  C. てきぱき： nhanh nhẹn, gọn gàng, tháo vát ✅\n  D. ちやほや： nuông chiều, tâng bốc"
+  },
+  {
+    "wordId": "63852a81-5b09-42eb-8b07-bd4af63bc7af",
+    "type": "m2",
+    "stem": "このホテルの客室は広く、家族四人でも（　　）過ごせる。",
+    "options": [
+      "ほっそり",
+      "ぎっしり",
+      "ゆったり",
+      "むっつり"
+    ],
+    "answer": 3,
+    "explanation": "Phòng của khách sạn này rộng, gia đình bốn người ở vẫn thoải mái.\n  A. ほっそり： thon thả, mảnh mai\n  B. ぎっしり： chật cứng, kín đặc\n  C. ゆったり： thong thả, rộng rãi thoải mái ✅\n  D. むっつり： lầm lì, ít nói"
+  },
+  {
+    "wordId": "bcaf7a56-74d4-4b75-8e3b-e4272f06dd5b",
+    "type": "m2",
+    "stem": "店内改装のため、明日は（　　）休業させていただきます。",
+    "options": [
+      "終始",
+      "日夜",
+      "随時",
+      "終日"
+    ],
+    "answer": 4,
+    "explanation": "Do sửa sang lại cửa hàng, ngày mai chúng tôi xin phép nghỉ bán cả ngày.\n  A. しゅうし： từ đầu đến cuối (một sự việc, cuộc họp, trận đấu)\n  B. にちや： ngày đêm, không ngừng nghỉ (nỗ lực, làm việc)\n  C. ずいじ： bất cứ lúc nào, tùy lúc (tiếp nhận, cập nhật)\n  D. しゅうじつ： suốt cả ngày, trọn một ngày ✅"
+  },
+  {
+    "wordId": "fa9a5806-90bb-4ef9-ab7c-49b4d7f4d91e",
+    "type": "m2",
+    "stem": "天気がよかったので、私はバスに乗らずに一人で駅まで三十分（　　）歩いた。",
+    "options": [
+      "ぞろぞろ",
+      "ずかずか",
+      "てくてく",
+      "よちよち"
+    ],
+    "answer": 3,
+    "explanation": "Vì trời đẹp nên tôi không đi xe buýt mà một mình cuốc bộ ba mươi phút đến nhà ga.\n  A. ぞろぞろ： lũ lượt kéo nhau đi (nhiều người)\n  B. ずかずか： sầm sầm xông vào (chỗ của người khác) không ngại ngần\n  C. てくてく： cuốc bộ, rảo bước một mạch (quãng đường dài) ✅\n  D. よちよち： chập chững (em bé tập đi)"
+  },
+  {
+    "wordId": "842a5122-515d-4559-8666-f9b50a193658",
+    "type": "m2",
+    "stem": "急な仕事が入り、楽しみにしていた休みが（　　）つぶれてしまった。",
+    "options": [
+      "まるまる",
+      "まずまず",
+      "わざわざ",
+      "まだまだ"
+    ],
+    "answer": 1,
+    "explanation": "Có việc đột xuất nên ngày nghỉ tôi mong chờ bị mất trắng.\n  A. まるまる： trọn vẹn, toàn bộ, mất trắng (sách viết 丸々) ✅\n  B. まずまず： tàm tạm, khá ổn\n  C. わざわざ： mất công, cất công\n  D. まだまだ： vẫn còn, chưa xong"
+  },
+  {
+    "wordId": "ce904770-19f2-45c8-bd8c-9c179e142774",
+    "type": "m2",
+    "stem": "駅から少し遠いが、この店の料理は値段の割に（　　）おいしい。",
+    "options": [
+      "そこそこ",
+      "ちょくちょく",
+      "ぼつぼつ",
+      "ちらほら"
+    ],
+    "answer": 1,
+    "explanation": "Hơi xa ga một chút, nhưng đồ ăn ở quán này so với giá thì cũng kha khá ngon.\n  A. そこそこ： kha khá, tạm được ✅\n  B. ちょくちょく： thường hay, năng (tần suất)\n  C. ぼつぼつ： dần dần, sắp sửa\n  D. ちらほら： lác đác, rải rác"
+  },
+  {
+    "wordId": "d955655a-8052-4766-887b-5253e34570ae",
+    "type": "m2",
+    "stem": "記者に経営責任を問われた社長は、（　　）と質問をかわし続けた。",
+    "options": [
+      "のらりくらり",
+      "うつらうつら",
+      "ぽつりぽつり",
+      "ぐらりぐらり"
+    ],
+    "answer": 1,
+    "explanation": "Bị phóng viên chất vấn về trách nhiệm điều hành, vị giám đốc cứ lấp lửng né tránh các câu hỏi.\n  A. のらりくらり： lấp lửng, nói nước đôi để né tránh ✅\n  B. うつらうつら： (ngủ) gà gật, lơ mơ nửa tỉnh nửa ngủ\n  C. ぽつりぽつり： lác đác, từng chút một (mưa rơi, nói từng câu)\n  D. ぐらりぐらり： chao đảo, lắc lư (đồ vật, mặt đất)"
+  },
+  {
+    "wordId": "0bca5002-6715-43b2-a9d9-d4be1989efe5",
+    "type": "m2",
+    "stem": "日も暮れてきたので、（　　）帰る支度を始めようか。",
+    "options": [
+      "ぽかぽか",
+      "ぶつぶつ",
+      "ぼつぼつ",
+      "ちかちか"
+    ],
+    "answer": 3,
+    "explanation": "Trời cũng tối rồi, ta cũng nên bắt đầu chuẩn bị về thôi nhỉ.\n  A. ぽかぽか： ấm áp dễ chịu (nắng, cơ thể)\n  B. ぶつぶつ： lẩm bẩm, càu nhàu\n  C. ぼつぼつ： đã đến lúc, sắp sửa (≈ そろそろ) ✅\n  D. ちかちか： nhấp nháy, chói mắt (ánh đèn)"
+  },
+  {
+    "wordId": "ac25368b-818a-4459-b01c-4b89e0e9b1d3",
+    "type": "m2",
+    "stem": "祖母から送られてきた段ボール箱は、野菜が詰まっていて（　　）重かった。",
+    "options": [
+      "ほっそり",
+      "ずっしり",
+      "すんなり",
+      "こんがり"
+    ],
+    "answer": 2,
+    "explanation": "Thùng các tông bà gửi đến chứa đầy rau nên nặng trịch.\n  A. ほっそり： thon thả, mảnh mai\n  B. ずっしり： nặng trịch, trĩu nặng ✅\n  C. すんなり： suôn sẻ; thon dài\n  D. こんがり： (nướng) vàng ruộm"
+  },
+  {
+    "wordId": "9c80f1a2-3c06-459f-9597-e41e8b0ee1d7",
+    "type": "m2",
+    "stem": "週末に孫たちが遊びに来ると聞いて、祖母は（　　）と料理の準備を始めた。",
+    "options": [
+      "いそいそ",
+      "おどおど",
+      "とぼとぼ",
+      "じろじろ"
+    ],
+    "answer": 1,
+    "explanation": "Nghe tin cuối tuần các cháu đến chơi, bà hớn hở bắt tay vào chuẩn bị nấu nướng.\n  A. いそいそ： hớn hở, rộn ràng vì vui ✅\n  B. おどおど： rụt rè, sợ sệt\n  C. とぼとぼ： thất thểu (bước đi)\n  D. じろじろ： nhìn chằm chằm"
+  },
+  {
+    "wordId": "a36db7ec-3a69-4f37-8ebd-9102c57b80fa",
+    "type": "m2",
+    "stem": "何度説明書を読んでも、使い方が（　　）わからない。",
+    "options": [
+      "さっぱり",
+      "あっさり",
+      "しっとり",
+      "ゆったり"
+    ],
+    "answer": 1,
+    "explanation": "Đọc sách hướng dẫn bao nhiêu lần tôi vẫn hoàn toàn không hiểu cách dùng.\n  A. さっぱり： hoàn toàn (không) (đi với phủ định); sảng khoái ✅\n  B. あっさり： dễ dàng, chóng vánh; thanh nhạt\n  C. しっとり： ẩm mịn; dịu dàng\n  D. ゆったり： thong thả, rộng rãi"
+  },
+  {
+    "wordId": "668eb469-e47e-4913-95bc-8b4f0c198340",
+    "type": "m3",
+    "stem": "彼は授業中に<u>こっそり</u>携帯電話を見ていた。",
+    "options": [
+      "堂々と",
+      "ひそかに",
+      "しきりに",
+      "じっくり"
+    ],
+    "answer": 2,
+    "explanation": "Trong giờ học, cậu ta lén xem điện thoại.\nこっそり ≒ ひそかに = lén lút, không để người khác biết.\n  A. どうどうと： đường hoàng, công khai\n  B. ひそかに： lén, kín đáo ✅\n  C. しきりに： liên tục, luôn miệng\n  D. じっくり： kỹ càng"
+  },
+  {
+    "wordId": "40d963e2-2e05-4fee-a535-a934640f43ee",
+    "type": "m3",
+    "stem": "試合が終わると、観客は駅に向かって<u>ぞろぞろ</u>歩いていった。",
+    "options": [
+      "一人ずつ急いで",
+      "大勢連なって",
+      "疲れた様子で",
+      "楽しそうに"
+    ],
+    "answer": 2,
+    "explanation": "Trận đấu kết thúc, khán giả lũ lượt kéo nhau đi về phía nhà ga.\nぞろぞろ ≒ 大勢連なって（おおぜいつらなって） = đông người nối đuôi nhau di chuyển.\n  A. ひとりずついそいで： từng người vội vã\n  B. おおぜいつらなって： đông người nối đuôi nhau ✅\n  C. つかれたようすで： trông mệt mỏi\n  D. たのしそうに： có vẻ vui vẻ"
+  },
+  {
+    "wordId": "245696f2-04b5-40ba-a102-c175b7426a27",
+    "type": "m3",
+    "stem": "ご迷惑をおかけしていることは、<u>重々</u>承知しております。",
+    "options": [
+      "少しは",
+      "改めて",
+      "初めて",
+      "十分に"
+    ],
+    "answer": 4,
+    "explanation": "Chúng tôi hiểu rất rõ rằng mình đang gây phiền hà cho quý vị.\n重々（じゅうじゅう） ≒ 十分に（じゅうぶんに） = hết sức, rất rõ (承知する, わかる).\n  A. すこしは： phần nào\n  B. あらためて： một lần nữa, lại\n  C. はじめて： lần đầu tiên\n  D. じゅうぶんに： đầy đủ, thấu đáo ✅"
+  },
+  {
+    "wordId": "142450a0-74ce-448a-9a3b-aa432d40306f",
+    "type": "m3",
+    "stem": "薬を飲むと、熱が<u>みるみる</u>下がっていった。",
+    "options": [
+      "少しずつ",
+      "予想どおり",
+      "ふたたび",
+      "あっという間に"
+    ],
+    "answer": 4,
+    "explanation": "Uống thuốc vào, cơn sốt hạ nhanh trông thấy.\nみるみる（見る見る） ≒ あっという間に（あっというまに） = nhanh trông thấy, biến đổi ngay trước mắt.\n  A. すこしずつ： từng chút một\n  B. よそうどおり： đúng như dự đoán\n  C. ふたたび： lại một lần nữa\n  D. あっというまに： chỉ trong chớp mắt ✅"
+  },
+  {
+    "wordId": "724265a4-6b53-4ec0-ae94-fb573abc33f6",
+    "type": "m3",
+    "stem": "この議論がまとまらないのは、<u>そもそも</u>目的がはっきりしていないからだ。",
+    "options": [
+      "いまだに",
+      "もともと",
+      "おそらく",
+      "ますます"
+    ],
+    "answer": 2,
+    "explanation": "Cuộc tranh luận này không đi đến kết luận là vì ngay từ đầu mục đích đã không rõ ràng.\nそもそも ≒ もともと = vốn dĩ, ngay từ gốc rễ ban đầu.\n  A. いまだに： đến giờ vẫn còn\n  B. もともと： vốn dĩ, ngay từ đầu ✅\n  C. おそらく： có lẽ\n  D. ますます： càng ngày càng"
+  },
+  {
+    "wordId": "76b0d1bb-79d9-481c-ad96-486dc0ae1083",
+    "type": "m3",
+    "stem": "約束をすっぽかしておいて、彼は翌日<u>のこのこ</u>と現れた。",
+    "options": [
+      "慌てて",
+      "恐る恐る",
+      "遠慮がちに",
+      "平気な顔で"
+    ],
+    "answer": 4,
+    "explanation": "Lỡ hẹn mà không báo, vậy mà hôm sau anh ta vẫn thản nhiên xuất hiện.\nのこのこ ≒ 平気な顔で（へいきなかおで） = thản nhiên xuất hiện như không có chuyện gì.\n  A. あわてて： vội vàng hốt hoảng\n  B. おそるおそる： rụt rè sợ sệt\n  C. えんりょがちに： ngại ngần, e dè\n  D. へいきなかおで： với vẻ mặt tỉnh bơ ✅"
+  },
+  {
+    "wordId": "325e0a72-ad62-4d83-9d17-bedf061a1b81",
+    "type": "m3",
+    "stem": "彼女は近所に住む両親の家に、<u>ちょくちょく</u>顔を出している。",
+    "options": [
+      "たびたび",
+      "たまたま",
+      "まれに",
+      "久しぶりに"
+    ],
+    "answer": 1,
+    "explanation": "Cô ấy hay ghé qua nhà bố mẹ sống ở gần đó.\nちょくちょく ≒ たびたび = hay, năng (làm việc gì nhiều lần).\n  A. たびたび： thường xuyên, nhiều lần ✅\n  B. たまたま： tình cờ\n  C. まれに： hiếm khi\n  D. ひさしぶりに： lâu lắm mới"
+  },
+  {
+    "wordId": "df36fe2a-8289-4901-a52f-a9d46df06340",
+    "type": "m3",
+    "stem": "彼がこの会社に入ってから、<u>かれこれ</u>二十年になる。",
+    "options": [
+      "およそ",
+      "ちょうど",
+      "まもなく",
+      "ようやく"
+    ],
+    "answer": 1,
+    "explanation": "Kể từ khi anh ấy vào công ty này, tính ra cũng đã khoảng hai mươi năm.\nかれこれ ≒ およそ = khoảng chừng, tính ra đã gần (thời gian, số lượng).\n  A. およそ： khoảng, chừng ✅\n  B. ちょうど： vừa đúng\n  C. まもなく： sắp, chẳng bao lâu nữa\n  D. ようやく： mãi rồi cũng, cuối cùng"
+  },
+  {
+    "wordId": "d32aa03e-119f-4670-a18e-afd0992d36a2",
+    "type": "m3",
+    "stem": "現場の状況は、<u>逐一</u>本部に報告するように。",
+    "options": [
+      "まとめて",
+      "後日",
+      "一つ一つ",
+      "簡単に"
+    ],
+    "answer": 3,
+    "explanation": "Tình hình ở hiện trường phải báo cáo từng việc một về trụ sở.\n逐一（ちくいち） ≒ 一つ一つ（ひとつひとつ） = từng cái một, kỹ càng không bỏ sót.\n  A. まとめて： gom lại một lượt\n  B. ごじつ： vào một ngày sau đó\n  C. ひとつひとつ： từng việc một, không bỏ sót ✅\n  D. かんたんに： một cách sơ lược"
+  },
+  {
+    "wordId": "3f1943b8-e99f-413a-866d-932bbf4cee24",
+    "type": "m3",
+    "stem": "当教室では、新しい生徒を<u>随時</u>受け付けております。",
+    "options": [
+      "毎月一回",
+      "先着順で",
+      "期間限定で",
+      "いつでも"
+    ],
+    "answer": 4,
+    "explanation": "Lớp học của chúng tôi nhận học viên mới bất cứ lúc nào.\n随時（ずいじ） ≒ いつでも = bất cứ lúc nào cần, tùy lúc.\n  A. まいつきいっかい： mỗi tháng một lần\n  B. せんちゃくじゅんで： theo thứ tự ai đến trước\n  C. きかんげんていで： chỉ trong thời gian giới hạn\n  D. いつでも： bất cứ lúc nào ✅"
+  },
+  {
+    "wordId": "127e99ed-ed07-412b-8038-4107d943e223",
+    "type": "m3",
+    "stem": "昨夜は疲れていたので、朝まで<u>ぐっすり</u>眠った。",
+    "options": [
+      "深く",
+      "浅く",
+      "何度も",
+      "静かに"
+    ],
+    "answer": 1,
+    "explanation": "Tối qua mệt nên tôi ngủ say một mạch đến sáng.\nぐっすり ≒ 深く（ふかく） = (ngủ) say, ngủ sâu.\n  A. ふかく： sâu, say ✅\n  B. あさく： nông, chập chờn\n  C. なんども： nhiều lần\n  D. しずかに： yên lặng"
+  },
+  {
+    "wordId": "9e00183e-ab2f-407e-8ceb-df888503bae4",
+    "type": "m3",
+    "stem": "彼女は上司の無理な要求を<u>きっぱり</u>断った。",
+    "options": [
+      "しかたなく",
+      "ていねいに",
+      "はっきりと",
+      "こっそりと"
+    ],
+    "answer": 3,
+    "explanation": "Cô ấy đã dứt khoát từ chối yêu cầu vô lý của cấp trên.\nきっぱり ≒ はっきりと = dứt khoát, rõ ràng, không lưỡng lự.\n  A. しかたなく： đành phải, bất đắc dĩ\n  B. ていねいに： lịch sự, chu đáo\n  C. はっきりと： rõ ràng, dứt khoát ✅\n  D. こっそりと： lén lút"
+  },
+  {
+    "wordId": "a7e78028-0af0-4b72-9337-d1a6a7bf559a",
+    "type": "m3",
+    "stem": "このお菓子は、<u>ほんのり</u>と桜の香りがする。",
+    "options": [
+      "強烈に",
+      "ときどき",
+      "急に",
+      "かすかに"
+    ],
+    "answer": 4,
+    "explanation": "Chiếc bánh này thoang thoảng mùi hoa anh đào.\nほんのり ≒ かすかに = nhè nhẹ, thoang thoảng.\n  A. きょうれつに： nồng nặc, mãnh liệt\n  B. ときどき： thỉnh thoảng\n  C. きゅうに： đột nhiên\n  D. かすかに： thoang thoảng, nhẹ ✅"
+  },
+  {
+    "wordId": "d9a0910a-baa4-4918-b9e1-8799b5faac30",
+    "type": "m4",
+    "stem": "がっちり",
+    "options": [
+      "二人は<u>がっちり</u>と握手を交わした。",
+      "澄んだ夜空に、星が<u>がっちり</u>と輝いている。",
+      "疲れていたので、ソファで<u>がっちり</u>眠ってしまった。",
+      "雨上がりの空に、虹が<u>がっちり</u>と浮かんでいる。"
+    ],
+    "answer": 1,
+    "explanation": "がっちり： chắc chắn, chặt (nắm, bắt tay); vững chãi; chặt chẽ (tiền nong)\nA. Hai người bắt tay nhau thật chặt.\n(2→きらきら sao lấp lánh; 3→ぐっすり ngủ say trên ghế sofa; 4→くっきり cầu vồng hiện rõ nét)"
+  },
+  {
+    "wordId": "b07c4a33-7154-4ac6-b653-68e2d09da312",
+    "type": "m4",
+    "stem": "しっとり",
+    "options": [
+      "強い日差しのおかげで、洗濯物が<u>しっとり</u>と乾いた。",
+      "このクリームを塗ると、乾燥した肌が<u>しっとり</u>する。",
+      "機嫌が悪いのか、彼は会議中ずっと<u>しっとり</u>黙り込んでいた。",
+      "寝坊した私は、朝食もとらずに<u>しっとり</u>と家を飛び出した。"
+    ],
+    "answer": 2,
+    "explanation": "しっとり： ẩm mịn, mượt (da, bánh); dịu dàng, sâu lắng (không khí, giọng)\nB. Thoa loại kem này lên, làn da khô sẽ trở nên ẩm mịn.\n(1→からっと nắng gắt nên quần áo khô ráo; 3→むっつり anh ta lầm lì im lặng; 4→慌てて ngủ quên nên vội vàng lao ra khỏi nhà)"
+  },
+  {
+    "wordId": "84565842-b0de-41e1-9324-d6dce0c1dc67",
+    "type": "m4",
+    "stem": "つくづく",
+    "options": [
+      "病気をして、健康のありがたさを<u>つくづく</u>感じた。",
+      "梅雨に入り、細かい雨が<u>つくづく</u>降り続いている。",
+      "のどが渇いていたので、冷たい水を<u>つくづく</u>飲み干した。",
+      "地図も持たずに、知らない町を<u>つくづく</u>歩き回った。"
+    ],
+    "answer": 1,
+    "explanation": "つくづく： thấm thía, sâu sắc (cảm nhận); kỹ lưỡng (nhìn, nghĩ)\nA. Bị ốm một trận, tôi mới thấm thía giá trị của sức khỏe.\n(2→しとしと mưa phùn rả rích không dứt; 3→ごくごく uống ừng ực cạn cốc nước; 4→ぶらぶら dạo lang thang ở thị trấn lạ)"
+  },
+  {
+    "wordId": "c006282b-d9e2-46c1-9a0e-f547b65ce5a3",
+    "type": "m4",
+    "stem": "ごろごろ",
+    "options": [
+      "第一志望の合格を知り、彼女の目から涙が<u>ごろごろ</u>こぼれた。",
+      "社長の前で、新入社員は緊張して<u>ごろごろ</u>していた。",
+      "休日は何もせず、家で<u>ごろごろ</u>して過ごすことが多い。",
+      "森の中を、澄んだ小川が<u>ごろごろ</u>と流れている。"
+    ],
+    "answer": 3,
+    "explanation": "ごろごろ： nằm ườn, quanh quẩn không làm gì; lăn lông lốc; (sấm) ầm ì\nC. Ngày nghỉ tôi thường chẳng làm gì, chỉ nằm ườn ở nhà.\n(1→ぽろぽろ biết tin đỗ nguyện vọng một, nước mắt cô ấy rơi lã chã; 2→おどおど trước mặt giám đốc, nhân viên mới căng thẳng rụt rè; 4→さらさら trong rừng, dòng suối trong chảy róc rách)"
+  },
+  {
+    "wordId": "407c6fdb-bd5f-4ed8-9272-51dac0340369",
+    "type": "m4",
+    "stem": "ぺこぺこ",
+    "options": [
+      "床に落としたコップが<u>ぺこぺこ</u>に割れてしまった。",
+      "長い会議で話し続けて、喉が<u>ぺこぺこ</u>になった。",
+      "試験に落ちた弟は、<u>ぺこぺこ</u>と肩を落として帰ってきた。",
+      "彼は取引先に<u>ぺこぺこ</u>頭を下げ、納期の延期を頼んだ。"
+    ],
+    "answer": 4,
+    "explanation": "ぺこぺこ： cúi đầu khúm núm, quỵ lụy; đói meo; móp méo\nD. Anh ta khúm núm cúi đầu trước đối tác, xin lùi hạn giao hàng.\n(1→粉々 cái cốc rơi vỡ tan tành; 2→からから nói suốt cuộc họp dài nên khô khốc cổ họng; 3→しょんぼり em trai trượt thi ủ rũ về nhà)"
+  },
+  {
+    "wordId": "f6fe34cb-323f-4ec0-b75a-4d58b4450ff6",
+    "type": "m4",
+    "stem": "のっそり",
+    "options": [
+      "彼女は<u>のっそり</u>と伸びた手足が自慢のモデルだ。",
+      "会議に備えて、資料を<u>のっそり</u>読み込んでおいた。",
+      "このスープは<u>のっそり</u>とした味で、とても飲みやすい。",
+      "昼過ぎに、兄が<u>のっそり</u>と起きてきた。"
+    ],
+    "answer": 4,
+    "explanation": "のっそり： chậm chạp, nặng nề, uể oải (động tác đứng dậy, đi lại)\nD. Quá trưa anh trai tôi mới uể oải ngủ dậy.\n(1→すらり người mẫu có chân tay thon dài; 2→じっくり đọc kỹ tài liệu; 3→あっさり vị thanh nhẹ)"
+  },
+  {
+    "wordId": "da172905-e3b6-42ee-be86-d6934088ba79",
+    "type": "m4",
+    "stem": "むっつり",
+    "options": [
+      "試合に勝った選手たちは、<u>むっつり</u>と笑ってカメラに手を振った。",
+      "家族に内緒で、彼は毎月<u>むっつり</u>貯金をしている。",
+      "このシャツは<u>むっつり</u>した作りで、動きやすい。",
+      "機嫌が悪いのか、彼は朝から<u>むっつり</u>と黙り込んでいる。"
+    ],
+    "answer": 4,
+    "explanation": "むっつり： lầm lì, mặt nặng mày nhẹ, ít nói\nD. Không biết có bực chuyện gì không mà từ sáng anh ấy cứ lầm lì im lặng.\n(1→にっこり tươi cười vẫy tay; 2→こっそり lén để dành tiền; 3→ゆったり áo rộng rãi dễ cử động)"
+  },
+  {
+    "wordId": "fc416038-3c0e-491f-abdc-ba186ae489d8",
+    "type": "m4",
+    "stem": "ねちねち",
+    "options": [
+      "部長は小さなミスでも<u>ねちねち</u>と文句を言う。",
+      "両親の愛情を受けて、子どもが<u>ねちねち</u>と大きくなった。",
+      "夜空で星が<u>ねちねち</u>と光っている。",
+      "春風に吹かれて、窓のカーテンが<u>ねちねち</u>揺れている。"
+    ],
+    "answer": 1,
+    "explanation": "ねちねち： lằng nhằng, dai dẳng, nói mãi không thôi (trách móc, chê bai); dính nhớp\nA. Trưởng phòng chỉ một lỗi nhỏ cũng cằn nhằn lằng nhằng mãi.\n(2→すくすく được bố mẹ yêu thương, đứa trẻ lớn nhanh; 3→きらきら sao lấp lánh trên trời đêm; 4→ゆらゆら gió xuân thổi, rèm cửa đung đưa)"
+  },
+  {
+    "wordId": "da03765d-f1d2-4fab-a186-da6c3b0942c1",
+    "type": "m4",
+    "stem": "げっそり",
+    "options": [
+      "新しく買った靴は、足に<u>げっそり</u>合っている。",
+      "彼は同僚の手柄を、<u>げっそり</u>自分のものにした。",
+      "入院中の父は、<u>げっそり</u>やせてしまった。",
+      "休日は温泉に行って、<u>げっそり</u>とくつろいだ。"
+    ],
+    "answer": 3,
+    "explanation": "げっそり： gầy rộc, hốc hác đi; chán ngán, mất hết hứng\nC. Trong thời gian nằm viện, bố tôi đã gầy rộc đi.\n(1→ぴったり giày vừa khít chân; 2→ちゃっかり anh ta khôn lỏi nhận công của đồng nghiệp; 4→ゆったり thong thả nghỉ ngơi ở suối nước nóng)"
+  },
+  {
+    "wordId": "e6ee8242-8d5b-488a-8bb3-6b4fbee843b6",
+    "type": "m4",
+    "stem": "ずけずけ",
+    "options": [
+      "チャイムが鳴ると、生徒たちが<u>ずけずけ</u>と校庭に集まってきた。",
+      "後ろの席の二人が、小さな声で<u>ずけずけ</u>と内緒話をしている。",
+      "せっかくの休日なのに、夫は一日中ソファで<u>ずけずけ</u>している。",
+      "彼女は上司にも、思ったことを<u>ずけずけ</u>言う。"
+    ],
+    "answer": 4,
+    "explanation": "ずけずけ： nói thẳng, huỵch toẹt, không nể nang người nghe\nD. Cô ấy nói huỵch toẹt điều mình nghĩ, kể cả với cấp trên.\n(1→ぞろぞろ chuông reo, học sinh lũ lượt kéo ra sân trường; 2→ひそひそ hai người ghế sau thì thầm chuyện riêng; 3→ごろごろ ngày nghỉ mà chồng tôi nằm ườn trên sofa cả ngày)"
+  },
+  {
+    "wordId": "4bbb4dc8-25f6-4e47-94c5-7333ab76e255",
+    "type": "m4",
+    "stem": "ばたばた",
+    "options": [
+      "森の中を、きれいな小川が<u>ばたばた</u>流れている。",
+      "宝くじが当たったのか、彼は一人で<u>ばたばた</u>笑っている。",
+      "雲一つない夜空に、星が<u>ばたばた</u>と輝いている。",
+      "引っ越しの準備で、先週はずっと<u>ばたばた</u>していた。"
+    ],
+    "answer": 4,
+    "explanation": "ばたばた： bận rộn tất bật; (vỗ cánh, cờ) phành phạch; (ngã) liên tiếp\nD. Vì chuẩn bị chuyển nhà, tuần trước tôi tất bật suốt.\n(1→さらさら trong rừng, con suối trong chảy róc rách; 2→にやにや không biết trúng xổ số hay sao mà anh ta cứ cười tủm tỉm một mình; 3→きらきら trên bầu trời đêm không gợn mây, sao lấp lánh)"
+  },
+  {
+    "wordId": "eea2905f-6853-403f-ac48-e47a1f718a2e",
+    "type": "m4",
+    "stem": "すんなり",
+    "options": [
+      "台風が近づき、朝から空が<u>すんなり</u>と曇っている。",
+      "庭のバラが、<u>すんなり</u>と甘い香りを漂わせている。",
+      "彼女は、脂の多い<u>すんなり</u>した料理が好きだ。",
+      "心配していた企画案は、会議で<u>すんなり</u>通った。"
+    ],
+    "answer": 4,
+    "explanation": "すんなり： suôn sẻ, trơn tru, không vướng mắc; thon dài\nD. Bản đề án tôi lo lắng đã được thông qua suôn sẻ trong cuộc họp.\n(1→どんより trời âm u; 2→ほんのり hoa hồng thoang thoảng hương; 3→こってり cô ấy thích món ăn béo ngậy nhiều dầu mỡ)"
+  },
+  {
+    "wordId": "1545f982-f9bc-4c72-8e02-44841c6f293f",
+    "type": "m1",
+    "stem": "新しい料金制度は、来年度から<u>漸次</u>導入される予定だ。",
+    "options": [
+      "ざんじ",
+      "ぜんじ",
+      "せんじ",
+      "ぜんし"
+    ],
+    "answer": 2,
+    "explanation": "Dần dần, từng bước một\nChế độ phí mới dự kiến sẽ được áp dụng dần dần từ năm tài chính tới."
+  },
+  {
+    "wordId": "8d3a81aa-69eb-4ba5-ab4e-bed71a2ece50",
+    "type": "m1",
+    "stem": "感染が広がっているため、不要な外出は<u>極力</u>控えてください。",
+    "options": [
+      "きょくりょく",
+      "きょうりょく",
+      "ごくりょく",
+      "きょくりき"
+    ],
+    "answer": 1,
+    "explanation": "Cố hết sức, trong khả năng có thể\nDo dịch bệnh đang lan rộng, xin hãy hạn chế hết mức việc ra ngoài không cần thiết."
+  },
+  {
+    "wordId": "d20d644d-5eae-48c0-b72e-3373167ebafe",
+    "type": "m1",
+    "stem": "祖父は<u>遥々</u>九州から、孫の結婚式に駆けつけてくれた。",
+    "options": [
+      "はるはる",
+      "はればれ",
+      "ばらばら",
+      "はるばる"
+    ],
+    "answer": 4,
+    "explanation": "Lặn lội từ xa xôi, đường xa\nÔng tôi đã lặn lội từ tận Kyushu tới dự đám cưới của cháu."
+  },
+  {
+    "wordId": "38dcf621-1da7-4b1c-b9c4-39a508ed4986",
+    "type": "m2",
+    "stem": "雨上がりの澄んだ空に、富士山の姿が（　　）と浮かび上がった。",
+    "options": [
+      "くっきり",
+      "こってり",
+      "ぎっしり",
+      "がっちり"
+    ],
+    "answer": 1,
+    "explanation": "Trên bầu trời trong vắt sau mưa, hình dáng núi Phú Sĩ hiện lên rõ nét.\n  A. くっきり： rõ nét, sắc nét (đường nét, màu sắc) ✅\n  B. こってり： đậm đà, béo ngậy\n  C. ぎっしり： chật cứng, kín đặc\n  D. がっちり： chắc chắn, vững chãi; chặt"
+  },
+  {
+    "wordId": "3cd9d008-832d-4ea8-9d29-d525ab207e98",
+    "type": "m2",
+    "stem": "これだけの量の仕事を、一人で今日中に終わらせるのは（　　）無理だ。",
+    "options": [
+      "到底",
+      "決して",
+      "めったに",
+      "一向に"
+    ],
+    "answer": 1,
+    "explanation": "Làm xong chừng này việc một mình trong hôm nay thì dù thế nào cũng không thể được.\n  A. とうてい： dù thế nào cũng không thể (đi với 無理, ～ない) ✅\n  B. けっして： nhất định không (đi với động từ phủ định, không đi với 無理だ)\n  C. めったに： hiếm khi (đi với ～ない)\n  D. いっこうに： mãi mà không (đi với động từ phủ định)"
+  },
+  {
+    "wordId": "bbcc5dfe-bcd0-4e7f-a158-269dcc2bb2cb",
+    "type": "m2",
+    "stem": "交渉は続いているが、両国の意見の隔たりは（　　）として大きいままだ。",
+    "options": [
+      "断然",
+      "漠然",
+      "依然",
+      "平然"
+    ],
+    "answer": 3,
+    "explanation": "Đàm phán vẫn đang tiếp tục, nhưng khoảng cách ý kiến giữa hai nước vẫn còn lớn như cũ.\n  A. だんぜん： hơn hẳn, dứt khoát\n  B. ばくぜん： mơ hồ, không rõ ràng (漠然とした不安)\n  C. いぜん： vẫn y như cũ, không thay đổi (依然として) ✅\n  D. へいぜん： thản nhiên, bình thản (thái độ của người)"
+  },
+  {
+    "wordId": "def6c453-cacc-4dc0-96b7-ce8df59c3718",
+    "type": "m2",
+    "stem": "彼は学生時代、映画の世界に（　　）とつかっていた。",
+    "options": [
+      "どっしり",
+      "どっぷり",
+      "ずっしり",
+      "ぎっしり"
+    ],
+    "answer": 2,
+    "explanation": "Thời sinh viên, anh ấy đắm chìm hoàn toàn vào thế giới điện ảnh.\n  A. どっしり： nặng, vững chãi, điềm tĩnh\n  B. どっぷり： ngập sâu, đắm chìm hoàn toàn (vào môi trường, thú vui) ✅\n  C. ずっしり： nặng trịch\n  D. ぎっしり： chật cứng, kín đặc"
+  },
+  {
+    "wordId": "707e7b0b-246b-4627-920c-8c5f05be41e8",
+    "type": "m2",
+    "stem": "精密検査を受けたが、（　　）異常は見つからなかった。",
+    "options": [
+      "別途",
+      "別段",
+      "断然",
+      "漸次"
+    ],
+    "answer": 2,
+    "explanation": "Tôi đã đi kiểm tra kỹ nhưng không thấy có gì bất thường đặc biệt.\n  A. べっと： riêng, tách riêng ra (支給, 請求, 料金)\n  B. べつだん： (không) có gì đặc biệt (đi với phủ định) ✅\n  C. だんぜん： hơn hẳn\n  D. ぜんじ： dần dần"
+  },
+  {
+    "wordId": "d8638175-5247-4c73-9bf6-487bb42686b8",
+    "type": "m2",
+    "stem": "子どもたちが独立してから、心に（　　）穴があいたようだ。",
+    "options": [
+      "ぎっしり",
+      "ほっそり",
+      "ぽっかり",
+      "びっしり"
+    ],
+    "answer": 3,
+    "explanation": "Từ khi các con ra ở riêng, lòng tôi như bị khoét một khoảng trống.\n  A. ぎっしり： chật cứng, kín đặc\n  B. ほっそり： thon thả, mảnh mai\n  C. ぽっかり： (lỗ, khoảng trống) toang hoác, trống rỗng ✅\n  D. びっしり： kín mít, chi chít"
+  },
+  {
+    "wordId": "0fb5e0d9-674a-4ea4-95ae-b7aea416f8d3",
+    "type": "m2",
+    "stem": "炎天下で一日中作業をした彼は、帰宅するなり（　　）と横になった。",
+    "options": [
+      "がっしり",
+      "くっきり",
+      "ぐったり",
+      "きっかり"
+    ],
+    "answer": 3,
+    "explanation": "Làm việc cả ngày dưới trời nắng gắt, anh ấy vừa về đến nhà đã nằm vật ra mệt lả.\n  A. がっしり： rắn chắc, vạm vỡ\n  B. くっきり： rõ nét\n  C. ぐったり： mệt lả, rã rời, rũ ra ✅\n  D. きっかり： đúng chính xác (giờ, số)"
+  },
+  {
+    "wordId": "fbb1ab01-3b8c-49f0-a085-90174727030c",
+    "type": "m2",
+    "stem": "授業中、先生に聞こえないように、後ろの席の二人がずっと（　　）と何か話している。",
+    "options": [
+      "わいわい",
+      "ひそひそ",
+      "はきはき",
+      "ずけずけ"
+    ],
+    "answer": 2,
+    "explanation": "Trong giờ học, hai bạn ngồi ghế sau cứ thì thầm gì đó suốt để thầy không nghe thấy.\n  A. わいわい： ồn ào, rôm rả (nhiều người nói chuyện vui vẻ)\n  B. ひそひそ： thì thầm, nói khẽ ✅\n  C. はきはき： nói năng rành mạch, rõ ràng\n  D. ずけずけ： nói thẳng không nể nang (chê bai, phê phán người khác)"
+  },
+  {
+    "wordId": "68391b24-a52d-4812-9dd5-dc6d459b3863",
+    "type": "m2",
+    "stem": "梅雨に入り、朝から細かい雨が（　　）と降り続いている。",
+    "options": [
+      "じゃんじゃん",
+      "ぞろぞろ",
+      "どしどし",
+      "しとしと"
+    ],
+    "answer": 4,
+    "explanation": "Đã vào mùa mưa, từ sáng mưa nhỏ cứ rả rích rơi không ngớt.\n  A. じゃんじゃん： dồn dập, liên tục (nhiều)\n  B. ぞろぞろ： lũ lượt (người, vật nối đuôi)\n  C. どしどし： liên tục, ào ào không ngại\n  D. しとしと： (mưa nhỏ) lất phất, rả rích ✅"
+  },
+  {
+    "wordId": "92e3e3d0-200c-4f7d-bb3a-9b4567576fad",
+    "type": "m2",
+    "stem": "第一志望の会社から不採用の通知が届き、彼は（　　）と肩を落とした。",
+    "options": [
+      "がっしり",
+      "がっくり",
+      "ぎっしり",
+      "くっきり"
+    ],
+    "answer": 2,
+    "explanation": "Nhận được thông báo không trúng tuyển từ công ty mình mong muốn nhất, anh ấy thất vọng buông thõng vai.\n  A. がっしり： rắn chắc, vững chãi\n  B. がっくり： thất vọng rũ rượi, (vai) chùng xuống ✅\n  C. ぎっしり： chật cứng, kín đặc\n  D. くっきり： rõ nét (hình, màu)"
+  },
+  {
+    "wordId": "54f05e37-9d95-476d-9e58-33478901a187",
+    "type": "m2",
+    "stem": "電気がついていたので、（　　）誰かいるものと思っていた。",
+    "options": [
+      "きっかり",
+      "てっきり",
+      "はっきり",
+      "ぴったり"
+    ],
+    "answer": 2,
+    "explanation": "Thấy đèn bật nên tôi cứ đinh ninh là có ai đó ở trong.\n  A. きっかり： đúng chính xác (giờ, số)\n  B. てっきり： cứ đinh ninh, cứ tưởng (nhưng hóa ra không phải) ✅\n  C. はっきり： rõ ràng\n  D. ぴったり： vừa khít, vừa vặn"
+  },
+  {
+    "wordId": "17662671-6f69-43cb-b024-ae4861db75e4",
+    "type": "m2",
+    "stem": "三月に入り、公園の桜も（　　）咲き始めた。",
+    "options": [
+      "ぎっしり",
+      "がっしり",
+      "ぐったり",
+      "ちらほら"
+    ],
+    "answer": 4,
+    "explanation": "Sang tháng Ba, hoa anh đào trong công viên cũng đã lác đác bắt đầu nở.\n  A. ぎっしり： chật cứng, kín mít (nhồi nhét)\n  B. がっしり： rắn chắc, vạm vỡ\n  C. ぐったり： mệt lả, rũ rượi\n  D. ちらほら： lác đác, lưa thưa chỗ này chỗ kia ✅"
+  },
+  {
+    "wordId": "542bd899-df42-4878-9304-c45716adb8f1",
+    "type": "m2",
+    "stem": "取引先からの無理な依頼を、角が立たないよう（　　）断った。",
+    "options": [
+      "きっぱり",
+      "こってり",
+      "どんより",
+      "やんわり"
+    ],
+    "answer": 4,
+    "explanation": "Tôi đã từ chối khéo yêu cầu vô lý của đối tác để không làm mất lòng.\n  A. きっぱり： dứt khoát, thẳng thừng\n  B. こってり： đậm đà; (mắng) nặng nề\n  C. どんより： âm u, nặng nề\n  D. やんわり： nhẹ nhàng, khéo léo, mềm mỏng ✅"
+  },
+  {
+    "wordId": "8fb860f9-4d59-4d68-bc45-10b892ce59df",
+    "type": "m2",
+    "stem": "けがが完全に治るまでには、まだ（　　）かかりそうだ。",
+    "options": [
+      "即刻",
+      "逐一",
+      "当分",
+      "一躍"
+    ],
+    "answer": 3,
+    "explanation": "Có vẻ còn phải mất một thời gian nữa vết thương mới lành hẳn.\n  A. そっこく： ngay tức khắc\n  B. ちくいち： từng cái một (báo cáo, kiểm tra)\n  C. とうぶん： một thời gian nữa, tạm thời trong thời gian tới ✅\n  D. いちやく： một bước (nổi tiếng)"
+  },
+  {
+    "wordId": "c73a0315-9081-4623-a8e7-d074943b0f23",
+    "type": "m2",
+    "stem": "春風に乗って、桜の花びらが（　　）と舞い落ちてくる。",
+    "options": [
+      "ぐらぐら",
+      "ごろごろ",
+      "ぞろぞろ",
+      "ひらひら"
+    ],
+    "answer": 4,
+    "explanation": "Theo gió xuân, những cánh hoa anh đào bay lả tả rơi xuống.\n  A. ぐらぐら： lung lay, chao đảo\n  B. ごろごろ： lăn lông lốc\n  C. ぞろぞろ： lũ lượt nối đuôi\n  D. ひらひら： bay lả tả, phấp phới (vật mỏng nhẹ) ✅"
+  },
+  {
+    "wordId": "7eb479bb-2e84-43f6-9724-c796a966d6a5",
+    "type": "m2",
+    "stem": "何か隠しているのか、彼は電話がかかってくると（　　）部屋を出ていく。",
+    "options": [
+      "こそこそ",
+      "ずけずけ",
+      "ぐんぐん",
+      "じゃんじゃん"
+    ],
+    "answer": 1,
+    "explanation": "Không biết có giấu gì không mà hễ có điện thoại là anh ta lén lút ra khỏi phòng.\n  A. こそこそ： lén lút, vụng trộm ✅\n  B. ずけずけ： nói thẳng không kiêng nể\n  C. ぐんぐん： vùn vụt (tăng, tiến)\n  D. じゃんじゃん： liên tục, dồn dập"
+  },
+  {
+    "wordId": "3641bd65-02a2-4116-815a-130786d0babc",
+    "type": "m2",
+    "stem": "梅雨に入り、毎日（　　）とした空が続いている。",
+    "options": [
+      "ほんのり",
+      "どんより",
+      "こんもり",
+      "ひっそり"
+    ],
+    "answer": 2,
+    "explanation": "Vào mùa mưa, ngày nào trời cũng âm u xám xịt.\n  A. ほんのり： thoang thoảng, phơn phớt\n  B. どんより： (trời) âm u, xám xịt; (tâm trạng) nặng nề ✅\n  C. こんもり： rậm rạp, um tùm\n  D. ひっそり： tĩnh mịch, lặng lẽ"
+  },
+  {
+    "wordId": "f69f4bcd-df35-4ae3-97dd-e2ab8186581b",
+    "type": "m2",
+    "stem": "両親の愛情を受けて、子どもたちは（　　）と育っている。",
+    "options": [
+      "ぞろぞろ",
+      "すくすく",
+      "だらだら",
+      "そわそわ"
+    ],
+    "answer": 2,
+    "explanation": "Được bố mẹ yêu thương, bọn trẻ đang lớn lên khỏe mạnh.\n  A. ぞろぞろ： lũ lượt\n  B. すくすく： lớn nhanh, khỏe mạnh ✅\n  C. だらだら： uể oải, lê thê\n  D. そわそわ： bồn chồn, không yên"
+  },
+  {
+    "wordId": "6ab7e8a9-f123-4ed3-90a7-b3698e22464c",
+    "type": "m2",
+    "stem": "優勝候補だったチームが、一回戦で（　　）負けてしまった。",
+    "options": [
+      "こってり",
+      "がっしり",
+      "あっさり",
+      "うっとり"
+    ],
+    "answer": 3,
+    "explanation": "Đội từng được coi là ứng viên vô địch đã thua chóng vánh ngay vòng một.\n  A. こってり： đậm đà, béo ngậy; (mắng) nặng nề\n  B. がっしり： rắn chắc, vạm vỡ\n  C. あっさり： dễ dàng, chóng vánh (thua, bỏ cuộc); vị thanh nhạt ✅\n  D. うっとり： say đắm, mê mẩn"
+  },
+  {
+    "wordId": "785fab0e-b2cb-4abf-bae6-aa3eb7407a6a",
+    "type": "m2",
+    "stem": "焼き魚の表面が（　　）と焼けて、香ばしいにおいがしてきた。",
+    "options": [
+      "こんもり",
+      "こんがり",
+      "しんみり",
+      "すんなり"
+    ],
+    "answer": 2,
+    "explanation": "Mặt cá nướng chín vàng ruộm, mùi thơm phức bốc lên.\n  A. こんもり： rậm rạp, um tùm; nhô lên\n  B. こんがり： (nướng) vàng ruộm, vàng thơm ✅\n  C. しんみり： trầm buồn, lắng đọng\n  D. すんなり： suôn sẻ; thon dài"
+  },
+  {
+    "wordId": "3cb21e2d-0296-4c6d-b0e3-6349c58ca27b",
+    "type": "m3",
+    "stem": "決勝戦は、<u>終始</u>ホームチームのペースで進んだ。",
+    "options": [
+      "後半になってから",
+      "最初から最後まで",
+      "途中からようやく",
+      "ところどころで"
+    ],
+    "answer": 2,
+    "explanation": "Trận chung kết từ đầu đến cuối diễn ra theo nhịp độ của đội chủ nhà.\n終始（しゅうし） ≒ 最初から最後まで（さいしょからさいごまで） = suốt từ đầu đến cuối.\n  A. こうはんになってから： từ khi sang hiệp sau\n  B. さいしょからさいごまで： từ đầu đến cuối ✅\n  C. とちゅうからようやく： mãi đến giữa chừng mới\n  D. ところどころで： ở vài đoạn, lác đác"
+  },
+  {
+    "wordId": "83874375-d278-4dd3-b896-5b1a688c6d55",
+    "type": "m3",
+    "stem": "規則に違反した選手には、<u>即刻</u>退場してもらいます。",
+    "options": [
+      "いずれ",
+      "ただちに",
+      "順番に",
+      "黙って"
+    ],
+    "answer": 2,
+    "explanation": "Vận động viên vi phạm quy định sẽ phải rời sân ngay lập tức.\n即刻（そっこく） ≒ ただちに = ngay tức khắc, không chậm trễ.\n  A. いずれ： sớm muộn gì, rồi sẽ\n  B. ただちに： ngay lập tức ✅\n  C. じゅんばんに： lần lượt theo thứ tự\n  D. だまって： lặng lẽ, không nói gì"
+  },
+  {
+    "wordId": "e1a73b29-14db-4920-9fa2-c25bad45ba6f",
+    "type": "m3",
+    "stem": "入社したばかりの彼は、初めての会議で<u>おどおどして</u>いた。",
+    "options": [
+      "張り切って",
+      "びくついて",
+      "退屈して",
+      "いらいらして"
+    ],
+    "answer": 2,
+    "explanation": "Anh ấy mới vào công ty nên lúng túng rụt rè trong cuộc họp đầu tiên.\nおどおどして ≒ びくついて = sợ sệt, thiếu tự tin, không giữ được bình tĩnh.\n  A. はりきって： hăng hái\n  B. びくついて： sợ sệt, rụt rè ✅\n  C. たいくつして： buồn chán\n  D. いらいらして： bực bội"
+  },
+  {
+    "wordId": "32243a84-6f14-4d83-9420-bd917b9f0e66",
+    "type": "m3",
+    "stem": "新しい店の売り上げは、開店直後から<u>ぐんぐん</u>伸びている。",
+    "options": [
+      "少しずつ",
+      "一時的に",
+      "勢いよく",
+      "予想どおりに"
+    ],
+    "answer": 3,
+    "explanation": "Doanh số của cửa hàng mới tăng vùn vụt ngay từ sau khi khai trương.\nぐんぐん ≒ 勢いよく（いきおいよく） = tăng, tiến triển nhanh và mạnh.\n  A. すこしずつ： từng chút một\n  B. いちじてきに： tạm thời\n  C. いきおいよく： mạnh mẽ, nhanh chóng ✅\n  D. よそうどおりに： đúng như dự đoán"
+  },
+  {
+    "wordId": "8d79544e-a37d-4b03-aec2-a19bdfed3782",
+    "type": "m3",
+    "stem": "初めて乗る小型飛行機の窓から、<u>こわごわ</u>下を見下ろした。",
+    "options": [
+      "面白がりながら",
+      "不思議がりながら",
+      "懐かしがりながら",
+      "怖がりながら"
+    ],
+    "answer": 4,
+    "explanation": "Tôi rụt rè nhìn xuống dưới từ cửa sổ chiếc máy bay nhỏ lần đầu được đi.\nこわごわ（恐々） ≒ 怖がりながら（こわがりながら） = vừa sợ sệt vừa làm, rụt rè.\n  A. おもしろがりながら： vừa thích thú vừa\n  B. ふしぎがりながら： vừa lấy làm lạ vừa\n  C. なつかしがりながら： vừa bồi hồi nhớ lại vừa\n  D. こわがりながら： vừa sợ vừa (làm) ✅"
+  },
+  {
+    "wordId": "a211d2d6-240f-4c8c-b1f4-632bae274c1b",
+    "type": "m3",
+    "stem": "結論が出ないまま、会議は<u>延々と</u>続いた。",
+    "options": [
+      "いつまでも",
+      "予定どおりに",
+      "何度も中断して",
+      "和やかに"
+    ],
+    "answer": 1,
+    "explanation": "Chưa ra được kết luận nên cuộc họp cứ kéo dài mãi.\n延々と（えんえんと） ≒ いつまでも = kéo dài dằng dặc, mãi không dứt.\n  A. いつまでも： mãi không dứt ✅\n  B. よていどおりに： đúng như dự kiến\n  C. なんどもちゅうだんして： bị gián đoạn nhiều lần\n  D. なごやかに： trong không khí hòa nhã"
+  },
+  {
+    "wordId": "6ae6791e-9863-4c46-bdf0-f577661f330b",
+    "type": "m3",
+    "stem": "彼は毎朝<u>こつこつと</u>単語を覚え、一年で語彙力を大きく伸ばした。",
+    "options": [
+      "地道に",
+      "一気に",
+      "嫌々",
+      "気まぐれに"
+    ],
+    "answer": 1,
+    "explanation": "Mỗi sáng anh ấy cần mẫn học từ, nên trong một năm vốn từ đã tăng lên rất nhiều.\nこつこつと ≒ 地道に（じみちに） = chăm chỉ, bền bỉ làm từng chút một.\n  A. じみちに： bền bỉ, chắc chắn từng bước ✅\n  B. いっきに： một mạch, một lèo\n  C. いやいや： miễn cưỡng\n  D. きまぐれに： tùy hứng, thất thường"
+  },
+  {
+    "wordId": "cba98cf8-bbb6-4a14-bab2-2112a5887e3a",
+    "type": "m3",
+    "stem": "自然豊かな環境で、子どもたちは<u>のびのびと</u>育っている。",
+    "options": [
+      "厳しく",
+      "自由に",
+      "慎重に",
+      "静かに"
+    ],
+    "answer": 2,
+    "explanation": "Trong môi trường thiên nhiên phong phú, bọn trẻ đang lớn lên thoải mái tự do.\nのびのびと（伸び伸びと） ≒ 自由に（じゆうに） = thoải mái, không bị gò bó.\n  A. きびしく： nghiêm khắc\n  B. じゆうに： tự do, thoải mái ✅\n  C. しんちょうに： thận trọng\n  D. しずかに： lặng lẽ, yên tĩnh"
+  },
+  {
+    "wordId": "2411603b-a54e-4ca7-9dd1-6e43845c6764",
+    "type": "m3",
+    "stem": "説明会に参加した住民の<u>大方</u>は、新しい計画に賛成した。",
+    "options": [
+      "ほとんど",
+      "ごく一部",
+      "一人残らず",
+      "半数ほど"
+    ],
+    "answer": 1,
+    "explanation": "Phần lớn cư dân tham gia buổi giải thích đã tán thành kế hoạch mới.\n大方（おおかた） ≒ ほとんど = phần lớn, hầu hết.\n  A. ほとんど： hầu hết, gần như tất cả ✅\n  B. ごくいちぶ： chỉ một phần rất nhỏ\n  C. ひとりのこらず： tất cả, không sót một ai\n  D. はんすうほど： khoảng một nửa"
+  },
+  {
+    "wordId": "7deffbb9-7a93-473d-87bb-03e3435ffc1e",
+    "type": "m3",
+    "stem": "合格はうれしいが、友達と別れるのは<u>ちょっぴり</u>寂しい。",
+    "options": [
+      "とても",
+      "急に",
+      "少し",
+      "やはり"
+    ],
+    "answer": 3,
+    "explanation": "Đỗ thì vui, nhưng phải chia tay bạn bè thì cũng hơi buồn một chút.\nちょっぴり ≒ 少し（すこし） = một chút xíu, hơi hơi.\n  A. とても： rất\n  B. きゅうに： đột nhiên\n  C. すこし： một chút ✅\n  D. やはり： quả nhiên, vẫn"
+  },
+  {
+    "wordId": "f0d1e684-7017-4745-a56a-0cdeaf544b03",
+    "type": "m3",
+    "stem": "結論を急がず、<u>じっくり</u>話し合うことにしよう。",
+    "options": [
+      "遠慮せずに",
+      "声を落として",
+      "手短に",
+      "時間をかけて"
+    ],
+    "answer": 4,
+    "explanation": "Đừng vội kết luận, chúng ta hãy bàn bạc thật kỹ.\nじっくり ≒ 時間をかけて（じかんをかけて） = bình tĩnh, kỹ lưỡng, không vội vàng.\n  A. えんりょせずに： không ngại ngần\n  B. こえをおとして： hạ giọng\n  C. てみじかに： ngắn gọn\n  D. じかんをかけて： dành nhiều thời gian, thong thả kỹ càng ✅"
+  },
+  {
+    "wordId": "8290fbdd-4ae1-4375-950a-28b62efddb51",
+    "type": "m3",
+    "stem": "結婚式には、家族は<u>無論</u>、学生時代の友人も招待するつもりだ。",
+    "options": [
+      "もちろん",
+      "特に",
+      "主に",
+      "例えば"
+    ],
+    "answer": 1,
+    "explanation": "Đến đám cưới, gia đình thì đương nhiên rồi, tôi còn định mời cả bạn bè thời đi học.\n無論（むろん） ≒ もちろん = đương nhiên, khỏi phải nói.\n  A. もちろん： đương nhiên ✅\n  B. とくに： đặc biệt là\n  C. おもに： chủ yếu là\n  D. たとえば： ví dụ như"
+  },
+  {
+    "wordId": "3d4e725a-15f9-400c-9f9a-b939480e9b89",
+    "type": "m4",
+    "stem": "ふらふら",
+    "options": [
+      "鍋のお湯が<u>ふらふら</u>と沸いてきたら、麺を入れてください。",
+      "徹夜で仕事をしたせいで、頭が<u>ふらふら</u>する。",
+      "彼は、一度した約束は必ず<u>ふらふら</u>守る人だ。",
+      "新しい事業は、開始から<u>ふらふら</u>と売り上げを伸ばしている。"
+    ],
+    "answer": 2,
+    "explanation": "ふらふら： choáng váng, lảo đảo; lang thang không mục đích; dao động không vững\nB. Vì thức trắng đêm làm việc nên đầu tôi choáng váng.\n(1→ぐらぐら khi nước trong nồi sôi sùng sục thì cho mì vào; 3→きちんと anh ấy là người đã hứa thì nhất định giữ đúng; 4→ぐんぐん dự án mới từ khi bắt đầu doanh số tăng vùn vụt)"
+  },
+  {
+    "wordId": "f187512b-cb02-42c4-b307-fb43c1f7c087",
+    "type": "m4",
+    "stem": "途切れ途切れ",
+    "options": [
+      "彼の部屋は、いつも<u>途切れ途切れ</u>に片付いている。",
+      "大雨で、川の水が堤防から<u>途切れ途切れ</u>とあふれ出した。",
+      "電波が悪く、声が<u>途切れ途切れ</u>にしか聞こえない。",
+      "何年も着ているシャツが、<u>途切れ途切れ</u>になってしまった。"
+    ],
+    "answer": 3,
+    "explanation": "とぎれとぎれ： đứt quãng, ngắt quãng, chập chờn (lời nói, âm thanh, tín hiệu)\nC. Sóng yếu nên giọng nói chỉ nghe được đứt quãng.\n(1→きちんと phòng anh ấy lúc nào cũng gọn gàng; 2→どっと nước sông ào ạt tràn qua đê; 4→ぼろぼろ áo mặc nhiều năm đã rách bươm)"
+  },
+  {
+    "wordId": "6057e033-9dd6-4dea-be46-05c1d3c4d8c2",
+    "type": "m4",
+    "stem": "ぐらぐら",
+    "options": [
+      "風に吹かれて、桜の花びらが<u>ぐらぐら</u>と舞い落ちた。",
+      "一日中歩き回ったので、<u>ぐらぐら</u>に疲れてしまった。",
+      "彼は上司の前でも、言いたいことを<u>ぐらぐら</u>と言う。",
+      "地震の後、本棚が<u>ぐらぐら</u>するので固定し直した。"
+    ],
+    "answer": 4,
+    "explanation": "ぐらぐら： lung lay, rung lắc không vững; (nước) sôi sùng sục\nD. Sau trận động đất, giá sách cứ lung lay nên tôi đã cố định lại.\n(1→ひらひら cánh hoa anh đào bay lả tả trong gió; 2→くたくた đi bộ cả ngày nên mệt rã rời; 3→ずけずけ trước mặt cấp trên anh ấy vẫn nói thẳng điều muốn nói)"
+  },
+  {
+    "wordId": "bfa5f725-2c89-45a5-96c0-fd58f37cc7a3",
+    "type": "m4",
+    "stem": "一躍",
+    "options": [
+      "冷蔵庫に残っていた食材を、<u>一躍</u>使い切って鍋料理を作った。",
+      "新人選手が金メダルを取り、<u>一躍</u>国民的なスターになった。",
+      "アクセスが集中して、予約サイトが<u>一躍</u>停止した。",
+      "エレベーターが来ないので、五階まで階段を<u>一躍</u>駆け上がった。"
+    ],
+    "answer": 2,
+    "explanation": "いちやく： một bước mà vọt lên (nổi tiếng, vị trí cao) nhờ một sự kiện\nB. Vận động viên mới giành huy chương vàng và chỉ một bước đã trở thành ngôi sao cả nước.\n(1→一度に dùng hết một lượt nguyên liệu còn trong tủ lạnh để nấu lẩu; 3→一時 truy cập dồn dập khiến trang đặt chỗ tạm ngừng hoạt động; 4→一気に thang máy không đến nên chạy một mạch lên tầng năm)"
+  },
+  {
+    "wordId": "bfa9e016-5349-4264-bb2e-1f865db81c79",
+    "type": "m4",
+    "stem": "うっとり",
+    "options": [
+      "連日の残業で、彼は<u>うっとり</u>と疲れ切っていた。",
+      "冷蔵庫には、週末用の食材が<u>うっとり</u>詰まっている。",
+      "彼は大事な書類を、<u>うっとり</u>捨ててしまった。",
+      "観客は彼女の歌声に<u>うっとり</u>と聞き入っていた。"
+    ],
+    "answer": 4,
+    "explanation": "うっとり： say đắm, mê mẩn (trước cái đẹp, âm thanh hay)\nD. Khán giả say sưa lắng nghe giọng hát của cô ấy.\n(1→ぐったり làm thêm liên tục nên mệt lả; 2→ぎっしり tủ lạnh đầy ắp thực phẩm; 3→うっかり sơ ý vứt mất giấy tờ quan trọng)"
+  },
+  {
+    "wordId": "3ff4ddf3-2317-4d8a-b227-7a5c09b83840",
+    "type": "m4",
+    "stem": "ぎりぎり",
+    "options": [
+      "会議の開始時刻に<u>ぎりぎり</u>間に合った。",
+      "資格を取るために、彼は毎日<u>ぎりぎり</u>勉強を続けている。",
+      "梅雨に入り、細かい雨が朝から<u>ぎりぎり</u>降っている。",
+      "両親の愛情を受けて、子どもは<u>ぎりぎり</u>と育っている。"
+    ],
+    "answer": 1,
+    "explanation": "ぎりぎり： vừa sát nút, vừa kịp, sát giới hạn (thời gian, số lượng)\nA. Tôi vừa kịp sát nút giờ bắt đầu cuộc họp.\n(2→こつこつ ngày nào anh ấy cũng cần mẫn học để lấy chứng chỉ; 3→しとしと vào mùa mưa, mưa nhỏ rơi lất phất từ sáng; 4→すくすく được bố mẹ yêu thương, đứa trẻ lớn nhanh khỏe mạnh)"
+  },
+  {
+    "wordId": "56578d7e-555a-482a-89a9-37643482a221",
+    "type": "m4",
+    "stem": "がっしり",
+    "options": [
+      "今月は会議や出張で、予定が<u>がっしり</u>詰まっている。",
+      "柔道をしていた彼は、<u>がっしり</u>した体つきだ。",
+      "提出の期限は、<u>がっしり</u>守ってください。",
+      "期待していた結果が出ず、彼女は<u>がっしり</u>していた。"
+    ],
+    "answer": 2,
+    "explanation": "がっしり： rắn chắc, vạm vỡ, vững chãi (thân hình, công trình)\nB. Anh ấy từng tập judo nên có thân hình vạm vỡ.\n(1→びっしり lịch kín mít; 3→きっちり hãy giữ đúng hạn nộp; 4→がっかり cô ấy thất vọng)"
+  },
+  {
+    "wordId": "2a6eba2d-fd67-47eb-af1e-73061a1c5dfc",
+    "type": "m4",
+    "stem": "ひっそり",
+    "options": [
+      "祭りが終わると、村は<u>ひっそり</u>と静まり返った。",
+      "引き出しには、古い書類が<u>ひっそり</u>詰め込まれている。",
+      "彼はテレビを見ながら、大きな声で<u>ひっそり</u>笑った。",
+      "オーブンの中で、パンの表面が<u>ひっそり</u>と色づいた。"
+    ],
+    "answer": 1,
+    "explanation": "ひっそり： tĩnh mịch, vắng lặng; lặng lẽ, kín đáo (sống, làm việc)\nA. Lễ hội kết thúc, cả ngôi làng chìm vào tĩnh lặng.\n(2→ぎっしり giấy tờ nhồi kín ngăn kéo; 3→げらげら cười ha hả; 4→こんがり bánh mì vàng ruộm)"
+  },
+  {
+    "wordId": "28d6045c-1688-40ff-976b-286f170f3810",
+    "type": "m4",
+    "stem": "さらさら",
+    "options": [
+      "このシャンプーを使うと、髪が<u>さらさら</u>になる。",
+      "長時間の会議が終わり、全員<u>さらさら</u>に疲れていた。",
+      "寒さで、子どもの体が<u>さらさら</u>と震えている。",
+      "渋滞にはまり、車は<u>さらさら</u>としか進まなかった。"
+    ],
+    "answer": 1,
+    "explanation": "さらさら： suôn mượt, khô ráo không dính (tóc, cát); róc rách, xào xạc (âm thanh nhẹ)\nA. Dùng loại dầu gội này thì tóc sẽ suôn mượt.\n(2→ぐったり cuộc họp dài kết thúc, ai cũng mệt lả; 3→ぶるぶる vì lạnh, người đứa bé run lẩy bẩy; 4→のろのろ bị kẹt xe, xe chỉ bò chậm chạp)"
+  },
+  {
+    "wordId": "7f5b6e7a-1bc1-43c8-9ca2-3a1be8808a5f",
+    "type": "m4",
+    "stem": "ちやほや",
+    "options": [
+      "春になって、庭の梅が<u>ちやほや</u>咲き始めた。",
+      "早朝、電線の上でスズメが<u>ちやほや</u>と鳴いている。",
+      "<u>ちやほや</u>されて育った彼は、社会に出て苦労した。",
+      "彼は会議の間ずっと、小声で不満を<u>ちやほや</u>言っていた。"
+    ],
+    "answer": 3,
+    "explanation": "ちやほや： nuông chiều, tâng bốc, o bế (người được nhiều người chiều chuộng)\nC. Lớn lên trong sự nuông chiều, anh ấy đã vất vả khi bước ra xã hội.\n(1→ちらほら hoa mơ trong vườn lác đác nở; 2→ちゅんちゅん chim sẻ ríu rít trên dây điện; 4→ぶつぶつ anh ta lẩm bẩm phàn nàn suốt cuộc họp)"
+  },
+  {
+    "wordId": "2db0675b-96da-43fd-bca0-53b5f621c189",
+    "type": "m4",
+    "stem": "つるつる",
+    "options": [
+      "熱が三十九度もあって、頭が<u>つるつる</u>する。",
+      "雨上がりの石段は<u>つるつる</u>滑るので注意してください。",
+      "新人は先輩の質問に<u>つるつる</u>と答えられず、黙ってしまった。",
+      "寒さで、手が<u>つるつる</u>と震えてペンが持てない。"
+    ],
+    "answer": 2,
+    "explanation": "つるつる： trơn láng, nhẵn bóng; trơn trượt\nB. Bậc đá sau mưa trơn trượt, xin hãy cẩn thận.\n(1→ふらふら sốt đến ba mươi chín độ nên đầu choáng váng; 3→すらすら nhân viên mới không trả lời trôi chảy được câu hỏi của đàn anh; 4→ぶるぶる vì lạnh tay run lẩy bẩy không cầm nổi bút)"
+  },
+  {
+    "wordId": "8983f533-6750-49fe-87e6-a6343a5555ec",
+    "type": "m4",
+    "stem": "どろどろ",
+    "options": [
+      "床をワックスで磨いたら、<u>どろどろ</u>に光った。",
+      "彼女は気が小さく、人前に出るといつも<u>どろどろ</u>している。",
+      "雨の中で試合をして、服が<u>どろどろ</u>になった。",
+      "強い風で、屋上の旗が<u>どろどろ</u>とはためいている。"
+    ],
+    "answer": 3,
+    "explanation": "どろどろ： lấm lem bùn đất; sền sệt, nhão nhoét\nC. Thi đấu dưới mưa nên quần áo lấm lem bùn đất.\n(1→ぴかぴか đánh sàn bằng sáp, sàn sáng bóng; 2→おどおど cô ấy nhút nhát, cứ ra trước mọi người là rụt rè; 4→ばたばた gió mạnh khiến lá cờ trên sân thượng bay phần phật)"
+  }
+]

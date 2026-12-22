@@ -1,0 +1,587 @@
+[
+  {
+    "wordId": "d6e0109b-1c6f-439e-be8e-7cf258ba600a",
+    "type": "m1",
+    "stem": "そこは<u>神聖</u>な場所なので、静かに歩いてください。",
+    "options": [
+      "しんさつ",
+      "じんせい",
+      "しんぜい",
+      "しんせい"
+    ],
+    "answer": 4,
+    "explanation": "Thiêng liêng, thần thánh\nĐó là nơi thiêng liêng nên xin hãy đi nhẹ nhàng."
+  },
+  {
+    "wordId": "210f27a6-5cc8-4f89-aa8f-6ae77e3594ac",
+    "type": "m1",
+    "stem": "彼は医者と<u>称する</u>男にだまされた。",
+    "options": [
+      "しょうする",
+      "せいする",
+      "そうする",
+      "きょうする"
+    ],
+    "answer": 1,
+    "explanation": "Xưng, gọi là; lấy cớ, mạo xưng\nAnh ấy bị lừa bởi một người đàn ông xưng là bác sĩ."
+  },
+  {
+    "wordId": "248d88b9-9c86-4e2e-909f-202f3d3b712c",
+    "type": "m1",
+    "stem": "形容詞は名詞を<u>修飾</u>する働きがある。",
+    "options": [
+      "じゅうしょく",
+      "しゅしょく",
+      "しゅうしゅく",
+      "しゅうしょく"
+    ],
+    "answer": 4,
+    "explanation": "Trang trí, tô điểm; bổ nghĩa (ngữ pháp)\nTính từ có chức năng bổ nghĩa cho danh từ."
+  },
+  {
+    "wordId": "0a3bc458-bae9-4ac2-98e5-e442a0147291",
+    "type": "m1",
+    "stem": "戦場はまるで<u>地獄</u>のような光景だった。",
+    "options": [
+      "じごく",
+      "じこく",
+      "じごう",
+      "ちこく"
+    ],
+    "answer": 1,
+    "explanation": "Địa ngục\nChiến trường là cảnh tượng chẳng khác gì địa ngục."
+  },
+  {
+    "wordId": "d25450bd-b3ac-46ce-be4c-ae25db8d66a2",
+    "type": "m1",
+    "stem": "この国は昔、<u>黄金</u>の産地として知られていた。",
+    "options": [
+      "おうだん",
+      "おうこん",
+      "こうごう",
+      "おうごん"
+    ],
+    "answer": 4,
+    "explanation": "Vàng, hoàng kim\nNước này ngày xưa nổi tiếng là nơi sản xuất vàng."
+  },
+  {
+    "wordId": "2afe0260-c257-4c45-9012-4594b6a50ef6",
+    "type": "m1",
+    "stem": "山の中から古代の<u>遺跡</u>が発見された。",
+    "options": [
+      "いしき",
+      "いせき",
+      "いせい",
+      "いさん"
+    ],
+    "answer": 2,
+    "explanation": "Di tích\nNgười ta đã phát hiện di tích cổ đại trong núi."
+  },
+  {
+    "wordId": "bf37c44b-6f8b-4d98-8acd-486e46f26f39",
+    "type": "m1",
+    "stem": "祖父は家族に宛てて<u>遺言</u>を書き残した。",
+    "options": [
+      "いげん",
+      "ゆいしん",
+      "ゆいごん",
+      "ゆいのう"
+    ],
+    "answer": 3,
+    "explanation": "Di chúc, lời trăn trối\nÔng tôi đã viết lại di chúc gửi cho gia đình."
+  },
+  {
+    "wordId": "f8106250-fe33-4ec2-9b8e-4436563ba3ee",
+    "type": "m1",
+    "stem": "彼は毎朝座<u>禅</u>を組んで心を落ち着かせる。",
+    "options": [
+      "せん",
+      "ぜい",
+      "げん",
+      "ぜん"
+    ],
+    "answer": 4,
+    "explanation": "Thiền\nMỗi sáng anh ấy ngồi thiền (座禅) để giữ tâm bình tĩnh."
+  },
+  {
+    "wordId": "ba8a8497-4959-4468-b754-0e08d2dae718",
+    "type": "m1",
+    "stem": "部屋の<u>装飾</u>にこだわって家具を選んだ。",
+    "options": [
+      "そうしょく",
+      "しょうしょく",
+      "そうしき",
+      "そうじょく"
+    ],
+    "answer": 1,
+    "explanation": "Trang trí\nTôi chọn đồ nội thất một cách kỹ lưỡng chú trọng việc trang trí phòng."
+  },
+  {
+    "wordId": "9f9c6001-35c9-47d6-9231-6e6969b56c63",
+    "type": "m1",
+    "stem": "大学で世界の<u>宗教</u>について学んでいる。",
+    "options": [
+      "しゅぎょう",
+      "しゅうぎょう",
+      "しゅうきょう",
+      "じゅうきょう"
+    ],
+    "answer": 3,
+    "explanation": "Tôn giáo\nTôi đang học về các tôn giáo trên thế giới ở trường đại học."
+  },
+  {
+    "wordId": "7788098d-6f48-47dc-a921-54d0c888e3bd",
+    "type": "m1",
+    "stem": "<u>封建</u>社会では身分が生まれで決まっていた。",
+    "options": [
+      "ほうけん",
+      "ほうげん",
+      "ほうかい",
+      "ほうこく"
+    ],
+    "answer": 1,
+    "explanation": "Phong kiến\nTrong xã hội phong kiến, thân phận được quyết định bởi nguồn gốc xuất thân."
+  },
+  {
+    "wordId": "c5dcdfdc-131a-45ca-b455-11b0723b9afc",
+    "type": "m1",
+    "stem": "古い屋敷に<u>幽霊</u>が出るといううわさがある。",
+    "options": [
+      "ゆうりょう",
+      "ゆうれつ",
+      "ゆうれい",
+      "ゆうえき"
+    ],
+    "answer": 3,
+    "explanation": "Ma, hồn ma\nCó tin đồn rằng trong căn nhà cổ có ma xuất hiện."
+  },
+  {
+    "wordId": "3ab3f841-5886-465b-ac92-8867e3321c68",
+    "type": "m1",
+    "stem": "かつてローマは広大な<u>帝国</u>を築いた。",
+    "options": [
+      "ていきょう",
+      "ていこく",
+      "ていこう",
+      "ていけい"
+    ],
+    "answer": 2,
+    "explanation": "Đế quốc\nNgày xưa La Mã đã xây dựng một đế quốc rộng lớn."
+  },
+  {
+    "wordId": "b838dae0-ae20-4c62-a317-df9cf802ed2a",
+    "type": "m1",
+    "stem": "寺の<u>僧</u>が朝早くから庭を掃いている。",
+    "options": [
+      "ぞう",
+      "そう",
+      "しょう",
+      "せい"
+    ],
+    "answer": 2,
+    "explanation": "Nhà sư\nNhà sư của chùa quét sân từ sáng sớm."
+  },
+  {
+    "wordId": "f2f33929-49e9-4aef-a9f3-5ed19f0a50e5",
+    "type": "m1",
+    "stem": "温泉に入ると<u>極楽</u>にいるような気分になる。",
+    "options": [
+      "こくらく",
+      "ごらく",
+      "ごくろう",
+      "ごくらく"
+    ],
+    "answer": 4,
+    "explanation": "Cực lạc, thiên đường\nNgâm suối nước nóng khiến tôi có cảm giác như đang ở cõi cực lạc."
+  },
+  {
+    "wordId": "c7e2b466-8240-41c1-a084-aa8aadbd78ab",
+    "type": "m1",
+    "stem": "川底に泥が<u>沈殿</u>して水が澄んだ。",
+    "options": [
+      "ちんもく",
+      "ちんでん",
+      "ちんぎん",
+      "ちんれつ"
+    ],
+    "answer": 2,
+    "explanation": "Kết tủa, lắng cặn\nBùn lắng xuống đáy sông nên nước trở nên trong."
+  },
+  {
+    "wordId": "5317fa5a-63e0-4609-bbfb-1949a14ee953",
+    "type": "m1",
+    "stem": "大学で<u>哲学</u>を専攻して人生の意味を考えた。",
+    "options": [
+      "てつづき",
+      "てっきん",
+      "てつや",
+      "てつがく"
+    ],
+    "answer": 4,
+    "explanation": "Triết học\nTôi học chuyên ngành triết học ở đại học và suy ngẫm về ý nghĩa cuộc sống."
+  },
+  {
+    "wordId": "06cb6165-105e-4038-9255-08e0f02d715c",
+    "type": "m1",
+    "stem": "教会で<u>聖書</u>の一節を読み上げた。",
+    "options": [
+      "せいじょ",
+      "せいそ",
+      "せいしょ",
+      "しょうしょ"
+    ],
+    "answer": 3,
+    "explanation": "Kinh Thánh\nTôi đã đọc to một đoạn trong Kinh Thánh ở nhà thờ."
+  },
+  {
+    "wordId": "20e1c39b-d30d-4ba9-9a1b-1e2ca02ac12a",
+    "type": "m1",
+    "stem": "商品の<u>名称</u>を変更することが決まった。",
+    "options": [
+      "めいそう",
+      "めいしょう",
+      "めいせい",
+      "めいしょ"
+    ],
+    "answer": 2,
+    "explanation": "Danh xưng, tên gọi\nĐã quyết định đổi tên gọi của sản phẩm."
+  },
+  {
+    "wordId": "c3bb073e-ef04-4f4a-9afd-a43139cb8630",
+    "type": "m1",
+    "stem": "大切な人を亡くして、生きる気力を<u>喪失</u>した。",
+    "options": [
+      "そうしつ",
+      "そうしき",
+      "そうしん",
+      "そうしゅつ"
+    ],
+    "answer": 1,
+    "explanation": "Mất, đánh mất\nMất đi người thân yêu, tôi đã đánh mất ý chí sống."
+  },
+  {
+    "wordId": "33fc3bd3-f096-4a66-8831-48adc47c5cef",
+    "type": "m1",
+    "stem": "地方ごとの<u>風俗</u>を調べて論文にまとめた。",
+    "options": [
+      "ふうそく",
+      "ふぞく",
+      "ふうぞく",
+      "ふうしゅう"
+    ],
+    "answer": 3,
+    "explanation": "Phong tục, tập quán; dịch vụ tình dục\nTôi tìm hiểu phong tục từng địa phương rồi tổng hợp thành luận văn."
+  },
+  {
+    "wordId": "ad8be78f-ad5f-46c8-b1fa-ac5b52f1d981",
+    "type": "m1",
+    "stem": "新しい制度の<u>恩恵</u>を受ける人が増えている。",
+    "options": [
+      "おんげい",
+      "おんけい",
+      "えんけい",
+      "おんせい"
+    ],
+    "answer": 2,
+    "explanation": "Ân huệ, lợi ích\nSố người được hưởng lợi từ chế độ mới đang tăng lên."
+  },
+  {
+    "wordId": "d469b5f5-fdae-4566-9c64-576b4b367208",
+    "type": "m1",
+    "stem": "不当な扱いに、社員は<u>憤慨</u>して抗議した。",
+    "options": [
+      "ふんいき",
+      "ふんがい",
+      "ふんそう",
+      "ふんまつ"
+    ],
+    "answer": 2,
+    "explanation": "Phẫn nộ\nTrước cách đối xử bất công, nhân viên đã phẫn nộ và phản đối."
+  },
+  {
+    "wordId": "851fe3d2-a650-470b-b265-de60dfada171",
+    "type": "m1",
+    "stem": "寺の本堂には大きな<u>仏像</u>が安置されている。",
+    "options": [
+      "ぶっそう",
+      "ふつう",
+      "ぶつり",
+      "ぶつぞう"
+    ],
+    "answer": 4,
+    "explanation": "Tượng Phật\nTrong chính điện của chùa có đặt một bức tượng Phật lớn."
+  },
+  {
+    "wordId": "18057cbd-32b0-4475-ba3c-4b42eee41c72",
+    "type": "m1",
+    "stem": "彼は故郷で<u>英雄</u>として迎えられた。",
+    "options": [
+      "えいよう",
+      "えいぎょう",
+      "えいきゅう",
+      "えいゆう"
+    ],
+    "answer": 4,
+    "explanation": "Anh hùng\nAnh ấy được đón tiếp như một anh hùng ở quê nhà."
+  },
+  {
+    "wordId": "27b23347-3568-4b9a-914f-2ed22be13edf",
+    "type": "m1",
+    "stem": "子どもたちに<u>道徳</u>の大切さを教える。",
+    "options": [
+      "どうとう",
+      "どうてい",
+      "どうそう",
+      "どうとく"
+    ],
+    "answer": 4,
+    "explanation": "Đạo đức\nDạy cho trẻ em tầm quan trọng của đạo đức."
+  },
+  {
+    "wordId": "66b42565-7489-4a39-9959-8072df14f457",
+    "type": "m1",
+    "stem": "日本には<u>仏教</u>が六世紀ごろに伝わった。",
+    "options": [
+      "ふっきゅう",
+      "ふっこう",
+      "ぶっきょう",
+      "ふっきょう"
+    ],
+    "answer": 3,
+    "explanation": "Phật giáo\nPhật giáo được truyền vào Nhật Bản vào khoảng thế kỷ thứ sáu."
+  },
+  {
+    "wordId": "23ffe81d-f799-4bca-ae17-3e419ef3e6cd",
+    "type": "m1",
+    "stem": "人々は王を神のように<u>崇拝</u>していた。",
+    "options": [
+      "さんぱい",
+      "すうはい",
+      "すうばい",
+      "すうがく"
+    ],
+    "answer": 2,
+    "explanation": "Sùng bái\nNgười dân sùng bái nhà vua như thần thánh."
+  },
+  {
+    "wordId": "8faac72e-cd9f-46c5-b6fd-22ed8946c954",
+    "type": "m1",
+    "stem": "先生から受けた<u>恩</u>は一生忘れない。",
+    "options": [
+      "おん",
+      "えん",
+      "ぼん",
+      "おう"
+    ],
+    "answer": 1,
+    "explanation": "Ơn\nTôi sẽ không bao giờ quên ơn thầy đã giúp đỡ suốt đời."
+  },
+  {
+    "wordId": "980dec74-7393-4225-aa90-16c359ea40d8",
+    "type": "m1",
+    "stem": "人前で<u>侮辱</u>されて、彼はひどく腹を立てた。",
+    "options": [
+      "ふじょう",
+      "ぶじょく",
+      "ぶじゅつ",
+      "ぶしょう"
+    ],
+    "answer": 2,
+    "explanation": "Xúc phạm\nBị xúc phạm trước mặt mọi người, anh ấy vô cùng tức giận."
+  },
+  {
+    "wordId": "c464bea5-5b3f-4b15-b5d3-a83ebd684c85",
+    "type": "m1",
+    "stem": "ローマ<u>皇帝</u>は絶大な権力を持っていた。",
+    "options": [
+      "こうたい",
+      "こうせい",
+      "こうてい",
+      "こうさい"
+    ],
+    "answer": 3,
+    "explanation": "Hoàng đế\nHoàng đế La Mã nắm trong tay quyền lực to lớn."
+  },
+  {
+    "wordId": "c86a8005-31b6-4045-87fb-231d7d5f3006",
+    "type": "m1",
+    "stem": "意見を言わないと職場で<u>孤立</u>してしまう。",
+    "options": [
+      "こうりつ",
+      "こうりゅう",
+      "こりつ",
+      "ごりつ"
+    ],
+    "answer": 3,
+    "explanation": "Cô lập\nNếu không nói ý kiến thì sẽ bị cô lập ở nơi làm việc."
+  },
+  {
+    "wordId": "44284c03-fa5d-4168-9ec5-82bdd04424dd",
+    "type": "m1",
+    "stem": "山の上に古い<u>神殿</u>が残っている。",
+    "options": [
+      "しんでん",
+      "しんてん",
+      "せんでん",
+      "しんぞう"
+    ],
+    "answer": 1,
+    "explanation": "Thần điện\nTrên đỉnh núi còn lại một thần điện cổ."
+  },
+  {
+    "wordId": "3b020843-a325-445b-96e5-4e12c02c1e88",
+    "type": "m1",
+    "stem": "戦争で親を失った<u>孤児</u>を支援する団体を作った。",
+    "options": [
+      "こじ",
+      "ごじ",
+      "こうじ",
+      "こじん"
+    ],
+    "answer": 1,
+    "explanation": "Trẻ mồ côi, cô nhi\nAnh ấy lập một tổ chức hỗ trợ trẻ mồ côi mất cha mẹ vì chiến tranh."
+  },
+  {
+    "wordId": "00d49687-404a-4fd2-a789-9b49f9c6b084",
+    "type": "m1",
+    "stem": "公園に戦没者を悼む<u>碑</u>が建てられた。",
+    "options": [
+      "ひ",
+      "び",
+      "み",
+      "し"
+    ],
+    "answer": 1,
+    "explanation": "Bia\nMột tấm bia tưởng niệm những người đã hy sinh trong chiến tranh được dựng ở công viên."
+  },
+  {
+    "wordId": "0988b836-6a82-4a5d-8362-40f0f22dc3ac",
+    "type": "m1",
+    "stem": "この地域の<u>民俗</u>芸能は国の文化財に指定されている。",
+    "options": [
+      "みんしゅく",
+      "みんしゅう",
+      "みんしゅ",
+      "みんぞく"
+    ],
+    "answer": 4,
+    "explanation": "Dân tục, tập quán\nNghệ thuật dân gian của vùng này được công nhận là di sản văn hóa quốc gia."
+  },
+  {
+    "wordId": "fe7a2476-fddf-479b-88b4-c26c6cd084e5",
+    "type": "m1",
+    "stem": "若い僧が山の寺で厳しい<u>修行</u>に励んでいる。",
+    "options": [
+      "しゅうぎょう",
+      "じゅぎょう",
+      "しゅうきょう",
+      "しゅぎょう"
+    ],
+    "answer": 4,
+    "explanation": "Tu hành\nNhà sư trẻ đang nỗ lực tu hành khắc khổ trong ngôi chùa trên núi."
+  },
+  {
+    "wordId": "674f0f00-019b-44e6-9178-b2bd2e6c5910",
+    "type": "m1",
+    "stem": "この町はかつて城主が治めた<u>城下</u>町として栄えた。",
+    "options": [
+      "しょうか",
+      "せいか",
+      "じょうか",
+      "じょうが"
+    ],
+    "answer": 3,
+    "explanation": "Khu vực quanh thành (dưới chân thành)\nThị trấn này từng thịnh vượng như một thị trấn dưới chân thành do lãnh chúa cai quản."
+  },
+  {
+    "wordId": "90842acd-547d-4051-8478-67d7e48b0fef",
+    "type": "m1",
+    "stem": "観光客は豪華な<u>宮殿</u>を見学した。",
+    "options": [
+      "きゅうりょう",
+      "きゅうけい",
+      "きゅうでん",
+      "きゅうけつ"
+    ],
+    "answer": 3,
+    "explanation": "Cung điện\nDu khách đã tham quan cung điện lộng lẫy."
+  },
+  {
+    "wordId": "6d1f120f-92ed-483f-8b48-17b7a826a39a",
+    "type": "m1",
+    "stem": "一人暮らしの老人が<u>孤独</u>を感じる問題が深刻だ。",
+    "options": [
+      "こうどく",
+      "こどく",
+      "ほどく",
+      "ごどく"
+    ],
+    "answer": 2,
+    "explanation": "Cô độc\nVấn đề người già sống một mình cảm thấy cô độc đang trở nên nghiêm trọng."
+  },
+  {
+    "wordId": "43a96299-fa64-4b12-b8ec-8384fa194fdc",
+    "type": "m1",
+    "stem": "この地方では古くから山への<u>信仰</u>が盛んだ。",
+    "options": [
+      "しんごう",
+      "しんこく",
+      "しんこう",
+      "しんそう"
+    ],
+    "answer": 3,
+    "explanation": "Tín ngưỡng\nỞ vùng này từ xưa tín ngưỡng thờ núi rất phát triển."
+  },
+  {
+    "wordId": "4e4ce729-bd59-4522-9f7e-10f05fffaf8c",
+    "type": "m1",
+    "stem": "彼は浄土<u>宗</u>の寺で生まれ育った。",
+    "options": [
+      "しょう",
+      "しゅう",
+      "しゅ",
+      "じゅう"
+    ],
+    "answer": 2,
+    "explanation": "Tông, phái (tôn giáo)\nAnh ấy sinh ra và lớn lên trong một ngôi chùa thuộc phái Tịnh Độ."
+  },
+  {
+    "wordId": "10f75db0-b9f2-468a-b161-4f49e6209da9",
+    "type": "m1",
+    "stem": "医療の現場では<u>倫理</u>が強く問われる。",
+    "options": [
+      "りんり",
+      "りんじ",
+      "りんかい",
+      "りんしょう"
+    ],
+    "answer": 1,
+    "explanation": "Luân lý\nTrong lĩnh vực y tế, luân lý được đặt ra rất nghiêm ngặt."
+  },
+  {
+    "wordId": "1f88d887-8cda-49a9-a3dc-2307e7706984",
+    "type": "m1",
+    "stem": "彼は<u>清濁</u>併せ呑む度量の持ち主だ。",
+    "options": [
+      "せいだく",
+      "しょうだく",
+      "せいたく",
+      "せいどく"
+    ],
+    "answer": 1,
+    "explanation": "Trong và đục; thiện và ác, tốt và xấu\nÔng ấy là người có độ lượng chấp nhận cả cái tốt lẫn cái xấu."
+  },
+  {
+    "wordId": "34d0e65d-46f6-4c03-9fa9-8e51a82ed7cc",
+    "type": "m1",
+    "stem": "警察は逃げた犯人の足取りを<u>追跡</u>している。",
+    "options": [
+      "ついせき",
+      "ついらく",
+      "ついきゅう",
+      "ついほう"
+    ],
+    "answer": 1,
+    "explanation": "Truy đuổi, lần theo dấu vết; theo dõi\nCảnh sát đang truy đuổi dấu vết tên tội phạm bỏ trốn."
+  }
+]

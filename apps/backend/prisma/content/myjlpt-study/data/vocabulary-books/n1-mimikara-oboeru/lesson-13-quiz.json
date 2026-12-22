@@ -1,0 +1,1757 @@
+[
+  {
+    "wordId": "13213fb6-cb93-4297-a2e9-9817e3f333ce",
+    "type": "m1",
+    "stem": "新たな証拠が見つかり、一審の判決が<u>覆された</u>。",
+    "options": [
+      "くつがえされた",
+      "ふくされた",
+      "くつかえされた",
+      "ひるがえされた"
+    ],
+    "answer": 1,
+    "explanation": "Lật ngược, đảo ngược (phán quyết, định luận, dự đoán)\nCó chứng cứ mới được tìm thấy nên phán quyết sơ thẩm đã bị lật ngược."
+  },
+  {
+    "wordId": "f7f981c6-61ae-466d-90b6-8a62c4f85df0",
+    "type": "m1",
+    "stem": "泣きながら怒る弟を、兄が優しく<u>宥めて</u>いた。",
+    "options": [
+      "なごめて",
+      "ゆうめて",
+      "なだめて",
+      "なぐさめて"
+    ],
+    "answer": 3,
+    "explanation": "Dỗ dành, xoa dịu, làm nguôi (cơn giận, cơn khóc)\nNgười anh đang nhẹ nhàng dỗ dành đứa em vừa khóc vừa giận dỗi."
+  },
+  {
+    "wordId": "02026fd5-72bd-4e47-8dfb-b79a4e1b8427",
+    "type": "m2",
+    "stem": "長年重い荷物を片方の肩で持ち続けたせいで、姿勢が（　　）しまった。",
+    "options": [
+      "たるんで",
+      "ゆがんで",
+      "しなって",
+      "よじれて"
+    ],
+    "answer": 2,
+    "explanation": "Vì nhiều năm cứ xách đồ nặng bằng một bên vai nên tư thế của tôi đã bị lệch.\n  A. たるんで： chùng xuống; lơi lỏng, uể oải (ロープがたるむ, 気持ちがたるむ)\n  B. ゆがんで： méo mó, lệch đi khỏi dạng đúng (姿勢がゆがむ, 顔がゆがむ) ✅\n  C. しなって： uốn cong mà không gãy (枝がしなう, 竿がしなう)\n  D. よじれて： bị xoắn, vặn lại (ひもがよじれる, 腹がよじれる)"
+  },
+  {
+    "wordId": "9d97a533-7b06-4b01-9f55-a05f8796c307",
+    "type": "m2",
+    "stem": "彼は最近、器を自分で焼くほど陶芸に（　　）いる。",
+    "options": [
+      "浸って",
+      "凝って",
+      "懲りて",
+      "構って"
+    ],
+    "answer": 2,
+    "explanation": "Dạo này anh ấy say mê gốm đến mức tự nung lấy đồ gốm.\n  A. ひたって： đắm chìm (trong kỷ niệm, cảm xúc)\n  B. こって： say mê, mải mê (một thú vui, sở thích), làm rất kỹ ✅\n  C. こりて： chừa, rút ra bài học sau thất bại\n  D. かまって： bận tâm, để ý chăm sóc (ai), đi với 人に"
+  },
+  {
+    "wordId": "a0b29a0d-6f80-4ee8-b662-d556c4ca4ce9",
+    "type": "m2",
+    "stem": "専門家の意見を参考に、建物に耐震工事を（　　）ことになった。",
+    "options": [
+      "催す",
+      "施す",
+      "及ぼす",
+      "費やす"
+    ],
+    "answer": 2,
+    "explanation": "Tham khảo ý kiến chuyên gia, người ta đã quyết định tiến hành gia cố chống động đất cho tòa nhà.\n  A. もよおす： tổ chức (hội, tiệc, sự kiện)\n  B. ほどこす： tiến hành, áp dụng (biện pháp, điều trị, gia công) lên đối tượng ✅\n  C. およぼす： gây ra, tác động đến (ảnh hưởng, thiệt hại)\n  D. ついやす： tiêu tốn (thời gian, tiền bạc, công sức)"
+  },
+  {
+    "wordId": "240ef4d1-d1f5-4855-9b67-8e01c022f7ec",
+    "type": "m2",
+    "stem": "冷蔵庫の奥に入れたまま忘れていたきゅうりが、すっかり（　　）いた。",
+    "options": [
+      "ちぢれて",
+      "しなびて",
+      "ただれて",
+      "すさんで"
+    ],
+    "answer": 2,
+    "explanation": "Quả dưa chuột tôi để quên trong góc tủ lạnh đã héo quắt hết cả.\n  A. ちぢれて： (tóc, sợi) quăn, xoăn tít\n  B. しなびて： (rau quả, hoa) héo quắt, teo tóp lại vì mất nước ✅\n  C. ただれて： (da, niêm mạc) lở loét, sưng tấy\n  D. すさんで： (tâm hồn, lối sống) trở nên buông thả, hoang tàn"
+  },
+  {
+    "wordId": "2af12987-d211-40b3-ad87-eb7b20f8ee8f",
+    "type": "m2",
+    "stem": "世界遺産への登録は、この小さな町に莫大な観光収入を（　　）。",
+    "options": [
+      "寄せた",
+      "果たした",
+      "施した",
+      "もたらした"
+    ],
+    "answer": 4,
+    "explanation": "Việc được công nhận là di sản thế giới đã đem lại cho thị trấn nhỏ này nguồn thu du lịch khổng lồ.\n  A. よせた： dồn về, gửi gắm (kỳ vọng, sự quan tâm)\n  B. はたした： hoàn thành, làm tròn (vai trò, nhiệm vụ)\n  C. ほどこした： (người) ban, thực hiện (ân huệ, biện pháp, điều trị)\n  D. もたらした： đem lại, mang đến (kết quả, thay đổi, lợi ích, thiệt hại) ✅"
+  },
+  {
+    "wordId": "f00eabc8-bb20-4622-b8bc-e44d5ea463d6",
+    "type": "m2",
+    "stem": "娘の帰りが遅いので、母親は一晩中気を（　　）いた。",
+    "options": [
+      "配って",
+      "遣って",
+      "取られて",
+      "揉んで"
+    ],
+    "answer": 4,
+    "explanation": "Vì con gái về muộn nên người mẹ cứ thấp thỏm lo lắng suốt cả đêm.\n  A. くばって： (気を配る) để ý, chu đáo quan tâm đến mọi mặt\n  B. つかって： (気を遣う) giữ ý, ý tứ để người khác không phiền lòng\n  C. とられて： (気を取られる) bị phân tâm, mải để ý chuyện khác\n  D. もんで： (気を揉む) sốt ruột, thấp thỏm lo lắng ✅"
+  },
+  {
+    "wordId": "8f74e32a-45cc-4aef-80f5-9ca8be267b43",
+    "type": "m2",
+    "stem": "両国の主張は大きく（　　）おり、今回の会談で合意に至るのは難しいだろう。",
+    "options": [
+      "欠けて",
+      "隔たって",
+      "逸れて",
+      "退いて"
+    ],
+    "answer": 2,
+    "explanation": "Lập trường của hai nước cách xa nhau rất nhiều, nên khó mà đạt được thỏa thuận trong cuộc hội đàm lần này.\n  A. かけて： bị thiếu, bị sứt mẻ\n  B. へだたって： (khoảng cách, ý kiến, thời gian) cách xa nhau ✅\n  C. それて： chệch hướng, lạc ra khỏi (chủ đề, mục tiêu)\n  D. しりぞいて： lùi lại, rút lui (khỏi chức vụ, vị trí)"
+  },
+  {
+    "wordId": "0503ac62-9162-441e-ad61-07b25a25391c",
+    "type": "m2",
+    "stem": "物価が上がる中、この店は十年間ラーメンの値段を（　　）いる。",
+    "options": [
+      "据え置いて",
+      "差し置いて",
+      "取り置いて",
+      "立て替えて"
+    ],
+    "answer": 1,
+    "explanation": "Giữa lúc vật giá leo thang, quán này vẫn giữ nguyên giá mì ramen suốt mười năm.\n  A. すえおいて： giữ nguyên, không thay đổi (giá cả, lãi suất, mức phí); đặt cố định ✅\n  B. さしおいて： gạt sang một bên, bỏ qua (người trên, việc quan trọng)\n  C. とりおいて： để dành, giữ lại (hàng hóa cho khách)\n  D. たてかえて： trả hộ, ứng trước (tiền cho người khác)"
+  },
+  {
+    "wordId": "7a48fff8-a6de-45e0-b489-a5218143c73b",
+    "type": "m2",
+    "stem": "経営が悪化したその会社では、取引先への支払いが（　　）がちになっている。",
+    "options": [
+      "怠り",
+      "外れ",
+      "尽き",
+      "滞り"
+    ],
+    "answer": 4,
+    "explanation": "Ở công ty làm ăn sa sút đó, việc thanh toán cho đối tác hay bị chậm trễ.\n  A. おこたり： lơ là, bỏ bê (nghĩa vụ, sự chú ý), đi với を\n  B. はずれ： lệch, trật (dự đoán, mục tiêu); tuột ra\n  C. つき： cạn kiệt, hết sạch (tiền vốn, sức lực)\n  D. とどこおり： đình trệ, ứ đọng, chậm trễ (thanh toán, công việc, giao thông) ✅"
+  },
+  {
+    "wordId": "927e41c0-997b-4fec-ab78-fade9ae9a664",
+    "type": "m2",
+    "stem": "彼女は英語、中国語、スペイン語の三か国語を自在に（　　）。",
+    "options": [
+      "司る",
+      "担う",
+      "操る",
+      "携える"
+    ],
+    "answer": 3,
+    "explanation": "Cô ấy sử dụng thành thạo ba thứ tiếng là tiếng Anh, tiếng Trung và tiếng Tây Ban Nha.\n  A. つかさどる： cai quản, đảm trách (chức vụ, cơ quan)\n  B. になう： gánh vác (trách nhiệm, vai trò)\n  C. あやつる： điều khiển, sử dụng thành thạo (ngôn ngữ, máy móc); giật dây, thao túng (người) ✅\n  D. たずさえる： mang theo bên mình (đồ vật); cùng nhau (手を携える)"
+  },
+  {
+    "wordId": "8e556b76-0536-495c-b41a-c5f4aff17ae9",
+    "type": "m2",
+    "stem": "静かな図書館で勉強すると、家でやるよりずっと宿題が（　　）。",
+    "options": [
+      "弾む",
+      "和む",
+      "はかどる",
+      "冴える"
+    ],
+    "answer": 3,
+    "explanation": "Học ở thư viện yên tĩnh thì làm bài tập trôi chảy hơn hẳn so với làm ở nhà.\n  A. はずむ： (câu chuyện) rôm rả; (bóng) nảy\n  B. なごむ： (tâm trạng, bầu không khí) dịu lại, thư thái\n  C. はかどる： (công việc, việc học) tiến triển thuận lợi, trôi chảy ✅\n  D. さえる： (đầu óc) minh mẫn, tỉnh táo; (màu, âm) trong trẻo"
+  },
+  {
+    "wordId": "13abe982-00ad-4d37-8689-9c6438ecea39",
+    "type": "m2",
+    "stem": "彼は私の話を途中で（　　）、自分の意見を話し始めた。",
+    "options": [
+      "塞いで",
+      "隔てて",
+      "阻んで",
+      "遮って"
+    ],
+    "answer": 4,
+    "explanation": "Anh ta cắt ngang lời tôi giữa chừng rồi bắt đầu nói ý kiến của mình.\n  A. ふさいで： bịt, lấp kín (穴を塞ぐ, 道を塞ぐ, 耳を塞ぐ)\n  B. へだてて： ngăn cách, cách nhau (川を隔てる, 時を隔てる)\n  C. はばんで： cản trở bước tiến (行く手を阻む, 進出を阻む)\n  D. さえぎって： chặn, cắt ngang (lời nói, ánh sáng, tầm nhìn: 話を遮る) ✅"
+  },
+  {
+    "wordId": "e72acde1-08e7-410d-9a2a-5565046f978f",
+    "type": "m2",
+    "stem": "祖母が編んでくれたマフラーには、温かい気持ちが（　　）いる。",
+    "options": [
+      "込めて",
+      "潜んで",
+      "こもって",
+      "染みて"
+    ],
+    "answer": 3,
+    "explanation": "Chiếc khăn quàng bà đan cho tôi chứa chan tấm lòng ấm áp.\n  A. こめて： dồn, gửi gắm vào (tha động từ: 心を込める)\n  B. ひそんで： ẩn nấp, tiềm ẩn (危険が潜む)\n  C. こもって： chứa chan, gửi gắm bên trong (tự động từ: 心がこもる) ✅\n  D. しみて： thấm vào; thấm thía (水が染みる, 身に染みる)"
+  },
+  {
+    "wordId": "37c61100-a189-4918-a246-6c0840c40a18",
+    "type": "m2",
+    "stem": "切れ味の悪くなった包丁を、砥石で丁寧に（　　）。",
+    "options": [
+      "削った",
+      "研いだ",
+      "刻んだ",
+      "絞った"
+    ],
+    "answer": 2,
+    "explanation": "Tôi cẩn thận mài lại con dao bếp đã bị cùn bằng đá mài.\n  A. けずった： gọt, bào, cắt bớt (bút chì, gỗ, ngân sách)\n  B. といだ： mài sắc (dao, kéo); vo (gạo) ✅\n  C. きざんだ： băm, thái nhỏ (rau, thịt); khắc\n  D. しぼった： vắt, ép (khăn, nước cam); thu hẹp"
+  },
+  {
+    "wordId": "f8b744ad-9fb0-4c1e-943f-fb0b2b70b25e",
+    "type": "m2",
+    "stem": "一人暮らしの寂しさを（　　）ために、毎晩好きな音楽を聴いている。",
+    "options": [
+      "逸らす",
+      "散らす",
+      "濁す",
+      "紛らす"
+    ],
+    "answer": 4,
+    "explanation": "Để khuây khỏa nỗi cô đơn khi sống một mình, tối nào tôi cũng nghe nhạc mình thích.\n  A. そらす： lảng đi, đánh trống lảng (ánh mắt, câu chuyện)\n  B. ちらす： làm tản ra, rải ra; làm mất tập trung (気を散らす)\n  C. にごす： nói lấp lửng, nói tránh (言葉を濁す)\n  D. まぎらす： làm khuây khỏa, giải khuây (nỗi buồn, cô đơn, cơn đau) ✅"
+  },
+  {
+    "wordId": "ffe2bc03-e255-476f-85ea-0b95f832e12b",
+    "type": "m2",
+    "stem": "人気アイドルの握手会には、開場前から大勢のファンが会場に（　　）。",
+    "options": [
+      "差し掛かった",
+      "押し寄せた",
+      "乗り出した",
+      "押し切った"
+    ],
+    "answer": 2,
+    "explanation": "Ở buổi bắt tay của thần tượng nổi tiếng, từ trước giờ mở cửa đã có đông đảo người hâm mộ ùn ùn kéo đến hội trường.\n  A. さしかかった： đi tới đúng chỗ, giai đoạn nào đó (坂に差し掛かる, 交差点に差し掛かる)\n  B. おしよせた： ùn ùn kéo đến, dồn dập tràn tới (群衆, sóng, làn sóng) ✅\n  C. のりだした： nhoài người ra; bắt tay vào việc lớn (身を乗り出す, 事業に乗り出す)\n  D. おしきった： bất chấp phản đối mà làm tới cùng (反対を押し切る)"
+  },
+  {
+    "wordId": "cc626bc9-3860-4820-8d05-e5c04347c6c3",
+    "type": "m2",
+    "stem": "泣きやまない子どもに（　　）、若い母親は途方に暮れていた。",
+    "options": [
+      "手掛けて",
+      "手向かって",
+      "突っかかって",
+      "手こずって"
+    ],
+    "answer": 4,
+    "explanation": "Vất vả với đứa con khóc mãi không nín, người mẹ trẻ không biết phải làm sao.\n  A. てがけて： tự tay làm, phụ trách (công việc, tác phẩm), đi với を\n  B. てむかって： chống lại, kháng cự (người có sức mạnh hơn)\n  C. つっかかって： gây sự, cãi lại hằn học với ai\n  D. てこずって： vất vả, chật vật vì khó xử lý (người, việc khó) ✅"
+  },
+  {
+    "wordId": "41f6eda2-cdfd-440e-8635-e9af7f705178",
+    "type": "m2",
+    "stem": "わずか一本の論文によって、それまでの定説が（　　）。",
+    "options": [
+      "裏返った",
+      "覆した",
+      "覆った",
+      "寝返った"
+    ],
+    "answer": 3,
+    "explanation": "Chỉ bằng một bài nghiên cứu, thuyết được công nhận từ trước đến nay đã bị lật đổ.\n  A. うらがえった： bị lộn trái, lật mặt sau lên (服が裏返る, 声が裏返る)\n  B. くつがえした： lật ngược (tha động từ: 判決を覆す)\n  C. くつがえった： bị lật ngược, bị đảo ngược (tự động từ: 定説が覆る, 判決が覆る) ✅\n  D. ねがえった： trở cờ, phản bội theo phe địch; trở mình khi ngủ"
+  },
+  {
+    "wordId": "77d7f018-1b59-40e9-81a0-900716916c1f",
+    "type": "m2",
+    "stem": "雷が鳴り始めると、うちの犬はいつも（　　）ソファの下に隠れてしまう。",
+    "options": [
+      "見とれて",
+      "あきれて",
+      "懲りて",
+      "おびえて"
+    ],
+    "answer": 4,
+    "explanation": "Hễ sấm bắt đầu nổ là con chó nhà tôi lại sợ hãi chui xuống gầm ghế sofa.\n  A. みとれて： ngắm say mê, nhìn đến ngẩn người\n  B. あきれて： sững sờ, ngán ngẩm (vì quá tệ, quá vô lý)\n  C. こりて： chừa, sợ không dám lặp lại (sau khi nếm trải thất bại)\n  D. おびえて： sợ hãi, khiếp sợ, run sợ ✅"
+  },
+  {
+    "wordId": "40002015-43dc-4666-baec-353b2803c58a",
+    "type": "m3",
+    "stem": "彼らは政府の転覆を<u>謀って</u>いた。",
+    "options": [
+      "強く要求して",
+      "ひそかに計画して",
+      "公然と非難して",
+      "懸命に阻止して"
+    ],
+    "answer": 2,
+    "explanation": "Bọn họ đã âm mưu lật đổ chính phủ.\n謀（はか）って ≒ ひそかに計画（けいかく）して = âm mưu, ngấm ngầm lên kế hoạch (thường là việc xấu).\n  A. 強く要求して： đòi hỏi mạnh mẽ\n  B. ひそかに計画して： ngấm ngầm lên kế hoạch ✅\n  C. 公然と非難して： công khai chỉ trích\n  D. 懸命に阻止して： ra sức ngăn chặn"
+  },
+  {
+    "wordId": "8e47a341-c0dd-4bca-a5db-a1e65a92898e",
+    "type": "m3",
+    "stem": "公の場に立つ者は、日頃から自らの言動を<u>慎む</u>べきだ。",
+    "options": [
+      "正直に語る",
+      "記録に残す",
+      "注意して控える",
+      "積極的に示す"
+    ],
+    "answer": 3,
+    "explanation": "Người đứng ở vị trí công chúng thì ngày thường nên giữ gìn lời ăn tiếng nói và hành động của mình.\n慎む（つつしむ） ≒ 注意して控える（ちゅういしてひかえる） = thận trọng, giữ chừng mực để khỏi sai sót.\n  A. しょうじきにかたる： nói thật lòng\n  B. きろくにのこす： ghi lại thành hồ sơ\n  C. ちゅういしてひかえる： thận trọng, kiềm chế ✅\n  D. せっきょくてきにしめす： chủ động thể hiện ra"
+  },
+  {
+    "wordId": "49fa5451-771c-40e8-a929-9b0900f8ac6b",
+    "type": "m3",
+    "stem": "休日は外出せずに、家で<u>くつろいで</u>過ごすことが多い。",
+    "options": [
+      "家事をして",
+      "一人きりで",
+      "のんびりして",
+      "ずっと寝て"
+    ],
+    "answer": 3,
+    "explanation": "Ngày nghỉ tôi thường không ra ngoài mà ở nhà thư giãn.\nくつろぐ ≒ のんびりする = thư thả, nghỉ ngơi thoải mái.\n  A. かじをして： làm việc nhà\n  B. ひとりきりで： chỉ có một mình\n  C. のんびりして： thong thả, thư thái ✅\n  D. ずっとねて： ngủ suốt"
+  },
+  {
+    "wordId": "2ab651ea-4673-4ec7-85de-5f31bd3ee6ec",
+    "type": "m3",
+    "stem": "この調査結果は、彼の仮説を<u>裏付ける</u>ものだ。",
+    "options": [
+      "否定する",
+      "修正する",
+      "補足する",
+      "証明する"
+    ],
+    "answer": 4,
+    "explanation": "Kết quả điều tra này chứng minh cho giả thuyết của anh ấy.\n裏付（うらづ）ける ≒ 証明（しょうめい）する = chứng minh, đưa ra căn cứ xác nhận là đúng.\n  A. 否定する： phủ định, bác bỏ\n  B. 修正する： sửa chữa, chỉnh lại\n  C. 補足する： bổ sung thêm phần còn thiếu\n  D. 証明する： chứng minh ✅"
+  },
+  {
+    "wordId": "6cfb9532-42c1-49d7-9f79-6efd699093af",
+    "type": "m3",
+    "stem": "会議の前に確認しておかないと、部署間で数字が<u>食い違う</u>おそれがある。",
+    "options": [
+      "大きく変わる",
+      "一致しない",
+      "間違って伝わる",
+      "まだ決まらない"
+    ],
+    "answer": 2,
+    "explanation": "Nếu không kiểm tra trước cuộc họp thì có nguy cơ số liệu giữa các phòng ban không khớp nhau.\n食い違う（くいちがう） ≒ 一致しない（いっちしない） = không khớp, không thống nhất với nhau.\n  A. おおきくかわる： thay đổi lớn\n  B. いっちしない： không khớp, không trùng nhau ✅\n  C. まちがってつたわる： bị truyền đạt sai\n  D. まだきまらない： vẫn chưa quyết định được"
+  },
+  {
+    "wordId": "6a763262-6946-40f2-9e46-5ee70e2ad1b5",
+    "type": "m3",
+    "stem": "彼は買ったばかりの高級腕時計を、会う人ごとに<u>見せびらかして</u>いた。",
+    "options": [
+      "こっそり見せて",
+      "得意げに見せて",
+      "わざと隠して",
+      "気前よく譲って"
+    ],
+    "answer": 2,
+    "explanation": "Anh ta cứ gặp ai là lại khoe chiếc đồng hồ đắt tiền vừa mua.\n見せびらかす（みせびらかす） ≒ 得意げに見せる（とくいげにみせる） = khoe khoang, cố ý cho người khác xem để tỏ ra hơn người.\n  A. こっそりみせて： lén cho xem\n  B. とくいげにみせて： cho xem với vẻ đắc ý ✅\n  C. わざとかくして： cố tình giấu đi\n  D. きまえよくゆずって： hào phóng nhường lại cho người khác"
+  },
+  {
+    "wordId": "bdfda0af-a574-48af-b820-413314c72928",
+    "type": "m3",
+    "stem": "年を取ったら、無理をせず自分の体を<u>いたわる</u>ことが大切だ。",
+    "options": [
+      "大切にする",
+      "鍛える",
+      "見直す",
+      "試す"
+    ],
+    "answer": 1,
+    "explanation": "Khi đã có tuổi thì điều quan trọng là đừng gắng sức mà hãy biết giữ gìn cơ thể mình.\nいたわる ≒ 大切にする（たいせつにする） = nâng niu, giữ gìn, đối xử ân cần.\n  A. たいせつにする： giữ gìn, quý trọng ✅\n  B. きたえる： rèn luyện (cơ thể, ý chí)\n  C. みなおす： xem xét lại, nhìn nhận lại\n  D. ためす： thử, thử sức"
+  },
+  {
+    "wordId": "bf038220-7794-4d16-b63b-423c256f259c",
+    "type": "m4",
+    "stem": "障る",
+    "options": [
+      "彼の努力が<u>障って</u>、チームは優勝できた。",
+      "交通事故で道路が<u>障って</u>、バスが一時間も遅れた。",
+      "長年の疑問が<u>障って</u>いたが、先生の説明ですっきりした。",
+      "夜更かしは体に<u>障る</u>から、早く寝なさい。"
+    ],
+    "answer": 4,
+    "explanation": "さわる： gây hại, ảnh hưởng xấu (体に障る); làm phật ý (気に障る, 癇に障る)\nD. Thức khuya có hại cho sức khỏe đấy, đi ngủ sớm đi.\n(1→実って nỗ lực của anh ấy đơm hoa kết trái nên đội đã vô địch; 2→塞がって đường bị chắn do tai nạn giao thông nên xe buýt trễ cả tiếng; 3→引っかかって nỗi thắc mắc bao năm cứ vướng trong lòng, nghe thầy giải thích thì thông suốt hẳn)"
+  },
+  {
+    "wordId": "7a5aa873-666a-42c6-b3d3-fb8b1e0a5890",
+    "type": "m4",
+    "stem": "阻む",
+    "options": [
+      "医者に止められているので、甘い物を食べるのを<u>阻んで</u>いる。",
+      "突然の大雪が、救助隊の行く手を<u>阻んだ</u>。",
+      "彼は友人からの食事の誘いを、体調不良を理由に<u>阻んだ</u>。",
+      "大切な書類が風で飛ばないように、文鎮で<u>阻んで</u>おいた。"
+    ],
+    "answer": 2,
+    "explanation": "はばむ： cản trở, chặn không cho tiến lên hay thành công (行く手, 進出, 景気回復)\nB. Trận tuyết lớn bất ngờ đã chặn đường tiến của đội cứu hộ.\n(1→控えて vì bác sĩ cấm nên tôi đang hạn chế ăn đồ ngọt; 3→断った anh ấy viện cớ không khỏe để từ chối lời mời đi ăn của bạn; 4→押さえて tôi lấy cái chặn giấy đè lên để tài liệu quan trọng khỏi bay mất)"
+  },
+  {
+    "wordId": "50a27785-8584-4850-b8ca-62c77206ec47",
+    "type": "m4",
+    "stem": "しがみつく",
+    "options": [
+      "雨の中を歩いたので、ズボンの裾に泥が<u>しがみついて</u>なかなか落ちない。",
+      "彼は七十を過ぎても社長の座に<u>しがみつき</u>、後継者に譲ろうとしない。",
+      "転職した当初は、新しい職場に<u>しがみつく</u>までずいぶん時間がかかった。",
+      "道に迷いながら歩き続け、山頂に<u>しがみついた</u>ときには日が暮れていた。"
+    ],
+    "answer": 2,
+    "explanation": "しがみつく： bám chặt, níu chặt (tay vịn, người); khư khư bám giữ (địa vị, quyền lực)\nB. Dù đã ngoài bảy mươi, ông ấy vẫn khư khư bám lấy ghế giám đốc, không chịu nhường cho người kế nhiệm.\n(1→こびりついて bùn bám chặt ở gấu quần mãi không sạch; 3→なじむ mất khá lâu mới quen được với chỗ làm mới; 4→たどり着いた khi lên tới được đỉnh núi thì trời đã tối)"
+  },
+  {
+    "wordId": "b27273a4-6920-456c-b362-3bd64ea67862",
+    "type": "m4",
+    "stem": "こなす",
+    "options": [
+      "台風で倒れた木が道を<u>こなして</u>、車が通れなくなった。",
+      "彼の冗談は面白くて、会場中を<u>こなして</u>いた。",
+      "彼は一日に十件以上の商談を<u>こなす</u>、社内でも有名な営業マンだ。",
+      "母は古いセーターを<u>こなして</u>、新しいマフラーに編み直した。"
+    ],
+    "answer": 3,
+    "explanation": "こなす： làm trôi chảy, xử lý gọn (công việc, khối lượng lớn); dùng thành thạo (使いこなす)\nC. Anh ấy là nhân viên kinh doanh nổi tiếng trong công ty, một ngày xử lý gọn hơn mười cuộc đàm phán.\n(1→ふさいで cây đổ vì bão chắn đường, xe không qua được; 2→沸かせて câu đùa của anh ấy làm cả hội trường cười rộ; 4→ほどいて mẹ tháo chiếc áo len cũ ra để đan lại thành khăn mới)"
+  },
+  {
+    "wordId": "f488448b-66e5-4b8f-82a1-ff80fc250e36",
+    "type": "m4",
+    "stem": "携える",
+    "options": [
+      "大統領は、両国の友好を願う親書を<u>携えて</u>来日した。",
+      "彼は幼いころから音楽の才能を<u>携えて</u>いて、五歳でピアノを弾きこなした。",
+      "寒くなってきたので、首にマフラーを<u>携えて</u>出かけた。",
+      "この会社は全国に五十の支店を<u>携えて</u>いる。"
+    ],
+    "answer": 1,
+    "explanation": "たずさえる： mang theo, cầm theo bên mình khi đi (書類, 手土産, 親書); hợp sức cùng nhau (手を携える)\nA. Tổng thống mang theo bức thư riêng cầu mong tình hữu nghị giữa hai nước khi sang thăm Nhật Bản.\n(2→備えて từ nhỏ anh ấy đã có sẵn năng khiếu âm nhạc, năm tuổi đã chơi thành thạo piano; 3→巻いて trời trở lạnh nên tôi quàng khăn vào cổ rồi ra ngoài; 4→有して công ty này có năm mươi chi nhánh trên toàn quốc)"
+  },
+  {
+    "wordId": "e929ad64-82f1-4a3b-815d-b4c0a25bea39",
+    "type": "m4",
+    "stem": "潤う",
+    "options": [
+      "急に雨に降られて、着ていた服がびっしょり<u>潤って</u>しまった。",
+      "大型ショッピングモールの開業で人の流れが増え、地元の商店街も<u>潤って</u>いる。",
+      "長い会議が終わって、ようやくその場の雰囲気が<u>潤って</u>きた。",
+      "熱いお茶を一杯飲んだら、冷えきっていた体が<u>潤った</u>。"
+    ],
+    "answer": 2,
+    "explanation": "うるおう： ẩm, được thấm ướt (vừa phải); (kinh tế) khấm khá, dư dả lên\nB. Trung tâm thương mại lớn khai trương làm lượng người qua lại tăng lên, khu phố mua sắm địa phương cũng làm ăn khấm khá.\n(1→濡れて bị mắc mưa nên quần áo ướt sũng; 3→和んで họp dài xong không khí mới dịu lại; 4→温まった uống một cốc trà nóng là người đang lạnh cóng ấm lên)"
+  },
+  {
+    "wordId": "bc8b2caf-6397-4b9e-abea-678a58836930",
+    "type": "m4",
+    "stem": "かさむ",
+    "options": [
+      "夏休みの宿題がどんどん<u>かさんで</u>、遊ぶ時間がまったくない。",
+      "古い木の橋は重さに耐えきれず、真ん中が少し<u>かさんで</u>いる。",
+      "入院が長引いて治療費が<u>かさみ</u>、貯金がほとんどなくなってしまった。",
+      "人気歌手が登場すると、会場の熱気が一気に<u>かさんだ</u>。"
+    ],
+    "answer": 3,
+    "explanation": "かさむ： (chi phí, tiền nong) đội lên, tăng thêm\nC. Nằm viện kéo dài khiến tiền chữa trị đội lên, tiền tiết kiệm gần như hết sạch.\n(1→たまって bài tập hè dồn lại nên chẳng có thời gian chơi; 2→たわんで cây cầu gỗ cũ không chịu nổi sức nặng nên võng xuống ở giữa; 4→高まった ca sĩ nổi tiếng xuất hiện là không khí hội trường nóng lên ngay)"
+  },
+  {
+    "wordId": "dfd22697-aa74-43f7-a2e2-a36fb5f01473",
+    "type": "m4",
+    "stem": "遂げる",
+    "options": [
+      "彼は十年越しの思いを<u>遂げ</u>、ついに彼女と結婚した。",
+      "毎日の努力が<u>遂げて</u>、彼は試験に合格した。",
+      "引っ越しの準備を一日で<u>遂げる</u>のは無理だ。",
+      "長い会議がようやく<u>遂げ</u>、皆ほっとした表情で部屋を出た。"
+    ],
+    "answer": 1,
+    "explanation": "とげる： đạt được, hoàn thành (mục đích, nguyện vọng); đi đến (sự phát triển, kết cục)\nA. Anh ấy đã toại nguyện tâm nguyện ấp ủ suốt mười năm, cuối cùng cũng cưới được cô ấy.\n(2→実って nỗ lực mỗi ngày đã đơm hoa kết trái, anh ấy thi đỗ; 3→済ませる chuẩn bị chuyển nhà xong trong một ngày là không thể; 4→終わり cuộc họp dài cuối cùng cũng kết thúc, ai nấy nhẹ nhõm ra về)"
+  },
+  {
+    "wordId": "616bf532-b297-402d-a204-e901deb7328d",
+    "type": "m4",
+    "stem": "揺らぐ",
+    "options": [
+      "赤ちゃんを寝かせるため、ゆりかごをそっと<u>揺らいだ</u>。",
+      "バスが急に止まって、乗客が前に<u>揺らいで</u>しまった。",
+      "彼は不合格の知らせを聞いて、悔しさに<u>揺らいで</u>いた。",
+      "度重なる失敗で、彼の固い決意も<u>揺らぎ</u>始めた。"
+    ],
+    "answer": 4,
+    "explanation": "ゆらぐ： rung rinh, lay động; (nghĩa bóng) lung lay, mất vững (決意, 信頼, 地位が揺らぐ)\nD. Vì thất bại liên tiếp, quyết tâm sắt đá của anh ấy cũng bắt đầu lung lay.\n(1→揺らした tôi khẽ đung đưa nôi để ru em bé ngủ; 2→よろけて xe buýt phanh gấp làm hành khách chúi người về phía trước; 3→震えて nghe tin trượt, anh ấy run lên vì cay đắng)"
+  },
+  {
+    "wordId": "0e60f816-09bf-4c3e-902e-10a5ff888d82",
+    "type": "m4",
+    "stem": "釣り合う",
+    "options": [
+      "淡い色のこのワンピースは、色白の彼女によく<u>釣り合って</u>いる。",
+      "何度も計算し直したら、ようやく正しい答えが<u>釣り合った</u>。",
+      "二人は年齢も育った環境も<u>釣り合って</u>いて、似合いの夫婦だと言われている。",
+      "待ち合わせの時間に<u>釣り合う</u>ように、少し早めに家を出た。"
+    ],
+    "answer": 3,
+    "explanation": "つりあう： cân bằng, tương xứng (giữa hai bên: thu chi, hai người, hai vật)\nC. Hai người tương xứng cả về tuổi tác lẫn hoàn cảnh lớn lên, ai cũng bảo là một cặp vợ chồng xứng đôi.\n(1→似合って chiếc váy màu nhạt rất hợp với cô ấy da trắng; 2→出た tính đi tính lại mãi mới ra đáp án đúng; 4→間に合う ra khỏi nhà sớm một chút để kịp giờ hẹn)"
+  },
+  {
+    "wordId": "0a000721-6579-4a8b-a436-755b2d4f27e0",
+    "type": "m4",
+    "stem": "募る",
+    "options": [
+      "旅行の思い出に、各地の珍しい切手を<u>募って</u>いる。",
+      "会議の前に、必要な資料をすべて<u>募って</u>おいた。",
+      "町内会では、夏祭りを手伝ってくれるボランティアを<u>募って</u>いる。",
+      "毎月少しずつお金を<u>募って</u>、ついに念願の車を買った。"
+    ],
+    "answer": 3,
+    "explanation": "つのる： chiêu mộ, kêu gọi rộng rãi (người tham gia, tiền quyên góp, ý kiến); (tự động từ) cảm xúc ngày càng dâng lên (不安が募る)\nC. Hội khu phố đang kêu gọi tình nguyện viên giúp sức cho lễ hội mùa hè.\n(1→集めて tôi đang sưu tầm tem hiếm ở các nơi làm kỷ niệm du lịch; 2→揃えて trước cuộc họp tôi đã chuẩn bị đủ mọi tài liệu cần thiết; 4→貯めて mỗi tháng dành dụm từng chút tiền, cuối cùng đã mua được chiếc xe mơ ước)"
+  },
+  {
+    "wordId": "f589a9ac-9d31-4f55-a590-9737e8925432",
+    "type": "m4",
+    "stem": "惜しむ",
+    "options": [
+      "試合に勝った後輩の活躍を、心から<u>惜しんで</u>拍手を送った。",
+      "彼は寝る間も<u>惜しんで</u>、新薬の研究に打ち込んだ。",
+      "会議で何度も同じミスをした部下を、課長は厳しく<u>惜しんだ</u>。",
+      "午後から雨だと聞き、雨を<u>惜しんで</u>傘を持って出かけた。"
+    ],
+    "answer": 2,
+    "explanation": "おしむ： tiếc, không nỡ (chia tay, thời gian); tiếc công, tiếc của (thường dùng 惜しまない)\nB. Anh ấy tiếc cả thời gian ngủ, dồn hết sức vào việc nghiên cứu thuốc mới.\n(1→喜んで vui mừng thật lòng vì đàn em thắng trận; 3→叱った trưởng phòng mắng gay gắt cấp dưới; 4→見越して đoán trước trời mưa nên mang theo ô)"
+  },
+  {
+    "wordId": "7ce334bc-9c2e-472e-a094-09801c903024",
+    "type": "m4",
+    "stem": "懲りる",
+    "options": [
+      "毎日同じ料理ばかりで、さすがに<u>懲りて</u>しまった。",
+      "彼は失敗した部下を厳しく<u>懲りて</u>、二度と同じミスをしないよう指導した。",
+      "前回の旅行で道に迷ったのに<u>懲りて</u>、今回は事前に地図をよく調べておいた。",
+      "徹夜続きで体が<u>懲りて</u>、立っているのもつらい。"
+    ],
+    "answer": 3,
+    "explanation": "こりる： chừa, rút ra bài học sau khi đã gặp chuyện không hay (〜に懲りる, 懲りずに)\nC. Rút kinh nghiệm từ lần đi du lịch trước bị lạc đường, lần này tôi đã xem kỹ bản đồ từ trước.\n(1→飽きて ngày nào cũng một món nên ngán rồi; 2→懲らしめて anh ta phạt nghiêm cấp dưới mắc lỗi; 4→疲れて thức trắng liên tục nên người mệt rã rời)"
+  },
+  {
+    "wordId": "c00234ee-c99a-4a80-b6c0-ebec87a0e961",
+    "type": "m4",
+    "stem": "絡める",
+    "options": [
+      "彼は日曜日になると、一日中ベッドの上で体を<u>絡めて</u>過ごしている。",
+      "出かける前に、玄関のドアの鍵をしっかり<u>絡めた</u>。",
+      "シャワーのあと、濡れた髪をタオルで<u>絡めて</u>からドライヤーで乾かした。",
+      "ゆでたパスタをフライパンに入れ、ソースとよく<u>絡めて</u>から皿に盛る。"
+    ],
+    "answer": 4,
+    "explanation": "からめる： trộn cho bám đều (nước sốt); quấn vào; lồng ghép (vấn đề này với vấn đề khác)\nD. Cho mì Ý đã luộc vào chảo, trộn đều cho sốt bám vào rồi mới bày ra đĩa.\n(1→丸めて chủ nhật nào anh ấy cũng cuộn tròn người trên giường cả ngày; 2→掛けた khóa cửa ra vào cẩn thận trước khi đi; 3→拭いて lau tóc ướt bằng khăn rồi sấy)"
+  },
+  {
+    "wordId": "4f25af52-f8ae-4a0c-9795-199f54748edf",
+    "type": "m4",
+    "stem": "図る",
+    "options": [
+      "彼は毎朝、健康のために散歩を<u>図って</u>いる。",
+      "友人の悩みを<u>図って</u>、優しく声をかけた。",
+      "政府は地方経済の活性化を<u>図る</u>ため、新たな補助金制度を設けた。",
+      "長年の努力が<u>図って</u>、ついに新薬が完成した。"
+    ],
+    "answer": 3,
+    "explanation": "はかる： mưu cầu, tìm cách để thực hiện (活性化・解決・改善・便宜を図る)\nC. Để thúc đẩy kinh tế địa phương sôi động trở lại, chính phủ đã lập ra chế độ trợ cấp mới.\n(1→心がけて sáng nào anh ấy cũng cố gắng đi bộ vì sức khỏe; 2→察して thấu hiểu nỗi lòng bạn nên dịu dàng hỏi han; 4→実って nỗ lực nhiều năm đã có kết quả, thuốc mới hoàn thành)"
+  },
+  {
+    "wordId": "469975bb-d9ae-4946-8ca9-903d06e03044",
+    "type": "m4",
+    "stem": "たどる",
+    "options": [
+      "犯人は警察の追跡を<u>たどって</u>、海外へ逃亡した。",
+      "地図を頼りに細い山道を<u>たどって</u>いくと、小さな神社が見えてきた。",
+      "先輩の指示を<u>たどって</u>作業を進めたので、失敗はなかった。",
+      "彼は毎朝、近所の公園を三周<u>たどる</u>のが日課だ。"
+    ],
+    "answer": 2,
+    "explanation": "たどる： lần theo, men theo (con đường, dấu vết, ký ức); đi theo một chiều hướng (一途をたどる)\nB. Dựa vào bản đồ, men theo con đường núi nhỏ hẹp thì thấy một ngôi đền nhỏ hiện ra.\n(1→逃れて tên tội phạm thoát khỏi sự truy đuổi của cảnh sát rồi trốn ra nước ngoài; 3→従って làm việc theo chỉ thị của đàn anh nên không có sai sót; 4→回る mỗi sáng anh ấy đi ba vòng công viên gần nhà như một thói quen)"
+  },
+  {
+    "wordId": "a8fa04f0-fe20-4ff1-aace-0ce05d561650",
+    "type": "m4",
+    "stem": "隔てる",
+    "options": [
+      "二つの部屋は薄い壁一枚で<u>隔てられて</u>いるだけなので、隣の話し声がよく聞こえる。",
+      "渋滞を避けるため、高速道路を<u>隔てて</u>一般道を走った。",
+      "医師に注意されて、塩分の多い食品を<u>隔てる</u>ようにしている。",
+      "彼は自分の失敗を部下のせいにして、責任を<u>隔てよう</u>とした。"
+    ],
+    "answer": 1,
+    "explanation": "へだてる： ngăn cách, chia ra (bằng một vật ở giữa; hoặc cách nhau về thời gian, khoảng cách)\nA. Hai căn phòng chỉ được ngăn cách bởi một bức tường mỏng nên nghe rõ tiếng nói chuyện bên cạnh.\n(2→避けて tránh đường cao tốc để đi đường thường cho khỏi kẹt xe; 3→控える bị bác sĩ nhắc nên hạn chế đồ ăn nhiều muối; 4→逃れよう đổ lỗi cho cấp dưới để trốn tránh trách nhiệm)"
+  },
+  {
+    "wordId": "8028c940-dcae-4a57-a73d-f83ee6062312",
+    "type": "m1",
+    "stem": "彼は事故で相手に与えた損害を一生かけて<u>償う</u>つもりだ。",
+    "options": [
+      "おぎなう",
+      "つぐなう",
+      "つくなう",
+      "つくろう"
+    ],
+    "answer": 2,
+    "explanation": "Bồi thường, đền bù (thiệt hại), chuộc (lỗi lầm, tội)\nAnh ấy định dành cả đời để bồi thường thiệt hại đã gây ra cho đối phương trong vụ tai nạn."
+  },
+  {
+    "wordId": "7a48fff8-a6de-45e0-b489-a5218143c73b",
+    "type": "m1",
+    "stem": "人手不足のため、工場では作業が<u>滞って</u>いる。",
+    "options": [
+      "とどこうって",
+      "とどまって",
+      "よどんで",
+      "とどこおって"
+    ],
+    "answer": 4,
+    "explanation": "Đình trệ, ứ đọng, chậm trễ (công việc, thanh toán)\nVì thiếu nhân lực nên công việc trong nhà máy đang bị đình trệ."
+  },
+  {
+    "wordId": "f488448b-66e5-4b8f-82a1-ff80fc250e36",
+    "type": "m1",
+    "stem": "彼は手土産を<u>携えて</u>、恩師の家を訪ねた。",
+    "options": [
+      "たくわえて",
+      "たずさえて",
+      "たづさえて",
+      "かかえて"
+    ],
+    "answer": 2,
+    "explanation": "Mang theo, cầm theo bên mình (khi đi đâu đó)\nAnh ấy mang theo quà biếu đến thăm nhà thầy cũ."
+  },
+  {
+    "wordId": "55502d1b-3ec1-484f-aeb5-0182589f87ba",
+    "type": "m2",
+    "stem": "三月に入り、厳しかった寒さもようやく（　　）きた。",
+    "options": [
+      "解けて",
+      "鈍って",
+      "和らいで",
+      "静まって"
+    ],
+    "answer": 3,
+    "explanation": "Sang tháng ba, cái lạnh khắc nghiệt cuối cùng cũng dịu bớt.\n  A. とけて： (băng, tuyết) tan ra; (nút, hiểu lầm) được gỡ\n  B. にぶって： (kỹ năng, cảm giác) cùn đi, kém nhạy\n  C. やわらいで： (cái lạnh, cơn đau, căng thẳng) dịu đi, bớt gay gắt ✅\n  D. しずまって： (tiếng ồn, sự náo động) lắng xuống, yên đi"
+  },
+  {
+    "wordId": "6c330d6f-b8d7-4757-a7d0-b49f1c08ca51",
+    "type": "m2",
+    "stem": "交渉に入る前に、相手側が何を一番重視しているのかを、それとなく（　　）おく必要がある。",
+    "options": [
+      "探って",
+      "見計らって",
+      "漁って",
+      "見込んで"
+    ],
+    "answer": 1,
+    "explanation": "Trước khi bước vào đàm phán, cần khéo léo dò xét xem phía đối phương coi trọng điều gì nhất.\n  A. さぐって： dò xét, thăm dò điều chưa rõ (相手の意図を探る, 原因を探る) ✅\n  B. みはからって： canh chừng, chọn đúng lúc (時機を見計らう)\n  C. あさって： lục lọi, bới tìm đồ vật (ゴミを漁る, 古本を漁る)\n  D. みこんで： dự tính trước; kỳ vọng (値上がりを見込む)"
+  },
+  {
+    "wordId": "7ce334bc-9c2e-472e-a094-09801c903024",
+    "type": "m2",
+    "stem": "若い頃に投資で大損をしたのに、父はまだ（　　）株の売買を続けている。",
+    "options": [
+      "懲りずに",
+      "劣らずに",
+      "譲らずに",
+      "偽らずに"
+    ],
+    "answer": 1,
+    "explanation": "Hồi trẻ đã lỗ nặng vì đầu tư vậy mà bố tôi vẫn không chừa, tiếp tục mua bán cổ phiếu.\n  A. こりずに： không chừa, không rút ra bài học sau thất bại ✅\n  B. おとらずに： không thua kém (ai, cái gì), cần 〜に\n  C. ゆずらずに： không nhường (chỗ, ý kiến, quyền lợi)\n  D. いつわらずに： không dối trá, không giả vờ"
+  },
+  {
+    "wordId": "a8fa04f0-fe20-4ff1-aace-0ce05d561650",
+    "type": "m2",
+    "stem": "通り一本を（　　）向かい側に、新しいスーパーが開店した。",
+    "options": [
+      "遮って",
+      "阻んで",
+      "塞いで",
+      "隔てて"
+    ],
+    "answer": 4,
+    "explanation": "Một siêu thị mới đã khai trương ở phía bên kia, cách một con đường.\n  A. さえぎって： che chắn, chặn (tầm nhìn, ánh sáng, lời nói)\n  B. はばんで： ngăn cản, cản trở (bước tiến, sự phát triển)\n  C. ふさいで： bịt, chặn kín (lối đi, lỗ hổng)\n  D. へだてて： cách, ngăn cách bởi (một vật ở giữa) ✅"
+  },
+  {
+    "wordId": "88754722-ca74-4263-8a9d-3e031c965215",
+    "type": "m2",
+    "stem": "彼はこの映画では最後まで裏方に（　　）、自分の名前を出すことを望まなかった。",
+    "options": [
+      "臨み",
+      "挑み",
+      "際し",
+      "徹し"
+    ],
+    "answer": 4,
+    "explanation": "Trong bộ phim này, anh ấy giữ trọn vai trò hậu trường đến cùng, không muốn để tên mình xuất hiện.\n  A. のぞみ： đối mặt, bước vào (kỳ thi, trận đấu, buổi họp)\n  B. いどみ： thách thức, thử sức với (kỷ lục, đối thủ)\n  C. さいし： (〜に際し) nhân dịp, vào lúc (sự kiện)\n  D. てっし： giữ trọn, dốc lòng làm đúng một vai trò, lập trường (裏方に徹する) ✅"
+  },
+  {
+    "wordId": "26d40b66-3cea-412b-8cb3-30479a0c8a04",
+    "type": "m2",
+    "stem": "新しい市長は「子育てしやすい町づくり」を公約に（　　）当選した。",
+    "options": [
+      "掲げて",
+      "唱えて",
+      "構えて",
+      "図って"
+    ],
+    "answer": 1,
+    "explanation": "Thị trưởng mới đã đắc cử với cam kết xây dựng thành phố dễ nuôi dạy con cái.\n  A. かかげて： giương cao, nêu lên (khẩu hiệu, mục tiêu, cam kết); treo lên (cờ, biển) ✅\n  B. となえて： đọc, xướng lên; chủ trương (một học thuyết), đi với を\n  C. かまえて： dựng lên (nhà, cửa hàng); thủ thế, sẵn sàng\n  D. はかって： mưu cầu, tìm cách thực hiện (cải thiện, giải quyết)"
+  },
+  {
+    "wordId": "ccecd4fd-4198-48ba-8eb6-b351c3856cd5",
+    "type": "m2",
+    "stem": "釣り糸が（　　）しまい、ほどくのに三十分もかかった。",
+    "options": [
+      "ちぎれて",
+      "たるんで",
+      "絡まって",
+      "ほつれて"
+    ],
+    "answer": 3,
+    "explanation": "Dây câu bị rối, tôi mất tận ba mươi phút mới gỡ ra được.\n  A. ちぎれて： bị đứt, rách ra từng mảnh\n  B. たるんで： bị chùng, lỏng ra\n  C. からまって： bị rối, quấn vào nhau ✅\n  D. ほつれて： (sợi vải, tóc) bị sổ ra, tưa ra"
+  },
+  {
+    "wordId": "6cfb9532-42c1-49d7-9f79-6efd699093af",
+    "type": "m2",
+    "stem": "事故の状況について、運転手と目撃者の証言が（　　）おり、警察は慎重に調べを進めている。",
+    "options": [
+      "食い違って",
+      "入れ違って",
+      "行き違って",
+      "寄り添って"
+    ],
+    "answer": 1,
+    "explanation": "Lời khai của tài xế và nhân chứng về tình hình vụ tai nạn không khớp nhau, nên cảnh sát đang điều tra thận trọng.\n  A. くいちがって： (ý kiến, lời khai, số liệu) không khớp, mâu thuẫn nhau ✅\n  B. いれちがって： người này vừa đi thì người kia đến, lướt qua nhau\n  C. いきちがって： (thư từ, người) đi ngược chiều nên không gặp nhau, lỡ nhau\n  D. よりそって： nép sát vào, sát cánh bên nhau"
+  },
+  {
+    "wordId": "d888e953-502c-44e4-86f5-6b54a724aed2",
+    "type": "m2",
+    "stem": "長年の過労とストレスが、彼の心身を少しずつ（　　）いった。",
+    "options": [
+      "蝕んで",
+      "荒らして",
+      "衰えて",
+      "枯らして"
+    ],
+    "answer": 1,
+    "explanation": "Nhiều năm làm việc quá sức và căng thẳng đã dần dần bào mòn thể xác lẫn tinh thần của anh ấy.\n  A. むしばんで： ăn mòn, bào mòn dần từ bên trong (病が体を蝕む, 心を蝕む) ✅\n  B. あらして： làm tan hoang, phá phách (畑を荒らす, 縄張りを荒らす)\n  C. おとろえて： suy yếu, sa sút (tự động từ: 体力が衰える)\n  D. からして： làm khô héo; làm khản (草木を枯らす, 声を枯らす)"
+  },
+  {
+    "wordId": "bc8b2caf-6397-4b9e-abea-678a58836930",
+    "type": "m2",
+    "stem": "予想以上に修理費が（　　）、今月の家計は赤字になってしまった。",
+    "options": [
+      "かさばって",
+      "あふれて",
+      "かさんで",
+      "はずんで"
+    ],
+    "answer": 3,
+    "explanation": "Tiền sửa chữa đội lên quá dự tính nên tháng này chi tiêu trong nhà bị thâm hụt.\n  A. かさばって： (đồ vật) cồng kềnh, chiếm chỗ\n  B. あふれて： tràn ra, đầy ắp\n  C. かさんで： (chi phí, tiền nong) đội lên, tăng thêm ✅\n  D. はずんで： nảy lên; (câu chuyện) rôm rả"
+  },
+  {
+    "wordId": "bee2490d-ec53-4383-a4ed-f5def73a7e40",
+    "type": "m2",
+    "stem": "一見平和に見えるこの町にも、さまざまな社会問題が（　　）いる。",
+    "options": [
+      "忍んで",
+      "潜んで",
+      "伏せて",
+      "潜めて"
+    ],
+    "answer": 2,
+    "explanation": "Ngay cả ở thị trấn thoạt nhìn có vẻ yên bình này cũng tiềm ẩn đủ loại vấn đề xã hội.\n  A. しのんで： lén lút; chịu đựng (人目を忍ぶ, 恥を忍ぶ)\n  B. ひそんで： ẩn nấp, tiềm ẩn bên trong (危険が潜む, 問題が潜む) ✅\n  C. ふせて： úp xuống; giấu kín (tha động từ: 顔を伏せる, 名前を伏せる)\n  D. ひそめて： giấu, nén lại (tha động từ: 身を潜める, 声を潜める)"
+  },
+  {
+    "wordId": "9622b0ef-c38e-41f2-9ec2-1676dd87a34c",
+    "type": "m2",
+    "stem": "転職して以来、本当にこれでよかったのかという不安が常に（　　）いる。",
+    "options": [
+      "立ち込めて",
+      "付きまとって",
+      "差し迫って",
+      "行き渡って"
+    ],
+    "answer": 2,
+    "explanation": "Từ khi chuyển việc, nỗi lo không biết làm vậy có thật sự đúng không cứ đeo bám tôi mãi.\n  A. たちこめて： (sương, khói, mùi) bao phủ, lan tỏa khắp\n  B. つきまとって： bám theo, đeo bám dai dẳng (người, nỗi lo, tiếng xấu) ✅\n  C. さしせまって： (thời hạn, nguy hiểm) cận kề, cấp bách\n  D. いきわたって： phân phát đến khắp, phủ đến mọi nơi"
+  },
+  {
+    "wordId": "0a000721-6579-4a8b-a436-755b2d4f27e0",
+    "type": "m2",
+    "stem": "市は新しい公園の名前を、広く市民から（　　）ことにした。",
+    "options": [
+      "揃える",
+      "集う",
+      "募る",
+      "招く"
+    ],
+    "answer": 3,
+    "explanation": "Thành phố quyết định kêu gọi rộng rãi người dân đề xuất tên cho công viên mới.\n  A. そろえる： sắp cho đủ, cho đồng đều (人数を揃える, 足並みを揃える)\n  B. つどう： tụ họp lại (tự động từ, người tự tập trung: 若者が集う)\n  C. つのる： kêu gọi, chiêu mộ từ nhiều người (参加者を募る, 意見を募る) ✅\n  D. まねく： mời đến; gây ra (客を招く, 誤解を招く)"
+  },
+  {
+    "wordId": "d7a55056-9173-4501-adc0-d21d2169d68b",
+    "type": "m2",
+    "stem": "資金不足で研究が（　　）、計画そのものを見直さざるを得なくなった。",
+    "options": [
+      "行き違い",
+      "行き詰まり",
+      "突き当たり",
+      "差し支え"
+    ],
+    "answer": 2,
+    "explanation": "Vì thiếu vốn, nghiên cứu rơi vào bế tắc nên buộc phải xem xét lại toàn bộ kế hoạch.\n  A. いきちがい： lệch nhau, hiểu lầm nhau; đi ngược chiều mà không gặp\n  B. いきづまり： bế tắc, đi vào ngõ cụt, không tiến triển được nữa ✅\n  C. つきあたり： va vào, gặp phải (bức tường, vấn đề), đi với 〜に\n  D. さしつかえ： gây trở ngại, gây bất tiện (cho việc khác)"
+  },
+  {
+    "wordId": "7e365c53-2149-43c2-a91a-df7138f6479a",
+    "type": "m2",
+    "stem": "この店の主人は素材に（　　）、野菜はすべて契約農家から仕入れている。",
+    "options": [
+      "徹して",
+      "傾倒して",
+      "こだわって",
+      "没頭して"
+    ],
+    "answer": 3,
+    "explanation": "Ông chủ quán này rất kỹ tính về nguyên liệu, rau đều nhập từ các nhà nông có hợp đồng.\n  A. てっして： dốc toàn lực, giữ trọn một vai trò, lập trường (裏方に徹する)\n  B. けいとうして： ngưỡng mộ, say mê (một người, một tư tưởng)\n  C. こだわって： kỹ tính, chăm chút đến cùng (nguyên liệu, chất lượng); cũng có nghĩa câu nệ ✅\n  D. ぼっとうして： miệt mài, vùi đầu vào (một việc đang làm)"
+  },
+  {
+    "wordId": "2291f914-baf9-4d9a-8f10-d0a7224cf7ec",
+    "type": "m2",
+    "stem": "防犯カメラの映像を見せられても、男は「何のことですか」と（　　）ばかりだった。",
+    "options": [
+      "ぼやく",
+      "はしゃぐ",
+      "とぼける",
+      "ひがむ"
+    ],
+    "answer": 3,
+    "explanation": "Dù đã bị cho xem đoạn phim camera an ninh, gã đàn ông vẫn chỉ giả ngơ hỏi lại: \"Chuyện gì vậy?\"\n  A. ぼやく： càu nhàu, than vãn\n  B. はしゃぐ： vui đùa ồn ào, phấn khích\n  C. とぼける： giả vờ không biết, giả ngơ ✅\n  D. ひがむ： tự ái, đố kỵ vì cho rằng mình bị thiệt"
+  },
+  {
+    "wordId": "8c6d4e8f-fa2d-4bdc-a1d8-2e51d95c7883",
+    "type": "m2",
+    "stem": "外来種の急増が、この湖に昔からすむ生き物たちの生存を（　　）いる。",
+    "options": [
+      "脅かして",
+      "脅して",
+      "責めて",
+      "迫って"
+    ],
+    "answer": 1,
+    "explanation": "Sự gia tăng nhanh chóng của các loài ngoại lai đang đe dọa sự sống còn của những sinh vật vốn sống ở hồ này từ xưa.\n  A. おびやかして： đe dọa, làm lung lay (an toàn, sinh mạng, địa vị) ✅\n  B. おどして： dọa nạt, uy hiếp (một người cụ thể)\n  C. せめて： trách móc, chỉ trích (người có lỗi)\n  D. せまって： áp sát; ép buộc, thúc giục (ai làm gì)"
+  },
+  {
+    "wordId": "3096e219-45c8-4957-92ef-8c39084f498c",
+    "type": "m2",
+    "stem": "暗闇の中で目を（　　）と、遠くに小さな明かりが見えた。",
+    "options": [
+      "凝らす",
+      "澄ます",
+      "尖らす",
+      "晒す"
+    ],
+    "answer": 1,
+    "explanation": "Khi căng mắt nhìn trong bóng tối, tôi thấy một đốm sáng nhỏ ở đằng xa.\n  A. こらす： (目を凝らす) căng mắt nhìn, tập trung nhìn kỹ ✅\n  B. すます： (耳を澄ます) lắng tai nghe, đi với 耳 chứ không đi với 目\n  C. とがらす： (口を尖らす) bĩu môi, (神経を尖らす) căng thẳng thần kinh\n  D. さらす： phơi ra (nắng, gió), phơi bày (trước mắt người khác)"
+  },
+  {
+    "wordId": "ff68d409-dd6f-4634-8c74-9ce1fa5d08f8",
+    "type": "m2",
+    "stem": "この店のステーキは口の中で（　　）ような柔らかさで、評判を呼んでいる。",
+    "options": [
+      "ふやける",
+      "とろける",
+      "にじむ",
+      "しみる"
+    ],
+    "answer": 2,
+    "explanation": "Bít tết của quán này mềm như tan chảy trong miệng, nên được nhiều người khen.\n  A. ふやける： bị nở ra, mềm nhũn vì ngâm nước lâu\n  B. とろける： tan chảy, mềm tan (đồ ăn, phô mai) ✅\n  C. にじむ： (mực, máu, mồ hôi) loang ra, rịn ra\n  D. しみる： thấm vào; (mắt, vết thương) xót, buốt"
+  },
+  {
+    "wordId": "f7f981c6-61ae-466d-90b6-8a62c4f85df0",
+    "type": "m2",
+    "stem": "激怒して大声を上げる客を、店長が何とか（　　）、その場は収まった。",
+    "options": [
+      "冷やかして",
+      "なだめて",
+      "慰めて",
+      "励まして"
+    ],
+    "answer": 2,
+    "explanation": "Ông khách nổi giận quát tháo ầm ĩ, cửa hàng trưởng khó khăn lắm mới xoa dịu được, nhờ vậy mọi chuyện lắng xuống.\n  A. ひやかして： trêu chọc, chế giễu; xem hàng mà không mua\n  B. なだめて： xoa dịu, dỗ cho nguôi (cơn giận, cơn khóc) ✅\n  C. なぐさめて： an ủi (người đang buồn, đau khổ)\n  D. はげまして： động viên, khích lệ (người đang nản)"
+  },
+  {
+    "wordId": "54e2ad3d-4025-44a7-928e-30b6419a8599",
+    "type": "m3",
+    "stem": "傘なら一本あれば<u>間に合う</u>から、わざわざ買わなくてもいいよ。",
+    "options": [
+      "便利だ",
+      "安心できる",
+      "遅れない",
+      "足りる"
+    ],
+    "answer": 4,
+    "explanation": "Ô thì có một cái là đủ dùng rồi, không cần mất công mua đâu.\n間に合う（まにあう） ≒ 足りる（たりる） = đủ dùng, đáp ứng được nhu cầu.\n  A. べんりだ： tiện lợi\n  B. あんしんできる： yên tâm được\n  C. おくれない： không bị trễ\n  D. たりる： đủ ✅"
+  },
+  {
+    "wordId": "cc626bc9-3860-4820-8d05-e5c04347c6c3",
+    "type": "m3",
+    "stem": "この事件の犯人グループの捜査には、警察もかなり<u>手こずった</u>らしい。",
+    "options": [
+      "油断した",
+      "苦労した",
+      "協力した",
+      "慎重になった"
+    ],
+    "answer": 2,
+    "explanation": "Nghe nói cảnh sát cũng khá vất vả trong việc điều tra nhóm thủ phạm vụ án này.\n手こずった（てこずった） ≒ 苦労した（くろうした） = vất vả, chật vật mới xử lý được.\n  A. ゆだんした： lơ là, chủ quan\n  B. くろうした： vất vả, khó nhọc ✅\n  C. きょうりょくした： hợp tác, chung sức\n  D. しんちょうになった： trở nên thận trọng"
+  },
+  {
+    "wordId": "0e60f816-09bf-4c3e-902e-10a5ff888d82",
+    "type": "m3",
+    "stem": "ここ数年、この団体は収入と支出が<u>釣り合わない</u>状態が続いている。",
+    "options": [
+      "正確に把握できない",
+      "きちんと記録されない",
+      "思うように増えない",
+      "バランスがとれない"
+    ],
+    "answer": 4,
+    "explanation": "Mấy năm nay, tổ chức này liên tục ở tình trạng thu chi không cân đối.\n釣り合う（つりあう） ≒ バランスがとれる = cân bằng, tương xứng với nhau.\n  A. せいかくにはあくできない： không nắm được chính xác\n  B. きちんときろくされない： không được ghi chép đầy đủ\n  C. おもうようにふえない： không tăng như mong muốn\n  D. バランスがとれない： không cân bằng, không cân đối ✅"
+  },
+  {
+    "wordId": "e8e30533-0207-4098-8a3c-18951de95810",
+    "type": "m3",
+    "stem": "彼女は記者会見で、それまでの主張をあっさり<u>翻した</u>。",
+    "options": [
+      "繰り返した",
+      "強調した",
+      "変えた",
+      "補足した"
+    ],
+    "answer": 3,
+    "explanation": "Tại buổi họp báo, cô ấy thản nhiên đổi ngược lập trường mình vẫn khẳng định từ trước tới giờ.\n翻（ひるがえ）した ≒ 変（か）えた = thay đổi hẳn (ý kiến, lập trường) sang hướng ngược lại.\n  A. 繰り返した： lặp lại\n  B. 強調した： nhấn mạnh\n  C. 変えた： thay đổi ✅\n  D. 補足した： bổ sung thêm"
+  },
+  {
+    "wordId": "8e556b76-0536-495c-b41a-c5f4aff17ae9",
+    "type": "m3",
+    "stem": "新しいソフトを導入してから、データの整理が<u>はかどる</u>ようになった。",
+    "options": [
+      "正確になる",
+      "面倒になる",
+      "順調に進む",
+      "自動で行われる"
+    ],
+    "answer": 3,
+    "explanation": "Từ khi đưa phần mềm mới vào dùng, việc sắp xếp dữ liệu đã trôi chảy hơn.\nはかどる ≒ 順調に進む（じゅんちょうにすすむ） = công việc tiến triển thuận lợi, trôi chảy.\n  A. せいかくになる： trở nên chính xác\n  B. めんどうになる： trở nên phiền phức\n  C. じゅんちょうにすすむ： tiến triển thuận lợi ✅\n  D. じどうでおこなわれる： được thực hiện tự động"
+  },
+  {
+    "wordId": "f7309714-00c5-4bf7-9c66-4bdc02aac26f",
+    "type": "m3",
+    "stem": "古いアルバムを開くと、子どものころの記憶が<u>よみがえって</u>きた。",
+    "options": [
+      "思い出されて",
+      "書き換えられて",
+      "次第に薄れて",
+      "すっかり失われて"
+    ],
+    "answer": 1,
+    "explanation": "Mở cuốn album cũ ra, ký ức thời thơ ấu lại ùa về.\nよみがえる ≒ 思い出される（おもいだされる） = (ký ức) sống lại, hiện về trong trí nhớ.\n  A. おもいだされて： được nhớ lại, hiện về ✅\n  B. かきかえられて： bị viết lại, bị sửa đổi\n  C. しだいにうすれて： dần dần phai nhạt\n  D. すっかりうしなわれて： mất đi hoàn toàn"
+  },
+  {
+    "wordId": "5b556936-1665-4a94-874f-83536023ae9a",
+    "type": "m4",
+    "stem": "ねだる",
+    "options": [
+      "業績が悪化し、会社は社員に休日出勤を<u>ねだる</u>ようになった。",
+      "医者は、健康診断の結果が悪かった父に禁煙を<u>ねだった</u>。",
+      "事故の被害者は、相手の運転手に正式な謝罪を<u>ねだった</u>。",
+      "修学旅行に行く兄に、妹は京都のお土産を<u>ねだった</u>。"
+    ],
+    "answer": 4,
+    "explanation": "ねだる： nài nỉ, vòi vĩnh xin (thường là con cháu xin đồ, xin tiền người thân)\nD. Cô em gái vòi anh trai mua quà Kyoto khi anh đi du lịch cùng trường.\n(1→強いる công ty bắt nhân viên đi làm cả ngày nghỉ; 2→勧めた bác sĩ khuyên bố bỏ thuốc lá; 3→求めた nạn nhân yêu cầu tài xế kia xin lỗi chính thức)"
+  },
+  {
+    "wordId": "8e47a341-c0dd-4bca-a5db-a1e65a92898e",
+    "type": "m4",
+    "stem": "慎む",
+    "options": [
+      "割れやすいグラスなので、一つずつ<u>慎んで</u>箱に詰めた。",
+      "旅行の費用を抑えるため、宿泊費を<u>慎んで</u>安い民宿に泊まった。",
+      "国境付近では、相手国の軍の動きを<u>慎んで</u>警備を強化した。",
+      "肝臓の数値が悪いと言われ、しばらく酒を<u>慎む</u>ことにした。"
+    ],
+    "answer": 4,
+    "explanation": "つつしむ： thận trọng, giữ gìn (lời nói, hành động); kiêng, hạn chế (rượu, thuốc lá)\nD. Bị nói là chỉ số gan xấu, tôi quyết định kiêng rượu một thời gian.\n(1→そっと nhẹ nhàng xếp từng chiếc ly dễ vỡ vào hộp; 2→切り詰めて cắt giảm tiền trọ để tiết kiệm chi phí du lịch; 3→警戒して cảnh giác trước động thái quân đội nước kia ở gần biên giới)"
+  },
+  {
+    "wordId": "caf9f9a5-5739-4db6-b01d-8ba86ebfd618",
+    "type": "m4",
+    "stem": "携わる",
+    "options": [
+      "この会社は駅から近く、通勤に<u>携わる</u>時間はわずか十分だ。",
+      "彼女は十年間、地域の子どもの教育に<u>携わって</u>きた。",
+      "その事件に<u>携わった</u>疑いで、男が警察に逮捕された。",
+      "旅行には必ずカメラを<u>携わって</u>出かけることにしている。"
+    ],
+    "answer": 2,
+    "explanation": "たずさわる： tham gia, làm công việc liên quan (giáo dục, nghiên cứu, sản xuất) với tư cách người làm\nB. Mười năm nay cô ấy đã gắn bó với công việc giáo dục trẻ em trong khu vực.\n(1→かかる công ty gần ga, đi làm chỉ mất mười phút; 3→関与した một người đàn ông bị bắt vì nghi dính líu vụ án; 4→携えて đi du lịch tôi luôn mang theo máy ảnh)"
+  },
+  {
+    "wordId": "34eccbc8-bb90-4749-8bf4-f180d4138947",
+    "type": "m4",
+    "stem": "つるす",
+    "options": [
+      "運動会の朝、校庭のポールの先端まで国旗を<u>つるした</u>。",
+      "冬になると、この地方では軒先に干し柿を<u>つるす</u>家が多い。",
+      "外は寒いので、首にマフラーを<u>つるして</u>から出かけた。",
+      "手紙を出す前に、封筒に切手を<u>つるす</u>のを忘れてしまった。"
+    ],
+    "answer": 2,
+    "explanation": "つるす： treo lủng lẳng bằng dây, móc (vật rủ xuống từ trên cao)\nB. Đến mùa đông, ở vùng này nhiều nhà treo hồng khô dưới mái hiên.\n(1→揚げた kéo quốc kỳ lên tận đỉnh cột cờ ở sân trường; 3→巻いて quàng khăn quanh cổ rồi mới ra ngoài; 4→貼る quên dán tem lên phong bì)"
+  },
+  {
+    "wordId": "b3de6c6e-ccd2-451a-ab3d-24d9281edf68",
+    "type": "m4",
+    "stem": "紛れる",
+    "options": [
+      "友達と話していると気が<u>紛れて</u>、試験の不安を少し忘れることができた。",
+      "何度説明を聞いても話が<u>紛れて</u>、内容がよく理解できなかった。",
+      "この絵は本物そっくりで、専門家でも<u>紛れて</u>しまうほどの出来だ。",
+      "急いでいたので、駅のどこかで切符を<u>紛れて</u>しまった。"
+    ],
+    "answer": 1,
+    "explanation": "まぎれる： lẫn vào (khó nhận ra); (気が紛れる) khuây khỏa, quên đi nỗi buồn lo\nA. Nói chuyện với bạn bè thì khuây khỏa, tôi cũng quên được phần nào nỗi lo về kỳ thi.\n(2→混乱して nghe giải thích mấy lần vẫn rối nên không hiểu nội dung; 3→見間違えて bức tranh giống thật đến mức chuyên gia cũng nhìn nhầm; 4→なくして vội quá nên làm mất vé ở đâu đó trong ga)"
+  },
+  {
+    "wordId": "99789546-4687-4387-a5df-538989b99f83",
+    "type": "m4",
+    "stem": "はばかる",
+    "options": [
+      "彼は周囲の目を<u>はばかる</u>ことなく、大声で上司の悪口を言い続けた。",
+      "健康のために、最近は甘いものを<u>はばかって</u>いる。",
+      "彼女は高い所を<u>はばかって</u>、観覧車には絶対に乗らない。",
+      "新しい薬は副作用を<u>はばかって</u>、慎重に使われている。"
+    ],
+    "answer": 1,
+    "explanation": "はばかる： ngại, e dè vì nể người khác hoặc sợ tai tiếng (人目・外聞をはばかる, はばかることなく)\nA. Anh ta chẳng hề ngại ánh mắt người xung quanh, cứ oang oang nói xấu cấp trên.\n(2→控えて dạo này hạn chế đồ ngọt vì sức khỏe; 3→怖がって cô ấy sợ độ cao nên không bao giờ đi vòng đu quay; 4→懸念して thuốc mới được dùng thận trọng vì lo ngại tác dụng phụ)"
+  },
+  {
+    "wordId": "a802b351-91fb-4060-91c9-eb0eab4b5f22",
+    "type": "m4",
+    "stem": "構う",
+    "options": [
+      "来月から、市の新しい再開発事業に<u>構う</u>ことになった。",
+      "明日の会議に備えて、資料をきちんと<u>構って</u>おいてください。",
+      "彼は服装には少しも<u>構わず</u>、毎日研究室にこもっている。",
+      "友人の結婚式で、新郎の上司が乾杯の音頭を<u>構った</u>。"
+    ],
+    "answer": 3,
+    "explanation": "かまう： để ý, bận tâm (thường dùng phủ định 構わない); chăm chút, chơi với (trẻ con, thú nuôi)\nC. Anh ấy chẳng hề bận tâm đến chuyện ăn mặc, ngày nào cũng giam mình trong phòng nghiên cứu.\n(1→携わる tham gia vào dự án tái phát triển mới của thành phố; 2→整えて chuẩn bị tài liệu chu đáo cho cuộc họp; 4→取った cấp trên của chú rể hô nâng ly)"
+  },
+  {
+    "wordId": "dfe0fe9e-1dd9-4d54-939b-18da2d25ca4b",
+    "type": "m4",
+    "stem": "こじれる",
+    "options": [
+      "長時間座っていたので、腰が<u>こじれて</u>しばらく立ち上がれなかった。",
+      "風邪が<u>こじれて</u>肺炎になり、一週間入院することになった。",
+      "ドアの蝶番が<u>こじれて</u>、扉がうまく閉まらなくなった。",
+      "冷蔵庫に入れ忘れた牛乳が<u>こじれて</u>、すっぱいにおいがする。"
+    ],
+    "answer": 2,
+    "explanation": "こじれる： (bệnh, quan hệ, câu chuyện) trở nên rắc rối, nặng thêm, khó giải quyết\nB. Cảm cúm trở nặng thành viêm phổi, tôi phải nằm viện một tuần.\n(1→痛めて ngồi lâu quá nên đau lưng không đứng dậy được; 3→ゆがんで bản lề cửa bị lệch nên cửa không đóng khít; 4→腐って sữa quên cho vào tủ lạnh bị hỏng, có mùi chua)"
+  },
+  {
+    "wordId": "8988870f-ef83-4fa1-871f-9257f1c63376",
+    "type": "m4",
+    "stem": "もたれる",
+    "options": [
+      "引っ越しのとき、大きな鏡をしばらく壁に<u>もたれて</u>置いておいた。",
+      "暑い中を走ったので、シャツが汗で背中に<u>もたれて</u>気持ちが悪い。",
+      "帰りの電車で、隣の人が私の肩に<u>もたれて</u>眠っていた。",
+      "雨がやんでも、屋根からしずくが<u>もたれて</u>落ちてくる。"
+    ],
+    "answer": 3,
+    "explanation": "もたれる： tựa, dựa vào (tường, vai người khác); (dạ dày) đầy bụng, khó tiêu\nC. Trên chuyến tàu về, người ngồi bên cạnh tựa vào vai tôi mà ngủ.\n(1→立てかけて dựng tạm tấm gương lớn tựa vào tường khi chuyển nhà; 2→張り付いて áo dính bết vào lưng vì mồ hôi; 4→垂れて nước từ mái nhà nhỏ giọt xuống)"
+  },
+  {
+    "wordId": "de089fea-04c0-47e1-9a3b-b7459196127b",
+    "type": "m4",
+    "stem": "戸惑う",
+    "options": [
+      "受験まで半年なのに、第一志望をどこにするかまだ<u>戸惑って</u>いる。",
+      "何度誘われても、彼女は返事を<u>戸惑って</u>ばかりいた。",
+      "新システムの導入直後は、操作の違いに<u>戸惑う</u>社員も多かった。",
+      "火事で家を失い、一家は路頭に<u>戸惑う</u>ことになった。"
+    ],
+    "answer": 3,
+    "explanation": "とまどう： lúng túng, bối rối vì gặp tình huống lạ, bất ngờ, không biết xử trí ra sao\nC. Ngay sau khi hệ thống mới được đưa vào, nhiều nhân viên lúng túng vì thao tác khác trước.\n(1,4→迷う còn đang phân vân chọn trường nguyện vọng một, cả nhà lâm vào cảnh màn trời chiếu đất; 2→ためらって cô ấy cứ chần chừ mãi không trả lời)"
+  },
+  {
+    "wordId": "e5ac90d4-52a4-4ecd-ae80-e40737a3e06c",
+    "type": "m4",
+    "stem": "絡む",
+    "options": [
+      "赤ちゃんが母親の首に両腕を<u>絡んで</u>、すやすや眠っている。",
+      "この土地の売買には多額の金が<u>絡んで</u>いるらしく、話がなかなか進まない。",
+      "入社して三か月がたち、新しい職場の雰囲気にもようやく<u>絡んで</u>きた。",
+      "若手社員の意見を、来年度の企画にもっと<u>絡んで</u>みてはどうだろうか。"
+    ],
+    "answer": 2,
+    "explanation": "からむ： dính líu, có liên quan (tiền bạc, lợi ích, nhiều yếu tố); quấn vào\nB. Hình như vụ mua bán mảnh đất này dính đến một khoản tiền lớn nên mãi không tiến triển.\n(1→回して em bé vòng hai tay qua cổ mẹ ngủ ngon lành; 3→慣れて vào công ty được ba tháng, cuối cùng cũng quen bầu không khí nơi làm việc mới; 4→取り入れて thử đưa thêm ý kiến của nhân viên trẻ vào kế hoạch năm sau)"
+  },
+  {
+    "wordId": "f4611916-5aaa-41a1-8d05-c96fdd2b1417",
+    "type": "m4",
+    "stem": "極める",
+    "options": [
+      "会議の議題を<u>極めて</u>から、参加者に資料を配った。",
+      "犯人の正体を<u>極める</u>ため、警察は徹底的に調査した。",
+      "彼女は毎朝五キロを走り、体力を<u>極めて</u>いる。",
+      "彼は三十年の修業を経て、ついに茶道の奥義を<u>極めた</u>。"
+    ],
+    "answer": 4,
+    "explanation": "きわめる： đạt tới mức tận cùng, tinh thông (奥義・頂点を極める); lên đến cực độ (困難を極める)\nD. Trải qua ba mươi năm khổ luyện, cuối cùng ông ấy đã thấu đạt tinh hoa của trà đạo.\n(1→決めて quyết định chủ đề họp rồi phát tài liệu; 2→突き止める cảnh sát điều tra triệt để để tìm ra danh tính thủ phạm; 3→鍛えて sáng nào cô ấy cũng chạy năm cây số để rèn thể lực)"
+  },
+  {
+    "wordId": "927e41c0-997b-4fec-ab78-fade9ae9a664",
+    "type": "m4",
+    "stem": "操る",
+    "options": [
+      "彼女は毎日犬を<u>操って</u>近所の公園を散歩している。",
+      "裏で政治家を<u>操って</u>いたのは、ある大企業の会長だった。",
+      "この料理は新鮮な魚を<u>操って</u>作るのがポイントだ。",
+      "彼は昨日の会議の内容を手帳に<u>操って</u>おいた。"
+    ],
+    "answer": 2,
+    "explanation": "あやつる： điều khiển, sử dụng thành thạo (ngôn ngữ, máy móc, con rối); giật dây, thao túng (người) từ phía sau\nB. Kẻ giật dây các chính trị gia từ phía sau là chủ tịch của một tập đoàn lớn.\n(1→連れて ngày nào cô ấy cũng dắt chó đi dạo ở công viên gần nhà; 3→使って điểm mấu chốt của món này là dùng cá tươi; 4→書き留めて anh ấy đã ghi lại nội dung cuộc họp hôm qua vào sổ tay)"
+  },
+  {
+    "wordId": "13213fb6-cb93-4297-a2e9-9817e3f333ce",
+    "type": "m4",
+    "stem": "覆す",
+    "options": [
+      "その新人選手は、大方の予想を<u>覆して</u>初優勝を果たした。",
+      "寒いので、毛布で体をすっぽりと<u>覆して</u>眠った。",
+      "長年の努力を<u>覆して</u>、ついに医師の国家試験に合格した。",
+      "部長は会議で新しい企画を<u>覆して</u>、全員の賛成を得た。"
+    ],
+    "answer": 1,
+    "explanation": "くつがえす： lật ngược, đảo ngược hoàn toàn (判決, 定説, 予想, 常識を覆す)\nA. Tuyển thủ mới đó đã lật ngược mọi dự đoán, lần đầu tiên giành chức vô địch.\n(2→包んで trời lạnh nên tôi quấn chăn kín người rồi ngủ; 3→重ねて tích lũy nỗ lực nhiều năm, cuối cùng đã thi đỗ kỳ thi quốc gia ngành y; 4→提案して trưởng phòng đề xuất kế hoạch mới tại cuộc họp và được mọi người tán thành)"
+  },
+  {
+    "wordId": "bdfda0af-a574-48af-b820-413314c72928",
+    "type": "m4",
+    "stem": "いたわる",
+    "options": [
+      "締め切りに追われている同僚の仕事を、少し<u>いたわって</u>あげた。",
+      "長年苦労をかけた母を<u>いたわって</u>、温泉旅行に連れて行った。",
+      "転んでけがをした子どもの傷口を、消毒して<u>いたわった</u>。",
+      "先週の日曜日、友人の誕生日を仲間と盛大に<u>いたわった</u>。"
+    ],
+    "answer": 2,
+    "explanation": "いたわる： ân cần chăm sóc, quan tâm an ủi (người già, người ốm, người vất vả; cơ thể mình)\nB. Thương mẹ bao năm vất vả vì mình, tôi đưa mẹ đi du lịch suối nước nóng cho mẹ nghỉ ngơi.\n(1→手伝って giúp một tay đồng nghiệp đang chạy hạn chót; 3→手当てした sát trùng, băng bó vết thương cho đứa bé bị ngã; 4→祝った tổ chức mừng sinh nhật bạn thật linh đình)"
+  },
+  {
+    "wordId": "2c6c9e71-0eba-4446-8733-ba9148019247",
+    "type": "m4",
+    "stem": "懐く",
+    "options": [
+      "うちの子犬は、散歩に連れて行ってくれる祖母に一番<u>懐いて</u>いる。",
+      "何度もはくうちに、新しい靴が足に<u>懐いて</u>歩きやすくなった。",
+      "久しぶりに故郷の写真を見て、子どもの頃を<u>懐いて</u>涙が出た。",
+      "毎朝六時に起きる習慣が、一か月ほどたってようやく<u>懐いて</u>きた。"
+    ],
+    "answer": 1,
+    "explanation": "なつく： (trẻ con, thú nuôi) quấn quýt, thân thiết với ai\nA. Con chó nhỏ nhà tôi quấn bà nhất, vì bà là người dắt nó đi dạo.\n(2→なじんで giày mới đi mãi rồi cũng vừa chân, dễ đi; 3→懐かしんで nhớ lại thời thơ ấu mà rơi nước mắt; 4→身について thói quen dậy lúc sáu giờ cuối cùng cũng thành nếp)"
+  },
+  {
+    "wordId": "de089fea-04c0-47e1-9a3b-b7459196127b",
+    "type": "m1",
+    "stem": "外国人の客に突然フランス語で話しかけられ、<u>戸惑って</u>しまった。",
+    "options": [
+      "とまどって",
+      "とまよって",
+      "こまどって",
+      "とうまどって"
+    ],
+    "answer": 1,
+    "explanation": "Hoang mang, lúng túng, bối rối (không biết xử trí thế nào)\nBị một vị khách nước ngoài bất ngờ bắt chuyện bằng tiếng Pháp, tôi lúng túng không biết làm sao."
+  },
+  {
+    "wordId": "caf9f9a5-5739-4db6-b01d-8ba86ebfd618",
+    "type": "m1",
+    "stem": "彼は大学卒業後、二十年以上新薬の開発に<u>携わって</u>きた。",
+    "options": [
+      "たずさわって",
+      "たづさわって",
+      "かかわって",
+      "まじわって"
+    ],
+    "answer": 1,
+    "explanation": "Tham gia, làm công việc liên quan (nghiên cứu, sản xuất, giáo dục)\nSau khi tốt nghiệp đại học, anh ấy đã tham gia phát triển thuốc mới hơn hai mươi năm."
+  },
+  {
+    "wordId": "13abe982-00ad-4d37-8689-9c6438ecea39",
+    "type": "m1",
+    "stem": "高い建物に日差しを<u>遮られて</u>、この部屋は昼でも薄暗い。",
+    "options": [
+      "さいぎられて",
+      "さえきられて",
+      "さえぎられて",
+      "ふさがれて"
+    ],
+    "answer": 3,
+    "explanation": "Che chắn, chặn, ngăn (ánh sáng, tầm nhìn, lời nói)\nBị tòa nhà cao chắn mất ánh nắng nên căn phòng này ban ngày cũng tối lờ mờ."
+  },
+  {
+    "wordId": "b27273a4-6920-456c-b362-3bd64ea67862",
+    "type": "m2",
+    "stem": "彼女は通訳の仕事のかたわら、家事も育児も手際よく（　　）。",
+    "options": [
+      "こなしている",
+      "賄っている",
+      "仕上げている",
+      "営んでいる"
+    ],
+    "answer": 1,
+    "explanation": "Bên cạnh công việc phiên dịch, cô ấy còn xoay xở gọn gàng cả việc nhà lẫn việc chăm con.\n  A. こなしている： làm trôi chảy, xử lý gọn (công việc, nhiệm vụ) ✅\n  B. まかなっている： trang trải, lo liệu (chi phí, bữa ăn)\n  C. しあげている： hoàn thiện, làm xong khâu cuối (sản phẩm, bài viết)\n  D. いとなんでいる： kinh doanh (cửa hàng); duy trì (cuộc sống)"
+  },
+  {
+    "wordId": "34eccbc8-bb90-4749-8bf4-f180d4138947",
+    "type": "m2",
+    "stem": "夏になると、祖母は軒下に風鈴を（　　）、涼しげな音を楽しんでいる。",
+    "options": [
+      "つるして",
+      "据えて",
+      "掲げて",
+      "張って"
+    ],
+    "answer": 1,
+    "explanation": "Cứ đến mùa hè, bà tôi lại treo chuông gió dưới mái hiên để thưởng thức âm thanh mát rượi.\n  A. つるして： treo lủng lẳng (vật buộc dây, rủ xuống từ trên cao) ✅\n  B. すえて： đặt cố định, kê vững một chỗ (máy móc, đồ nặng)\n  C. かかげて： giương cao cho mọi người thấy (cờ, biển hiệu, khẩu hiệu)\n  D. はって： căng, giăng (dây, lưới, lều)"
+  },
+  {
+    "wordId": "dfe0fe9e-1dd9-4d54-939b-18da2d25ca4b",
+    "type": "m2",
+    "stem": "些細な誤解から二人の関係が（　　）、今ではほとんど口もきかない間柄になってしまった。",
+    "options": [
+      "こげついて",
+      "くじけて",
+      "こじれて",
+      "しおれて"
+    ],
+    "answer": 3,
+    "explanation": "Chỉ vì một hiểu lầm nhỏ mà quan hệ của hai người trở nên rắc rối, giờ thì họ gần như không nói chuyện với nhau nữa.\n  A. こげついて： (khoản nợ, tiền cho vay) thành nợ khó đòi, bị chôn vốn\n  B. くじけて： (tinh thần, ý chí) nản lòng, chùn bước\n  C. こじれて： (quan hệ, sự việc, bệnh) trở nên rắc rối, khó gỡ ✅\n  D. しおれて： (hoa, lá) héo rũ; (người) ủ rũ, ỉu xìu"
+  },
+  {
+    "wordId": "2301ddf1-36a1-467c-88cf-c3d8f69c2046",
+    "type": "m2",
+    "stem": "病気だと嘘をついて会社を休んだので、なんとなく気が（　　）。",
+    "options": [
+      "済む",
+      "散る",
+      "とがめる",
+      "抜ける"
+    ],
+    "answer": 3,
+    "explanation": "Tôi nói dối là bị ốm để nghỉ làm nên cứ thấy cắn rứt thế nào ấy.\n  A. すむ： (気が済む) thấy thỏa lòng, hả dạ\n  B. ちる： (気が散る) mất tập trung, phân tâm\n  C. とがめる： (気がとがめる) cắn rứt, áy náy trong lòng ✅\n  D. ぬける： (気が抜ける) hụt hơi, mất hứng, xẹp tinh thần"
+  },
+  {
+    "wordId": "50a27785-8584-4850-b8ca-62c77206ec47",
+    "type": "m2",
+    "stem": "激しい揺れが収まるまでの数十秒間、私は必死に階段の手すりに（　　）いた。",
+    "options": [
+      "しがみついて",
+      "もたれかかって",
+      "つかみかかって",
+      "飛びついて"
+    ],
+    "answer": 1,
+    "explanation": "Suốt mấy chục giây cho đến khi cơn rung lắc dữ dội dừng lại, tôi cứ bám chặt lấy tay vịn cầu thang.\n  A. しがみついて： bám chặt, níu chặt không buông ✅\n  B. もたれかかって： ngả người tựa vào (tường, vai)\n  C. つかみかかって： xông vào túm lấy người khác (để đánh nhau)\n  D. とびついて： nhảy chồm tới vồ lấy (trong một khoảnh khắc)"
+  },
+  {
+    "wordId": "6cb825cc-7dc8-4b54-adb5-e2d245b429b6",
+    "type": "m2",
+    "stem": "長い山道を歩いたあと、わき水でからからに渇いたのどを（　　）。",
+    "options": [
+      "潤した",
+      "浸した",
+      "満たした",
+      "注いだ"
+    ],
+    "answer": 1,
+    "explanation": "Sau khi đi bộ đường núi dài, tôi làm dịu cổ họng khô khốc bằng nước suối.\n  A. うるおした： làm ẩm, làm dịu (cổ họng, đất đai); làm cho khấm khá ✅\n  B. ひたした： nhúng, ngâm vào chất lỏng\n  C. みたした： làm đầy (bụng, bình chứa); đáp ứng (điều kiện)\n  D. そそいだ： rót, đổ (chất lỏng vào vật chứa); dồn (sức lực)"
+  },
+  {
+    "wordId": "99789546-4687-4387-a5df-538989b99f83",
+    "type": "m2",
+    "stem": "この件は外聞を（　　）内容なので、社外には決して漏らさないでほしい。",
+    "options": [
+      "つつしむ",
+      "はばかる",
+      "うかがう",
+      "こばむ"
+    ],
+    "answer": 2,
+    "explanation": "Chuyện này là nội dung ngại để người ngoài biết, nên mong anh tuyệt đối đừng để lộ ra ngoài công ty.\n  A. つつしむ： thận trọng, kiềm chế (lời nói, hành động của chính mình)\n  B. はばかる： ngại, e dè vì sợ người ngoài biết, sợ tai tiếng (外聞・人目をはばかる) ✅\n  C. うかがう： dò xét, để ý (sắc mặt, thời cơ)\n  D. こばむ： từ chối, cự tuyệt (yêu cầu, lời mời)"
+  },
+  {
+    "wordId": "d179d43e-dab9-42ee-9bec-3ebbdc9f0326",
+    "type": "m2",
+    "stem": "広い会場をカーテンで三つに（　　）、それぞれの部屋で分科会を開いた。",
+    "options": [
+      "割って",
+      "裂いて",
+      "刻んで",
+      "仕切って"
+    ],
+    "answer": 4,
+    "explanation": "Hội trường rộng được ngăn bằng rèm thành ba khu, và mỗi phòng tổ chức một tiểu ban riêng.\n  A. わって： đập vỡ, bổ (đồ vật); chia (số)\n  B. さいて： xé, rạch (vải, giấy)\n  C. きざんで： thái nhỏ (rau, thịt); khắc (chữ)\n  D. しきって： ngăn, chia (một không gian) thành nhiều khu bằng vách, rèm ✅"
+  },
+  {
+    "wordId": "db53159a-49f1-4ff4-8be5-be1b2dffe3e0",
+    "type": "m2",
+    "stem": "プールで泳いでいる最中にふくらはぎが（　　）、激しい痛みでしばらく動けなかった。",
+    "options": [
+      "ほてって",
+      "もつれて",
+      "つって",
+      "ねじれて"
+    ],
+    "answer": 3,
+    "explanation": "Đang bơi ở hồ bơi thì bắp chân bị chuột rút, đau dữ dội nên một lúc lâu tôi không cử động được.\n  A. ほてって： nóng bừng lên (mặt, cơ thể)\n  B. もつれて： rối, líu lại (chân líu khi bước, lưỡi líu, chỉ rối)\n  C. つって： bị chuột rút, co rút cơ (bắp chân, bàn chân) ✅\n  D. ねじれて： bị xoắn, vặn vẹo (dây, đồ vật)"
+  },
+  {
+    "wordId": "dfd22697-aa74-43f7-a2e2-a36fb5f01473",
+    "type": "m2",
+    "stem": "その企業は、新製品のヒットによってこの十年で急成長を（　　）。",
+    "options": [
+      "収めた",
+      "遂げた",
+      "叶えた",
+      "極めた"
+    ],
+    "answer": 2,
+    "explanation": "Nhờ sản phẩm mới bán chạy, công ty đó đã tăng trưởng vượt bậc trong mười năm nay.\n  A. おさめた： thu được (thành công, thắng lợi, thành quả)\n  B. とげた： đạt được, đi đến (mục đích, sự phát triển, kết cục) ✅\n  C. かなえた： biến thành hiện thực (ước mơ, nguyện vọng)\n  D. きわめた： đạt tới tận cùng (đỉnh cao, tinh hoa), lên đến cực độ"
+  },
+  {
+    "wordId": "a802b351-91fb-4060-91c9-eb0eab4b5f22",
+    "type": "m2",
+    "stem": "仕事が忙しく、休日も子どもを（　　）やれないのが悩みだ。",
+    "options": [
+      "慕って",
+      "賄って",
+      "見舞って",
+      "構って"
+    ],
+    "answer": 4,
+    "explanation": "Công việc bận rộn, đến ngày nghỉ cũng không chơi với con được, đó là điều tôi trăn trở.\n  A. したって： yêu mến, ngưỡng mộ (người trên, người mình kính trọng)\n  B. まかなって： lo liệu, trang trải (chi phí, bữa ăn)\n  C. みまって： thăm hỏi (người ốm, người gặp nạn)\n  D. かまって： để tâm, chăm chút, chơi cùng (trẻ con, thú nuôi) ✅"
+  },
+  {
+    "wordId": "e5ac90d4-52a4-4ecd-ae80-e40737a3e06c",
+    "type": "m2",
+    "stem": "今回の汚職事件には、複数の政治家が（　　）いるとみられている。",
+    "options": [
+      "絡んで",
+      "臨んで",
+      "及んで",
+      "賄って"
+    ],
+    "answer": 1,
+    "explanation": "Người ta cho rằng có nhiều chính khách dính líu đến vụ tham nhũng lần này.\n  A. からんで： dính líu, có liên quan (đến vụ việc, tiền bạc, lợi ích) ✅\n  B. のぞんで： đối diện, bước vào (kỳ thi, cuộc họp, tình huống)\n  C. およんで： lan tới, đạt tới (phạm vi, mức độ)\n  D. まかなって： trang trải, lo liệu (chi phí, bữa ăn)"
+  },
+  {
+    "wordId": "96feb787-08b7-4672-a70f-41955d38427f",
+    "type": "m2",
+    "stem": "校庭の真ん中で、校旗が風に（　　）いる。",
+    "options": [
+      "翻って",
+      "漂って",
+      "翻して",
+      "よろめいて"
+    ],
+    "answer": 1,
+    "explanation": "Giữa sân trường, lá cờ của trường đang tung bay phấp phới trong gió.\n  A. ひるがえって： tung bay phấp phới (tự động từ: 旗が風に翻る) ✅\n  B. ただよって： trôi nổi, lơ lửng (雲が漂う, 香りが漂う)\n  C. ひるがえして： lật ngược; làm cho tung bay (tha động từ: 身を翻す, 前言を翻す)\n  D. よろめいて： loạng choạng, lảo đảo (足がよろめく)"
+  },
+  {
+    "wordId": "469975bb-d9ae-4946-8ca9-903d06e03044",
+    "type": "m2",
+    "stem": "両国の関係は、その後悪化の一途を（　　）。",
+    "options": [
+      "歩んだ",
+      "極めた",
+      "進めた",
+      "たどった"
+    ],
+    "answer": 4,
+    "explanation": "Sau đó, quan hệ giữa hai nước cứ ngày càng xấu đi.\n  A. あゆんだ： bước đi trên một con đường (人生を歩む, 苦難の道を歩む)\n  B. きわめた： đạt tới mức cực điểm (困難を極める, 頂点を極める)\n  C. すすめた： xúc tiến, đẩy công việc tiến lên (計画を進める)\n  D. たどった： đi theo, lần theo một hướng (悪化の一途をたどる: cứ thế xấu đi mãi) ✅"
+  },
+  {
+    "wordId": "8e7241b2-8119-442f-9902-bd98ff68d650",
+    "type": "m2",
+    "stem": "入社したばかりの新人が、自分の立場も（　　）会議で社長を批判するとは驚いた。",
+    "options": [
+      "見計らわず",
+      "取り繕わず",
+      "わきまえず",
+      "打ち明けず"
+    ],
+    "answer": 3,
+    "explanation": "Tôi ngạc nhiên khi một nhân viên mới vào công ty mà chẳng biết thân biết phận, dám phê bình giám đốc ngay trong cuộc họp.\n  A. みはからわず： không canh, không chọn (thời điểm thích hợp)\n  B. とりつくろわず： không che đậy, không chữa thẹn (lỗi, bề ngoài)\n  C. わきまえず： không biết phân biệt phải trái, không biết thân phận, phép tắc ✅\n  D. うちあけず： không thổ lộ (bí mật, tâm sự)"
+  },
+  {
+    "wordId": "b9e80a8a-04b8-4c58-813b-4ad483a8433c",
+    "type": "m2",
+    "stem": "冬物の衣類は（　　）ので、圧縮袋に入れて押し入れにしまっている。",
+    "options": [
+      "かさばる",
+      "とどこおる",
+      "こもる",
+      "はかどる"
+    ],
+    "answer": 1,
+    "explanation": "Quần áo mùa đông cồng kềnh nên tôi cho vào túi hút chân không rồi cất vào tủ âm tường.\n  A. かさばる： cồng kềnh, chiếm nhiều chỗ ✅\n  B. とどこおる： bị ứ đọng, trì trệ (việc thanh toán, công việc)\n  C. こもる： bí, đọng lại bên trong (hơi nóng, mùi); ru rú trong nhà\n  D. はかどる： (công việc) tiến triển thuận lợi"
+  },
+  {
+    "wordId": "ef7ebc96-e174-4674-b3c7-c91036eadde3",
+    "type": "m2",
+    "stem": "子どもたちは柿の木の幹を両手でつかんで（　　）、実を落とそうとした。",
+    "options": [
+      "振り回して",
+      "引きずって",
+      "揺さぶって",
+      "かき回して"
+    ],
+    "answer": 3,
+    "explanation": "Bọn trẻ nắm lấy thân cây hồng bằng hai tay rồi lắc mạnh để cho quả rụng xuống.\n  A. ふりまわして： vung vẩy, quơ (gậy, dao cầm trên tay)\n  B. ひきずって： kéo lê (vật nặng trên mặt đất)\n  C. ゆさぶって： lắc mạnh, rung lắc (cây, người); làm rung động lòng người ✅\n  D. かきまわして： khuấy, đảo (canh, nước); làm xáo trộn"
+  },
+  {
+    "wordId": "b3de6c6e-ccd2-451a-ab3d-24d9281edf68",
+    "type": "m2",
+    "stem": "犯人は祭りの人混みに（　　）、そのまま姿を消した。",
+    "options": [
+      "沈んで",
+      "紛れて",
+      "迷って",
+      "浸って"
+    ],
+    "answer": 2,
+    "explanation": "Tên tội phạm trà trộn vào đám đông lễ hội rồi biến mất luôn.\n  A. しずんで： chìm xuống\n  B. まぎれて： trà trộn, lẫn vào (đám đông, bóng tối) khiến khó nhận ra ✅\n  C. まよって： lạc đường, phân vân\n  D. ひたって： ngâm mình; đắm chìm (trong kỷ niệm, niềm vui)"
+  },
+  {
+    "wordId": "8028c940-dcae-4a57-a73d-f83ee6062312",
+    "type": "m2",
+    "stem": "罪を（　　）ために、彼は出所後、被害者の家族に毎月お金を送り続けた。",
+    "options": [
+      "補う",
+      "賄う",
+      "報いる",
+      "償う"
+    ],
+    "answer": 4,
+    "explanation": "Để chuộc tội, sau khi ra tù anh ta đã gửi tiền cho gia đình nạn nhân hằng tháng.\n  A. おぎなう： bù vào chỗ thiếu (sự thiếu hụt, khuyết điểm)\n  B. まかなう： trang trải, lo liệu (chi phí, bữa ăn)\n  C. むくいる： đền đáp (ân nghĩa, công sức), đi với 〜に\n  D. つぐなう： chuộc (tội, lỗi), bồi thường (thiệt hại) ✅"
+  },
+  {
+    "wordId": "5b556936-1665-4a94-874f-83536023ae9a",
+    "type": "m3",
+    "stem": "祖父母の家に行くと、孫たちはいつも小遣いを<u>ねだる</u>。",
+    "options": [
+      "返すよう求める",
+      "少しずつ貯める",
+      "黙って受け取る",
+      "甘えて欲しがる"
+    ],
+    "answer": 4,
+    "explanation": "Cứ đến nhà ông bà là lũ cháu lại nằng nặc xin tiền tiêu vặt.\nねだる ≒ 甘えて欲しがる（あまえてほしがる） = nũng nịu đòi xin, nài nỉ cho bằng được.\n  A. かえすようもとめる： đòi trả lại\n  B. すこしずつためる： tích góp từng chút\n  C. だまってうけとる： lặng lẽ nhận lấy\n  D. あまえてほしがる： nũng nịu đòi cho bằng được ✅"
+  },
+  {
+    "wordId": "ef506ce6-6dc5-4144-825b-18907da6097b",
+    "type": "m3",
+    "stem": "経理担当者が、何年にもわたって帳簿の数字を<u>ごまかして</u>いたことが発覚した。",
+    "options": [
+      "何度も見直して",
+      "うっかり書き間違えて",
+      "不正に書き換えて",
+      "項目ごとに分けて"
+    ],
+    "answer": 3,
+    "explanation": "Người ta phát hiện ra nhân viên kế toán đã gian lận số liệu sổ sách suốt nhiều năm.\nごまかす ≒ 不正に書き換える（ふせいにかきかえる） = gian lận, làm sai lệch để che giấu.\n  A. なんどもみなおして： xem lại nhiều lần\n  B. うっかりかきまちがえて： lỡ tay ghi nhầm\n  C. ふせいにかきかえて： sửa đổi một cách gian lận ✅\n  D. こうもくごとにわけて： chia theo từng hạng mục"
+  },
+  {
+    "wordId": "7a5aa873-666a-42c6-b3d3-fb8b1e0a5890",
+    "type": "m3",
+    "stem": "高い関税が、外国製品の国内市場への参入を<u>阻んで</u>いる。",
+    "options": [
+      "妨げて",
+      "促して",
+      "遅らせて",
+      "見送って"
+    ],
+    "answer": 1,
+    "explanation": "Thuế quan cao đang cản trở hàng nước ngoài thâm nhập vào thị trường trong nước.\n阻（はば）んで ≒ 妨（さまた）げて = cản trở, ngăn không cho tiến lên hay thực hiện được.\n  A. 妨げて： cản trở, gây trở ngại ✅\n  B. 促して： thúc đẩy, giục\n  C. 遅らせて： làm chậm lại, làm trễ\n  D. 見送って： gác lại, hoãn không làm"
+  },
+  {
+    "wordId": "616bf532-b297-402d-a204-e901deb7328d",
+    "type": "m3",
+    "stem": "相次ぐ不祥事で、政府への国民の信頼が<u>揺らいで</u>いる。",
+    "options": [
+      "高まって",
+      "固まって",
+      "戻って",
+      "ぐらついて"
+    ],
+    "answer": 4,
+    "explanation": "Vì bê bối xảy ra liên tiếp, lòng tin của người dân vào chính phủ đang bị lung lay.\n揺（ゆ）らいで ≒ ぐらついて = lung lay, trở nên không vững chắc.\n  A. 高まって： dâng cao, tăng lên\n  B. 固まって： trở nên vững chắc, định hình\n  C. 戻って： quay trở lại như cũ\n  D. ぐらついて： lung lay, chao đảo ✅"
+  },
+  {
+    "wordId": "8c6d4e8f-fa2d-4bdc-a1d8-2e51d95c7883",
+    "type": "m3",
+    "stem": "若手選手の急成長が、ベテランのレギュラーの座を<u>脅かして</u>いる。",
+    "options": [
+      "守って",
+      "危うくして",
+      "受け継いで",
+      "奪い取って"
+    ],
+    "answer": 2,
+    "explanation": "Sự tiến bộ vượt bậc của các cầu thủ trẻ đang đe dọa vị trí đá chính của các cựu binh.\n脅かす（おびやかす） ≒ 危うくする（あやうくする） = đe dọa, khiến rơi vào tình thế nguy hiểm, bấp bênh.\n  A. まもって： bảo vệ, giữ gìn\n  B. あやうくして： khiến lâm nguy, làm cho bấp bênh ✅\n  C. うけついで： kế thừa, tiếp nối\n  D. うばいとって： cướp đoạt, giành lấy hẳn"
+  },
+  {
+    "wordId": "4ddd4c02-81a9-46dd-8b65-590c8e747777",
+    "type": "m3",
+    "stem": "その男は警察官を装って、多くの高齢者を<u>欺いた</u>。",
+    "options": [
+      "脅した",
+      "からかった",
+      "だました",
+      "見下した"
+    ],
+    "answer": 3,
+    "explanation": "Gã đàn ông đó giả làm cảnh sát và đã lừa gạt nhiều người cao tuổi.\n欺（あざむ）いた ≒ だました = lừa gạt, đánh lừa khiến người khác tin điều sai.\n  A. 脅した： đe dọa, dọa nạt\n  B. からかった： trêu chọc, chọc ghẹo\n  C. だました： lừa, lừa gạt ✅\n  D. 見下した： coi thường, khinh rẻ"
+  },
+  {
+    "wordId": "bb8c1365-59be-4b8e-a3ec-9e63519d4074",
+    "type": "m3",
+    "stem": "新しい駅の建設場所をめぐって、住民と市が<u>もめて</u>いる。",
+    "options": [
+      "話し合って",
+      "争って",
+      "迷って",
+      "妥協して"
+    ],
+    "answer": 2,
+    "explanation": "Người dân và thành phố đang tranh chấp quanh địa điểm xây nhà ga mới.\nもめて ≒ 争（あらそ）って = tranh cãi, xích mích, giằng co vì bất đồng.\n  A. 話し合って： bàn bạc, trao đổi với nhau\n  B. 争って： tranh chấp, tranh cãi ✅\n  C. 迷って： phân vân, lưỡng lự\n  D. 妥協して： thỏa hiệp, nhượng bộ"
+  },
+  {
+    "wordId": "e8e30533-0207-4098-8a3c-18951de95810",
+    "type": "m4",
+    "stem": "翻す",
+    "options": [
+      "長い間借りていた本を、やっと図書館に<u>翻した</u>。",
+      "英語の論文を日本語に<u>翻して</u>、雑誌に発表した。",
+      "男は警官の姿を見るなり、身を<u>翻して</u>路地へ逃げ込んだ。",
+      "台風で倒れた木を、みんなで力を合わせて<u>翻した</u>。"
+    ],
+    "answer": 3,
+    "explanation": "ひるがえす： xoay mình nhanh, lật ngược (身を翻す, 手のひらを翻す); thay đổi hẳn (前言を翻す, 決意を翻す); làm tung bay (旗を翻す)\nC. Gã đàn ông vừa thấy bóng cảnh sát là xoay người chạy tọt vào ngõ hẻm.\n(1→返した cuối cùng tôi cũng trả cuốn sách mượn lâu ngày cho thư viện; 2→翻訳して tôi dịch bài luận văn tiếng Anh sang tiếng Nhật rồi đăng tạp chí; 4→起こした mọi người cùng hợp sức dựng lại cái cây bị bão quật đổ)"
+  },
+  {
+    "wordId": "caf6739f-c069-4cd1-9872-ef745f6e16dd",
+    "type": "m4",
+    "stem": "廃れる",
+    "options": [
+      "長い間乗らなかったので、自転車のチェーンが<u>廃れて</u>しまった。",
+      "大きな失敗をして以来、彼はすっかり自信が<u>廃れて</u>しまった。",
+      "台風の影響で、庭の古い木が根元から<u>廃れて</u>しまった。",
+      "携帯電話の普及で、公衆電話を使う習慣はすっかり<u>廃れて</u>しまった。"
+    ],
+    "answer": 4,
+    "explanation": "すたれる： lỗi thời, không còn thịnh hành, suy tàn (phong tục, thói quen, mốt, khu phố)\nD. Điện thoại di động phổ biến khiến thói quen dùng điện thoại công cộng gần như biến mất hẳn.\n(1→さびて lâu không đạp nên xích xe bị gỉ; 2→なくなって từ sau thất bại lớn anh ấy mất hết tự tin; 3→倒れて ảnh hưởng của bão làm cây cổ thụ trong vườn bật gốc đổ xuống)"
+  },
+  {
+    "wordId": "a0b29a0d-6f80-4ee8-b662-d556c4ca4ce9",
+    "type": "m4",
+    "stem": "施す",
+    "options": [
+      "彼女は毎朝、庭の花に水を<u>施して</u>いる。",
+      "来月、駅前のホールで音楽会を<u>施す</u>予定だ。",
+      "先生は生徒たちに夏休みの宿題を<u>施した</u>。",
+      "医師たちは、運ばれてきた患者にすぐに応急処置を<u>施した</u>。"
+    ],
+    "answer": 4,
+    "explanation": "ほどこす： tiến hành, áp dụng (điều trị, biện pháp, gia công, trang trí) lên đối tượng\nD. Các bác sĩ đã lập tức sơ cứu cho bệnh nhân được đưa đến.\n(1→やって sáng nào cô ấy cũng tưới nước cho hoa trong vườn; 2→催す tháng sau dự định tổ chức buổi hòa nhạc ở hội trường trước ga; 3→出した thầy giáo giao bài tập hè cho học sinh)"
+  },
+  {
+    "wordId": "324cafba-0331-4317-a448-fd61e4c75b73",
+    "type": "m4",
+    "stem": "潜める",
+    "options": [
+      "失敗を恐れず、もっと声を<u>潜めて</u>自分の意見を言うべきだ。",
+      "事件の後、容疑者は親戚の家に身を<u>潜めて</u>いたらしい。",
+      "大切な指輪をなくさないように、金庫に<u>潜めて</u>おいた。",
+      "試合の前に、選手たちは円陣を組んで気持ちを<u>潜めた</u>。"
+    ],
+    "answer": 2,
+    "explanation": "ひそめる： giấu, ẩn mình (身を潜める); nén nhỏ (声を潜める, 息を潜める); lắng xuống, bớt hẳn (影を潜める)\nB. Nghe nói sau vụ án, nghi phạm đã lẩn trốn ở nhà họ hàng.\n(1→張って đừng sợ thất bại, nên nói to rõ ý kiến của mình hơn; 3→しまって tôi cất chiếc nhẫn quý vào két sắt để khỏi mất; 4→引き締めた trước trận, các cầu thủ đứng thành vòng tròn để lên tinh thần)"
+  },
+  {
+    "wordId": "37c61100-a189-4918-a246-6c0840c40a18",
+    "type": "m4",
+    "stem": "研ぐ",
+    "options": [
+      "出かける前に、玄関で革靴をぴかぴかに<u>研いで</u>おいた。",
+      "試験の前に、鉛筆を全部<u>研いで</u>から筆箱に入れた。",
+      "料理の腕を<u>研ぐ</u>ために、有名なレストランで修業した。",
+      "夕食の支度をするため、炊く前に米を<u>研いだ</u>。"
+    ],
+    "answer": 4,
+    "explanation": "とぐ： mài sắc (dao, kéo, lưỡi cắt); vo (gạo)\nD. Để chuẩn bị bữa tối, tôi vo gạo trước khi nấu.\n(1,3→磨く đánh bóng giày da trước khi ra ngoài, trau dồi tay nghề nấu ăn; 2→削って gọt hết bút chì rồi mới cho vào hộp bút)"
+  },
+  {
+    "wordId": "2ab651ea-4673-4ec7-85de-5f31bd3ee6ec",
+    "type": "m4",
+    "stem": "裏付ける",
+    "options": [
+      "現場に残された指紋が、彼の証言を<u>裏付ける</u>決め手となった。",
+      "壁に棚を取り付けるため、裏側を板で<u>裏付けた</u>。",
+      "彼女は自分の失敗を同僚のせいにして、責任を<u>裏付けた</u>。",
+      "約束の時間を忘れないように、手帳に予定を<u>裏付けて</u>おいた。"
+    ],
+    "answer": 1,
+    "explanation": "うらづける： chứng minh, đưa ra căn cứ xác thực (giả thuyết, lời khai, lý thuyết bằng số liệu, chứng cứ)\nA. Dấu vân tay để lại ở hiện trường đã trở thành yếu tố quyết định xác thực lời khai của anh ta.\n(2→補強した để gắn kệ lên tường, tôi đã gia cố mặt sau bằng tấm ván; 3→押し付けた cô ấy đổ thất bại của mình cho đồng nghiệp, đẩy trách nhiệm sang người khác; 4→書き留めて tôi ghi lịch vào sổ tay để khỏi quên giờ hẹn)"
+  },
+  {
+    "wordId": "6c330d6f-b8d7-4757-a7d0-b49f1c08ca51",
+    "type": "m4",
+    "stem": "探る",
+    "options": [
+      "なくした財布を<u>探る</u>ために、警察に届けを出した。",
+      "新しい技術を<u>探る</u>ことで、生産量が大幅に増えた。",
+      "毎日日記を書いて、その日の出来事を<u>探って</u>いる。",
+      "彼はかばんの中を手で<u>探って</u>、鍵を取り出した。"
+    ],
+    "answer": 4,
+    "explanation": "さぐる： sờ, lục tìm bằng tay; dò xét, thăm dò điều chưa rõ (ポケットを探る, 相手の本心を探る, 原因を探る)\nD. Anh ấy lần tay lục trong cặp rồi lấy chiếc chìa khóa ra.\n(1→探す tôi đã báo cảnh sát để tìm chiếc ví bị mất; 2→取り入れる nhờ đưa công nghệ mới vào mà sản lượng tăng mạnh; 3→振り返って ngày nào tôi cũng viết nhật ký để nhìn lại những việc trong ngày)"
+  },
+  {
+    "wordId": "8154351b-4314-401e-82ad-2d25bc9d6cf5",
+    "type": "m4",
+    "stem": "うかがう",
+    "options": [
+      "彼は試験に合格するため、毎晩遅くまで参考書を<u>うかがって</u>いる。",
+      "子どもたちは目を<u>うかがって</u>、手品師の手元を見つめていた。",
+      "泥棒は物陰に隠れて、家の中の様子を<u>うかがって</u>いた。",
+      "窓から<u>うかがう</u>富士山の景色は、言葉にできないほど美しい。"
+    ],
+    "answer": 3,
+    "explanation": "うかがう： lén để ý, dò xét (様子, 顔色, 機会をうかがう); (khiêm nhường ngữ 伺う: hỏi, đến thăm)\nC. Tên trộm nấp trong chỗ khuất, dò xét tình hình trong nhà.\n(1→読み込んで anh ấy đọc kỹ sách tham khảo đến khuya mỗi tối để thi đỗ; 2→凝らして bọn trẻ căng mắt nhìn chăm chăm vào tay ảo thuật gia; 4→望む phong cảnh núi Phú Sĩ ngắm từ cửa sổ đẹp không tả xiết)"
+  },
+  {
+    "wordId": "8f74e32a-45cc-4aef-80f5-9ca8be267b43",
+    "type": "m4",
+    "stem": "隔たる",
+    "options": [
+      "強い風で、干してあったシャツが物干しから<u>隔たって</u>地面に落ちた。",
+      "会議中に話が本題から<u>隔たって</u>しまい、時間が足りなくなった。",
+      "右足の骨が少し<u>隔たって</u>いると言われ、すぐに手術を受けた。",
+      "創業者の理念と現在の経営方針は、すでに大きく<u>隔たって</u>しまっている。"
+    ],
+    "answer": 4,
+    "explanation": "へだたる： cách xa nhau (về khoảng cách, thời gian, ý kiến, quan niệm)\nD. Triết lý của người sáng lập và phương châm kinh doanh hiện nay đã cách xa nhau rất nhiều.\n(1→外れて gió mạnh làm áo phơi tuột khỏi sào rơi xuống đất; 2→逸れて câu chuyện lạc khỏi chủ đề chính nên thiếu thời gian; 3→ずれて xương chân phải bị lệch nên phải mổ ngay)"
+  },
+  {
+    "wordId": "e72acde1-08e7-410d-9a2a-5565046f978f",
+    "type": "m4",
+    "stem": "こもる",
+    "options": [
+      "締め切りが近いので、週末は書斎に<u>こもって</u>原稿を書くつもりだ。",
+      "この箱には古い写真がたくさん<u>こもって</u>いる。",
+      "暑い日が続いたので、ダムの水がすっかり<u>こもって</u>しまった。",
+      "山の頂上から町を<u>こもる</u>と、家々の明かりが宝石のようだった。"
+    ],
+    "answer": 1,
+    "explanation": "こもる： giam mình, ở lì trong một nơi (部屋にこもる); chứa chan tình cảm (心がこもる); hơi, mùi bị bí lại (熱がこもる)\nA. Vì sắp đến hạn chót nên cuối tuần tôi định ở lì trong phòng đọc sách để viết bản thảo.\n(2→入って trong hộp này có rất nhiều ảnh cũ; 3→干上がって nắng nóng kéo dài nên nước ở đập cạn sạch; 4→見下ろす nhìn xuống thị trấn từ đỉnh núi thì ánh đèn các nhà lấp lánh như châu báu)"
+  },
+  {
+    "wordId": "2af12987-d211-40b3-ad87-eb7b20f8ee8f",
+    "type": "m4",
+    "stem": "もたらす",
+    "options": [
+      "今年の冷夏は、米の生産に深刻な被害を<u>もたらした</u>。",
+      "明日の会議には、各自ノートパソコンを<u>もたらして</u>ください。",
+      "母は毎朝早起きして、家族全員のお弁当を<u>もたらして</u>いる。",
+      "先生は落ち込んでいる学生たちに、温かい励ましの言葉を<u>もたらした</u>。"
+    ],
+    "answer": 1,
+    "explanation": "もたらす： đem lại, gây ra (kết quả, thay đổi, lợi ích hay thiệt hại; chủ thể thường là sự việc)\nA. Mùa hè lạnh năm nay đã gây thiệt hại nghiêm trọng cho sản xuất lúa gạo.\n(2→持参して cuộc họp ngày mai mỗi người tự mang máy tính xách tay; 3→作って sáng nào mẹ cũng dậy sớm làm cơm hộp cho cả nhà; 4→かけた thầy nói lời động viên ấm áp với các học sinh đang chán nản)"
+  },
+  {
+    "wordId": "f00eabc8-bb20-4622-b8bc-e44d5ea463d6",
+    "type": "m4",
+    "stem": "揉む",
+    "options": [
+      "長時間のパソコン作業で凝った首を、自分で<u>揉んで</u>ほぐした。",
+      "洗ったタオルを両手で固く<u>揉んで</u>、水気を切ってから干した。",
+      "テストで満点を取った息子の頭を<u>揉んで</u>、褒めてやった。",
+      "テーブルにこびりついた汚れを、布で強く<u>揉んで</u>落とした。"
+    ],
+    "answer": 1,
+    "explanation": "もむ： xoa bóp, mát xa (vai, cổ); vò (giấy, lá chè)\nA. Tôi tự xoa bóp cho giãn phần cổ bị mỏi cứng sau nhiều giờ làm việc với máy tính.\n(2→絞って vắt thật chặt chiếc khăn vừa giặt cho ráo nước; 3→撫でて xoa đầu khen con trai được điểm tuyệt đối; 4→こすって chà mạnh bằng khăn để tẩy vết bẩn bám trên bàn)"
+  },
+  {
+    "wordId": "9622b0ef-c38e-41f2-9ec2-1676dd87a34c",
+    "type": "m4",
+    "stem": "付きまとう",
+    "options": [
+      "入院した父のそばに一晩中<u>付きまとって</u>看病した。",
+      "この遊歩道は、川に<u>付きまとう</u>ように町の中心まで続いている。",
+      "色々考えた末、今回は先輩の意見に<u>付きまとう</u>ことにした。",
+      "有名になってからは、どこへ行っても記者に<u>付きまとわれる</u>。"
+    ],
+    "answer": 4,
+    "explanation": "つきまとう： bám theo, đeo bám dai dẳng gây phiền (người, nỗi lo, tiếng xấu)\nD. Từ khi nổi tiếng, đi đâu tôi cũng bị phóng viên bám theo.\n(1→付き添って ở bên cạnh chăm sóc bố nằm viện suốt đêm; 2→沿う con đường dạo bộ men theo dòng sông; 3→従う quyết định làm theo ý kiến của đàn anh)"
+  },
+  {
+    "wordId": "bee2490d-ec53-4383-a4ed-f5def73a7e40",
+    "type": "m4",
+    "stem": "潜む",
+    "options": [
+      "彼は息を<u>潜んで</u>、物音がやむのを待った。",
+      "疲れていたので、ソファに<u>潜んで</u>しばらく眠った。",
+      "便利なインターネットにも、思わぬ危険が<u>潜んで</u>いる。",
+      "夏休みに海に<u>潜んで</u>、色とりどりの魚を観察した。"
+    ],
+    "answer": 3,
+    "explanation": "ひそむ： ẩn nấp, tiềm ẩn ở chỗ khó thấy (危険, 問題, 犯人が潜む)\nC. Ngay cả trong Internet tiện lợi cũng tiềm ẩn những nguy hiểm không ngờ tới.\n(1→潜めて anh ấy nín thở chờ tiếng động lắng xuống; 2→横になって vì mệt nên tôi nằm xuống sofa ngủ một lúc; 4→潜って nghỉ hè tôi lặn xuống biển ngắm những đàn cá đủ màu)"
+  },
+  {
+    "wordId": "d55b7971-8004-48bf-ab16-feac50242bff",
+    "type": "m4",
+    "stem": "触れ合う",
+    "options": [
+      "満員電車では、知らない人と肩が<u>触れ合う</u>のも仕方がない。",
+      "友人とは、駅前の喫茶店で六時に<u>触れ合う</u>約束をしている。",
+      "二つのコンビニチェーンが、駅前で激しく客を<u>触れ合って</u>いる。",
+      "父が残した遺産を、兄弟三人で平等に<u>触れ合う</u>ことにした。"
+    ],
+    "answer": 1,
+    "explanation": "ふれあう： chạm vào nhau (vai, tay); giao lưu, gần gũi gắn bó (với người, thiên nhiên, động vật)\nA. Trên tàu đông nghẹt người thì chuyện chạm vai với người lạ cũng là khó tránh.\n(2→落ち合う hẹn gặp bạn lúc sáu giờ ở quán cà phê trước ga; 3→奪い合って hai chuỗi cửa hàng tiện lợi giành giật khách quyết liệt; 4→分け合う ba anh em chia đều tài sản bố để lại)"
+  },
+  {
+    "wordId": "7e365c53-2149-43c2-a91a-df7138f6479a",
+    "type": "m4",
+    "stem": "こだわる",
+    "options": [
+      "細かいことに<u>こだわって</u>いると、全体の流れが見えなくなる。",
+      "倒れた本棚に足が<u>こだわって</u>、転んでしまった。",
+      "暗い夜道では、背後の足音に<u>こだわって</u>何度も振り返った。",
+      "社長はその案に<u>こだわって</u>、すぐに承認の判を押した。"
+    ],
+    "answer": 1,
+    "explanation": "こだわる： câu nệ, cứ để tâm mãi (chuyện nhỏ, thất bại, thể diện); chăm chút kỹ (nguyên liệu, chất lượng)\nA. Cứ câu nệ chuyện nhỏ nhặt thì sẽ không nhìn ra được dòng chảy tổng thể.\n(2→引っかかって chân vướng vào giá sách đổ nên bị ngã; 3→気になって trên đường tối, thấy bất an vì tiếng bước chân phía sau nên ngoái lại mấy lần; 4→賛同して giám đốc tán thành đề án đó và đóng dấu duyệt ngay)"
+  }
+]
