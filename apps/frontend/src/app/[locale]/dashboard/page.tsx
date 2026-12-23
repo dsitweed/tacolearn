@@ -5,6 +5,7 @@ import {
   BookMarked,
   BookOpen,
   Layers3,
+  Shuffle,
 } from 'lucide-react';
 import Link from 'next/link';
 
@@ -16,6 +17,7 @@ import {
   CardHeader,
   CardTitle,
 } from '@/components/ui';
+import { isDeferredExam } from '@/features/exams/lib/examMeta';
 import { useContentBooks, useExams } from '@/hooks/api';
 import { useAuthStore } from '@/stores/authStore';
 
@@ -32,6 +34,9 @@ export default function DashboardPage() {
     'bạn';
   const totalLessons =
     books?.reduce((total, book) => total + book.lessonCount, 0) ?? 0;
+  const visibleExams = (exams ?? []).filter(
+    (exam) => !isDeferredExam(exam),
+  );
 
   return (
     <div className="mx-auto w-full max-w-6xl space-y-8 pb-12">
@@ -48,26 +53,48 @@ export default function DashboardPage() {
         </p>
       </header>
 
-      <section className="grid grid-cols-1 gap-4 md:grid-cols-3">
+      <section className="grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-4">
         <Link href="/dashboard/exams" className="group block h-full">
           <Card className="flex h-full flex-col transition-shadow duration-200 group-hover:shadow-md">
             <CardHeader>
               <BookOpen className="text-secondary size-6" />
               <CardTitle className="mt-2">Đề thi JLPT</CardTitle>
               <CardDescription>
-                Đề chính thức và đề mô phỏng N1–N3, đầy đủ từ vựng, ngữ pháp,
-                đọc hiểu và nghe hiểu.
+                Đề chính thức và đề mô phỏng N1–N5 theo kỹ năng từ vựng, ngữ
+                pháp, hán tự và đọc hiểu.
               </CardDescription>
             </CardHeader>
             <CardContent className="flex-1">
               <p className="text-2xl font-bold text-slate-900 dark:text-white">
                 {examsLoading
                   ? 'Đang tải...'
-                  : `${exams?.length ?? 0} đề có sẵn`}
+                  : `${visibleExams.length} đề có sẵn`}
               </p>
             </CardContent>
             <CardFooter className="text-primary text-sm font-semibold dark:text-emerald-300">
               Chọn đề thi
+              <ArrowRight className="ml-2 size-4 transition-transform group-hover:translate-x-1" />
+            </CardFooter>
+          </Card>
+        </Link>
+
+        <Link href="/dashboard/practice" className="group block h-full">
+          <Card className="flex h-full flex-col transition-shadow duration-200 group-hover:shadow-md">
+            <CardHeader>
+              <Shuffle className="text-secondary size-6" />
+              <CardTitle className="mt-2">Luyện tập</CardTitle>
+              <CardDescription>
+                Chọn cấp độ, phần thi và số câu để luyện nhanh các câu hỏi
+                ngẫu nhiên.
+              </CardDescription>
+            </CardHeader>
+            <CardContent className="flex-1">
+              <p className="text-sm leading-relaxed text-slate-600 dark:text-slate-400">
+                Từ vựng, ngữ pháp, hán tự và đọc hiểu theo cấu hình của bạn.
+              </p>
+            </CardContent>
+            <CardFooter className="text-primary text-sm font-semibold dark:text-emerald-300">
+              Bắt đầu luyện tập
               <ArrowRight className="ml-2 size-4 transition-transform group-hover:translate-x-1" />
             </CardFooter>
           </Card>

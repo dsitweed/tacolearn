@@ -9,7 +9,7 @@ import {
 } from 'lucide-react';
 import Link from 'next/link';
 import { useParams, useRouter, useSearchParams } from 'next/navigation';
-import { Suspense } from 'react';
+import { Suspense, useState } from 'react';
 
 import {
   Badge,
@@ -22,6 +22,8 @@ import {
 import { SECTION_LABELS } from '@/features/exams/lib/examMeta';
 import { useExamSessionResult } from '@/hooks/api';
 import type { ExamResultItem } from '@/types';
+
+type ResultFilter = 'all' | 'incorrect' | 'unanswered';
 
 function formatDuration(totalSeconds: number) {
   const minutes = Math.floor(totalSeconds / 60);
@@ -73,6 +75,7 @@ function ExamResultsContent() {
   const searchParams = useSearchParams();
   const examId = params.id as string;
   const sessionId = searchParams.get('sessionId') ?? '';
+  const [filter, setFilter] = useState<ResultFilter>('all');
 
   const { data: result, isLoading, error } = useExamSessionResult(sessionId);
 
@@ -121,6 +124,32 @@ function ExamResultsContent() {
   }
 
   const unanswered = result.totalQuestions - result.answeredCount;
+  const wrongCount = result.results.filter(
+    (item) => Boolean(item.selectedAnswer) && !item.isCorrect,
+  ).length;
+  const unansweredCount = result.results.filter(
+    (item) => !item.selectedAnswer,
+  ).length;
+  const filterOptions: Array<{
+    value: ResultFilter;
+    label: string;
+    count: number;
+  }> = [
+    { value: 'all', label: 'Tất cả', count: result.results.length },
+    { value: 'incorrect', label: 'Câu sai', count: wrongCount },
+    { value: 'unanswered', label: 'Chưa trả lời', count: unansweredCount },
+  ];
+  const filteredResults = result.results
+    .map((item, index) => ({ item, index }))
+    .filter(({ item }) => {
+      if (filter === 'incorrect') {
+        return Boolean(item.selectedAnswer) && !item.isCorrect;
+      }
+      if (filter === 'unanswered') {
+        return !item.selectedAnswer;
+      }
+      return true;
+    });
 
   return (
     <div className="mx-auto w-full max-w-6xl space-y-6 pb-12">
@@ -237,10 +266,34 @@ function ExamResultsContent() {
 
       <Card>
         <CardHeader>
-          <CardTitle>Đáp án và giải thích</CardTitle>
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <CardTitle>Đáp án và giải thích</CardTitle>
+            <div className="flex flex-wrap gap-2">
+              {filterOptions.map((option) => (
+                <Button
+                  key={option.value}
+                  type="button"
+                  size="sm"
+                  variant={filter === option.value ? 'default' : 'outline'}
+                  onClick={() => setFilter(option.value)}
+                >
+                  {option.label} ({option.count})
+                </Button>
+              ))}
+            </div>
+          </div>
         </CardHeader>
         <CardContent className="space-y-4">
-          {result.results.map((item, index) => (
+          {filteredResults.length === 0 && (
+            <p className="text-muted-foreground py-6 text-center text-sm">
+              {filter === 'incorrect'
+                ? 'Không có câu sai.'
+                : filter === 'unanswered'
+                  ? 'Bạn đã trả lời hết các câu.'
+                  : 'Chưa có câu hỏi.'}
+            </p>
+          )}
+          {filteredResults.map(({ item, index }) => (
             <article
               key={item.questionId}
               className="rounded-xl border border-slate-200 p-4 dark:border-slate-800"
@@ -250,7 +303,9 @@ function ExamResultsContent() {
                   <span className="font-semibold text-slate-900 dark:text-white">
                     Câu {index + 1}
                   </span>
-                  {item.isCorrect ? (
+                  {!item.selectedAnswer ? (
+                    <Circle className="size-4 text-slate-400" />
+                  ) : item.isCorrect ? (
                     <CheckCircle2 className="size-4 text-emerald-600" />
                   ) : (
                     <XCircle className="size-4 text-red-600" />

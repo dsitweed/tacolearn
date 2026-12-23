@@ -1,4 +1,9 @@
-import { BookMarked, BookOpen, LayoutDashboard } from 'lucide-react';
+import {
+  BookMarked,
+  BookOpen,
+  LayoutDashboard,
+  Shuffle,
+} from 'lucide-react';
 
 export const DASHBOARD_NAV_ITEMS = [
   {
@@ -12,6 +17,12 @@ export const DASHBOARD_NAV_ITEMS = [
     href: '/dashboard/exams',
     description: 'Làm đề và xem đáp án',
     icon: BookOpen,
+  },
+  {
+    title: 'Luyện tập',
+    href: '/dashboard/practice',
+    description: 'Câu hỏi ngẫu nhiên theo kỹ năng',
+    icon: Shuffle,
   },
   {
     title: 'Thư viện & Flashcard',

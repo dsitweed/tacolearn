@@ -18,6 +18,7 @@ import {
   Separator,
 } from '@/components/ui';
 import { ExamQuestion, ExamTimer } from '@/features/exams/components';
+import { isDeferredExam } from '@/features/exams/lib/examMeta';
 import { useExam, useSubmitExam } from '@/hooks/api';
 
 export default function ExamPage() {
@@ -149,6 +150,17 @@ export default function ExamPage() {
     }
   };
 
+  const firstUnansweredIndex =
+    exam?.questions.findIndex((question) => !answers[question.id]) ?? -1;
+
+  const handleJumpToUnanswered = () => {
+    if (firstUnansweredIndex < 0) {
+      return;
+    }
+    setCurrentQuestionIndex(firstUnansweredIndex);
+    setIsConfirmOpen(false);
+  };
+
   const handleConfirmSubmit = () => {
     setIsConfirmOpen(false);
     submit(false);
@@ -176,6 +188,31 @@ export default function ExamPage() {
           </h3>
           <p className="text-destructive/80">
             {error?.message || 'Không tìm thấy đề thi'}
+          </p>
+          <Button
+            variant="outline"
+            className="mt-4"
+            onClick={() => router.push('/dashboard/exams')}
+          >
+            <ArrowLeft className="mr-2 h-4 w-4" />
+            Quay lại danh sách đề thi
+          </Button>
+        </div>
+      </div>
+    );
+  }
+
+  if (isDeferredExam(exam)) {
+    return (
+      <div className="container mx-auto px-4 py-8">
+        <div className="mx-auto max-w-2xl rounded-xl border border-amber-200 bg-amber-50 p-6 dark:border-amber-900 dark:bg-amber-950/30">
+          <h3 className="flex items-center gap-2 text-lg font-semibold text-amber-900 dark:text-amber-200">
+            <AlertTriangle className="size-5" />
+            Đề nghe hiểu chưa mở
+          </h3>
+          <p className="mt-2 text-sm text-amber-800 dark:text-amber-300">
+            Các bài nghe hiểu đã có dữ liệu nhưng chưa được mở trong phiên bản
+            này.
           </p>
           <Button
             variant="outline"
@@ -292,6 +329,18 @@ export default function ExamPage() {
                       {answeredQuestions}/{totalQuestions}
                     </span>
                   </div>
+
+                  {unansweredQuestions > 0 && (
+                    <Button
+                      variant="outline"
+                      size="sm"
+                      className="w-full"
+                      onClick={handleJumpToUnanswered}
+                    >
+                      <AlertTriangle className="h-4 w-4" />
+                      Làm {unansweredQuestions} câu chưa trả lời
+                    </Button>
+                  )}
                 </div>
 
                 {/* Action Buttons */}
@@ -373,6 +422,11 @@ export default function ExamPage() {
             </DialogDescription>
           </DialogHeader>
           <DialogFooter>
+            {unansweredQuestions > 0 && (
+              <Button variant="outline" onClick={handleJumpToUnanswered}>
+                Xem câu chưa làm
+              </Button>
+            )}
             <Button variant="outline" onClick={() => setIsConfirmOpen(false)}>
               Tiếp tục làm bài
             </Button>

@@ -29,9 +29,10 @@ các màn hình tương ứng bên dưới.
 
 ### 2.1. Làm đề
 
-- Chọn đề theo kỳ thi và kỹ năng: từ vựng, ngữ pháp, đọc hiểu, nghe hiểu.
-- Làm từng câu, đánh dấu câu đã trả lời, nộp bài.
-- Xem điểm, đáp án đúng, giải thích và transcript (với đề nghe).
+- Chọn đề theo kỳ thi và kỹ năng: từ vựng, ngữ pháp, hán tự, đọc hiểu
+  (chưa gồm nghe hiểu trong v0.1.2).
+- Làm từng câu, đánh dấu câu đã trả lời, chuyển tới câu chưa trả lời, nộp bài.
+- Xem điểm, đáp án đúng, giải thích; lọc câu sai và câu chưa trả lời.
 - Không có thi thử có giám sát, không có xếp hạng, không có phân tích AI.
 
 ### 2.2. Làm đề theo sách
@@ -80,8 +81,9 @@ các màn hình tương ứng bên dưới.
 | Sách đọc hiểu | 1 sách / 29 bài / 325 câu |
 | Tổng DB | 413 đề / 344 bài / 16.442 từ / 97 mẫu ngữ pháp / 28.612 câu |
 
-Giới hạn đã biết: đề nghe chỉ có transcript/nội dung câu hỏi, chưa có file âm
-thanh; nội dung hiện có đủ N1–N5.
+Giới hạn đã biết: 33 đề nghe hiểu N1 (1.130 câu) đã có dữ liệu trong DB nhưng
+**chưa hiển thị và chưa cho làm** trong v0.1.2; dữ liệu nghe hiện chỉ có
+transcript/nội dung câu hỏi, chưa có file âm thanh. Nội dung hiện có đủ N1–N5.
 
 ## 4. Cắt khỏi v0.1, làm sau v0.1
 
@@ -98,6 +100,7 @@ bị **loại khỏi định hướng** vì sản phẩm miễn phí 100%.
 | Cộng đồng | Marketplace, mạng xã hội, chat học viên, livestream | Không có | 0.6 |
 | Thông báo | Thông báo realtime, email hàng loạt, socket | Không có | 0.5 |
 | Thanh toán | Thanh toán, subscription, coupon, invoice, paywall | Không có | Loại khỏi định hướng (miễn phí 100%) |
+| Nghe hiểu | Đề/bài kiểm tra nghe hiểu, audio và transcript | Ẩn 33 đề nghe đã có dữ liệu; chưa có luồng làm bài | 0.3 |
 | Media | Upload file, quản lý media, CDN | Không có | 0.5 |
 | Ôn tập / phân tích | Dashboard mastery, daily plan, SRS nâng cao, analytics | Không có | 0.2 |
 | Ngôn ngữ | Đa ngôn ngữ nội dung | Chỉ tiếng Việt cho UI/nghĩa; tiếng Nhật là dữ liệu | 0.3 |
@@ -112,7 +115,8 @@ trúc; ưu tiên tái dùng schema/service hiện có, không xoá hàng loạt.
 Người dùng thật có thể, trên một máy local:
 
 1. Đăng ký/đăng nhập bằng tài khoản của mình.
-2. Chọn một đề N1–N5, làm hết bài, nộp và thấy điểm + đáp án.
+2. Chọn một đề N1–N5 (không gồm đề nghe hiểu), làm hết bài, nộp và thấy điểm,
+   đáp án, giải thích; chuyển tới được câu chưa trả lời.
 3. Chọn một sách, làm một bài/quest và thấy kết quả.
 4. Mở danh sách từ vựng hoặc ngữ pháp của một sách và đọc nội dung.
 5. Mở flashcard, lật thẻ và đánh dấu đã nhớ/chưa nhớ.
@@ -148,7 +152,7 @@ phải backlog:
 | Phiên bản | Phạm vi dự kiến | Điều kiện mở |
 |---|---|---|
 | 0.2 | Ôn tập / phân tích: SRS cơ bản → nâng cao, dashboard mastery, daily plan, analytics, lịch sử làm bài, lọc câu sai | v0.1.2 ổn định, có dữ liệu sử dụng thật |
-| 0.3 | Nội dung: audio đề nghe, đa ngôn ngữ nội dung | Nguồn nội dung có bản quyền rõ ràng |
+| 0.3 | Nghe hiểu: mở 33 đề nghe N1 (transcript + bổ sung audio), đa ngôn ngữ nội dung | Nguồn nội dung/audio có bản quyền rõ ràng |
 | 0.4 | Khoá học / lớp: khoá học, bài giảng video, lớp, giáo viên, trường, điểm danh, báo cáo; quản trị hệ thống, phân quyền | Có nhu cầu từ người dùng thật |
 | 0.5 | Hạ tầng thông báo / media: realtime, email hàng loạt, socket; upload file, quản lý media, CDN | 0.2–0.4 ổn định, có ADR hạ tầng |
 | 0.6 | Cộng đồng: marketplace, mạng xã hội, chat học viên, livestream | Có kiểm duyệt nội dung (không có thanh toán/paywall) |

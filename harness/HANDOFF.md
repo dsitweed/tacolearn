@@ -78,8 +78,9 @@ tools/harness/verify.sh checks   -> 8/8 ok
 tools/harness/verify.sh typecheck-> contracts build + backend + frontend exit 0
 tools/harness/verify.sh lint     -> backend + frontend exit 0
 tools/harness/verify.sh unit     -> backend 10 suites/34 tests; frontend 4 suites/13 tests
-tools/harness/verify.sh backend  -> 1 suite/4 tests trên DB dùng-một-lần
-tools/harness/verify.sh frontend -> 2 passed (26.7s), cổng 3100/3105, DB dùng-một-lần
+tools/harness/verify.sh backend  -> 1 suite/5 tests trên DB dùng-một-lần
+tools/harness/verify.sh frontend -> 3 passed (52.9s), cổng 3100/3105, DB dùng-một-lần
+                                    (gồm 2 spec hiện có + 1 spec kiểm tra UI vòng cuối, đã xoá spec tạm)
 tools/harness/verify.sh full     -> exit 0 (161.7s; checks + typecheck + lint + unit + backend + frontend + build)
 frontend build (pnpm --filter ./frontend run build) -> exit 0; build script pins NODE_ENV=production so an inherited
                                     NODE_ENV=development cannot break React prerender

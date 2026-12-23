@@ -1,7 +1,9 @@
 import { Clock } from 'lucide-react';
 import { useEffect, useState } from 'react';
+import { toast } from 'sonner';
 
 import { Badge, Button, Card } from '@/components/ui';
+import { SECTION_LABELS } from '@/features/exams/lib/examMeta';
 import type { Question } from '@/features/practice/hooks/useQuestions';
 import { useSubmitAnswer } from '@/features/practice/hooks/useQuestions';
 
@@ -12,6 +14,7 @@ interface QuestionInterfaceProps {
   onPrev: () => void;
   onComplete: () => void;
   sessionId: string | null;
+  isCompleting?: boolean;
 }
 
 interface AnswerState {
@@ -28,11 +31,14 @@ export function QuestionInterface({
   onPrev,
   onComplete,
   sessionId,
+  isCompleting = false,
 }: QuestionInterfaceProps) {
   const [answers, setAnswers] = useState<Record<number, AnswerState>>({});
   const [fontSize, setFontSize] = useState<'md' | 'lg'>('md');
-  const [questionStartTime] = useState(() => Date.now());
-  const [now, setNow] = useState(() => Date.now());
+  const [timer, setTimer] = useState(() => {
+    const startedAt = Date.now();
+    return { startedAt, now: startedAt };
+  });
 
   const question = questions[currentIndex];
   const totalQuestions = questions.length;
@@ -48,9 +54,11 @@ export function QuestionInterface({
   const submitAnswerMutation = useSubmitAnswer();
 
   useEffect(() => {
-    const interval = setInterval(() => setNow(Date.now()), 1000);
+    const interval = setInterval(() => {
+      setTimer((prev) => ({ ...prev, now: Date.now() }));
+    }, 1000);
     return () => clearInterval(interval);
-  }, [currentIndex]);
+  }, []);
 
   if (!question) return null;
 
@@ -61,13 +69,19 @@ export function QuestionInterface({
   const answer = answers[currentIndex];
   const isAnswered =
     answer?.isCorrect !== null && answer?.isCorrect !== undefined;
-  const timeSpent = Math.round((now - questionStartTime) / 1000);
+  const timeSpent = Math.max(
+    0,
+    Math.round((timer.now - timer.startedAt) / 1000),
+  );
 
   const handleSelectOption = (optionKey: string) => {
     if (answer?.selectedAnswer) return;
 
     const isCorrect = optionKey === correctAnswerCode;
-    const timeSpentSeconds = Math.round((now - questionStartTime) / 1000);
+    const timeSpentSeconds = Math.max(
+      0,
+      Math.round((timer.now - timer.startedAt) / 1000),
+    );
 
     setAnswers((prev) => ({
       ...prev,
@@ -80,17 +94,35 @@ export function QuestionInterface({
     }));
 
     if (sessionId) {
-      submitAnswerMutation.mutate({
-        sessionId,
-        questionId: question.id,
-        answerCode: optionKey,
-        timeSpentSeconds,
-      });
+      submitAnswerMutation.mutate(
+        {
+          sessionId,
+          questionId: question.id,
+          answerCode: optionKey,
+          timeSpentSeconds,
+        },
+        {
+          onError: () => {
+            setAnswers((prev) => {
+              const next = { ...prev };
+              delete next[currentIndex];
+              return next;
+            });
+            toast.error('Không thể lưu câu trả lời, hãy chọn lại.');
+          },
+        },
+      );
     }
+  };
+
+  const resetTimer = () => {
+    const startedAt = timer.now;
+    setTimer({ startedAt, now: startedAt });
   };
 
   const handleNext = () => {
     if (currentIndex < totalQuestions - 1) {
+      resetTimer();
       onNext();
     } else {
       onComplete();
@@ -99,6 +131,7 @@ export function QuestionInterface({
 
   const handlePrev = () => {
     if (currentIndex > 0) {
+      resetTimer();
       onPrev();
     }
   };
@@ -115,13 +148,7 @@ export function QuestionInterface({
               {question.jlptLevel}
             </Badge>
             <span className="text-on-surface font-semibold dark:text-white">
-              {question.section === 'VOCABULARY'
-                ? 'Từ vựng'
-                : question.section === 'GRAMMAR'
-                  ? 'Ngữ pháp'
-                  : question.section === 'READING'
-                    ? 'Đọc hiểu'
-                    : 'Nghe hiểu'}
+              {SECTION_LABELS[question.section] ?? question.section}
             </span>
             <span className="text-outline">·</span>
             <span className="text-secondary font-bold dark:text-emerald-400">
@@ -319,7 +346,11 @@ export function QuestionInterface({
         <Button
           size="sm"
           onClick={handleNext}
-          disabled={!answer?.selectedAnswer}
+          disabled={
+            !answer?.selectedAnswer ||
+            submitAnswerMutation.isPending ||
+            (currentIndex === totalQuestions - 1 && isCompleting)
+          }
           className="bg-primary hover:bg-primary-container text-on-primary h-9 w-full rounded-xl px-6 text-xs font-bold shadow-xs disabled:cursor-not-allowed disabled:opacity-50 sm:w-auto"
         >
           <span>

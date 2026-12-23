@@ -50,15 +50,25 @@ export class QuestionsService {
     section: QuestionSection,
     count: number,
   ): Promise<QuestionView[]> {
+    const rows = await this.prisma.$queryRaw<Array<{ id: string }>>`
+      SELECT id FROM questions
+      WHERE "jlptLevel"::text = ${jlptLevel}
+        AND section::text = ${section}
+      ORDER BY RANDOM()
+      LIMIT ${count}
+    `;
+    if (rows.length === 0) {
+      return [];
+    }
+
     const questions = await this.prisma.question.findMany({
-      where: {
-        jlptLevel,
-        section,
-      },
-      take: count,
-      orderBy: { createdAt: 'desc' },
+      where: { id: { in: rows.map((row) => row.id) } },
     });
-    return questions.map((question) => toQuestionView(question));
+    const byId = new Map(questions.map((question) => [question.id, question]));
+    return rows.flatMap((row) => {
+      const question = byId.get(row.id);
+      return question ? [toQuestionView(question)] : [];
+    });
   }
 
   async getStats(jlptLevel?: JlptLevel): Promise<QuestionStatsView> {

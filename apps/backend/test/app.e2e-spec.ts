@@ -255,6 +255,124 @@ describe('API harness (e2e)', () => {
         ?.known,
     ).toBe(true);
   });
+
+  it('returns random practice questions and keeps accurate practice counts', async () => {
+    const email = `practice-${Date.now()}@example.com`;
+    const password = 'Harness123';
+
+    await request(server)
+      .post('/api/v1/auth/register')
+      .send({
+        email,
+        password,
+        role: 'STUDENT',
+        firstName: 'Practice',
+        lastName: 'Harness',
+        phone: '0901234567',
+        dateOfBirth: '1995-05-15',
+        occupation: 'Tester',
+        workplace: 'Harness',
+      })
+      .expect(201);
+
+    const agent = request.agent(server);
+    await agent
+      .post('/api/v1/auth/login')
+      .send({ email, password })
+      .expect(200);
+
+    const randomResponse = await agent
+      .get('/api/v1/questions/random')
+      .query({ level: 'N1', section: 'VOCABULARY', count: 3 })
+      .expect(200);
+    const questions = (randomResponse.body as Envelope<PracticeQuestion[]>)
+      .data;
+    expect(questions).toHaveLength(3);
+
+    const sessionResponse = await agent
+      .post('/api/v1/practice/sessions')
+      .send({
+        sessionType: 'MIXED',
+        jlptLevel: 'N1',
+        skill: 'VOCABULARY',
+        totalQuestions: questions.length,
+        questionIds: questions.map((question) => question.id),
+      })
+      .expect(201);
+    const session = (sessionResponse.body as Envelope<{ id: string }>).data;
+
+    const first = questions[0];
+    const second = questions[1];
+    const wrongAnswer =
+      second.choices.find((choice) => choice.code !== second.correctAnswerCode)
+        ?.code ?? 'WRONG';
+
+    await agent
+      .post(`/api/v1/practice/sessions/${session.id}/answers`)
+      .send({
+        questionId: first.id,
+        answerCode: first.correctAnswerCode,
+        timeSpentSeconds: 5,
+      })
+      .expect(201);
+
+    await agent
+      .post(`/api/v1/practice/sessions/${session.id}/answers`)
+      .send({
+        questionId: second.id,
+        answerCode: wrongAnswer,
+        timeSpentSeconds: 7,
+      })
+      .expect(201);
+
+    const detailResponse = await agent
+      .get(`/api/v1/practice/sessions/${session.id}`)
+      .expect(200);
+    const detail = (
+      detailResponse.body as Envelope<{
+        questionsCompleted: number;
+        correctAnswers: number;
+        attempts: unknown[];
+      }>
+    ).data;
+    expect(detail.questionsCompleted).toBe(2);
+    expect(detail.correctAnswers).toBe(1);
+    expect(detail.attempts).toHaveLength(3);
+
+    const completedResponse = await agent
+      .post(`/api/v1/practice/sessions/${session.id}/complete`)
+      .expect(201);
+    const completed = (
+      completedResponse.body as Envelope<{
+        status: string;
+        totalTimeSeconds: number | null;
+      }>
+    ).data;
+    expect(completed.status).toBe('COMPLETED');
+    expect(completed.totalTimeSeconds).not.toBeNull();
+    expect(completed.totalTimeSeconds).toBeGreaterThanOrEqual(0);
+
+    const completedAgain = await agent
+      .post(`/api/v1/practice/sessions/${session.id}/complete`)
+      .expect(201);
+    expect(
+      (completedAgain.body as Envelope<{ status: string }>).data.status,
+    ).toBe('COMPLETED');
+
+    const resultsResponse = await agent
+      .get(`/api/v1/practice/sessions/${session.id}/results`)
+      .expect(200);
+    const results = (
+      resultsResponse.body as Envelope<{
+        correctAnswers: number;
+        totalQuestions: number;
+        accuracy: number;
+      }>
+    ).data;
+    expect(results.correctAnswers).toBe(1);
+    expect(results.totalQuestions).toBe(3);
+    expect(results.accuracy).toBe(33);
+  });
 });
 
 type BookSummary = {
@@ -265,6 +383,12 @@ type BookSummary = {
 
 type BookDetail = {
   lessons: Array<{ id: string; questionCount: number }>;
+};
+
+type PracticeQuestion = {
+  id: string;
+  correctAnswerCode: string;
+  choices: Array<{ code: string; text: string }>;
 };
 
 type LessonDetail = {

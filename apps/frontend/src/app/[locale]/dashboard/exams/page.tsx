@@ -22,6 +22,7 @@ import { ExamCard } from '@/features/exams/components/ExamCard';
 import {
   EXAM_LEVELS,
   EXAM_SECTIONS,
+  isDeferredExam,
 } from '@/features/exams/lib/examMeta';
 import { useExams } from '@/hooks/api';
 
@@ -66,18 +67,20 @@ export default function ExamsPage() {
     setVisibleCount(PAGE_SIZE);
   }
 
+  const visibleExams = (exams ?? []).filter(
+    (exam) => !isDeferredExam(exam),
+  );
   const years = [
     ...new Set(
-      (exams ?? [])
+      visibleExams
         .map((exam) => exam.year)
         .filter((year): year is number => year !== null),
     ),
   ].sort((a, b) => b - a);
 
-  const filteredExams =
-    exams?.filter((exam) =>
-      matchesExam(exam, searchTerm, levelFilter, sectionFilter, yearFilter),
-    ) ?? [];
+  const filteredExams = visibleExams.filter((exam) =>
+    matchesExam(exam, searchTerm, levelFilter, sectionFilter, yearFilter),
+  );
 
   return (
     <div className="mx-auto w-full max-w-6xl space-y-6 pb-12">
@@ -96,7 +99,7 @@ export default function ExamsPage() {
         </div>
         {exams && (
           <p className="text-sm font-medium text-slate-500 dark:text-slate-400">
-            {filteredExams.length}/{exams.length} đề
+            {filteredExams.length}/{visibleExams.length} đề
           </p>
         )}
       </header>

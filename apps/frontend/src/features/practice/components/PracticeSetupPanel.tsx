@@ -15,10 +15,10 @@ interface PracticeSetupPanelProps {
 
 const LEVELS = ['N5', 'N4', 'N3', 'N2', 'N1'];
 const SECTIONS = [
-  { id: 'goi', label: 'Từ vựng' },
-  { id: 'bunpou', label: 'Ngữ pháp' },
-  { id: 'dokkai', label: 'Đọc hiểu' },
-  { id: 'choukai', label: 'Nghe hiểu' },
+  { id: 'VOCABULARY', label: 'Từ vựng' },
+  { id: 'GRAMMAR', label: 'Ngữ pháp' },
+  { id: 'KANJI', label: 'Hán tự' },
+  { id: 'READING', label: 'Đọc hiểu' },
 ];
 const COUNTS = [10, 20, 50];
 

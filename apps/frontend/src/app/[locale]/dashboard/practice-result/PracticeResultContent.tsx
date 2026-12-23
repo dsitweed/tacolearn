@@ -1,17 +1,23 @@
 'use client';
 
-import { CheckCircle2, Clock, Target } from 'lucide-react';
+import { CheckCircle2, Circle, Clock, Target, XCircle } from 'lucide-react';
 import Link from 'next/link';
+import { useState } from 'react';
 
-import { Button, Card } from '@/components/ui';
+import { Badge, Button, Card } from '@/components/ui';
+import { SECTION_LABELS } from '@/features/exams/lib/examMeta';
+import type { QuestionAttempt } from '@/features/practice/hooks/useQuestions';
 import {
   usePracticeResults,
   usePracticeSessionById,
+  useQuestionById,
 } from '@/features/practice/hooks/useQuestions';
 
 interface PracticeResultContentProps {
   sessionId: string | null;
 }
+
+type ResultFilter = 'all' | 'incorrect' | 'unanswered';
 
 function formatDuration(seconds: number | null) {
   if (!seconds) {
@@ -23,15 +29,138 @@ function formatDuration(seconds: number | null) {
   return `${minutes}m ${remainingSeconds.toString().padStart(2, '0')}s`;
 }
 
+function PracticeAttemptReview({
+  attempt,
+  index,
+}: {
+  attempt: QuestionAttempt;
+  index: number;
+}) {
+  const { data: question, isLoading } = useQuestionById(attempt.questionId);
+  const isUnanswered = !attempt.studentAnswerCode;
+
+  return (
+    <article className="rounded-xl border border-slate-200 p-4 dark:border-slate-800">
+      <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
+        <div className="flex items-center gap-2">
+          <span className="font-semibold text-slate-900 dark:text-white">
+            Câu {index + 1}
+          </span>
+          {isUnanswered ? (
+            <>
+              <Circle className="size-4 text-slate-400" />
+              <span className="text-xs font-medium text-slate-500">
+                Chưa trả lời
+              </span>
+            </>
+          ) : attempt.isCorrect ? (
+            <CheckCircle2 className="size-4 text-emerald-600" />
+          ) : (
+            <XCircle className="size-4 text-red-600" />
+          )}
+        </div>
+        {question && (
+          <span className="text-xs text-slate-500 dark:text-slate-400">
+            {SECTION_LABELS[question.section] ?? question.section} ·{' '}
+            {question.jlptLevel}
+          </span>
+        )}
+      </div>
+
+      {isLoading ? (
+        <p className="text-on-surface-variant text-xs">Đang tải câu hỏi...</p>
+      ) : !question ? (
+        <p className="text-on-surface-variant text-xs">
+          Không tải được nội dung câu hỏi.
+        </p>
+      ) : (
+        <>
+          <div
+            className="text-on-surface text-sm leading-relaxed dark:text-slate-200"
+            dangerouslySetInnerHTML={{ __html: question.content }}
+          />
+
+          <div className="mt-3 flex flex-col gap-2">
+            {question.choices.map((choice) => {
+              const isSelected = attempt.studentAnswerCode === choice.code;
+              const isCorrectChoice =
+                question.correctAnswerCode === choice.code;
+
+              let choiceStyle =
+                'border-slate-200 bg-slate-50/50 dark:border-slate-800 dark:bg-slate-800/30';
+              if (isSelected && isCorrectChoice) {
+                choiceStyle =
+                  'border-emerald-400 bg-emerald-50 dark:border-emerald-700 dark:bg-emerald-950/30';
+              } else if (isSelected) {
+                choiceStyle =
+                  'border-red-400 bg-red-50 dark:border-red-700 dark:bg-red-950/30';
+              } else if (isCorrectChoice) {
+                choiceStyle =
+                  'border-emerald-300 bg-emerald-50/40 dark:border-emerald-800 dark:bg-emerald-950/20';
+              }
+
+              return (
+                <div
+                  key={choice.code}
+                  className={`flex items-start gap-3 rounded-lg border p-2.5 text-xs ${choiceStyle}`}
+                >
+                  <span className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-white text-[11px] font-bold text-slate-700 dark:bg-slate-700 dark:text-white">
+                    {choice.code}
+                  </span>
+                  <span className="text-on-surface flex-1 leading-relaxed dark:text-slate-200">
+                    {choice.text}
+                  </span>
+                  <div className="flex shrink-0 items-center gap-1.5">
+                    {isSelected && (
+                      <Badge
+                        className={`border-none px-1.5 py-0 text-[10px] font-bold ${
+                          isCorrectChoice
+                            ? 'bg-emerald-500 text-white'
+                            : 'bg-red-500 text-white'
+                        }`}
+                      >
+                        {isCorrectChoice ? 'Bạn chọn · Đúng' : 'Bạn chọn'}
+                      </Badge>
+                    )}
+                    {isCorrectChoice && !isSelected && (
+                      <Badge className="border-none bg-emerald-500 px-1.5 py-0 text-[10px] font-bold text-white">
+                        Đáp án đúng
+                      </Badge>
+                    )}
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+
+          {question.explanation && (
+            <div className="mt-3 rounded-lg bg-slate-50 p-3 dark:bg-slate-800/50">
+              <p className="text-on-surface text-xs font-semibold dark:text-white">
+                Giải thích
+              </p>
+              <p className="text-on-surface-variant mt-1 text-xs leading-relaxed dark:text-slate-300">
+                {question.explanation}
+              </p>
+            </div>
+          )}
+        </>
+      )}
+    </article>
+  );
+}
+
 export function PracticeResultContent({
   sessionId,
 }: PracticeResultContentProps) {
+  const [filter, setFilter] = useState<ResultFilter>('all');
   const {
     data: result,
     isLoading,
     isError,
   } = usePracticeResults(sessionId ?? '');
-  const { data: detail } = usePracticeSessionById(sessionId ?? '');
+  const { data: detail, isLoading: detailLoading } = usePracticeSessionById(
+    sessionId ?? '',
+  );
 
   if (!sessionId) {
     return (
@@ -49,7 +178,7 @@ export function PracticeResultContent({
     );
   }
 
-  if (isLoading) {
+  if (isLoading || detailLoading) {
     return (
       <p className="text-on-surface-variant pb-16 text-sm">
         Đang tải kết quả...
@@ -72,7 +201,32 @@ export function PracticeResultContent({
   }
 
   const attempts = detail?.attempts ?? [];
-  const correctAttempts = attempts.filter((attempt) => attempt.isCorrect);
+  const wrongCount = attempts.filter(
+    (attempt) => Boolean(attempt.studentAnswerCode) && !attempt.isCorrect,
+  ).length;
+  const unansweredCount = attempts.filter(
+    (attempt) => !attempt.studentAnswerCode,
+  ).length;
+  const filterOptions: Array<{
+    value: ResultFilter;
+    label: string;
+    count: number;
+  }> = [
+    { value: 'all', label: 'Tất cả', count: attempts.length },
+    { value: 'incorrect', label: 'Câu sai', count: wrongCount },
+    { value: 'unanswered', label: 'Chưa trả lời', count: unansweredCount },
+  ];
+  const filteredAttempts = attempts
+    .map((attempt, index) => ({ attempt, index }))
+    .filter(({ attempt }) => {
+      if (filter === 'incorrect') {
+        return Boolean(attempt.studentAnswerCode) && !attempt.isCorrect;
+      }
+      if (filter === 'unanswered') {
+        return !attempt.studentAnswerCode;
+      }
+      return true;
+    });
 
   return (
     <div className="flex w-full flex-col gap-6 pb-16">
@@ -119,32 +273,45 @@ export function PracticeResultContent({
       </div>
 
       {attempts.length > 0 && (
-        <Card className="bg-surface-container-lowest border-slate-100 p-4 dark:border-slate-800 dark:bg-slate-900">
-          <h2 className="text-on-surface mb-3 text-sm font-bold dark:text-white">
-            Chi tiết câu đã làm
-          </h2>
-          <ul className="flex flex-col gap-2">
-            {attempts.map((attempt) => (
-              <li
-                key={attempt.questionId}
-                className="text-on-surface-variant flex items-center justify-between border-t border-slate-100 pt-2 text-xs first:border-0 first:pt-0 dark:border-slate-800"
-              >
-                <span>Câu {attempt.questionId.slice(0, 8)}</span>
-                <span
-                  className={
-                    attempt.isCorrect
-                      ? 'font-semibold text-emerald-600 dark:text-emerald-400'
-                      : 'font-semibold text-red-500'
-                  }
+        <Card className="bg-surface-container-lowest border-slate-100 dark:border-slate-800 dark:bg-slate-900">
+          <div className="flex flex-wrap items-center justify-between gap-3 p-4 pb-3">
+            <h2 className="text-on-surface text-sm font-bold dark:text-white">
+              Đáp án và giải thích
+            </h2>
+            <div className="flex flex-wrap gap-2">
+              {filterOptions.map((option) => (
+                <Button
+                  key={option.value}
+                  type="button"
+                  size="sm"
+                  variant={filter === option.value ? 'default' : 'outline'}
+                  onClick={() => setFilter(option.value)}
                 >
-                  {attempt.isCorrect ? 'Đúng' : 'Sai'}
-                </span>
-              </li>
-            ))}
-          </ul>
-          <p className="text-on-surface-variant mt-3 text-xs">
-            Đúng {correctAttempts.length}/{attempts.length} câu đã nộp.
-          </p>
+                  {option.label} ({option.count})
+                </Button>
+              ))}
+            </div>
+          </div>
+
+          <div className="flex flex-col gap-3 p-4 pt-0">
+            {filteredAttempts.length === 0 ? (
+              <p className="text-on-surface-variant py-6 text-center text-sm">
+                {filter === 'incorrect'
+                  ? 'Không có câu sai.'
+                  : filter === 'unanswered'
+                    ? 'Bạn đã trả lời hết các câu.'
+                    : 'Chưa có câu hỏi.'}
+              </p>
+            ) : (
+              filteredAttempts.map(({ attempt, index }) => (
+                <PracticeAttemptReview
+                  key={attempt.id}
+                  attempt={attempt}
+                  index={index}
+                />
+              ))
+            )}
+          </div>
         </Card>
       )}
 

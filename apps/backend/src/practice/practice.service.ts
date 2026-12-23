@@ -125,7 +125,7 @@ export class PracticeService {
       where: { id: sessionId },
       data: {
         questionsCompleted: { increment: 1 },
-        correctAnswers: isCorrect ? { increment: 1 } : 0,
+        ...(isCorrect ? { correctAnswers: { increment: 1 } } : {}),
       },
     });
 
@@ -139,11 +139,21 @@ export class PracticeService {
     const session = await this.requireSession(sessionId);
     await this.assertSessionOwner(session.studentId, userId);
 
+    if (session.status === 'COMPLETED') {
+      return this.toSessionView(session);
+    }
+
+    const completedAt = new Date();
+    const totalTimeSeconds = Math.max(
+      0,
+      Math.floor((completedAt.getTime() - session.startedAt.getTime()) / 1000),
+    );
     const completed = await this.prisma.practiceSession.update({
       where: { id: sessionId },
       data: {
         status: 'COMPLETED',
-        completedAt: new Date(),
+        completedAt,
+        totalTimeSeconds,
       },
     });
 
